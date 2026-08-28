@@ -223,7 +223,14 @@ else
   "$E01_REPO_ROOT" "$E01_STAGE_PLAN" "$E01_ACCEPTED_HEAD" "$E01_BASE_SHA" \
   "$E01_ATTEMPT_ID" "$E01_ATTEMPT_MODE" "$E01_DISPATCH_GENERATION" \
   "$E01_CONTROLLER_DISPOSITION" "$E01_CONTROLLER_DISPOSITION_SHA256" <<'PY'
-import datetime, hashlib, json, os, pathlib, subprocess, sys
+import datetime
+import errno
+import hashlib
+import json
+import os
+import pathlib
+import subprocess
+import sys
 
 repo_arg, plan_path, accepted, working_base, attempt_id, mode, generation, disposition, disposition_hash = sys.argv[1:]
 repo = pathlib.Path(repo_arg).resolve(strict=True)
@@ -233,7 +240,19 @@ def git(*args):
     return subprocess.check_output(["git", *args], text=True).strip()
 
 def canonical_bytes(obj):
-    return (json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n").encode("utf-8")
+    payload = (
+        json.dumps(
+            obj,
+            ensure_ascii=False,
+            sort_keys=True,
+            separators=(",", ":"),
+        )
+        + "\n"
+    ).encode("utf-8")
+
+    if not payload.endswith(b"\n") or b"\r" in payload:
+        raise SystemExit("canonical JSON must use exactly one LF terminator")
+    return payload
 
 def sha_file(path):
     h = hashlib.sha256()
@@ -249,28 +268,69 @@ def read_json(path):
         raise SystemExit(f"non-canonical control JSON: {path}")
     return obj, raw
 
+def sync_parent_best_effort(parent):
+    # Windows 不支持通过普通目录 fd 执行 fsync。
+    if os.name == "nt":
+        return "SKIPPED_UNSUPPORTED_WINDOWS"
+
+    flags = os.O_RDONLY | getattr(os, "O_DIRECTORY", 0)
+    try:
+        directory_fd = os.open(os.fspath(parent), flags)
+    except OSError as exc:
+        unsupported = {
+            getattr(errno, "EACCES", -1),
+            getattr(errno, "EBADF", -1),
+            getattr(errno, "EINVAL", -1),
+            getattr(errno, "ENOTSUP", -1),
+            getattr(errno, "EOPNOTSUPP", -1),
+            getattr(errno, "EPERM", -1),
+        }
+        if exc.errno in unsupported:
+            return f"SKIPPED_UNSUPPORTED_ERRNO_{exc.errno}"
+        raise
+
+    try:
+        os.fsync(directory_fd)
+    finally:
+        os.close(directory_fd)
+
+    return "FSYNCED"
+
+
 def publish_exclusive(path, payload):
     path = pathlib.Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
+
+    flags = (
+        os.O_WRONLY
+        | os.O_CREAT
+        | os.O_EXCL
+        | getattr(os, "O_BINARY", 0)
+    )
+
     try:
-        fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+        fd = os.open(os.fspath(path), flags, 0o600)
     except FileExistsError:
         if path.read_bytes() != payload:
             raise SystemExit(f"immutable collision: {path}")
-        return
+        return "ALREADY_IDENTICAL"
+
     try:
-        view = memoryview(payload)
-        while view:
-            written = os.write(fd, view)
-            view = view[written:]
+        remaining = memoryview(payload)
+        while remaining:
+            written = os.write(fd, remaining)
+            if written <= 0:
+                raise OSError("zero-byte write while publishing immutable file")
+            remaining = remaining[written:]
         os.fsync(fd)
     finally:
         os.close(fd)
-    dfd = os.open(path.parent, os.O_RDONLY)
-    try:
-        os.fsync(dfd)
-    finally:
-        os.close(dfd)
+
+    if path.read_bytes() != payload:
+        raise SystemExit(f"post-write byte verification failed: {path}")
+
+    sync_parent_best_effort(path.parent)
+    return "CREATED"
 
 plan_names = [f"E01_{i:02d}_" for i in range(17)]
 plan_files = []
@@ -402,7 +462,9 @@ E01_STAGE_DIR=".runtime/e01/${E01_BATCH_ID}/control/stages/P01/${E01_ATTEMPT_ID}
 test "$(git rev-parse HEAD)" = "$E01_BASE_SHA"
 ```
 
-内嵌 bootstrap 用 exclusive-create、file/parent `fsync` 和 canonical JSON 解决“脚本尚不存在”的自举死锁。active seed 是唯一 batch discovery 入口；immutable seed 若在两次 create 间崩溃，只能按 active seed 明示路径补建同字节副本。它也写 attempt identity 与当前 dispatch generation；`RESUME_OPEN` 可以锁定一次“已 commit、无 receipt”的 descendant HEAD，不会把提交遗失。它不支持 `NEW_AFTER_DISPOSITION`：能产生 closed receipt 的 attempt 已经完成正式 bootstrap 实现，后续必须使用正式 writer 并验证 disposition。
+内嵌 bootstrap 用 binary exclusive-create、强制 file `fsync`、写后逐字节回验、best-effort parent directory sync 和 canonical JSON 解决“脚本尚不存在”的自举死锁。active seed 是唯一 batch discovery 入口；immutable seed 若在两次 create 间崩溃，只能按 active seed 明示路径补建同字节副本。它也写 attempt identity 与当前 dispatch generation；`RESUME_OPEN` 可以锁定一次“已 commit、无 receipt”的 descendant HEAD，不会把提交遗失。它不支持 `NEW_AFTER_DISPOSITION`：能产生 closed receipt 的 attempt 已经完成正式 bootstrap 实现，后续必须使用正式 writer 并验证 disposition。
+
+本批新 seed 只能由上述 binary publisher 产生；active seed 与 immutable seed 必须逐字节相同，各恰为 2279 bytes，且不得包含 `0x0D`。文件自身 `fsync` 是强制步骤；Windows 不支持普通目录 fd 的 `fsync` 时，`sync_parent_best_effort()` 固定返回 `SKIPPED_UNSUPPORTED_WINDOWS`，不得把该值加入或改变 2279-byte seed schema/bytes，而必须把 `directory_sync_mode=SKIPPED_UNSUPPORTED_WINDOWS` 写入 P01 的非 seed control/audit evidence。正式 `write_p01_control.py` 的所有 canonical JSON writer 必须复用同一 `canonical_bytes()`、`O_BINARY`、file `fsync`、post-write byte verification、exclusive-create/immutable-collision 与 directory-sync 规则，不得退化为文本模式写入。
 
 attempt identity durable 后，P01 的第一项 tracked 开发工作就是实现 `write_p01_control.py` 与 schema，然后立即运行 `import-preidentity --active-seed ... --attempt-identity ... --dispatch ... --strict --rehash-all`。该命令必须逐字段、逐 hash、逐 canonical bytes 回验内嵌 bootstrap 的 seed、identity、所有连续 dispatch records、repo/branch/worktree、17 个 plan hash 和 ancestry；绝不能重写这些文件。对于尚未进入 journal 的已验证 pre-identity dispatch，正式 `init-stage-attempt/import-preidentity` 只可用 canonical payload/event producer exclusive-create对应 `DISPATCH_BOUND`，若该事件已存在则只允许同字节；其余内容只读。正式实现与内嵌语义不一致时立即 `ABORTED_PROTOCOL`，不得继续业务审计。
 
@@ -678,7 +740,7 @@ PYTHONDONTWRITEBYTECODE=1 python -B evaluation/e01/bootstrap/verify_p01.py --rep
 PYTHONDONTWRITEBYTECODE=1 python -B evaluation/e01/bootstrap/verify_p01.py --repo-root . --check-tool-lock --strict
 ```
 
-fixture tests必须覆盖：旧 baseline 路径被拒绝、额外 PDF 不会进入 source、历史固定路径之外的同 stem PDF 不会补位、legacy decisions 正确迁移、机器 review 不进入 gold、嵌套词条不去重、4/0/0 drop-cap branch authority、单独 `rg` 不足以判 unsupported；在正式 bootstrap 文件不存在时内嵌 pre-identity 可创建唯一 seed/identity/dispatch，正式实现逐字回验且不重写；active/immutable seed 两次 create 间崩溃只补同字节副本；NEW/NEW_AFTER_DISPOSITION/RESUME_OPEN 的双 HEAD 与 generation 规则、commit 后无 receipt 的 recovered head advance；已有 receipt 关闭 attempt；无 disposition 不能创建 next attempt；artifact/receipt inputs只能由producer生成；blocked/aborted next为null；P02 early blocked可由bootstrap合法闭环；validation intent时间稳定，非零/缺失/extra verifier不能seal，acceptance不能绕过sealed index。
+fixture tests必须覆盖：旧 baseline 路径被拒绝、额外 PDF 不会进入 source、历史固定路径之外的同 stem PDF 不会补位、legacy decisions 正确迁移、机器 review 不进入 gold、嵌套词条不去重、4/0/0 drop-cap branch authority、单独 `rg` 不足以判 unsupported；在正式 bootstrap 文件不存在时内嵌 pre-identity 可创建唯一 seed/identity/dispatch，正式实现逐字回验且不重写；active/immutable seed 两次 create 间崩溃只补同字节副本；NEW/NEW_AFTER_DISPOSITION/RESUME_OPEN 的双 HEAD 与 generation 规则、commit 后无 receipt 的 recovered head advance；已有 receipt 关闭 attempt；无 disposition 不能创建 next attempt；artifact/receipt inputs只能由producer生成；blocked/aborted next为null；P02 early blocked可由bootstrap合法闭环；validation intent时间稳定，非零/缺失/extra verifier不能seal，acceptance不能绕过sealed index。canonical publisher fixture 还必须在 Windows 冻结 `O_BINARY` 写入、2279-byte seed、零 `0x0D`、强制 file `fsync`、post-write byte verification 和 `directory_sync_mode=SKIPPED_UNSUPPORTED_WINDOWS`，并证明相同 bytes 可幂等复用、不同 bytes 仍触发 immutable collision；非 Windows 则验证 `FSYNCED` 或明确的 `SKIPPED_UNSUPPORTED_ERRNO_*`。
 
 其中历史 fixture 必须改为：固定路径缺失即失败、同 stem 额外候选不能补位、mtime 改变不影响选择、固定文件 hash 漂移即失败、symlink/realpath 越界被拒绝。不得再实现“多候选中择一”。
 

@@ -858,6 +858,8 @@ uv run --frozen --no-sync --project evaluation/e01 e01-eval control append-stage
 
 `build-journal-payload` 根据 event type 选择严格 schema，`--field` 可重复且只接纳该 type 的封闭字段；`--evidence-ref name=path` 只用于 schema 明示的引用字段并由 producer 计算 canonical path/hash。hash、identity、sequence不由调用方提供。`init-stage-attempt` 和 `append-stage-journal` 自己验证连续 generation/sequence/hash chain。P02 自身在共同 CLI 尚未构建前使用 P01 bootstrap 同名语义初始化/journal；共同实现完成后，fixture 必须证明 bootstrap 文件可原样验证且不会被重写。
 
+P02 实现的共同 canonical JSON publisher，以及本阶段所有 schema、journal、ledger、artifact index、receipt/handoff、controller evidence 与 final writer，必须逐字复用 P01 冻结的可移植规则：`canonical_bytes()` 使用 `ensure_ascii=False`、排序键、紧凑 separators 和唯一 LF 终止符并拒绝任何 `0x0D`；exclusive-create 的 fd flags 必须包含 `getattr(os, "O_BINARY", 0)`；完整写入后强制 file `fsync` 并重新读取做 post-write byte verification；已有目标只允许 byte-identical 幂等成功，不同 bytes 必须 immutable collision；parent directory sync 在 Windows 固定跳过并返回 `SKIPPED_UNSUPPORTED_WINDOWS`，在其他平台执行目录 `fsync` 或记录明确的 `SKIPPED_UNSUPPORTED_ERRNO_*`。directory sync mode 必须进入非 seed control/audit evidence，绝不能改变 seed schema/bytes。P03--P16 通过 P02 共同 writer 继承同一实现，不得各自复制、弱化或改用文本模式 writer。
+
 P02--P16 的 executor 都必须先运行本节后面的 receipt-chain prelude，再使用下列精确 writer 语法。任何阶段都不能手工拼最终 JSON：
 
 ```bash
@@ -1049,10 +1051,11 @@ PYTHONDONTWRITEBYTECODE=1 uv run --frozen --no-sync --project evaluation/e01 pyt
 PYTHONDONTWRITEBYTECODE=1 uv run --frozen --no-sync --project evaluation/e01 pytest -p no:cacheprovider -q evaluation/e01/tests/test_controller_validation.py
 PYTHONDONTWRITEBYTECODE=1 uv run --frozen --no-sync --project evaluation/e01 pytest -p no:cacheprovider -q evaluation/e01/tests/test_controller_outcomes.py
 PYTHONDONTWRITEBYTECODE=1 uv run --frozen --no-sync --project evaluation/e01 pytest -p no:cacheprovider -q evaluation/e01/tests/test_controller_final.py
+PYTHONDONTWRITEBYTECODE=1 uv run --frozen --no-sync --project evaluation/e01 pytest -p no:cacheprovider -q evaluation/e01/tests/test_canonical_publisher.py
 PYTHONDONTWRITEBYTECODE=1 uv run --frozen --no-sync --project evaluation/e01 e01-eval control verify-contracts --require-all-registered --reject-unassigned
 ```
 
-fixture 必须证明：unsupported/no case/no denominator/history evidence missing/failed runtime 不会互相转换；`OUTPUT_MISSING` 被 schema 拒绝；operand state 的 target-missing/arm-unavailable/page-missing 不得复制为 handler outcome，handler key 必含 metric+universe+operand+subtype且无重复；每个 universe 的 owner/consumer/terminal producer、alias/view 不换 key 规则有效；arm-neutral seam pair key 对两臂相同而 arm operand key不同；自动 MQM 不能标 deterministic，SCORED item 缺 automated-judge provenance 必须失败；Agent proxy 不能标 human；quality failure 不会变成 evaluator `FAILED`；81 个 ID × arm 的 whitelist 与 ordered expected predicate matrix 双向一致，tracking 缺失、N<2、source-reference zero-case 均命中唯一预期 pair；P04+AGENT_PROXY build set恰为冻结五项；tool strategy immutable而stage action可变化；new-only拒绝historical-evidence reason，historical拒绝required-evidence reason；seam capture两臂只额外允许 capability absent；PATH三臂不串臂；drop-cap branch subset精确；pathology reason strata恰九值；只有三个注册ID由P16写terminal row；reviewer明确spawn拒绝可开连续generation、pending不重复、ambiguous禁止重试；attempt_complete任一spawn count=0为false；journal拒绝closed续写/跳号/latest discovery且可用RECOVERED_HEAD_ADVANCE恢复commit后无receipt；双HEAD修复attempt从logical accepted head验scope；artifact/receipt input只能由producer生成；controller validation与final writer全部严格且byte-identical。
+fixture 必须证明：unsupported/no case/no denominator/history evidence missing/failed runtime 不会互相转换；`OUTPUT_MISSING` 被 schema 拒绝；operand state 的 target-missing/arm-unavailable/page-missing 不得复制为 handler outcome，handler key 必含 metric+universe+operand+subtype且无重复；每个 universe 的 owner/consumer/terminal producer、alias/view 不换 key 规则有效；arm-neutral seam pair key 对两臂相同而 arm operand key不同；自动 MQM 不能标 deterministic，SCORED item 缺 automated-judge provenance 必须失败；Agent proxy 不能标 human；quality failure 不会变成 evaluator `FAILED`；81 个 ID × arm 的 whitelist 与 ordered expected predicate matrix 双向一致，tracking 缺失、N<2、source-reference zero-case 均命中唯一预期 pair；P04+AGENT_PROXY build set恰为冻结五项；tool strategy immutable而stage action可变化；new-only拒绝historical-evidence reason，historical拒绝required-evidence reason；seam capture两臂只额外允许 capability absent；PATH三臂不串臂；drop-cap branch subset精确；pathology reason strata恰九值；只有三个注册ID由P16写terminal row；reviewer明确spawn拒绝可开连续generation、pending不重复、ambiguous禁止重试；attempt_complete任一spawn count=0为false；journal拒绝closed续写/跳号/latest discovery且可用RECOVERED_HEAD_ADVANCE恢复commit后无receipt；双HEAD修复attempt从logical accepted head验scope；artifact/receipt input只能由producer生成；controller validation与final writer全部严格且byte-identical。canonical publisher fixture 必须覆盖 LF-only canonical bytes、`O_BINARY`、强制 file `fsync`、post-write byte verification、Windows `SKIPPED_UNSUPPORTED_WINDOWS`、非 Windows directory sync 结果、byte-identical 幂等和 immutable collision；所有 canonical JSON writers 必须通过同一 fixture/spy 证明调用共同 publisher。
 
 ## 13. 主控验收命令
 
@@ -1126,6 +1129,7 @@ uv run --frozen --no-sync --project evaluation/e01 pytest -p no:cacheprovider -q
 - operand state 与 handler item result 分层且唯一；universe owner/consumer/terminal producer、alias/view、arm-neutral seam key已冻结；
 - reviewer spawn拒绝/歧义/恢复generation有封闭状态机；
 - metric row key 能合法表达逐臂状态；状态、item、quality outcome、claim、method、coverage 已分离；
+- P02 共同 canonical JSON publisher 已冻结 `canonical_bytes`、`O_BINARY`、file `fsync`、post-write byte verification 与 Windows directory-sync skip，P03--P16 writer 只继承该实现；
 - P01 bootstrap receipt/handoff/dispatch/journal/controller-validation evidence 可由共同 schema 和 verifier 原样验证；双HEAD、preflight-before-attempt、producer-only terminal inputs、P02 early blocked closure、receipt-chain 与 durable acceptance CLI 已验收；
 - 所有命令与测试通过；
 - P01 input hashes 和 product tree 不变；
