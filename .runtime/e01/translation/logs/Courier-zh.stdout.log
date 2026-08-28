@@ -1,0 +1,170 @@
+[08/28/26 17:55:29] INFO     INFO:babeldoc.docvision.base_ base_doclayout.py:43
+                             doclayout:Loading ONNX                            
+                             model...                                          
+                    INFO     INFO:babeldoc.docvision.doclayout: doclayout.py:73
+                             Available Provider:                               
+                             CPUExecutionProvider                              
+[08/28/26 17:55:30] INFO     INFO:babeldoc.main:输出目录不存在，创  main.py:635
+                             建：examples\ci\output_gpt4o_terms_onc            
+                             e_v1\Courier-zh                                   
+                    INFO     INFO:babeldoc.main:工作目录不存在，创  main.py:650
+                             建：.runtime\e01\translation\working\C            
+                             ourier-zh                                         
+                    INFO     INFO:babeldoc.format.pdf.high_le high_level.py:533
+                             vel:start to translate:                           
+                             examples/ci/Courier-zh.pdf                        
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[08/28/26 17:55:49] INFO     INFO:babeldoc.format il_translator_llm_only.py:171
+                             .pdf.document_il.mid                              
+                             end.il_translator_ll                              
+                             m_only:Found title                                
+                             paragraph: 社论                                   
+                    INFO     INFO:babeldoc.format il_translator_llm_only.py:192
+                             .pdf.document_il.mid                              
+                             end.il_translator_ll                              
+                             m_only:Found first                                
+                             title paragraph:                                  
+                             社论                                              
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:787
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is too long                              
+                             or too short. Input:                              
+                             18, Output: 5                                     
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: 58GFZ                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:787
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is too long                              
+                             or too short. Input:                              
+                             11, Output: 2                                     
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: R2hd6                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:787
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is too long                              
+                             or too short. Input:                              
+                             11, Output: 2                                     
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: fK9VJ                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:787
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is too long                              
+                             or too short. Input:                              
+                             18, Output: 5                                     
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: ueMS6                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:787
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is too long                              
+                             or too short. Input:                              
+                             24, Output: 5                                     
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: isUJd                               
+                    INFO     INFO:babeldoc.format il_translator_llm_only.py:255
+                             .pdf.document_il.mid                              
+                             end.il_translator_ll                              
+                             m_only:Translation                                
+                             completed. Total:                                 
+                             107, Successful:                                  
+                             102, Fallback: 5                                  
+[08/28/26 17:55:57] INFO     INFO:babeldoc.format.pdf.docum pdf_creater.py:1285
+                             ent_il.backend.pdf_creater:Fon                    
+                             t subsetting completed                            
+                             successfully                                      
+[08/28/26 17:55:59] INFO     INFO:babeldoc.format.pdf.docum pdf_creater.py:1400
+                             ent_il.backend.pdf_creater:PDF                    
+                              save with clean=True                             
+                             completed successfully                            
+[08/28/26 17:56:01] INFO     INFO:babeldoc.format.pdf.docum pdf_creater.py:1400
+                             ent_il.backend.pdf_creater:PDF                    
+                              save with clean=True                             
+                             completed successfully                            
+                    INFO     INFO:babeldoc.format.pdf.high_le high_level.py:411
+                             vel:Peak memory usage: 2831.32                    
+                             MB                                                
+                    INFO     INFO:babeldoc.format.pdf.high_le high_level.py:688
+                             vel:finish translate:                             
+                             examples/ci/Courier-zh.pdf,                       
+                             cost: 31.654064893722534 s                        
+[08/28/26 17:56:02] INFO     INFO:babeldoc.format.pdf.high_le high_level.py:754
+                             vel:No TOC found in the original                  
+                             PDF, skipping migration.                          
+                    INFO     INFO:babeldoc.main:Translation         main.py:763
+                             results:                                          
+                                     Original PDF:                             
+                             examples/ci/Courier-zh.pdf                        
+                                     Total time: 31.65 seconds                 
+                                     Monolingual PDF:                          
+                             examples\ci\output_gpt4o_terms_once_v1            
+                             \Courier-zh\Courier-zh.en.mono.pdf                
+                                     Dual-language PDF:                        
+                             examples\ci\output_gpt4o_terms_once_v1            
+                             \Courier-zh\Courier-zh.en.dual.pdf                
+                                     Peak memory usage:                        
+                             2831.3203125 MB                                   
+                                     Total valid character count:              
+                             8001                                              
+                                     Total valid text token count              
+                             (gpt-4o): 5809                                    
+translate                                              ----- 100/… 0:00… 0:00:…
+Parse PDF and Create Intermediate Representation (1/1) ----- 8/8   0:00… 0:00:…
+DetectScannedFile (1/1)                                ----- 8/8   0:00… 0:00:…
+Parse Page Layout (1/1)                                ----- 16/16 0:00… 0:00:…
+Parse Paragraphs (1/1)                                 ----- 8/8   0:00… 0:00:…
+Parse Formulas and Styles (1/1)                        ----- 8/8   0:00… 0:00:…
+Translate Paragraphs (1/1)                             ----- 135/… 0:00… 0:00:…
+Typesetting (1/1)                                      ----- 16/16 0:00… 0:00:…
+Add Fonts (1/1)                                        ----- 273/… 0:00… 0:00:…
+Generate drawing instructions (1/1)                    ----- 8/8   0:00… 0:00:…
+Subset font (1/1)                                      ----- 1/1   0:00… 0:00:…
+Save PDF (1/1)                                         ----- 2/2   0:00… 0:00:…translate                                              ----- 100/… 0:00… 0:00:…
+Parse PDF and Create Intermediate Representation (1/1) ----- 8/8   0:00… 0:00:…
+DetectScannedFile (1/1)                                ----- 8/8   0:00… 0:00:…
+Parse Page Layout (1/1)                                ----- 16/16 0:00… 0:00:…
+Parse Paragraphs (1/1)                                 ----- 8/8   0:00… 0:00:…
+Parse Formulas and Styles (1/1)                        ----- 8/8   0:00… 0:00:…
+Translate Paragraphs (1/1)                             ----- 135/… 0:00… 0:00:…
+Typesetting (1/1)                                      ----- 16/16 0:00… 0:00:…
+Add Fonts (1/1)                                        ----- 273/… 0:00… 0:00:…
+Generate drawing instructions (1/1)                    ----- 8/8   0:00… 0:00:…
+Subset font (1/1)                                      ----- 1/1   0:00… 0:00:…
+Save PDF (1/1)                                         ----- 2/2   0:00… 0:00:…
+                    INFO     INFO:babeldoc.main:Total tokens: 0     main.py:772
+                    INFO     INFO:babeldoc.main:Prompt tokens: 0    main.py:773
+                    INFO     INFO:babeldoc.main:Completion tokens:  main.py:774
+                             0                                                 

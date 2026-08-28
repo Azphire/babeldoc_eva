@@ -1,0 +1,339 @@
+[08/28/26 17:51:28] INFO     INFO:babeldoc.docvision.base_ base_doclayout.py:43
+                             doclayout:Loading ONNX                            
+                             model...                                          
+                    INFO     INFO:babeldoc.docvision.doclayout: doclayout.py:73
+                             Available Provider:                               
+                             CPUExecutionProvider                              
+[08/28/26 17:51:30] INFO     INFO:babeldoc.main:输出目录不存在，创  main.py:635
+                             建：examples\ci\output_gpt4o_terms_onc            
+                             e_v1\AramcoWorld-en-v2                            
+                    INFO     INFO:babeldoc.main:工作目录不存在，创  main.py:650
+                             建：.runtime\e01\translation\working\A            
+                             ramcoWorld-en-v2                                  
+[08/28/26 17:51:31] INFO     INFO:babeldoc.format.pdf.high_le high_level.py:533
+                             vel:start to translate:                           
+                             examples/ci/AramcoWorld-en-v2.pd                  
+                             f                                                 
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[08/28/26 17:52:58] INFO     INFO:babeldoc.format il_translator_llm_only.py:171
+                             .pdf.document_il.mid                              
+                             end.il_translator_ll                              
+                             m_only:Found title                                
+                             paragraph:                                        
+                             AramcoWorld.com                                   
+                    INFO     INFO:babeldoc.format il_translator_llm_only.py:192
+                             .pdf.document_il.mid                              
+                             end.il_translator_ll                              
+                             m_only:Found first                                
+                             title paragraph:                                  
+                             AramcoWorld.com                                   
+[08/28/26 17:52:59] WARNING  WARNING:babeldoc.for il_translator_llm_only.py:778
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is the same                              
+                             as input, fallback.                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: Y7LVq                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:778
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is the same                              
+                             as input, fallback.                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: 5FtBu                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:778
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is the same                              
+                             as input, fallback.                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: 81obc                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:787
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is too long                              
+                             or too short. Input:                              
+                             7, Output: 2                                      
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: Brcfz                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:778
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is the same                              
+                             as input, fallback.                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: hLhuf                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:787
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is too long                              
+                             or too short. Input:                              
+                             11, Output: 2                                     
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: hRWEZ                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:778
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is the same                              
+                             as input, fallback.                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: Zo72K                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:778
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is the same                              
+                             as input, fallback.                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: LiACD                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:778
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is the same                              
+                             as input, fallback.                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: KnULP                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:778
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is the same                              
+                             as input, fallback.                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: vXeKC                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:778
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is the same                              
+                             as input, fallback.                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: 8eHVT                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:778
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is the same                              
+                             as input, fallback.                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: q9xbA                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:778
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is the same                              
+                             as input, fallback.                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: cRyhE                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:778
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is the same                              
+                             as input, fallback.                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: aB8hh                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:778
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is the same                              
+                             as input, fallback.                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: kWnij                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:778
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is the same                              
+                             as input, fallback.                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: MUuPq                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:778
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is the same                              
+                             as input, fallback.                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: djRCn                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:778
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is the same                              
+                             as input, fallback.                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: 59Ltr                               
+[08/28/26 17:53:00] INFO     INFO:babeldoc.format il_translator_llm_only.py:255
+                             .pdf.document_il.mid                              
+                             end.il_translator_ll                              
+                             m_only:Translation                                
+                             completed. Total:                                 
+                             137, Successful:                                  
+                             119, Fallback: 18                                 
+[08/28/26 17:53:17] INFO     INFO:babeldoc.format.pdf.docum pdf_creater.py:1285
+                             ent_il.backend.pdf_creater:Fon                    
+                             t subsetting completed                            
+                             successfully                                      
+[08/28/26 17:53:19] INFO     INFO:babeldoc.format.pdf.docum pdf_creater.py:1400
+                             ent_il.backend.pdf_creater:PDF                    
+                              save with clean=True                             
+                             completed successfully                            
+[08/28/26 17:53:23] INFO     INFO:babeldoc.format.pdf.docum pdf_creater.py:1400
+                             ent_il.backend.pdf_creater:PDF                    
+                              save with clean=True                             
+                             completed successfully                            
+[08/28/26 17:53:24] INFO     INFO:babeldoc.format.pdf.high_le high_level.py:411
+                             vel:Peak memory usage: 2064.38                    
+                             MB                                                
+                    INFO     INFO:babeldoc.format.pdf.high_le high_level.py:688
+                             vel:finish translate:                             
+                             examples/ci/AramcoWorld-en-v2.pd                  
+                             f, cost: 113.0003912448883 s                      
+                    INFO     INFO:babeldoc.format.pdf.high_le high_level.py:754
+                             vel:No TOC found in the original                  
+                             PDF, skipping migration.                          
+translate                                              ----- 100/… 0:01… 0:00:…
+Parse PDF and Create Intermediate Representation (1/1) ----- 9/9   0:00… 0:00:…
+DetectScannedFile (1/1)                                ----- 9/9   0:00… 0:00:…
+Parse Page Layout (1/1)                                ----- 18/18 0:00… 0:00:…
+Parse Paragraphs (1/1)                                 ----- 9/9   0:00… 0:00:…
+Parse Formulas and Styles (1/1)                        ----- 9/9   0:00… 0:00:…
+Translate Paragraphs (1/1)                             ----- 146/… 0:00… 0:00:…
+Typesetting (1/1)                                      ----- 18/18 0:00… 0:00:…
+Add Fonts (1/1)                                        ----- 430/… 0:00… 0:00:…
+Generate drawing instructions (1/1)                    ----- 9/9   0:00… 0:00:…
+Subset font (1/1)                                      ----- 1/1   0:00… 0:00:…
+Save PDF (1/1)                                         ----- 2/2   0:00… 0:00:…                    INFO     INFO:babeldoc.main:Translation         main.py:763
+                             results:                                          
+                                     Original PDF:                             
+                             examples/ci/AramcoWorld-en-v2.pdf                 
+                                     Total time: 113.00 seconds                
+                                     Monolingual PDF:                          
+                             examples\ci\output_gpt4o_terms_once_v1            
+                             \AramcoWorld-en-v2\AramcoWorld-en-v2.z            
+                             h.mono.pdf                                        
+                                     Dual-language PDF:                        
+                             examples\ci\output_gpt4o_terms_once_v1            
+                             \AramcoWorld-en-v2\AramcoWorld-en-v2.z            
+                             h.dual.pdf                                        
+                                     Peak memory usage: 2064.375 MB            
+                                     Total valid character count:              
+                             24528                                             
+                                     Total valid text token count              
+                             (gpt-4o): 5478                                    
+translate                                              ----- 100/… 0:01… 0:00:…
+Parse PDF and Create Intermediate Representation (1/1) ----- 9/9   0:00… 0:00:…
+DetectScannedFile (1/1)                                ----- 9/9   0:00… 0:00:…
+Parse Page Layout (1/1)                                ----- 18/18 0:00… 0:00:…
+Parse Paragraphs (1/1)                                 ----- 9/9   0:00… 0:00:…
+Parse Formulas and Styles (1/1)                        ----- 9/9   0:00… 0:00:…
+Translate Paragraphs (1/1)                             ----- 146/… 0:00… 0:00:…
+Typesetting (1/1)                                      ----- 18/18 0:00… 0:00:…
+Add Fonts (1/1)                                        ----- 430/… 0:00… 0:00:…
+Generate drawing instructions (1/1)                    ----- 9/9   0:00… 0:00:…
+Subset font (1/1)                                      ----- 1/1   0:00… 0:00:…
+Save PDF (1/1)                                         ----- 2/2   0:00… 0:00:…
+                    INFO     INFO:babeldoc.main:Total tokens: 0     main.py:772
+                    INFO     INFO:babeldoc.main:Prompt tokens: 0    main.py:773
+                    INFO     INFO:babeldoc.main:Completion tokens:  main.py:774
+                             0                                                 

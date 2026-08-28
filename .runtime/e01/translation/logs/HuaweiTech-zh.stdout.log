@@ -1,0 +1,135 @@
+[08/28/26 17:56:07] INFO     INFO:babeldoc.docvision.base_ base_doclayout.py:43
+                             doclayout:Loading ONNX                            
+                             model...                                          
+[08/28/26 17:56:08] INFO     INFO:babeldoc.docvision.doclayout: doclayout.py:73
+                             Available Provider:                               
+                             CPUExecutionProvider                              
+[08/28/26 17:56:10] INFO     INFO:babeldoc.main:Loaded glossary     main.py:609
+                             'HuaweiTech-zh' with 9 entries.                   
+                    INFO     INFO:babeldoc.main:输出目录不存在，创  main.py:635
+                             建：examples\ci\output_gpt4o_terms_onc            
+                             e_v1\HuaweiTech-zh                                
+                    INFO     INFO:babeldoc.main:工作目录不存在，创  main.py:650
+                             建：.runtime\e01\translation\working\H            
+                             uaweiTech-zh                                      
+[08/28/26 17:56:11] INFO     INFO:babeldoc.format.pdf.high_le high_level.py:533
+                             vel:start to translate:                           
+                             examples/ci/HuaweiTech-zh.pdf                     
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[08/28/26 17:57:32] INFO     INFO:babeldoc.format il_translator_llm_only.py:171
+                             .pdf.document_il.mid                              
+                             end.il_translator_ll                              
+                             m_only:Found title                                
+                             paragraph:                                        
+                             无担保声明                                        
+                    INFO     INFO:babeldoc.format il_translator_llm_only.py:192
+                             .pdf.document_il.mid                              
+                             end.il_translator_ll                              
+                             m_only:Found first                                
+                             title paragraph:                                  
+                             无担保声明                                        
+[08/28/26 17:57:41] WARNING  WARNING:babeldoc.for il_translator_llm_only.py:787
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is too long                              
+                             or too short. Input:                              
+                             4, Output: 1                                      
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: HVsa5                               
+[08/28/26 17:57:42] WARNING  WARNING:babeldoc.for il_translator_llm_only.py:778
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Translatio                              
+                             n result is the same                              
+                             as input, fallback.                               
+                    WARNING  WARNING:babeldoc.for il_translator_llm_only.py:828
+                             mat.pdf.document_il.                              
+                             midend.il_translator                              
+                             _llm_only:Fallback                                
+                             to simple                                         
+                             translation.                                      
+                             paragraph id: 7jSyU                               
+[08/28/26 17:57:53] INFO     INFO:babeldoc.format il_translator_llm_only.py:255
+                             .pdf.document_il.mid                              
+                             end.il_translator_ll                              
+                             m_only:Translation                                
+                             completed. Total:                                 
+                             183, Successful:                                  
+                             181, Fallback: 2                                  
+[08/28/26 17:58:15] INFO     INFO:babeldoc.format.pdf.docum pdf_creater.py:1285
+                             ent_il.backend.pdf_creater:Fon                    
+                             t subsetting completed                            
+                             successfully                                      
+[08/28/26 17:58:17] INFO     INFO:babeldoc.format.pdf.docum pdf_creater.py:1400
+                             ent_il.backend.pdf_creater:PDF                    
+                              save with clean=True                             
+                             completed successfully                            
+[08/28/26 17:58:20] INFO     INFO:babeldoc.format.pdf.docum pdf_creater.py:1400
+                             ent_il.backend.pdf_creater:PDF                    
+                              save with clean=True                             
+                             completed successfully                            
+                    INFO     INFO:babeldoc.format.pdf.high_le high_level.py:411
+                             vel:Peak memory usage: 2148.30                    
+                             MB                                                
+                    INFO     INFO:babeldoc.format.pdf.high_le high_level.py:688
+                             vel:finish translate:                             
+                             examples/ci/HuaweiTech-zh.pdf,                    
+                             cost: 129.48794555664062 s                        
+                    INFO     INFO:babeldoc.format.pdf.high_le high_level.py:754
+                             vel:No TOC found in the original                  
+                             PDF, skipping migration.                          
+                    INFO     INFO:babeldoc.main:Translation         main.py:763
+                             results:                                          
+                                     Original PDF:                             
+                             examples/ci/HuaweiTech-zh.pdf                     
+                                     Total time: 129.49 seconds                
+                                     Monolingual PDF:                          
+                             examples\ci\output_gpt4o_terms_once_v1            
+                             \HuaweiTech-zh\HuaweiTech-zh.en.mono.p            
+                             df                                                
+                                     Dual-language PDF:                        
+                             examples\ci\output_gpt4o_terms_once_v1            
+                             \HuaweiTech-zh\HuaweiTech-zh.en.dual.p            
+                             df                                                
+                                     Peak memory usage:                        
+                             2148.3046875 MB                                   
+                                     Total valid character count:              
+                             8555                                              
+                                     Total valid text token count              
+                             (gpt-4o): 6052                                    
+translate                                              ----- 100/… 0:02… 0:00:…
+Parse PDF and Create Intermediate Representation (1/1) ----- 6/6   0:00… 0:00:…
+DetectScannedFile (1/1)                                ----- 6/6   0:00… 0:00:…
+Parse Page Layout (1/1)                                ----- 12/12 0:00… 0:00:…
+Parse Paragraphs (1/1)                                 ----- 6/6   0:00… 0:00:…
+Parse Formulas and Styles (1/1)                        ----- 6/6   0:00… 0:00:…
+Translate Paragraphs (1/1)                             ----- 267/… 0:00… 0:00:…
+Typesetting (1/1)                                      ----- 12/12 0:00… 0:00:…
+Add Fonts (1/1)                                        ----- 167/… 0:00… 0:00:…
+Generate drawing instructions (1/1)                    ----- 6/6   0:00… 0:00:…
+Subset font (1/1)                                      ----- 1/1   0:00… 0:00:…
+Save PDF (1/1)                                         ----- 2/2   0:00… 0:00:…translate                                              ----- 100/… 0:02… 0:00:…
+Parse PDF and Create Intermediate Representation (1/1) ----- 6/6   0:00… 0:00:…
+DetectScannedFile (1/1)                                ----- 6/6   0:00… 0:00:…
+Parse Page Layout (1/1)                                ----- 12/12 0:00… 0:00:…
+Parse Paragraphs (1/1)                                 ----- 6/6   0:00… 0:00:…
+Parse Formulas and Styles (1/1)                        ----- 6/6   0:00… 0:00:…
+Translate Paragraphs (1/1)                             ----- 267/… 0:00… 0:00:…
+Typesetting (1/1)                                      ----- 12/12 0:00… 0:00:…
+Add Fonts (1/1)                                        ----- 167/… 0:00… 0:00:…
+Generate drawing instructions (1/1)                    ----- 6/6   0:00… 0:00:…
+Subset font (1/1)                                      ----- 1/1   0:00… 0:00:…
+Save PDF (1/1)                                         ----- 2/2   0:00… 0:00:…
+                    INFO     INFO:babeldoc.main:Total tokens: 23624 main.py:772
+                    INFO     INFO:babeldoc.main:Prompt tokens:      main.py:773
+                             18297                                             
+                    INFO     INFO:babeldoc.main:Completion tokens:  main.py:774
+                             5327                                              
+                    INFO     INFO:babeldoc.main:Cache hit prompt    main.py:775
+                             tokens: 0                                         

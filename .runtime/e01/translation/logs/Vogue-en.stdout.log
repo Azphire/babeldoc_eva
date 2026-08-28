@@ -1,0 +1,97 @@
+[08/28/26 17:49:53] INFO     INFO:babeldoc.docvision.base_ base_doclayout.py:43
+                             doclayout:Loading ONNX                            
+                             model...                                          
+[08/28/26 17:49:54] INFO     INFO:babeldoc.docvision.doclayout: doclayout.py:73
+                             Available Provider:                               
+                             CPUExecutionProvider                              
+[08/28/26 17:49:55] INFO     INFO:babeldoc.main:输出目录不存在，创  main.py:635
+                             建：examples\ci\output_gpt4o_terms_onc            
+                             e_v1\Vogue-en                                     
+                    INFO     INFO:babeldoc.main:工作目录不存在，创  main.py:650
+                             建：.runtime\e01\translation\working\V            
+                             ogue-en                                           
+                    INFO     INFO:babeldoc.format.pdf.high_le high_level.py:533
+                             vel:start to translate:                           
+                             examples/ci/Vogue-en.pdf                          
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[08/28/26 17:50:08] INFO     INFO:babeldoc.format il_translator_llm_only.py:171
+                             .pdf.document_il.mid                              
+                             end.il_translator_ll                              
+                             m_only:Found title                                
+                             paragraph: FLEX PACE                              
+                    INFO     INFO:babeldoc.format il_translator_llm_only.py:192
+                             .pdf.document_il.mid                              
+                             end.il_translator_ll                              
+                             m_only:Found first                                
+                             title paragraph:                                  
+                             FLEX PACE                                         
+                    INFO     INFO:babeldoc.format il_translator_llm_only.py:255
+                             .pdf.document_il.mid                              
+                             end.il_translator_ll                              
+                             m_only:Translation                                
+                             completed. Total:                                 
+                             25, Successful: 25,                               
+                             Fallback: 0                                       
+[08/28/26 17:50:12] INFO     INFO:babeldoc.format.pdf.docum pdf_creater.py:1285
+                             ent_il.backend.pdf_creater:Fon                    
+                             t subsetting completed                            
+                             successfully                                      
+[08/28/26 17:50:14] INFO     INFO:babeldoc.format.pdf.docum pdf_creater.py:1400
+                             ent_il.backend.pdf_creater:PDF                    
+                              save with clean=True                             
+                             completed successfully                            
+[08/28/26 17:50:16] INFO     INFO:babeldoc.format.pdf.docum pdf_creater.py:1400
+                             ent_il.backend.pdf_creater:PDF                    
+                              save with clean=True                             
+                             completed successfully                            
+[08/28/26 17:50:17] INFO     INFO:babeldoc.format.pdf.high_le high_level.py:411
+                             vel:Peak memory usage: 1925.82                    
+                             MB                                                
+                    INFO     INFO:babeldoc.format.pdf.high_le high_level.py:688
+                             vel:finish translate:                             
+                             examples/ci/Vogue-en.pdf, cost:                   
+                             21.61843729019165 s                               
+                    INFO     INFO:babeldoc.format.pdf.high_le high_level.py:754
+                             vel:No TOC found in the original                  
+                             PDF, skipping migration.                          
+translate                                              ----- 100/… 0:00… 0:00:…
+Parse PDF and Create Intermediate Representation (1/1) ----- 3/3   0:00… 0:00:…
+DetectScannedFile (1/1)                                ----- 3/3   0:00… 0:00:…
+Parse Page Layout (1/1)                                ----- 6/6   0:00… 0:00:…
+Parse Paragraphs (1/1)                                 ----- 3/3   0:00… 0:00:…
+Parse Formulas and Styles (1/1)                        ----- 3/3   0:00… 0:00:…
+Translate Paragraphs (1/1)                             ----- 39/39 0:00… 0:00:…
+Typesetting (1/1)                                      ----- 6/6   0:00… 0:00:…
+Add Fonts (1/1)                                        ----- 64/64 0:00… 0:00:…
+Generate drawing instructions (1/1)                    ----- 3/3   0:00… 0:00:…
+Subset font (1/1)                                      ----- 1/1   0:00… 0:00:…
+Save PDF (1/1)                                         ----- 2/2   0:00… 0:00:…
+                    INFO     INFO:babeldoc.main:Translation         main.py:763
+                             results:                                          
+                                     Original PDF:                             
+                             examples/ci/Vogue-en.pdf                          
+                                     Total time: 21.62 seconds                 
+                                     Monolingual PDF:                          
+                             examples\ci\output_gpt4o_terms_once_v1            
+                             \Vogue-en\Vogue-en.zh.mono.pdf                    
+                                     Dual-language PDF:                        
+                             examples\ci\output_gpt4o_terms_once_v1            
+                             \Vogue-en\Vogue-en.zh.dual.pdf                    
+                                     Peak memory usage:                        
+                             1925.81640625 MB                                  
+                                     Total valid character count:              
+                             2347                                              
+                                     Total valid text token count              
+                             (gpt-4o): 620                                     
+translate                                              ----- 100/… 0:00… 0:00:…
+Parse PDF and Create Intermediate Representation (1/1) ----- 3/3   0:00… 0:00:…
+DetectScannedFile (1/1)                                ----- 3/3   0:00… 0:00:…
+Parse Page Layout (1/1)                                ----- 6/6   0:00… 0:00:…
+Parse Paragraphs (1/1)                                 ----- 3/3   0:00… 0:00:…
+Parse Formulas and Styles (1/1)                        ----- 3/3   0:00… 0:00:…
+Translate Paragraphs (1/1)                             ----- 39/39 0:00… 0:00:…
+Typesetting (1/1)                                      ----- 6/6   0:00… 0:00:…
+Add Fonts (1/1)                                        ----- 64/64 0:00… 0:00:…
+Generate drawing instructions (1/1)                    ----- 3/3   0:00… 0:00:…
+Subset font (1/1)                                      ----- 1/1   0:00… 0:00:…
+Save PDF (1/1)                                         ----- 2/2   0:00… 0:00:…                    INFO     INFO:babeldoc.main:Total tokens: 0     main.py:772
