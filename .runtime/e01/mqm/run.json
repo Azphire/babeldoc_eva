@@ -1,0 +1,592 @@
+{
+  "item_results_path": "evaluation/e01/results/automated_mqm/item_results.jsonl",
+  "items": [
+    {
+      "packet_id": "E01-MQM-005857ee707103ab",
+      "packet_sha256": "b48a31d4751f41fb5afb566eb1ab6e00ccf487f3625ea3db5af3ace66f9a0d1f",
+      "request_id": "req_526bbb44f74d4b71a1ac765276ce47cc",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-005857ee707103ab.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 34,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 579,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 613
+      }
+    },
+    {
+      "packet_id": "E01-MQM-1996e2df14ab6044",
+      "packet_sha256": "5c8d7cedbd9e4ca28787fcbb350ccdd81c75a8b8ab297110542a47c9de295d6f",
+      "request_id": "req_a33fe64b65a1455e8a4d5c411fbf6e37",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-1996e2df14ab6044.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 56,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 675,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 731
+      }
+    },
+    {
+      "packet_id": "E01-MQM-2a86610cc4a42a25",
+      "packet_sha256": "a9d103d23f2a4b857d40dd47c7b60ef81b5b0d51b1a3ae5369f697dc0061a88b",
+      "request_id": "req_e749940feca84ddd81ac941a90e09b7d",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-2a86610cc4a42a25.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 52,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 867,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 919
+      }
+    },
+    {
+      "packet_id": "E01-MQM-33662213037dde13",
+      "packet_sha256": "6bcfd937ab0573ddb8a2159c61ca0841517c48597cbb98e441d680b11ee5af18",
+      "request_id": "req_e2daf07cbd884dda990f98c56c39fcca",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-33662213037dde13.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 55,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 813,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 868
+      }
+    },
+    {
+      "packet_id": "E01-MQM-44c923beff59170f",
+      "packet_sha256": "2294ffdbd87d811caf4c46d6c73e80900ad50d7ee31b75583d5af3a8b3cefde6",
+      "request_id": "req_96fa080ea6694c0680537267154fa633",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-44c923beff59170f.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 34,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 728,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 762
+      }
+    },
+    {
+      "packet_id": "E01-MQM-489ecf4339cbd9ab",
+      "packet_sha256": "a8bd539e0555fcbbc5db8f11be5f79d0a976d54bbd1825f44387dcb4297cb7e9",
+      "request_id": "req_2d6fd524643e4d3ab6dbfa0f509fb880",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-489ecf4339cbd9ab.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 85,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 772,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 857
+      }
+    },
+    {
+      "packet_id": "E01-MQM-48ba1a4e5110724f",
+      "packet_sha256": "ce04a3e219a12d30e4c9e3b85d195f55bd8f7c1492982e0b2acf24533c8e4ae2",
+      "request_id": "req_cbe43d6a353341da880cb3e962c970cc",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-48ba1a4e5110724f.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 72,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 667,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 739
+      }
+    },
+    {
+      "packet_id": "E01-MQM-497a0f5f24be22e1",
+      "packet_sha256": "99c53bfd2aaf5a0569edcb6a8bce2041c3bc0c8d4b7e26fed0ed1d50f53e9e0d",
+      "request_id": "req_77f11f10de9440e2a84bb861bbff3d52",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-497a0f5f24be22e1.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 86,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 647,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 733
+      }
+    },
+    {
+      "packet_id": "E01-MQM-4d8a2cff0f6f0fab",
+      "packet_sha256": "af03ae81470ae65b4baa992ae77a26d3c217df637a1d80f2a029ced5d5a28bba",
+      "request_id": "req_fe01660b98d44ffe87c1602f81a78e24",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-4d8a2cff0f6f0fab.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 34,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 799,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 833
+      }
+    },
+    {
+      "packet_id": "E01-MQM-66476ab03a77992e",
+      "packet_sha256": "e95dc751692e975749a244a931e9698f66427f5c3d616ad5883525ebb559dc9a",
+      "request_id": "req_7f1c9913add14c688d1c67ec5e648b03",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-66476ab03a77992e.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 60,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 715,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 775
+      }
+    },
+    {
+      "packet_id": "E01-MQM-7702f495199bb1db",
+      "packet_sha256": "ba46babd06d4e0c4f98d58e84a079f98c588ac46b598aadce789ac91c3b3308b",
+      "request_id": "req_e92ef71b303b4fa8ab4e2ef4839c3ff3",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-7702f495199bb1db.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 64,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 748,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 812
+      }
+    },
+    {
+      "packet_id": "E01-MQM-7a2bba5eb2a8a81c",
+      "packet_sha256": "dc9e4921171585574211392602707405af5e0f205a9b98df55e15af22143b22e",
+      "request_id": "req_7f6a9d246d3040699537854f12c0c5b8",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-7a2bba5eb2a8a81c.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 109,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 881,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 990
+      }
+    },
+    {
+      "packet_id": "E01-MQM-847ffa2102ba4b63",
+      "packet_sha256": "c6081a6230c9b7f230bbd02eb75e4f5657c375cdd3aa437fd2d06e8214c68f32",
+      "request_id": "req_0963631fb73a469ea7fdb4f51c581bee",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-847ffa2102ba4b63.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 134,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 798,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 932
+      }
+    },
+    {
+      "packet_id": "E01-MQM-947e2d5dc2db4f6e",
+      "packet_sha256": "3ef61d1612015e3741c76f816ceeafe64f7a04f656c7550105fc59b773b95d60",
+      "request_id": "req_1ebfa33cbd13420d9cf1dcc48df955a7",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-947e2d5dc2db4f6e.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 59,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 644,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 703
+      }
+    },
+    {
+      "packet_id": "E01-MQM-9e014f5706e691e0",
+      "packet_sha256": "e935456189988b9322223f48c754321651dee1edc2769a0204a2182289e3dd46",
+      "request_id": "req_a1bee633aa834e7180ef5712a7513e60",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-9e014f5706e691e0.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 34,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 789,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 823
+      }
+    },
+    {
+      "packet_id": "E01-MQM-a880ecb5b3199beb",
+      "packet_sha256": "69792cf262ff4fa17b9a87190203eecbc43f6b8bba799b7a94b8dc7aef835309",
+      "request_id": "req_d0affaec0ef4435089e8e95ef5ce250c",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-a880ecb5b3199beb.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 102,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 750,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 852
+      }
+    },
+    {
+      "packet_id": "E01-MQM-acbd47cee655bcfa",
+      "packet_sha256": "3f65226dec506eb9995a89cff63bd70f5f822e55bdff6b1478a807959bc1f33f",
+      "request_id": "req_62b852fb8fba40a6a66b4e074d49cc55",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-acbd47cee655bcfa.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 34,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 579,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 613
+      }
+    },
+    {
+      "packet_id": "E01-MQM-ae946ab2a388b87b",
+      "packet_sha256": "998f86421532fb757ee53936f590c356800ac466b46cc40355bbec325905243c",
+      "request_id": "req_e9c9708d8d58410895562a0ce60cb775",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-ae946ab2a388b87b.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 34,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 598,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 632
+      }
+    },
+    {
+      "packet_id": "E01-MQM-affa4eb8bd69340f",
+      "packet_sha256": "a1bd182af69cae0c522e440abc79abea275410a0006bcdd910ee0eba61fc858c",
+      "request_id": "req_a4deda5c8b044ae0be03460d009c014a",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-affa4eb8bd69340f.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 34,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 820,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 854
+      }
+    },
+    {
+      "packet_id": "E01-MQM-c97f176a8b692a62",
+      "packet_sha256": "6d2a843399ad46f08c7793ee02ec2d7588a593bf482aa4e4c6c8761bc81553a9",
+      "request_id": "req_a76cd2b6a2c44da0930f58f1fc3c32bb",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-c97f176a8b692a62.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 58,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 664,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 722
+      }
+    },
+    {
+      "packet_id": "E01-MQM-cc80a06822375b61",
+      "packet_sha256": "5c20134df8fc5150ac0641653ea70a2618dabbbd956ca48226323f6de488963c",
+      "request_id": "req_1ba99c1f20584d4fbfceefe3e8729ea2",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-cc80a06822375b61.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 69,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 652,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 721
+      }
+    },
+    {
+      "packet_id": "E01-MQM-d5330ac7af2b2e0e",
+      "packet_sha256": "db96a52c6479d541a89258d650e79e0d4d5f8928451c879314db425337633dd1",
+      "request_id": "req_fc6bd0f27eda4e609f1756b2465e471a",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-d5330ac7af2b2e0e.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 139,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 738,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 877
+      }
+    },
+    {
+      "packet_id": "E01-MQM-eae9b3ce508e7ab0",
+      "packet_sha256": "2a99b126f7583758608b6bfdb0b3c67a5c39075838cbdb51cd104c6dbfb12ea3",
+      "request_id": "req_3205f0ec2ff74b75a6ce34b4d0af055a",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-eae9b3ce508e7ab0.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 83,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 708,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 791
+      }
+    },
+    {
+      "packet_id": "E01-MQM-ef29c7a0cf844333",
+      "packet_sha256": "776a82ecf4442cf68a5ae7f11957e7457e7a782aa3aacc85256f8faec6cd99b8",
+      "request_id": "req_0ac26f55941c46aa90f953bcf9fc7706",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-ef29c7a0cf844333.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 55,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 859,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 914
+      }
+    },
+    {
+      "packet_id": "E01-MQM-fcb9f08fdeb12705",
+      "packet_sha256": "eac66a510ae2b25e875fd5dcb19672a86455a23e0b2d6e457ffca24c0e591390",
+      "request_id": "req_7be2b2ea824744a686026a9addf00c98",
+      "response_path": "evaluation/e01/results/automated_mqm/raw/E01-MQM-fcb9f08fdeb12705.json",
+      "started": true,
+      "terminal_status": "SCORED",
+      "usage": {
+        "completion_tokens": 64,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 759,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 823
+      }
+    }
+  ],
+  "model": "gpt-4o",
+  "packet_directory": "evaluation/e01/results/packets/mqm",
+  "prompt_sha256": "973ae85eca8ac2d54f98c6c29ad20f29af4df3b836480592ff66e7c20538db09",
+  "response_lock": {
+    "item_count": 25,
+    "locked": true,
+    "terminal_status_counts": {
+      "SCORED": 25
+    }
+  },
+  "response_schema_sha256": "b3ad4e837a60ee377c89194d922cf7b019261b0f500faecd097374a987c0e426",
+  "schema_version": 1
+}

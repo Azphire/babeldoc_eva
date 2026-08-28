@@ -1,0 +1,37 @@
+{
+  "request_id": "req_62b852fb8fba40a6a66b4e074d49cc55",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"adequacy\":0,\"boundary_break\":false,\"coherence\":0,\"duplication\":false,\"errors\":[],\"fluency\":0,\"omission\":true}",
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1787940309,
+    "id": "chatcmpl-EHvErA8R08eOgKvtsbdBhD6hly0d8",
+    "model": "gpt-4o-2024-08-06",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "system_fingerprint": "fp_c9a0e786b8",
+    "usage": {
+      "completion_tokens": 34,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 579,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 613
+    }
+  }
+}

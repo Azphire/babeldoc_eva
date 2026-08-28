@@ -1,0 +1,84 @@
+{
+  "all_items_terminal": true,
+  "arm": "gpt4o_terms",
+  "coverage": 1.0,
+  "fixed_positive_seam_packets": 25,
+  "observed_packets": 25,
+  "schema_version": 1,
+  "scopes": [
+    {
+      "coverage": 1.0,
+      "scope": "overall",
+      "scored_packets": 25,
+      "total_packets": 25,
+      "value": "overall"
+    },
+    {
+      "coverage": 1.0,
+      "scope": "document",
+      "scored_packets": 3,
+      "total_packets": 3,
+      "value": "AramcoWorld-en-v2"
+    },
+    {
+      "coverage": 1.0,
+      "scope": "document",
+      "scored_packets": 7,
+      "total_packets": 7,
+      "value": "Courier-en"
+    },
+    {
+      "coverage": 1.0,
+      "scope": "document",
+      "scored_packets": 8,
+      "total_packets": 8,
+      "value": "Courier-zh"
+    },
+    {
+      "coverage": 1.0,
+      "scope": "document",
+      "scored_packets": 3,
+      "total_packets": 3,
+      "value": "FD-en-v2"
+    },
+    {
+      "coverage": 1.0,
+      "scope": "document",
+      "scored_packets": 1,
+      "total_packets": 1,
+      "value": "WIPO-zh"
+    },
+    {
+      "coverage": 1.0,
+      "scope": "document",
+      "scored_packets": 2,
+      "total_packets": 2,
+      "value": "bull-zh"
+    },
+    {
+      "coverage": 1.0,
+      "scope": "document",
+      "scored_packets": 1,
+      "total_packets": 1,
+      "value": "fd-zh"
+    },
+    {
+      "coverage": 1.0,
+      "scope": "direction",
+      "scored_packets": 13,
+      "total_packets": 13,
+      "value": "en->zh"
+    },
+    {
+      "coverage": 1.0,
+      "scope": "direction",
+      "scored_packets": 12,
+      "total_packets": 12,
+      "value": "zh->en"
+    }
+  ],
+  "scored_packets": 25,
+  "terminal_status_counts": {
+    "SCORED": 25
+  }
+}

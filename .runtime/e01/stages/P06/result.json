@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "experiment": "E01",
+  "stage": "P06",
+  "status": "READY",
+  "baseline_commit": "e1a2ba82d9150ebc9eecaea5f0e5a22cad6dd637",
+  "arm": "gpt4o_terms",
+  "model": "gpt-4o",
+  "implementation": [
+    "evaluation/e01/mqm/__init__.py",
+    "evaluation/e01/mqm/__main__.py",
+    "evaluation/e01/mqm/prompt.txt",
+    "evaluation/e01/mqm/response_schema.json"
+  ],
+  "outputs": [
+    "evaluation/e01/results/automated_mqm/raw",
+    "evaluation/e01/results/automated_mqm/item_results.jsonl",
+    "evaluation/e01/results/automated_mqm/metric_rows.json",
+    "evaluation/e01/results/automated_mqm/coverage_summary.json",
+    ".runtime/e01/mqm/run.json",
+    ".runtime/e01/stages/P06/result.json"
+  ],
+  "verification": [
+    {
+      "command": "D:/Codes/BabelDOC/.venv/Scripts/python.exe -B -m evaluation.e01.mqm smoke-test",
+      "exit_code": 0,
+      "result": "PASS"
+    },
+    {
+      "command": "D:/Codes/BabelDOC/.venv/Scripts/python.exe -B -m evaluation.e01.mqm run --packets evaluation/e01/results/packets/mqm --model gpt-4o",
+      "exit_code": 0,
+      "result": "COMPLETE"
+    },
+    {
+      "command": "D:/Codes/BabelDOC/.venv/Scripts/python.exe -B -m evaluation.e01.mqm aggregate --blind-map evaluation/e01/results/packets/blind_map.json",
+      "exit_code": 0,
+      "result": "PASS"
+    },
+    {
+      "check": "aggregate outputs reproduced byte-for-byte from locked item results",
+      "result": "PASS"
+    }
+  ],
+  "summary": {
+    "fixed_positive_seam_packets": 25,
+    "started": 25,
+    "unique_packet_ids": 25,
+    "unique_response_paths": 25,
+    "terminal_status_counts": {
+      "SCORED": 25
+    },
+    "coverage": 1.0,
+    "documents": 7,
+    "directions": 2,
+    "aggregate_rows": 10,
+    "overall": {
+      "adequacy_mean": 2.0,
+      "fluency_mean": 3.2,
+      "coherence_mean": 2.12,
+      "mqm_penalty_mean": 5.92,
+      "omission_rate": 0.72,
+      "duplication_rate": 0.0,
+      "boundary_break_rate": 0.4
+    },
+    "usage": {
+      "prompt_tokens": 18249,
+      "completion_tokens": 1640,
+      "total_tokens": 19889
+    }
+  },
+  "guards": {
+    "single_arm_only": true,
+    "sdk_retries_disabled": true,
+    "started_items_resubmitted": false,
+    "all_responses_locked_before_unblinding": true,
+    "shared_external_block": false,
+    "packets_modified": false,
+    "blind_map_modified": false,
+    "translation_outputs_modified": false,
+    "frozen_inputs_modified": false,
+    "product_code_modified": false,
+    "next_stage_started": false
+  },
+  "notes": [
+    "The API key was loaded from the existing .env only into the run process environment and was not printed or persisted in evaluation artifacts.",
+    "All 25 anonymized packet submissions occurred after explicit user authorization for this data transfer."
+  ]
+}

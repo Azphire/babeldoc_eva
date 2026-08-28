@@ -1,0 +1,67 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "adequacy": {
+      "maximum": 4,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "boundary_break": {
+      "type": "boolean"
+    },
+    "coherence": {
+      "maximum": 4,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "duplication": {
+      "type": "boolean"
+    },
+    "errors": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "evidence": {
+            "type": "string"
+          },
+          "severity": {
+            "enum": [
+              "minor",
+              "major",
+              "critical"
+            ],
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "type",
+          "severity",
+          "evidence"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "fluency": {
+      "maximum": 4,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "omission": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "adequacy",
+    "fluency",
+    "coherence",
+    "omission",
+    "duplication",
+    "boundary_break",
+    "errors"
+  ],
+  "type": "object"
+}
