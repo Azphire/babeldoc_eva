@@ -1,0 +1,126 @@
+{
+  "capabilities": [
+    {
+      "capability_id": "article_ir_and_article_reordering",
+      "evidence": [
+        {
+          "kind": "CODE",
+          "locator": "babeldoc/**/*.py",
+          "observation": "capability-token probe returned 0 matches: []"
+        },
+        {
+          "kind": "CLI",
+          "locator": "babeldoc/main.py:create_parser",
+          "observation": "requested options present=[]; requested options absent=['--article-mode', '--article-order', '--article-ir']"
+        }
+      ],
+      "reason": "pure upstream exposes no corresponding input/state/handler",
+      "score": null,
+      "status": "N_A_UNSUPPORTED"
+    },
+    {
+      "capability_id": "cross_page_column_joint_translation_state",
+      "evidence": [
+        {
+          "kind": "CODE",
+          "locator": "babeldoc/format/pdf/document_il/midend/il_translator.py",
+          "observation": "tracker/state probe: ['babeldoc/format/pdf/document_il/midend/il_translator.py:144', 'babeldoc/format/pdf/document_il/midend/il_translator.py:147', 'babeldoc/format/pdf/document_il/midend/il_translator.py:149', 'babeldoc/format/pdf/document_il/midend/il_translator.py:158', 'babeldoc/format/pdf/document_il/midend/il_translator.py:164', 'babeldoc/format/pdf/document_il/midend/il_translator.py:173', 'babeldoc/format/pdf/document_il/midend/il_translator.py:177']"
+        },
+        {
+          "kind": "CODE",
+          "locator": "babeldoc/format/pdf/document_il/midend/il_translator_llm_only.py",
+          "observation": "handler/joint-batch probe: ['babeldoc/format/pdf/document_il/midend/il_translator_llm_only.py:359', 'babeldoc/format/pdf/document_il/midend/il_translator_llm_only.py:456', 'babeldoc/format/pdf/document_il/midend/il_translator_llm_only.py:509']"
+        }
+      ],
+      "reason": "explicit cross-page/cross-column tracker state and joint two-paragraph translation handlers are present; implementation is adjacent-pair based, not an article-level arbitrary-length chain",
+      "score": null,
+      "status": "SUPPORTED"
+    },
+    {
+      "capability_id": "page_vs_article_translation_comparison",
+      "evidence": [
+        {
+          "kind": "CODE",
+          "locator": "babeldoc/**/*.py",
+          "observation": "capability-token probe returned 0 matches: []"
+        },
+        {
+          "kind": "CLI",
+          "locator": "babeldoc/main.py:create_parser",
+          "observation": "requested options present=[]; requested options absent=['--compare-page-article', '--article-translation']"
+        }
+      ],
+      "reason": "pure upstream exposes no corresponding input/state/handler",
+      "score": null,
+      "status": "N_A_UNSUPPORTED"
+    },
+    {
+      "capability_id": "repair_before_after_closed_loop",
+      "evidence": [
+        {
+          "kind": "CODE",
+          "locator": "babeldoc/**/*.py",
+          "observation": "capability-token probe returned 0 matches: []"
+        },
+        {
+          "kind": "CLI",
+          "locator": "babeldoc/main.py:create_parser",
+          "observation": "requested options present=[]; requested options absent=['--repair', '--auto-repair', '--repair-iterations']"
+        }
+      ],
+      "reason": "pure upstream exposes no corresponding input/state/handler",
+      "score": null,
+      "status": "N_A_UNSUPPORTED"
+    },
+    {
+      "capability_id": "two_pass_hitl_keep_flatten_dropcap_trace",
+      "evidence": [
+        {
+          "kind": "CODE",
+          "locator": "babeldoc/**/*.py",
+          "observation": "capability-token probe returned 0 matches: []"
+        },
+        {
+          "kind": "CLI",
+          "locator": "babeldoc/main.py:create_parser",
+          "observation": "requested options present=[]; requested options absent=['--hitl-export', '--hitl-apply', '--drop-cap-policy']"
+        }
+      ],
+      "reason": "pure upstream exposes no corresponding input/state/handler",
+      "score": null,
+      "status": "N_A_UNSUPPORTED"
+    },
+    {
+      "capability_id": "runtime_critic_controller_action_log",
+      "evidence": [
+        {
+          "kind": "CODE",
+          "locator": "babeldoc/**/*.py",
+          "observation": "capability-token probe returned 0 matches: []"
+        },
+        {
+          "kind": "CLI",
+          "locator": "babeldoc/main.py:create_parser",
+          "observation": "requested options present=[]; requested options absent=['--critic', '--controller', '--action-log']"
+        }
+      ],
+      "reason": "pure upstream exposes no corresponding input/state/handler",
+      "score": null,
+      "status": "N_A_UNSUPPORTED"
+    }
+  ],
+  "diagnostics": [
+    {
+      "diagnostic_id": "upstream_glossary_loader_compliance",
+      "evidence": [
+        "babeldoc/format/pdf/document_il/midend/il_translator.py:1090",
+        "babeldoc/main.py:279"
+      ],
+      "reason": "glossary loading/prompting exists but is not evidence of a two-pass HITL keep/flatten/drop-cap workflow",
+      "status": "SUPPORTED_DIAGNOSTIC_ONLY"
+    }
+  ],
+  "probe_type": "STATIC_CODE_AND_CLI_SURFACE_CALL",
+  "review_type": "AGENT_PROXY",
+  "schema_version": 1
+}

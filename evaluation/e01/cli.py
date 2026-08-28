@@ -96,6 +96,21 @@ def _parser() -> argparse.ArgumentParser:
         "verify-source-freeze", help="verify the complete E01/P03 source freeze"
     )
     verify_freeze.add_argument("--input", required=True, type=Path)
+
+    verify_review = commands.add_parser(
+        "verify-review-results", help="verify E01/P07 agent-proxy review results"
+    )
+    verify_review.add_argument("--input", required=True, type=Path)
+
+    verify_capability = commands.add_parser(
+        "verify-capability", help="verify E01/P07 capability-probe results"
+    )
+    verify_capability.add_argument("--input", required=True, type=Path)
+
+    verify_pathology = commands.add_parser(
+        "verify-pathology", help="verify E01/P07 pathology selections"
+    )
+    verify_pathology.add_argument("--input", required=True, type=Path)
     return parser
 
 
@@ -181,6 +196,28 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.command == "verify-source-freeze":
         errors = verify_source_freeze(args.input)
+        if errors:
+            print("INVALID")
+            for error in errors:
+                print(f"- {error}")
+            return 1
+        print("VALID")
+        return 0
+    if args.command in {
+        "verify-review-results",
+        "verify-capability",
+        "verify-pathology",
+    }:
+        from .p07 import verify_capability
+        from .p07 import verify_pathology
+        from .p07 import verify_review_results
+
+        if args.command == "verify-review-results":
+            errors = verify_review_results(args.input)
+        elif args.command == "verify-capability":
+            errors = verify_capability(args.input)
+        else:
+            errors = verify_pathology(args.input)
         if errors:
             print("INVALID")
             for error in errors:

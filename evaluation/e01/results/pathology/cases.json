@@ -1,0 +1,894 @@
+{
+  "cases": [
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "untranslated_residue",
+      "evidence": [
+        {
+          "detector_counts": {
+            "untranslated_residual": 14
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": true,
+              "fragments": false,
+              "overflow": false,
+              "overlap": false
+            },
+            "layout_quality": 3.0,
+            "packet_id": "E01-PGE-eb87c8bfef044172",
+            "rationale": "左栏多幅刊物缩图缺失，深色区域过于空旷。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-eb87c8bfef044172",
+      "review_type": "AGENT_PROXY",
+      "severity": 14.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "untranslated_residue",
+      "evidence": [
+        {
+          "detector_counts": {
+            "untranslated_residual": 12
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": false,
+              "fragments": true,
+              "overflow": false,
+              "overlap": true
+            },
+            "layout_quality": 3.5,
+            "packet_id": "E01-PGE-15471458b8ab8c4b",
+            "rationale": "跨页灰色字母残片叠压中缝内容。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-15471458b8ab8c4b",
+      "review_type": "AGENT_PROXY",
+      "severity": 12.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "untranslated_residue",
+      "evidence": [
+        {
+          "detector_counts": {
+            "untranslated_residual": 5
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": true,
+              "fragments": false,
+              "overflow": false,
+              "overlap": false
+            },
+            "layout_quality": 2.5,
+            "packet_id": "E01-PGE-497787430c6e05e1",
+            "rationale": "封面主照片缺失，标题下方形成巨大空洞。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-497787430c6e05e1",
+      "review_type": "AGENT_PROXY",
+      "severity": 5.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "untranslated_residue",
+      "evidence": [
+        {
+          "detector_counts": {
+            "untranslated_residual": 5
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": true,
+              "fragments": true,
+              "overflow": true,
+              "overlap": true
+            },
+            "layout_quality": 2.5,
+            "packet_id": "E01-PGE-835debca77b9bff2",
+            "rationale": "产品主图缺失，页眉拥挤且底栏文字越界叠压。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-835debca77b9bff2",
+      "review_type": "AGENT_PROXY",
+      "severity": 5.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "untranslated_residue",
+      "evidence": [
+        {
+          "detector_counts": {
+            "untranslated_residual": 5
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": true,
+              "fragments": false,
+              "overflow": true,
+              "overlap": false
+            },
+            "layout_quality": 3.0,
+            "packet_id": "E01-PGE-a04a6981654b9804",
+            "rationale": "左页刊名被页边裁切，右半页人物图缺失并形成异常空区。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-a04a6981654b9804",
+      "review_type": "AGENT_PROXY",
+      "severity": 5.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "overlap_collision_overflow",
+      "evidence": [
+        {
+          "detector_counts": {
+            "body_title_out_of_bounds": 0,
+            "text_image_overlap": 1070,
+            "text_text_collision": 0
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": false,
+              "fragments": false,
+              "overflow": false,
+              "overlap": false
+            },
+            "layout_quality": 5.0,
+            "packet_id": "E01-PGE-cc3e1a3b22090700",
+            "rationale": "封面缩图、机构标志和双栏文字完整。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-cc3e1a3b22090700",
+      "review_type": "AGENT_PROXY",
+      "severity": 1070.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "overlap_collision_overflow",
+      "evidence": [
+        {
+          "detector_counts": {
+            "body_title_out_of_bounds": 0,
+            "text_image_overlap": 619,
+            "text_text_collision": 1
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": false,
+              "fragments": true,
+              "overflow": false,
+              "overlap": true
+            },
+            "layout_quality": 3.0,
+            "packet_id": "E01-PGE-01a5db3c8692b545",
+            "rationale": "顶部调试路径横穿刊头，按钮文字亦残缺。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-01a5db3c8692b545",
+      "review_type": "AGENT_PROXY",
+      "severity": 620.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "overlap_collision_overflow",
+      "evidence": [
+        {
+          "detector_counts": {
+            "body_title_out_of_bounds": 0,
+            "text_image_overlap": 0,
+            "text_text_collision": 154
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": false,
+              "fragments": true,
+              "overflow": false,
+              "overlap": false
+            },
+            "layout_quality": 3.5,
+            "packet_id": "E01-PGE-b4058a0a984a4827",
+            "rationale": "多处目录文字和页码呈零散错位状态。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-b4058a0a984a4827",
+      "review_type": "AGENT_PROXY",
+      "severity": 154.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "overlap_collision_overflow",
+      "evidence": [
+        {
+          "detector_counts": {
+            "body_title_out_of_bounds": 0,
+            "text_image_overlap": 75,
+            "text_text_collision": 1
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": true,
+              "fragments": true,
+              "overflow": false,
+              "overlap": false
+            },
+            "layout_quality": 3.0,
+            "packet_id": "E01-PGE-2fa41ddc6608e60f",
+            "rationale": "左侧主图仅剩窄条，书图缺失并留下空洞。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-2fa41ddc6608e60f",
+      "review_type": "AGENT_PROXY",
+      "severity": 76.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "overlap_collision_overflow",
+      "evidence": [
+        {
+          "detector_counts": {
+            "body_title_out_of_bounds": 0,
+            "text_image_overlap": 48,
+            "text_text_collision": 6
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": false,
+              "fragments": true,
+              "overflow": false,
+              "overlap": true
+            },
+            "layout_quality": 3.5,
+            "packet_id": "E01-PGE-15471458b8ab8c4b",
+            "rationale": "跨页灰色字母残片叠压中缝内容。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-15471458b8ab8c4b",
+      "review_type": "AGENT_PROXY",
+      "severity": 54.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "missing_duplicate_content",
+      "evidence": [
+        {
+          "detector_counts": {
+            "visible_duplicate": 1,
+            "visible_missing": 0
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": true,
+              "fragments": true,
+              "overflow": false,
+              "overlap": false
+            },
+            "layout_quality": 2.5,
+            "packet_id": "E01-PGE-7d4f01b82b5d8919",
+            "rationale": "顶部人物图消失并混入残留中文句段。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-7d4f01b82b5d8919",
+      "review_type": "AGENT_PROXY",
+      "severity": 1.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "missing_duplicate_content",
+      "evidence": [
+        {
+          "detector_counts": {
+            "visible_duplicate": 1,
+            "visible_missing": 0
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": true,
+              "fragments": true,
+              "overflow": false,
+              "overlap": false
+            },
+            "layout_quality": 3.5,
+            "packet_id": "E01-PGE-c84b86866c131522",
+            "rationale": "演出照片仅余底部暗色窄片。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-c84b86866c131522",
+      "review_type": "AGENT_PROXY",
+      "severity": 1.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "broken_glyph_fragment_cluster",
+      "evidence": [
+        {
+          "detector_counts": {
+            "bad_glyph": 0,
+            "fragment_cluster": 1
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": false,
+              "fragments": true,
+              "overflow": false,
+              "overlap": true
+            },
+            "layout_quality": 2.5,
+            "packet_id": "E01-PGE-023947b07c21dd4e",
+            "rationale": "页顶调试字串和黑块叠压目录刊头。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-023947b07c21dd4e",
+      "review_type": "AGENT_PROXY",
+      "severity": 1.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "broken_glyph_fragment_cluster",
+      "evidence": [
+        {
+          "detector_counts": {
+            "bad_glyph": 0,
+            "fragment_cluster": 1
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": false,
+              "fragments": true,
+              "overflow": false,
+              "overlap": true
+            },
+            "layout_quality": 3.5,
+            "packet_id": "E01-PGE-15471458b8ab8c4b",
+            "rationale": "跨页灰色字母残片叠压中缝内容。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-15471458b8ab8c4b",
+      "review_type": "AGENT_PROXY",
+      "severity": 1.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "broken_glyph_fragment_cluster",
+      "evidence": [
+        {
+          "detector_counts": {
+            "bad_glyph": 0,
+            "fragment_cluster": 1
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": false,
+              "fragments": false,
+              "overflow": false,
+              "overlap": false
+            },
+            "layout_quality": 5.0,
+            "packet_id": "E01-PGE-39bb0e4a5f0ad9de",
+            "rationale": "图表、双栏正文与小标题完整紧凑。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-39bb0e4a5f0ad9de",
+      "review_type": "AGENT_PROXY",
+      "severity": 1.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "broken_glyph_fragment_cluster",
+      "evidence": [
+        {
+          "detector_counts": {
+            "bad_glyph": 0,
+            "fragment_cluster": 1
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": false,
+              "fragments": false,
+              "overflow": false,
+              "overlap": false
+            },
+            "layout_quality": 5.0,
+            "packet_id": "E01-PGE-6bc764e7137d8358",
+            "rationale": "图表与双栏长文排版紧凑清晰。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-6bc764e7137d8358",
+      "review_type": "AGENT_PROXY",
+      "severity": 1.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "broken_glyph_fragment_cluster",
+      "evidence": [
+        {
+          "detector_counts": {
+            "bad_glyph": 0,
+            "fragment_cluster": 1
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": false,
+              "fragments": false,
+              "overflow": false,
+              "overlap": false
+            },
+            "layout_quality": 4.0,
+            "packet_id": "E01-PGE-9aaf1de03a1fc332",
+            "rationale": "跨页标题、图表和正文网格清楚稳定。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-9aaf1de03a1fc332",
+      "review_type": "AGENT_PROXY",
+      "severity": 1.0
+    },
+    {
+      "analysis": "The joined anonymous source content is not carried across the visible target boundary cleanly, producing an omission or a broken continuation.",
+      "category": "seam_omission_boundary_break",
+      "evidence": [
+        {
+          "categories": {
+            "boundary_break": true,
+            "duplication": false,
+            "omission": true
+          },
+          "mqm": 0.0,
+          "mqm_errors": [
+            {
+              "category": "omission",
+              "description": "Both target members are absent; the entire source statement is omitted.",
+              "severity": "critical"
+            }
+          ],
+          "source": "P07_AGENT_PROXY"
+        }
+      ],
+      "item_id": "E01-MQM-005857ee707103ab",
+      "review_type": "AGENT_PROXY",
+      "severity": 6.0
+    },
+    {
+      "analysis": "The joined anonymous source content is not carried across the visible target boundary cleanly, producing an omission or a broken continuation.",
+      "category": "seam_omission_boundary_break",
+      "evidence": [
+        {
+          "categories": {
+            "boundary_break": true,
+            "duplication": false,
+            "omission": true
+          },
+          "mqm": 0.0,
+          "mqm_errors": [
+            {
+              "category": "omission",
+              "description": "The complete statement about benefit-sharing clauses is absent.",
+              "severity": "critical"
+            }
+          ],
+          "source": "P07_AGENT_PROXY"
+        }
+      ],
+      "item_id": "E01-MQM-acbd47cee655bcfa",
+      "review_type": "AGENT_PROXY",
+      "severity": 6.0
+    },
+    {
+      "analysis": "The joined anonymous source content is not carried across the visible target boundary cleanly, producing an omission or a broken continuation.",
+      "category": "seam_omission_boundary_break",
+      "evidence": [
+        {
+          "categories": {
+            "boundary_break": true,
+            "duplication": false,
+            "omission": true
+          },
+          "mqm": 38.5,
+          "mqm_errors": [
+            {
+              "category": "omission",
+              "description": "Require prospective users of Indigenous is largely missing.",
+              "severity": "major"
+            },
+            {
+              "category": "fluency",
+              "description": "The joined target is ungrammatical without the required object and predicate structure.",
+              "severity": "major"
+            }
+          ],
+          "source": "P07_AGENT_PROXY"
+        }
+      ],
+      "item_id": "E01-MQM-497a0f5f24be22e1",
+      "review_type": "AGENT_PROXY",
+      "severity": 5.615
+    },
+    {
+      "analysis": "The joined anonymous source content is not carried across the visible target boundary cleanly, producing an omission or a broken continuation.",
+      "category": "seam_omission_boundary_break",
+      "evidence": [
+        {
+          "categories": {
+            "boundary_break": true,
+            "duplication": false,
+            "omission": true
+          },
+          "mqm": 41.0,
+          "mqm_errors": [
+            {
+              "category": "omission",
+              "description": "The continuation describing lying still for a lengthy period inside a noisy scanner is missing.",
+              "severity": "major"
+            }
+          ],
+          "source": "P07_AGENT_PROXY"
+        }
+      ],
+      "item_id": "E01-MQM-2a86610cc4a42a25",
+      "review_type": "AGENT_PROXY",
+      "severity": 5.59
+    },
+    {
+      "analysis": "The joined anonymous source content is not carried across the visible target boundary cleanly, producing an omission or a broken continuation.",
+      "category": "seam_omission_boundary_break",
+      "evidence": [
+        {
+          "categories": {
+            "boundary_break": true,
+            "duplication": false,
+            "omission": true
+          },
+          "mqm": 41.0,
+          "mqm_errors": [
+            {
+              "category": "omission",
+              "description": "The infrared-light description and its suitability for biological imaging are missing.",
+              "severity": "major"
+            }
+          ],
+          "source": "P07_AGENT_PROXY"
+        }
+      ],
+      "item_id": "E01-MQM-eae9b3ce508e7ab0",
+      "review_type": "AGENT_PROXY",
+      "severity": 5.59
+    },
+    {
+      "analysis": "The visible target term is omitted or does not express the frozen prescribed meaning for this anonymous occurrence.",
+      "category": "terminology_non_compliance",
+      "evidence": [
+        {
+          "decision": "OMITTED",
+          "family": "raw_variant",
+          "source": "P07_AGENT_PROXY",
+          "target_span": null
+        }
+      ],
+      "item_id": "E01-TRM-063ecc0c2ec65aca",
+      "review_type": "AGENT_PROXY",
+      "severity": 3.0
+    },
+    {
+      "analysis": "The visible target term is omitted or does not express the frozen prescribed meaning for this anonymous occurrence.",
+      "category": "terminology_non_compliance",
+      "evidence": [
+        {
+          "decision": "OMITTED",
+          "family": "raw_variant",
+          "source": "P07_AGENT_PROXY",
+          "target_span": null
+        }
+      ],
+      "item_id": "E01-TRM-5081f32ed2331e91",
+      "review_type": "AGENT_PROXY",
+      "severity": 3.0
+    },
+    {
+      "analysis": "The visible target term is omitted or does not express the frozen prescribed meaning for this anonymous occurrence.",
+      "category": "terminology_non_compliance",
+      "evidence": [
+        {
+          "decision": "OMITTED",
+          "family": "raw_variant",
+          "source": "P07_AGENT_PROXY",
+          "target_span": null
+        }
+      ],
+      "item_id": "E01-TRM-77d83b9b467be72d",
+      "review_type": "AGENT_PROXY",
+      "severity": 3.0
+    },
+    {
+      "analysis": "The visible target term is omitted or does not express the frozen prescribed meaning for this anonymous occurrence.",
+      "category": "terminology_non_compliance",
+      "evidence": [
+        {
+          "decision": "OMITTED",
+          "family": "raw_variant",
+          "source": "P07_AGENT_PROXY",
+          "target_span": null
+        }
+      ],
+      "item_id": "E01-TRM-880b310bdc84a157",
+      "review_type": "AGENT_PROXY",
+      "severity": 3.0
+    },
+    {
+      "analysis": "The visible target term is omitted or does not express the frozen prescribed meaning for this anonymous occurrence.",
+      "category": "terminology_non_compliance",
+      "evidence": [
+        {
+          "decision": "OMITTED",
+          "family": "raw_variant",
+          "source": "P07_AGENT_PROXY",
+          "target_span": null
+        }
+      ],
+      "item_id": "E01-TRM-e35d2c44bfcb3487",
+      "review_type": "AGENT_PROXY",
+      "severity": 3.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "reading_grid_discontinuity",
+      "evidence": [
+        {
+          "detector_counts": {
+            "abnormal_whitespace": 0,
+            "reading_order_warning": 37
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": false,
+              "fragments": true,
+              "overflow": false,
+              "overlap": false
+            },
+            "layout_quality": 3.5,
+            "packet_id": "E01-PGE-b4058a0a984a4827",
+            "rationale": "多处目录文字和页码呈零散错位状态。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-b4058a0a984a4827",
+      "review_type": "AGENT_PROXY",
+      "severity": 37.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "reading_grid_discontinuity",
+      "evidence": [
+        {
+          "detector_counts": {
+            "abnormal_whitespace": 1,
+            "reading_order_warning": 19
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": false,
+              "fragments": true,
+              "overflow": false,
+              "overlap": true
+            },
+            "layout_quality": 3.5,
+            "packet_id": "E01-PGE-15471458b8ab8c4b",
+            "rationale": "跨页灰色字母残片叠压中缝内容。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-15471458b8ab8c4b",
+      "review_type": "AGENT_PROXY",
+      "severity": 20.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "reading_grid_discontinuity",
+      "evidence": [
+        {
+          "detector_counts": {
+            "abnormal_whitespace": 1,
+            "reading_order_warning": 17
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": false,
+              "fragments": false,
+              "overflow": false,
+              "overlap": false
+            },
+            "layout_quality": 5.0,
+            "packet_id": "E01-PGE-39bb0e4a5f0ad9de",
+            "rationale": "图表、双栏正文与小标题完整紧凑。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-39bb0e4a5f0ad9de",
+      "review_type": "AGENT_PROXY",
+      "severity": 18.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "reading_grid_discontinuity",
+      "evidence": [
+        {
+          "detector_counts": {
+            "abnormal_whitespace": 0,
+            "reading_order_warning": 14
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": false,
+              "fragments": false,
+              "overflow": false,
+              "overlap": false
+            },
+            "layout_quality": 5.0,
+            "packet_id": "E01-PGE-6bc764e7137d8358",
+            "rationale": "图表与双栏长文排版紧凑清晰。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-6bc764e7137d8358",
+      "review_type": "AGENT_PROXY",
+      "severity": 14.0
+    },
+    {
+      "analysis": "The anonymous rendered page contains the listed visible detector signals; crowding, fragmented text, or extraction residue is a plausible visible cause, depending on the recorded counts.",
+      "category": "reading_grid_discontinuity",
+      "evidence": [
+        {
+          "detector_counts": {
+            "abnormal_whitespace": 0,
+            "reading_order_warning": 12
+          },
+          "source": "P05_DETERMINISTIC"
+        },
+        {
+          "source": "P07_AGENT_PROXY",
+          "visible_page_conclusion": {
+            "defects": {
+              "abnormal_whitespace": true,
+              "fragments": true,
+              "overflow": false,
+              "overlap": false
+            },
+            "layout_quality": 3.5,
+            "packet_id": "E01-PGE-d1f083365cafd0ff",
+            "rationale": "旗帜图与图表柱体均缺失，只余图表框架。",
+            "status": "SCORED"
+          }
+        }
+      ],
+      "item_id": "E01-PGE-d1f083365cafd0ff",
+      "review_type": "AGENT_PROXY",
+      "severity": 12.0
+    }
+  ],
+  "review_type": "AGENT_PROXY",
+  "schema_version": 1,
+  "selection_rule": "severity descending, then anonymous item ID; maximum five"
+}

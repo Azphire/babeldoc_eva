@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "experiment": "E01",
+  "stage": "P07",
+  "status": "READY",
+  "review_type": "AGENT_PROXY",
+  "baseline_commit": "df933d14b3dd52eeacaac23d5dc2bf5fa2d8ad7d",
+  "completed_at_utc": "2026-08-28T19:47:56.7234889Z",
+  "implementation": [
+    "evaluation/e01/p07.py",
+    "evaluation/e01/cli.py"
+  ],
+  "outputs": [
+    "evaluation/e01/results/agent_proxy/tasks.json",
+    "evaluation/e01/results/agent_proxy/raw",
+    "evaluation/e01/results/agent_proxy/adjudicated_items.jsonl",
+    "evaluation/e01/results/agent_proxy/agreement.json",
+    "evaluation/e01/results/agent_proxy/metric_rows.json",
+    "evaluation/e01/results/agent_proxy/rendered",
+    "evaluation/e01/results/capability/capability_matrix.json",
+    "evaluation/e01/results/pathology/cases.json",
+    "evaluation/e01/results/pathology/summary.json",
+    ".runtime/e01/stages/P07/result.json"
+  ],
+  "verification": [
+    {
+      "command": "python -B -m evaluation.e01.cli verify-review-results --input evaluation/e01/results/agent_proxy",
+      "exit_code": 0,
+      "result": "VALID"
+    },
+    {
+      "command": "python -B -m evaluation.e01.cli verify-capability --input evaluation/e01/results/capability/capability_matrix.json",
+      "exit_code": 0,
+      "result": "VALID"
+    },
+    {
+      "command": "python -B -m evaluation.e01.cli verify-pathology --input evaluation/e01/results/pathology",
+      "exit_code": 0,
+      "result": "VALID"
+    }
+  ],
+  "summary": {
+    "fixed_tasks": 790,
+    "fixed_positive_seams": 25,
+    "reviewer_A_locked": 790,
+    "reviewer_B_locked": 790,
+    "substantive_disagreements": 91,
+    "reviewer_C_adjudications": 91,
+    "review_failed": 0,
+    "anonymous_rendered_png": 170,
+    "agent_proxy_seam_mqm_mean": 63.84,
+    "automatic_mqm_paired_packets": 25,
+    "agent_mqm_vs_negative_automatic_penalty_pearson": 0.3086500036156705,
+    "capabilities_supported": 1,
+    "capabilities_n_a_unsupported": 5,
+    "pathology_cases": 32
+  },
+  "guards": {
+    "all_outputs_agent_proxy": true,
+    "reviewers_fork_turns_none": true,
+    "reviewers_read_only": true,
+    "reviewer_blindness_checked": true,
+    "automated_mqm_access_after_all_ratings_locked": true,
+    "packets_modified": false,
+    "translation_outputs_modified": false,
+    "frozen_inputs_modified": false,
+    "product_code_modified": false,
+    "next_stage_started": false
+  }
+}

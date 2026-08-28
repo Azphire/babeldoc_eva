@@ -1,0 +1,1 @@
+{"schema_version":1,"review_type":"AGENT_PROXY","family":"page_kind","batch":1,"reviewer_role":"C","locked":true,"items":[{"packet_id":"E01-PGE-969873c6c31025b4","resolution":"adopt_B","answer":{"decision":"NOT_PRESERVED","packet_id":"E01-PGE-969873c6c31025b4","rationale":"占据下半页的演出照片消失，照片跨页特征不再可见。","status":"SCORED"},"rationale":"B 指出了决定性的可见缺失：主体照片消失后，photo_spread 页面类型无法保持。"}]}

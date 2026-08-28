@@ -1,0 +1,13 @@
+{
+  "category_counts": {
+    "broken_glyph_fragment_cluster": 5,
+    "missing_duplicate_content": 2,
+    "overlap_collision_overflow": 5,
+    "reading_grid_discontinuity": 5,
+    "seam_omission_boundary_break": 5,
+    "terminology_non_compliance": 5,
+    "untranslated_residue": 5
+  },
+  "review_type": "AGENT_PROXY",
+  "schema_version": 1
+}
