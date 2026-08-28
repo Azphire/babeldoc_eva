@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "experiment": "E01",
+  "stage": "P03",
+  "status": "READY",
+  "baseline_commit": "d7cf89106c3a5309cd54e768dae3e36735c09354",
+  "implementation": [
+    "evaluation/e01/source_freeze.py",
+    "evaluation/e01/cli.py"
+  ],
+  "outputs": [
+    "evaluation/e01/frozen/source/documents.json",
+    "evaluation/e01/frozen/source/term_decisions.json",
+    "evaluation/e01/frozen/source/term_occurrences.json",
+    "evaluation/e01/frozen/source/seams.json",
+    "evaluation/e01/frozen/source/column_boundaries.json",
+    "evaluation/e01/frozen/source/pages.json",
+    "evaluation/e01/frozen/source/assets.json",
+    "evaluation/e01/frozen/source/reading_order.json",
+    "evaluation/e01/frozen/source/glossaries/ABB-zh.csv",
+    "evaluation/e01/frozen/source/glossaries/bull-zh.csv",
+    "evaluation/e01/frozen/source/glossaries/Courier-en.csv",
+    "evaluation/e01/frozen/source/glossaries/FD-en-v2.csv",
+    "evaluation/e01/frozen/source/glossaries/fd-zh.csv",
+    "evaluation/e01/frozen/source/glossaries/HuaweiTech-zh.csv",
+    "evaluation/e01/frozen/source/glossaries/ITU-zh.csv",
+    "evaluation/e01/frozen/source/glossaries/WIPO-zh.csv",
+    "evaluation/e01/frozen/source/reviewer_adjudications.json",
+    "evaluation/e01/frozen/source/source_freeze_summary.json",
+    ".runtime/e01/stages/P03/result.json"
+  ],
+  "verification": [
+    {
+      "command": "D:/Codes/BabelDOC/.venv/Scripts/python.exe -B -m evaluation.e01.cli freeze-source --audit-dir evaluation/e01/frozen/audit --out-dir evaluation/e01/frozen/source",
+      "exit_code": 0,
+      "result": "PASS"
+    },
+    {
+      "command": "D:/Codes/BabelDOC/.venv/Scripts/python.exe -B -m evaluation.e01.cli verify-source-freeze --input evaluation/e01/frozen/source/source_freeze_summary.json",
+      "exit_code": 0,
+      "result": "PASS: VALID"
+    }
+  ],
+  "inventory": {
+    "documents": 12,
+    "pages": 85,
+    "page_boundaries": {
+      "total": 73,
+      "positive": 9,
+      "negative": 64
+    },
+    "column_candidates": {
+      "total": 24,
+      "continue": 16,
+      "no": 8
+    },
+    "term_rows": 107,
+    "term_occurrences": 293,
+    "term_covered_matches": 70,
+    "term_zero_occurrence": 9,
+    "term_rows_accounted": 107,
+    "human_page_kinds": 53,
+    "human_drop_caps": 4,
+    "glossaries": 8,
+    "source_extraction_failures": 0,
+    "pure_image_pages": 1
+  },
+  "review": {
+    "required": false,
+    "agent_proxy_count": 0,
+    "human_labels_re_reviewed": false,
+    "reason": "Historical human labels had all required fields and no candidate conflicts."
+  },
+  "environment": {
+    "system_python_initial_attempt_exit_code": 1,
+    "system_python_issue": "PyMuPDF was not installed for the system interpreter.",
+    "successful_interpreter": "D:/Codes/BabelDOC/.venv/Scripts/python.exe",
+    "successful_interpreter_provenance": "Existing P02 project environment",
+    "dependencies_installed": false
+  },
+  "guards": {
+    "source_only_denominators_frozen_before_new_translation_read": true,
+    "new_translation_directory_read": false,
+    "historical_translation_pdfs_read": false,
+    "historical_translation_pdfs_inventoried": false,
+    "p01_frozen_inputs_modified": false,
+    "babeldoc_modified": false,
+    "reviews_modified": false,
+    "corpus_modified": false,
+    "baseline_outputs_modified": false,
+    "api_calls": false,
+    "next_stage_started": false
+  }
+}

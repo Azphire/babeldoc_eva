@@ -1,0 +1,774 @@
+{
+  "column_boundaries": [
+    {
+      "boundary_id": "column-boundary:Courier-en:p5:1->2:column_adjacent",
+      "column_count": 3,
+      "continues": true,
+      "document_id": "Courier-en",
+      "head_column": 2,
+      "human_label": "CONTINUES",
+      "mid_unit_column_break_denominator": true,
+      "page": 5,
+      "pairing": "column_adjacent",
+      "reading_flow_transition_determinable": true,
+      "reason": "running text continues into the next column",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 1,
+          "element_ref": "Courier-en:p5:paragraph:005",
+          "paragraph_id": "Courier-en:p5:paragraph:005",
+          "role": "tail",
+          "source_text": "defining themselves that can’t be found"
+        },
+        {
+          "column": 2,
+          "element_ref": "Courier-en:p5:paragraph:002",
+          "paragraph_id": "Courier-en:p5:paragraph:002",
+          "role": "head",
+          "source_text": "in  any  scientific  textbook: “We  are  the"
+        }
+      ],
+      "tail_column": 1
+    },
+    {
+      "boundary_id": "column-boundary:Courier-en:p6:0->1:column_adjacent",
+      "column_count": 3,
+      "continues": true,
+      "document_id": "Courier-en",
+      "head_column": 1,
+      "human_label": "CONTINUES",
+      "mid_unit_column_break_denominator": true,
+      "page": 6,
+      "pairing": "column_adjacent",
+      "reading_flow_transition_determinable": true,
+      "reason": "running text continues into the next column",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 0,
+          "element_ref": "Courier-en:p6:paragraph:010",
+          "paragraph_id": "Courier-en:p6:paragraph:010",
+          "role": "tail",
+          "source_text": "entire  Universe.  Everything  everywhere"
+        },
+        {
+          "column": 1,
+          "element_ref": "Courier-en:p6:paragraph:005",
+          "paragraph_id": "Courier-en:p6:paragraph:005",
+          "role": "head",
+          "source_text": "down in the quantum realm is constantly"
+        }
+      ],
+      "tail_column": 0
+    },
+    {
+      "boundary_id": "column-boundary:Courier-en:p6:1->2:column_adjacent",
+      "column_count": 3,
+      "continues": true,
+      "document_id": "Courier-en",
+      "head_column": 2,
+      "human_label": "CONTINUES",
+      "mid_unit_column_break_denominator": true,
+      "page": 6,
+      "pairing": "column_adjacent",
+      "reading_flow_transition_determinable": true,
+      "reason": "running text continues into the next column",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 1,
+          "element_ref": "Courier-en:p6:paragraph:008",
+          "paragraph_id": "Courier-en:p6:paragraph:008",
+          "role": "tail",
+          "source_text": "MRI  where the  patient  has to lie very"
+        },
+        {
+          "column": 2,
+          "element_ref": "Courier-en:p6:paragraph:003",
+          "paragraph_id": "Courier-en:p6:paragraph:003",
+          "role": "head",
+          "source_text": "still  for  a  lengthy  period  inside a noisy,"
+        }
+      ],
+      "tail_column": 1
+    },
+    {
+      "boundary_id": "column-boundary:Courier-en:p8:0->1:column_adjacent",
+      "column_count": 4,
+      "continues": true,
+      "document_id": "Courier-en",
+      "head_column": 1,
+      "human_label": "CONTINUES",
+      "mid_unit_column_break_denominator": true,
+      "page": 8,
+      "pairing": "column_adjacent",
+      "reading_flow_transition_determinable": true,
+      "reason": "running text continues into the next column",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 0,
+          "element_ref": "Courier-en:p8:paragraph:013",
+          "paragraph_id": "Courier-en:p8:paragraph:013",
+          "role": "tail",
+          "source_text": "obtain  permission or to  share  benefits"
+        },
+        {
+          "column": 1,
+          "element_ref": "Courier-en:p8:paragraph:005",
+          "paragraph_id": "Courier-en:p8:paragraph:005",
+          "role": "head",
+          "source_text": "with  resource providers. However,  with"
+        }
+      ],
+      "tail_column": 0
+    },
+    {
+      "boundary_id": "column-boundary:Courier-en:p8:1->2:column_adjacent",
+      "column_count": 4,
+      "continues": true,
+      "document_id": "Courier-en",
+      "head_column": 2,
+      "human_label": "CONTINUES",
+      "mid_unit_column_break_denominator": true,
+      "page": 8,
+      "pairing": "column_adjacent",
+      "reading_flow_transition_determinable": true,
+      "reason": "running text continues into the next column",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 1,
+          "element_ref": "Courier-en:p8:paragraph:008",
+          "paragraph_id": "Courier-en:p8:paragraph:008",
+          "role": "tail",
+          "source_text": "positive change. Today, many countries"
+        },
+        {
+          "column": 2,
+          "element_ref": "Courier-en:p8:paragraph:002",
+          "paragraph_id": "Courier-en:p8:paragraph:002",
+          "role": "head",
+          "source_text": "require prospective users of Indigenous"
+        }
+      ],
+      "tail_column": 1
+    },
+    {
+      "boundary_id": "column-boundary:AramcoWorld-en-v2:p5:1->2:column_adjacent",
+      "column_count": 3,
+      "continues": true,
+      "document_id": "AramcoWorld-en-v2",
+      "head_column": 2,
+      "human_label": "CONTINUES",
+      "mid_unit_column_break_denominator": true,
+      "page": 5,
+      "pairing": "column_adjacent",
+      "reading_flow_transition_determinable": true,
+      "reason": "running text continues into the next column",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 1,
+          "element_ref": "AramcoWorld-en-v2:p5:paragraph:008",
+          "paragraph_id": "AramcoWorld-en-v2:p5:paragraph:008",
+          "role": "tail",
+          "source_text": "rail connection between Makkah and Madinah,"
+        },
+        {
+          "column": 2,
+          "element_ref": "AramcoWorld-en-v2:p5:paragraph:009",
+          "paragraph_id": "AramcoWorld-en-v2:p5:paragraph:009",
+          "role": "head",
+          "source_text": "dramatically reducing journey times for millions of  "
+        }
+      ],
+      "tail_column": 1
+    },
+    {
+      "boundary_id": "column-boundary:AramcoWorld-en-v2:p6:0->2:body_next",
+      "column_count": 3,
+      "continues": true,
+      "document_id": "AramcoWorld-en-v2",
+      "head_column": 2,
+      "human_label": "CONTINUES",
+      "mid_unit_column_break_denominator": true,
+      "page": 6,
+      "pairing": "body_next",
+      "reading_flow_transition_determinable": true,
+      "reason": "a band between the two offers no endpoint, so the skip is the handover",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 0,
+          "element_ref": "AramcoWorld-en-v2:p6:paragraph:004",
+          "paragraph_id": "AramcoWorld-en-v2:p6:paragraph:004",
+          "role": "tail",
+          "source_text": "riphery of Ottoman territory back to the center, where"
+        },
+        {
+          "column": 2,
+          "element_ref": "AramcoWorld-en-v2:p6:paragraph:005",
+          "paragraph_id": "AramcoWorld-en-v2:p6:paragraph:005",
+          "role": "head",
+          "source_text": "his control was strongest. Militarily, the railway  "
+        }
+      ],
+      "tail_column": 0
+    },
+    {
+      "boundary_id": "column-boundary:FD-en-v2:p6:0->1:column_adjacent",
+      "column_count": 4,
+      "continues": true,
+      "document_id": "FD-en-v2",
+      "head_column": 1,
+      "human_label": "CONTINUES",
+      "mid_unit_column_break_denominator": true,
+      "page": 6,
+      "pairing": "column_adjacent",
+      "reading_flow_transition_determinable": true,
+      "reason": "running text continues into the next column",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 0,
+          "element_ref": "FD-en-v2:p6:paragraph:004",
+          "paragraph_id": "FD-en-v2:p6:paragraph:004",
+          "role": "tail",
+          "source_text": "ing up energy prices and disrupting sup-"
+        },
+        {
+          "column": 1,
+          "element_ref": "FD-en-v2:p6:paragraph:005",
+          "paragraph_id": "FD-en-v2:p6:paragraph:005",
+          "role": "head",
+          "source_text": "ply chains. “A resilient world economy is"
+        }
+      ],
+      "tail_column": 0
+    },
+    {
+      "boundary_id": "column-boundary:FD-en-v2:p6:1->3:body_next",
+      "column_count": 4,
+      "continues": true,
+      "document_id": "FD-en-v2",
+      "head_column": 3,
+      "human_label": "CONTINUES",
+      "mid_unit_column_break_denominator": true,
+      "page": 6,
+      "pairing": "body_next",
+      "reading_flow_transition_determinable": true,
+      "reason": "a band between the two offers no endpoint, so the skip is the handover",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 1,
+          "element_ref": "FD-en-v2:p6:paragraph:009",
+          "paragraph_id": "FD-en-v2:p6:paragraph:009",
+          "role": "tail",
+          "source_text": "fuel imports and rising food and fertilizer"
+        },
+        {
+          "column": 3,
+          "element_ref": "FD-en-v2:p6:paragraph:013",
+          "paragraph_id": "FD-en-v2:p6:paragraph:013",
+          "role": "head",
+          "source_text": "costs that are worsening poverty"
+        }
+      ],
+      "tail_column": 1
+    },
+    {
+      "boundary_id": "column-boundary:FD-en-v2:p9:0->1:column_adjacent",
+      "column_count": 2,
+      "continues": true,
+      "document_id": "FD-en-v2",
+      "head_column": 1,
+      "human_label": "CONTINUES",
+      "mid_unit_column_break_denominator": true,
+      "page": 9,
+      "pairing": "column_adjacent",
+      "reading_flow_transition_determinable": true,
+      "reason": "running text continues into the next column",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 0.85,
+      "source_members": [
+        {
+          "column": 0,
+          "element_ref": "FD-en-v2:p9:paragraph:016",
+          "paragraph_id": "FD-en-v2:p9:paragraph:016",
+          "role": "tail",
+          "source_text": "Switzerland replaces its banknotes every 15–20 years. The"
+        },
+        {
+          "column": 1,
+          "element_ref": "FD-en-v2:p9:paragraph:018",
+          "paragraph_id": "FD-en-v2:p9:paragraph:018",
+          "role": "head",
+          "source_text": "forthcoming series—the bank’s 10th—preserves another Swiss"
+        }
+      ],
+      "tail_column": 0
+    },
+    {
+      "boundary_id": "column-boundary:Courier-zh:p5:0->1:column_adjacent",
+      "column_count": 3,
+      "continues": true,
+      "document_id": "Courier-zh",
+      "head_column": 1,
+      "human_label": "CONTINUES",
+      "mid_unit_column_break_denominator": true,
+      "page": 5,
+      "pairing": "column_adjacent",
+      "reading_flow_transition_determinable": true,
+      "reason": "running text continues into the next column",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 0,
+          "element_ref": "Courier-zh:p5:paragraph:025",
+          "paragraph_id": "Courier-zh:p5:paragraph:025",
+          "role": "tail",
+          "source_text": "却发现空空如也。眼看生计没了着落，"
+        },
+        {
+          "column": 1,
+          "element_ref": "Courier-zh:p5:paragraph:010",
+          "paragraph_id": "Courier-zh:p5:paragraph:010",
+          "role": "head",
+          "source_text": "令人心碎，真不知道该怎么养活孩子。”"
+        }
+      ],
+      "tail_column": 0
+    },
+    {
+      "boundary_id": "column-boundary:Courier-zh:p5:1->2:column_adjacent",
+      "column_count": 3,
+      "continues": true,
+      "document_id": "Courier-zh",
+      "head_column": 2,
+      "human_label": "CONTINUES",
+      "mid_unit_column_break_denominator": true,
+      "page": 5,
+      "pairing": "column_adjacent",
+      "reading_flow_transition_determinable": true,
+      "reason": "running text continues into the next column",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 1,
+          "element_ref": "Courier-zh:p5:paragraph:017",
+          "paragraph_id": "Courier-zh:p5:paragraph:017",
+          "role": "tail",
+          "source_text": "水之民族，是唯一真正生活在水中的"
+        },
+        {
+          "column": 2,
+          "element_ref": "Courier-zh:p5:paragraph:002",
+          "paragraph_id": "Courier-zh:p5:paragraph:002",
+          "role": "head",
+          "source_text": "民族。”2009 年，世界上最大的淡水"
+        }
+      ],
+      "tail_column": 1
+    },
+    {
+      "boundary_id": "column-boundary:Courier-zh:p6:1->2:column_adjacent",
+      "column_count": 3,
+      "continues": true,
+      "document_id": "Courier-zh",
+      "head_column": 2,
+      "human_label": "CONTINUES",
+      "mid_unit_column_break_denominator": true,
+      "page": 6,
+      "pairing": "column_adjacent",
+      "reading_flow_transition_determinable": true,
+      "reason": "running text continues into the next column",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 1,
+          "element_ref": "Courier-zh:p6:paragraph:036",
+          "paragraph_id": "Courier-zh:p6:paragraph:036",
+          "role": "tail",
+          "source_text": "这种技术依赖两种光的量子纠缠：一种"
+        },
+        {
+          "column": 2,
+          "element_ref": "Courier-zh:p6:paragraph:003",
+          "paragraph_id": "Courier-zh:p6:paragraph:003",
+          "role": "head",
+          "source_text": "是红外光，它非常适合生物成像，能"
+        }
+      ],
+      "tail_column": 1
+    },
+    {
+      "boundary_id": "column-boundary:Courier-zh:p7:0->1:column_adjacent",
+      "column_count": 3,
+      "continues": true,
+      "document_id": "Courier-zh",
+      "head_column": 1,
+      "human_label": "CONTINUES",
+      "mid_unit_column_break_denominator": true,
+      "page": 7,
+      "pairing": "column_adjacent",
+      "reading_flow_transition_determinable": true,
+      "reason": "running text continues into the next column",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 0,
+          "element_ref": "Courier-zh:p7:paragraph:066",
+          "paragraph_id": "Courier-zh:p7:paragraph:066",
+          "role": "tail",
+          "source_text": "土著知识在科学调研、产品开发或商"
+        },
+        {
+          "column": 1,
+          "element_ref": "Courier-zh:p7:paragraph:022",
+          "paragraph_id": "Courier-zh:p7:paragraph:022",
+          "role": "head",
+          "source_text": "业化过程中未能获得充分认可，且知"
+        }
+      ],
+      "tail_column": 0
+    },
+    {
+      "boundary_id": "column-boundary:Courier-zh:p8:0->1:column_adjacent",
+      "column_count": 4,
+      "continues": true,
+      "document_id": "Courier-zh",
+      "head_column": 1,
+      "human_label": "CONTINUES",
+      "mid_unit_column_break_denominator": true,
+      "page": 8,
+      "pairing": "column_adjacent",
+      "reading_flow_transition_determinable": true,
+      "reason": "running text continues into the next column",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 0,
+          "element_ref": "Courier-zh:p8:paragraph:080",
+          "paragraph_id": "Courier-zh:p8:paragraph:080",
+          "role": "tail",
+          "source_text": "遗产”，这意味着任何人都可获取并"
+        },
+        {
+          "column": 1,
+          "element_ref": "Courier-zh:p8:paragraph:029",
+          "paragraph_id": "Courier-zh:p8:paragraph:029",
+          "role": "head",
+          "source_text": "使用这些资源，无需获得资源提供者"
+        }
+      ],
+      "tail_column": 0
+    },
+    {
+      "boundary_id": "column-boundary:Courier-zh:p8:1->2:column_adjacent",
+      "column_count": 4,
+      "continues": true,
+      "document_id": "Courier-zh",
+      "head_column": 2,
+      "human_label": "CONTINUES",
+      "mid_unit_column_break_denominator": true,
+      "page": 8,
+      "pairing": "column_adjacent",
+      "reading_flow_transition_determinable": true,
+      "reason": "running text continues into the next column",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 1,
+          "element_ref": "Courier-zh:p8:paragraph:054",
+          "paragraph_id": "Courier-zh:p8:paragraph:054",
+          "role": "tail",
+          "source_text": "多国家要求，土著知识的潜在使用者"
+        },
+        {
+          "column": 2,
+          "element_ref": "Courier-zh:p8:paragraph:002",
+          "paragraph_id": "Courier-zh:p8:paragraph:002",
+          "role": "head",
+          "source_text": "必 须 首 先 获 得 知 识 持 有 者 的 明 确同"
+        }
+      ],
+      "tail_column": 1
+    },
+    {
+      "boundary_id": "column-boundary:Courier-en:p6:0->2:body_next",
+      "column_count": 3,
+      "continues": false,
+      "document_id": "Courier-en",
+      "head_column": 2,
+      "human_label": "DOES_NOT_CONTINUE",
+      "mid_unit_column_break_denominator": false,
+      "page": 6,
+      "pairing": "body_next",
+      "reading_flow_transition_determinable": true,
+      "reason": "the content is covered by the adjacent edge",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 0,
+          "element_ref": "Courier-en:p6:paragraph:010",
+          "paragraph_id": "Courier-en:p6:paragraph:010",
+          "role": "tail",
+          "source_text": "entire  Universe.  Everything  everywhere"
+        },
+        {
+          "column": 2,
+          "element_ref": "Courier-en:p6:paragraph:003",
+          "paragraph_id": "Courier-en:p6:paragraph:003",
+          "role": "head",
+          "source_text": "still  for  a  lengthy  period  inside a noisy,"
+        }
+      ],
+      "tail_column": 0
+    },
+    {
+      "boundary_id": "column-boundary:Courier-en:p8:0->2:body_next",
+      "column_count": 4,
+      "continues": false,
+      "document_id": "Courier-en",
+      "head_column": 2,
+      "human_label": "DOES_NOT_CONTINUE",
+      "mid_unit_column_break_denominator": false,
+      "page": 8,
+      "pairing": "body_next",
+      "reading_flow_transition_determinable": true,
+      "reason": "the content is covered by the adjacent edge",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 0,
+          "element_ref": "Courier-en:p8:paragraph:013",
+          "paragraph_id": "Courier-en:p8:paragraph:013",
+          "role": "tail",
+          "source_text": "obtain  permission or to  share  benefits"
+        },
+        {
+          "column": 2,
+          "element_ref": "Courier-en:p8:paragraph:002",
+          "paragraph_id": "Courier-en:p8:paragraph:002",
+          "role": "head",
+          "source_text": "require prospective users of Indigenous"
+        }
+      ],
+      "tail_column": 0
+    },
+    {
+      "boundary_id": "column-boundary:Courier-zh:p5:0->2:body_next",
+      "column_count": 3,
+      "continues": false,
+      "document_id": "Courier-zh",
+      "head_column": 2,
+      "human_label": "DOES_NOT_CONTINUE",
+      "mid_unit_column_break_denominator": false,
+      "page": 5,
+      "pairing": "body_next",
+      "reading_flow_transition_determinable": true,
+      "reason": "the content is covered by the adjacent edge",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 0,
+          "element_ref": "Courier-zh:p5:paragraph:025",
+          "paragraph_id": "Courier-zh:p5:paragraph:025",
+          "role": "tail",
+          "source_text": "却发现空空如也。眼看生计没了着落，"
+        },
+        {
+          "column": 2,
+          "element_ref": "Courier-zh:p5:paragraph:002",
+          "paragraph_id": "Courier-zh:p5:paragraph:002",
+          "role": "head",
+          "source_text": "民族。”2009 年，世界上最大的淡水"
+        }
+      ],
+      "tail_column": 0
+    },
+    {
+      "boundary_id": "column-boundary:Courier-zh:p7:0->2:body_next",
+      "column_count": 3,
+      "continues": false,
+      "document_id": "Courier-zh",
+      "head_column": 2,
+      "human_label": "DOES_NOT_CONTINUE",
+      "mid_unit_column_break_denominator": false,
+      "page": 7,
+      "pairing": "body_next",
+      "reading_flow_transition_determinable": true,
+      "reason": "the content is covered by the adjacent edge",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 0,
+          "element_ref": "Courier-zh:p7:paragraph:066",
+          "paragraph_id": "Courier-zh:p7:paragraph:066",
+          "role": "tail",
+          "source_text": "土著知识在科学调研、产品开发或商"
+        },
+        {
+          "column": 2,
+          "element_ref": "Courier-zh:p7:paragraph:003",
+          "paragraph_id": "Courier-zh:p7:paragraph:003",
+          "role": "head",
+          "source_text": "spinosa L.） 坚果提取的油脂则是又"
+        }
+      ],
+      "tail_column": 0
+    },
+    {
+      "boundary_id": "column-boundary:Courier-zh:p8:0->2:body_next",
+      "column_count": 4,
+      "continues": false,
+      "document_id": "Courier-zh",
+      "head_column": 2,
+      "human_label": "DOES_NOT_CONTINUE",
+      "mid_unit_column_break_denominator": false,
+      "page": 8,
+      "pairing": "body_next",
+      "reading_flow_transition_determinable": true,
+      "reason": "the content is covered by the adjacent edge",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 0,
+          "element_ref": "Courier-zh:p8:paragraph:080",
+          "paragraph_id": "Courier-zh:p8:paragraph:080",
+          "role": "tail",
+          "source_text": "遗产”，这意味着任何人都可获取并"
+        },
+        {
+          "column": 2,
+          "element_ref": "Courier-zh:p8:paragraph:002",
+          "paragraph_id": "Courier-zh:p8:paragraph:002",
+          "role": "head",
+          "source_text": "必 须 首 先 获 得 知 识 持 有 者 的 明 确同"
+        }
+      ],
+      "tail_column": 0
+    },
+    {
+      "boundary_id": "column-boundary:FD-en-v2:p3:0->1:column_adjacent",
+      "column_count": 4,
+      "continues": false,
+      "document_id": "FD-en-v2",
+      "head_column": 1,
+      "human_label": "DOES_NOT_CONTINUE",
+      "mid_unit_column_break_denominator": false,
+      "page": 3,
+      "pairing": "column_adjacent",
+      "reading_flow_transition_determinable": true,
+      "reason": "a contents page hands nothing over between its columns",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 0.85,
+      "source_members": [
+        {
+          "column": 0,
+          "element_ref": "FD-en-v2:p3:paragraph:019",
+          "paragraph_id": "FD-en-v2:p3:paragraph:019",
+          "role": "tail",
+          "source_text": "cal purposes but should consider the"
+        },
+        {
+          "column": 1,
+          "element_ref": "FD-en-v2:p3:paragraph:021",
+          "paragraph_id": "FD-en-v2:p3:paragraph:021",
+          "role": "head",
+          "source_text": "Geopolitical rivalry does not end the"
+        }
+      ],
+      "tail_column": 0
+    },
+    {
+      "boundary_id": "column-boundary:AramcoWorld-en-v2:p8:1->3:body_next",
+      "column_count": 4,
+      "continues": false,
+      "document_id": "AramcoWorld-en-v2",
+      "head_column": 3,
+      "human_label": "DOES_NOT_CONTINUE",
+      "mid_unit_column_break_denominator": false,
+      "page": 8,
+      "pairing": "body_next",
+      "reading_flow_transition_determinable": true,
+      "reason": "the two columns are separate review units",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 1,
+          "element_ref": "AramcoWorld-en-v2:p8:paragraph:034",
+          "paragraph_id": "AramcoWorld-en-v2:p8:paragraph:034",
+          "role": "tail",
+          "source_text": "Medieval architecture did not merely surround worship;"
+        },
+        {
+          "column": 3,
+          "element_ref": "AramcoWorld-en-v2:p8:paragraph:057",
+          "paragraph_id": "AramcoWorld-en-v2:p8:paragraph:057",
+          "role": "head",
+          "source_text": "Andrew Collins. Bear & Company, 2023."
+        }
+      ],
+      "tail_column": 1
+    },
+    {
+      "boundary_id": "column-boundary:Courier-zh:p4:3->4:column_adjacent",
+      "column_count": 5,
+      "continues": false,
+      "document_id": "Courier-zh",
+      "head_column": 4,
+      "human_label": "DOES_NOT_CONTINUE",
+      "mid_unit_column_break_denominator": false,
+      "page": 4,
+      "pairing": "column_adjacent",
+      "reading_flow_transition_determinable": true,
+      "reason": "the head is a credit block rather than a continuation",
+      "review_provenance": "HUMAN",
+      "source_measurement_score_context_only": 1.0,
+      "source_members": [
+        {
+          "column": 3,
+          "element_ref": "Courier-zh:p4:paragraph:061",
+          "paragraph_id": "Courier-zh:p4:paragraph:061",
+          "role": "tail",
+          "source_text": "蒂·博西（Delsie Betty Bosi） 所言：“男性负责建造大部"
+        },
+        {
+          "column": 4,
+          "element_ref": "Courier-zh:p4:paragraph:040",
+          "paragraph_id": "Courier-zh:p4:paragraph:040",
+          "role": "head",
+          "source_text": "土 著人 民领 袖、联 合国 土著 问题 常设"
+        }
+      ],
+      "tail_column": 3
+    }
+  ],
+  "schema_version": 1,
+  "stage": "E01/P03"
+}

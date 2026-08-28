@@ -1,0 +1,14 @@
+{
+  "adjudications": [],
+  "agent_proxy_count": 0,
+  "checks": {
+    "column_missing_or_indeterminate": 0,
+    "page_boundary_missing_or_indeterminate": 0,
+    "term_conflicts": 0
+  },
+  "human_labels_re_reviewed": false,
+  "reason": "All historical human labels have required fields and no candidate conflicts.",
+  "review_required": false,
+  "schema_version": 1,
+  "stage": "E01/P03"
+}

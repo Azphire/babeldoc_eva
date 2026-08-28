@@ -15,6 +15,8 @@ from .aggregate import write_aggregate
 from .continuity import evaluate_continuity
 from .packets import build_review_packets
 from .pdf_metrics import evaluate_pdf_manifests
+from .source_freeze import freeze_source
+from .source_freeze import verify_source_freeze
 from .terminology import evaluate_terms
 
 
@@ -74,6 +76,17 @@ def _parser() -> argparse.ArgumentParser:
         "verify-results", help="verify the minimal atomic result contract"
     )
     verify.add_argument("--input", required=True, type=Path)
+
+    freeze = commands.add_parser(
+        "freeze-source", help="freeze the source-only E01 denominator artifacts"
+    )
+    freeze.add_argument("--audit-dir", required=True, type=Path)
+    freeze.add_argument("--out-dir", required=True, type=Path)
+
+    verify_freeze = commands.add_parser(
+        "verify-source-freeze", help="verify the complete E01/P03 source freeze"
+    )
+    verify_freeze.add_argument("--input", required=True, type=Path)
     return parser
 
 
@@ -107,6 +120,19 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "verify-results":
         payload = json.loads(args.input.read_text(encoding="utf-8"))
         errors = validate_results(payload)
+        if errors:
+            print("INVALID")
+            for error in errors:
+                print(f"- {error}")
+            return 1
+        print("VALID")
+        return 0
+    if args.command == "freeze-source":
+        summary = freeze_source(args.audit_dir, args.out_dir)
+        print(json.dumps(summary["actual_counts"], ensure_ascii=False, sort_keys=True))
+        return 0
+    if args.command == "verify-source-freeze":
+        errors = verify_source_freeze(args.input)
         if errors:
             print("INVALID")
             for error in errors:

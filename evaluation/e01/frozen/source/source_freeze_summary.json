@@ -1,0 +1,375 @@
+{
+  "actual_counts": {
+    "agent_proxy_adjudications": 0,
+    "column_candidates": 24,
+    "column_continue": 16,
+    "column_no": 8,
+    "documents": 12,
+    "fixed_images": 12353,
+    "glossaries": 8,
+    "human_drop_caps": 4,
+    "human_page_kinds": 53,
+    "page_boundaries": 73,
+    "page_boundary_negative": 64,
+    "page_boundary_positive": 9,
+    "page_labels": 85,
+    "pages": 85,
+    "pure_image_pages": 1,
+    "source_extraction_failures": 0,
+    "term_covered_matches": 70,
+    "term_occurrences": 293,
+    "term_rows": 107,
+    "term_rows_accounted": 107,
+    "term_zero_occurrence": 9,
+    "visible_paragraphs": 2278
+  },
+  "artifacts": [
+    {
+      "hash_method": "CANONICAL_JSON_SHA256",
+      "path": "documents.json",
+      "sha256": "65653a9873549d5bf1e4007583a1c241f0bacf53fa003a9d7761d7f63b2f84b3"
+    },
+    {
+      "hash_method": "CANONICAL_JSON_SHA256",
+      "path": "term_decisions.json",
+      "sha256": "fe6297325169350ab1a57a993a935b22f863631d97d99d4f924a33497a5798ff"
+    },
+    {
+      "hash_method": "CANONICAL_JSON_SHA256",
+      "path": "term_occurrences.json",
+      "sha256": "085974f70f81bc05ef2108723424f2e59306dd3097f190e5f70ed247b694b2ad"
+    },
+    {
+      "hash_method": "CANONICAL_JSON_SHA256",
+      "path": "seams.json",
+      "sha256": "568ff662fd7c020477c973d27e337e692b64cae39a27488e08166abd3c196f6a"
+    },
+    {
+      "hash_method": "CANONICAL_JSON_SHA256",
+      "path": "column_boundaries.json",
+      "sha256": "9991f1158f6a2bd241a7be9a9cb80677d12ae65314b70208e5b78434eec4f244"
+    },
+    {
+      "hash_method": "CANONICAL_JSON_SHA256",
+      "path": "pages.json",
+      "sha256": "4d2d88086135463e3e0ff82c81cfe684ee5a8e0e93ab04ac85e80338db0197b4"
+    },
+    {
+      "hash_method": "CANONICAL_JSON_SHA256",
+      "path": "assets.json",
+      "sha256": "9e103888a4f6c7d15500ace2182b52ee1d7413b9dbd049a12bac28beefdcd2ff"
+    },
+    {
+      "hash_method": "CANONICAL_JSON_SHA256",
+      "path": "reading_order.json",
+      "sha256": "0f978209e04c12e71f895e1e788755b5504f60c3233e892f9adfd2c45cea1360"
+    },
+    {
+      "hash_method": "CANONICAL_JSON_SHA256",
+      "path": "reviewer_adjudications.json",
+      "sha256": "f5e7eb1002a95c5b31c1fa19f9eea79729ef2e6b890b7c01bd165e796ac13095"
+    }
+  ],
+  "counts_match": {
+    "column_candidates": true,
+    "column_continue": true,
+    "column_no": true,
+    "documents": true,
+    "glossaries": true,
+    "human_drop_caps": true,
+    "human_page_kinds": true,
+    "page_boundaries": true,
+    "page_boundary_negative": true,
+    "page_boundary_positive": true,
+    "page_labels": true,
+    "pages": true,
+    "term_rows": true
+  },
+  "expected_counts": {
+    "column_candidates": 24,
+    "column_continue": 16,
+    "column_no": 8,
+    "documents": 12,
+    "glossaries": 8,
+    "human_drop_caps": 4,
+    "human_page_kinds": 53,
+    "page_boundaries": 73,
+    "page_boundary_negative": 64,
+    "page_boundary_positive": 9,
+    "page_labels": 85,
+    "pages": 85,
+    "term_rows": 107
+  },
+  "glossaries": [
+    {
+      "babeldoc_columns": [
+        "source",
+        "target",
+        "tgt_lng"
+      ],
+      "document_id": "Courier-en",
+      "hash_method": "UTF8_TEXT_LF_SHA256",
+      "path": "Courier-en.csv",
+      "rows": 14,
+      "sha256": "504a53310a6c2e809d1998e61ae4b98de8c320cfe15125cd82759eb377588d5e",
+      "term_ids": [
+        "term:Courier-en:001",
+        "term:Courier-en:002",
+        "term:Courier-en:003",
+        "term:Courier-en:004",
+        "term:Courier-en:005",
+        "term:Courier-en:006",
+        "term:Courier-en:007",
+        "term:Courier-en:008",
+        "term:Courier-en:009",
+        "term:Courier-en:010",
+        "term:Courier-en:011",
+        "term:Courier-en:012",
+        "term:Courier-en:013",
+        "term:Courier-en:014"
+      ]
+    },
+    {
+      "babeldoc_columns": [
+        "source",
+        "target",
+        "tgt_lng"
+      ],
+      "document_id": "FD-en-v2",
+      "hash_method": "UTF8_TEXT_LF_SHA256",
+      "path": "FD-en-v2.csv",
+      "rows": 5,
+      "sha256": "780e019175caa07b12b0796cd9d93cdfbbd4d515730e5f36fbad0ee19aee0652",
+      "term_ids": [
+        "term:FD-en-v2:001",
+        "term:FD-en-v2:002",
+        "term:FD-en-v2:003",
+        "term:FD-en-v2:004",
+        "term:FD-en-v2:005"
+      ]
+    },
+    {
+      "babeldoc_columns": [
+        "source",
+        "target",
+        "tgt_lng"
+      ],
+      "document_id": "HuaweiTech-zh",
+      "hash_method": "UTF8_TEXT_LF_SHA256",
+      "path": "HuaweiTech-zh.csv",
+      "rows": 9,
+      "sha256": "de5fff86ecf54afc323760df61fbd54ec94780b30806ec30098304a64b28d7d6",
+      "term_ids": [
+        "term:HuaweiTech-zh:001",
+        "term:HuaweiTech-zh:002",
+        "term:HuaweiTech-zh:003",
+        "term:HuaweiTech-zh:004",
+        "term:HuaweiTech-zh:005",
+        "term:HuaweiTech-zh:006",
+        "term:HuaweiTech-zh:007",
+        "term:HuaweiTech-zh:008",
+        "term:HuaweiTech-zh:009"
+      ]
+    },
+    {
+      "babeldoc_columns": [
+        "source",
+        "target",
+        "tgt_lng"
+      ],
+      "document_id": "ABB-zh",
+      "hash_method": "UTF8_TEXT_LF_SHA256",
+      "path": "ABB-zh.csv",
+      "rows": 1,
+      "sha256": "8dc44d04cf9f5fa45e57c98bf2bccd5f9c0d6a1d89625763dd362f2bba1a1da1",
+      "term_ids": [
+        "term:ABB-zh:001"
+      ]
+    },
+    {
+      "babeldoc_columns": [
+        "source",
+        "target",
+        "tgt_lng"
+      ],
+      "document_id": "bull-zh",
+      "hash_method": "UTF8_TEXT_LF_SHA256",
+      "path": "bull-zh.csv",
+      "rows": 11,
+      "sha256": "a739f07f0cf832f83d83bbb0819fb8aea5997869045043eb7f4cf4c2783a534d",
+      "term_ids": [
+        "term:bull-zh:001",
+        "term:bull-zh:002",
+        "term:bull-zh:003",
+        "term:bull-zh:004",
+        "term:bull-zh:005",
+        "term:bull-zh:006",
+        "term:bull-zh:007",
+        "term:bull-zh:008",
+        "term:bull-zh:009",
+        "term:bull-zh:010",
+        "term:bull-zh:011"
+      ]
+    },
+    {
+      "babeldoc_columns": [
+        "source",
+        "target",
+        "tgt_lng"
+      ],
+      "document_id": "fd-zh",
+      "hash_method": "UTF8_TEXT_LF_SHA256",
+      "path": "fd-zh.csv",
+      "rows": 46,
+      "sha256": "581ad315f1af5a12642d52aba1623690bba92a30f5d97893b80da96cfe25818a",
+      "term_ids": [
+        "term:fd-zh:001",
+        "term:fd-zh:002",
+        "term:fd-zh:003",
+        "term:fd-zh:004",
+        "term:fd-zh:005",
+        "term:fd-zh:006",
+        "term:fd-zh:007",
+        "term:fd-zh:008",
+        "term:fd-zh:009",
+        "term:fd-zh:010",
+        "term:fd-zh:011",
+        "term:fd-zh:012",
+        "term:fd-zh:013",
+        "term:fd-zh:014",
+        "term:fd-zh:015",
+        "term:fd-zh:016",
+        "term:fd-zh:017",
+        "term:fd-zh:018",
+        "term:fd-zh:019",
+        "term:fd-zh:020",
+        "term:fd-zh:021",
+        "term:fd-zh:022",
+        "term:fd-zh:023",
+        "term:fd-zh:024",
+        "term:fd-zh:025",
+        "term:fd-zh:026",
+        "term:fd-zh:027",
+        "term:fd-zh:028",
+        "term:fd-zh:029",
+        "term:fd-zh:030",
+        "term:fd-zh:031",
+        "term:fd-zh:032",
+        "term:fd-zh:033",
+        "term:fd-zh:034",
+        "term:fd-zh:035",
+        "term:fd-zh:036",
+        "term:fd-zh:037",
+        "term:fd-zh:038",
+        "term:fd-zh:039",
+        "term:fd-zh:040",
+        "term:fd-zh:041",
+        "term:fd-zh:042",
+        "term:fd-zh:043",
+        "term:fd-zh:044",
+        "term:fd-zh:045",
+        "term:fd-zh:046"
+      ]
+    },
+    {
+      "babeldoc_columns": [
+        "source",
+        "target",
+        "tgt_lng"
+      ],
+      "document_id": "ITU-zh",
+      "hash_method": "UTF8_TEXT_LF_SHA256",
+      "path": "ITU-zh.csv",
+      "rows": 11,
+      "sha256": "ff2bf6952f5c5f8d5bdcdb757118538cdad211755c8faadf2f912b0458f9292a",
+      "term_ids": [
+        "term:ITU-zh:001",
+        "term:ITU-zh:002",
+        "term:ITU-zh:003",
+        "term:ITU-zh:004",
+        "term:ITU-zh:005",
+        "term:ITU-zh:006",
+        "term:ITU-zh:007",
+        "term:ITU-zh:008",
+        "term:ITU-zh:009",
+        "term:ITU-zh:010",
+        "term:ITU-zh:011"
+      ]
+    },
+    {
+      "babeldoc_columns": [
+        "source",
+        "target",
+        "tgt_lng"
+      ],
+      "document_id": "WIPO-zh",
+      "hash_method": "UTF8_TEXT_LF_SHA256",
+      "path": "WIPO-zh.csv",
+      "rows": 10,
+      "sha256": "0127b030e6c38e9187600969d2102e62d924dbe1f702a4e30da1701a64d3cdbf",
+      "term_ids": [
+        "term:WIPO-zh:001",
+        "term:WIPO-zh:002",
+        "term:WIPO-zh:003",
+        "term:WIPO-zh:004",
+        "term:WIPO-zh:005",
+        "term:WIPO-zh:006",
+        "term:WIPO-zh:007",
+        "term:WIPO-zh:008",
+        "term:WIPO-zh:009",
+        "term:WIPO-zh:010"
+      ]
+    }
+  ],
+  "input_attestation": {
+    "audit_dir": "evaluation/e01/frozen/audit",
+    "corpus_annotations": [
+      "corpus/chain_labels.user.json",
+      "corpus/page_labels.json",
+      "reviews/column_pairs.adjudication.json"
+    ],
+    "excluded_paths": [
+      "examples/ci/output_gpt4o_terms_once_v1/**",
+      "examples/ci/output_baseline/**",
+      "examples/output/baseline/**"
+    ],
+    "historical_translation_pdfs_inventoried": false,
+    "historical_translation_pdfs_read": false,
+    "human_decision_files": [
+      "reviews/ABB-zh.decisions.json",
+      "reviews/Courier-en.decisions.json",
+      "reviews/Courier-zh.decisions.json",
+      "reviews/FD-en-v2.decisions.json",
+      "reviews/HuaweiTech-zh.decisions.json",
+      "reviews/ITU-zh.decisions.json",
+      "reviews/WIPO-zh.decisions.json",
+      "reviews/bull-zh.decisions.json",
+      "reviews/fd-zh.decisions.json"
+    ],
+    "new_translation_directory_read": false,
+    "source_pdfs": [
+      "examples/ci/Courier-en.pdf",
+      "examples/ci/Vogue-en.pdf",
+      "examples/ci/CERNCourier-en.pdf",
+      "examples/ci/AramcoWorld-en-v2.pdf",
+      "examples/ci/FD-en-v2.pdf",
+      "examples/ci/Courier-zh.pdf",
+      "examples/ci/HuaweiTech-zh.pdf",
+      "examples/ci/ABB-zh.pdf",
+      "examples/ci/bull-zh.pdf",
+      "examples/ci/fd-zh.pdf",
+      "examples/ci/ITU-zh.pdf",
+      "examples/ci/WIPO-zh.pdf"
+    ]
+  },
+  "normalization": "NFKC",
+  "review": {
+    "agent_proxy_count": 0,
+    "human_labels_re_reviewed": false,
+    "required": false
+  },
+  "schema_version": 1,
+  "scope": "SOURCE_ONLY",
+  "stage": "E01/P03",
+  "status": "FROZEN"
+}

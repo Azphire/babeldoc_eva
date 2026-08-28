@@ -1,0 +1,2636 @@
+{
+  "negative_merge_guards": 64,
+  "positive_mqm_denominator": 9,
+  "schema_version": 1,
+  "seams": [
+    {
+      "annotation_note": "contents/editorial -> article opener; no shared flow",
+      "document_id": "Courier-en",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 1,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "Courier-en:p1:paragraph:033",
+          "member_id": "Courier-en:p1:left_tail",
+          "page": 1,
+          "paragraph_id": "Courier-en:p1:paragraph:033",
+          "role": "left_tail",
+          "source_text": "4"
+        },
+        {
+          "element_ref": "Courier-en:p2:paragraph:001",
+          "member_id": "Courier-en:p2:right_head",
+          "page": 2,
+          "paragraph_id": "Courier-en:p2:paragraph:001",
+          "role": "right_head",
+          "source_text": "| The UNESCO Courier • January-March 2026 4"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 2,
+      "seam_id": "page-seam:Courier-en:1->2",
+      "source_text": {
+        "left_tail": "4",
+        "right_head": "| The UNESCO Courier • January-March 2026 4"
+      }
+    },
+    {
+      "annotation_note": "DISPLAY-TITLE SPLIT: 'How Indigenous knowledge drives' / 'scientific discovery' is one phrase cut across the spread; a split semantic unit, same class as a mid-sentence body split",
+      "document_id": "Courier-en",
+      "human_label": "CONTINUES",
+      "kind": "PAGE",
+      "left_page": 2,
+      "member_hint_origin": "HUMAN_ANNOTATION_NOTE_SOURCE_FRAGMENT",
+      "members": [
+        {
+          "element_ref": "Courier-en:p2:paragraph:002",
+          "member_id": "Courier-en:p2:left_tail",
+          "page": 2,
+          "paragraph_id": "Courier-en:p2:paragraph:002",
+          "role": "left_tail",
+          "source_text": "How Indigenous knowledge drives"
+        },
+        {
+          "element_ref": "Courier-en:p3:paragraph:002",
+          "member_id": "Courier-en:p3:right_head",
+          "page": 3,
+          "paragraph_id": "Courier-en:p3:paragraph:002",
+          "role": "right_head",
+          "source_text": "scientific discovery"
+        }
+      ],
+      "negative_upstream_merge_guard": false,
+      "positive": true,
+      "positive_seam_mqm_denominator": true,
+      "review_provenance": "HUMAN",
+      "right_page": 3,
+      "seam_id": "page-seam:Courier-en:2->3",
+      "source_text": {
+        "left_tail": "How Indigenous knowledge drives",
+        "right_head": "scientific discovery"
+      }
+    },
+    {
+      "annotation_note": "title-continuation page has no body tail; p4 body starts fresh with drop cap. Same article, no paragraph flow across",
+      "document_id": "Courier-en",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 3,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "Courier-en:p3:paragraph:003",
+          "member_id": "Courier-en:p3:left_tail",
+          "page": 3,
+          "paragraph_id": "Courier-en:p3:paragraph:003",
+          "role": "left_tail",
+          "source_text": "© Carolina Zambrano"
+        },
+        {
+          "element_ref": "Courier-en:p4:paragraph:001",
+          "member_id": "Courier-en:p4:right_head",
+          "page": 4,
+          "paragraph_id": "Courier-en:p4:paragraph:001",
+          "role": "right_head",
+          "source_text": "| The UNESCO Courier • January-March 2026 6"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 4,
+      "seam_id": "page-seam:Courier-en:3->4",
+      "source_text": {
+        "left_tail": "© Carolina Zambrano",
+        "right_head": "| The UNESCO Courier • January-March 2026 6"
+      }
+    },
+    {
+      "annotation_note": "issue p6 -> p9, non-adjacent; different articles (Indigenous knowledge -> Brazil)",
+      "document_id": "Courier-en",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 4,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "Courier-en:p4:paragraph:021",
+          "member_id": "Courier-en:p4:left_tail",
+          "page": 4,
+          "paragraph_id": "Courier-en:p4:paragraph:021",
+          "role": "left_tail",
+          "source_text": "Local Knowledge Technical Support Unit of IPBES (the Intergovernmental Science- Policy Platform on Biodiversity and Ecosystems Services). In this role, it provides support and expert advice to help IPBES better include Indigenous and local knowledge in its assessments."
+        },
+        {
+          "element_ref": "Courier-en:p5:paragraph:001",
+          "member_id": "Courier-en:p5:right_head",
+          "page": 5,
+          "paragraph_id": "Courier-en:p5:paragraph:001",
+          "role": "right_head",
+          "source_text": "Brazil: lessons from the water people | 9"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 5,
+      "seam_id": "page-seam:Courier-en:4->5",
+      "source_text": {
+        "left_tail": "Local Knowledge Technical Support Unit of IPBES (the Intergovernmental Science- Policy Platform on Biodiversity and Ecosystems Services). In this role, it provides support and expert advice to help IPBES better include Indigenous and local knowledge in its assessments.",
+        "right_head": "Brazil: lessons from the water people | 9"
+      }
+    },
+    {
+      "annotation_note": "TRAP: p5 tail dangles mid-sentence ('Technicians arrived ->' continues on issue p10, absent from excerpt) but next PDF page is issue p38, a different article. Known false positive under open mask (scored 0.55)",
+      "document_id": "Courier-en",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 5,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "Courier-en:p5:paragraph:014",
+          "member_id": "Courier-en:p5:left_tail",
+          "page": 5,
+          "paragraph_id": "Courier-en:p5:paragraph:014",
+          "role": "left_tail",
+          "source_text": "During the fishing season, the Paumari work in continuous shifts to quickly transport pirarucu from the lakes to the cold chain."
+        },
+        {
+          "element_ref": "Courier-en:p6:paragraph:001",
+          "member_id": "Courier-en:p6:right_head",
+          "page": 6,
+          "paragraph_id": "Courier-en:p6:paragraph:001",
+          "role": "right_head",
+          "source_text": "| The UNESCO Courier • January-March 2026 38"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 6,
+      "seam_id": "page-seam:Courier-en:5->6",
+      "source_text": {
+        "left_tail": "During the fishing season, the Paumari work in continuous shifts to quickly transport pirarucu from the lakes to the cold chain.",
+        "right_head": "| The UNESCO Courier • January-March 2026 38"
+      }
+    },
+    {
+      "annotation_note": "TRAP: p6 tail dangles mid-sentence ('This technology' continues on issue p39, absent); next PDF page is issue p12, different article",
+      "document_id": "Courier-en",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 6,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "Courier-en:p6:paragraph:015",
+          "member_id": "Courier-en:p6:left_tail",
+          "page": 6,
+          "paragraph_id": "Courier-en:p6:paragraph:015",
+          "role": "left_tail",
+          "source_text": "© Boris Séméniako for The UNESCO Courier"
+        },
+        {
+          "element_ref": "Courier-en:p7:paragraph:001",
+          "member_id": "Courier-en:p7:right_head",
+          "page": 7,
+          "paragraph_id": "Courier-en:p7:paragraph:001",
+          "role": "right_head",
+          "source_text": "| The UNESCO Courier • January-March 2026 12"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 7,
+      "seam_id": "page-seam:Courier-en:6->7",
+      "source_text": {
+        "left_tail": "© Boris Séméniako for The UNESCO Courier",
+        "right_head": "| The UNESCO Courier • January-March 2026 12"
+      }
+    },
+    {
+      "annotation_note": "MID-SENTENCE BODY SPLIT: 'a composite material from' -> 'the grass has been patented'; issue pp.12-13",
+      "document_id": "Courier-en",
+      "human_label": "CONTINUES",
+      "kind": "PAGE",
+      "left_page": 7,
+      "member_hint_origin": "HUMAN_ANNOTATION_NOTE_SOURCE_FRAGMENT",
+      "members": [
+        {
+          "element_ref": "Courier-en:p7:paragraph:004",
+          "member_id": "Courier-en:p7:left_tail",
+          "page": 7,
+          "paragraph_id": "Courier-en:p7:paragraph:004",
+          "role": "left_tail",
+          "source_text": "a composite material from"
+        },
+        {
+          "element_ref": "Courier-en:p8:paragraph:009",
+          "member_id": "Courier-en:p8:right_head",
+          "page": 8,
+          "paragraph_id": "Courier-en:p8:paragraph:009",
+          "role": "right_head",
+          "source_text": "the grass has been patented"
+        }
+      ],
+      "negative_upstream_merge_guard": false,
+      "positive": true,
+      "positive_seam_mqm_denominator": true,
+      "review_provenance": "HUMAN",
+      "right_page": 8,
+      "seam_id": "page-seam:Courier-en:7->8",
+      "source_text": {
+        "left_tail": "a composite material from",
+        "right_head": "the grass has been patented"
+      }
+    },
+    {
+      "annotation_note": "ad -> ad, unrelated",
+      "document_id": "Vogue-en",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 1,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "Vogue-en:p1:paragraph:001",
+          "member_id": "Vogue-en:p1:left_tail",
+          "page": 1,
+          "paragraph_id": "Vogue-en:p1:paragraph:001",
+          "role": "left_tail",
+          "source_text": "FENDI BOUTIQUES 888 291 0163 FENDI.COM"
+        },
+        {
+          "element_ref": "Vogue-en:p2",
+          "member_id": "Vogue-en:p2:right_head",
+          "page": 2,
+          "paragraph_id": null,
+          "role": "right_head",
+          "source_text": ""
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 2,
+      "seam_id": "page-seam:Vogue-en:1->2",
+      "source_text": {
+        "left_tail": "FENDI BOUTIQUES 888 291 0163 FENDI.COM",
+        "right_head": ""
+      }
+    },
+    {
+      "annotation_note": "ad -> contents",
+      "document_id": "Vogue-en",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 2,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "Vogue-en:p2",
+          "member_id": "Vogue-en:p2:left_tail",
+          "page": 2,
+          "paragraph_id": null,
+          "role": "left_tail",
+          "source_text": ""
+        },
+        {
+          "element_ref": "Vogue-en:p3:paragraph:001",
+          "member_id": "Vogue-en:p3:right_head",
+          "page": 3,
+          "paragraph_id": "Vogue-en:p3:paragraph:001",
+          "role": "right_head",
+          "source_text": "Winter 2025"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 3,
+      "seam_id": "page-seam:Vogue-en:2->3",
+      "source_text": {
+        "left_tail": "",
+        "right_head": "Winter 2025"
+      }
+    },
+    {
+      "annotation_note": "welcome editorial ends complete; next sheet is ad + toc",
+      "document_id": "CERNCourier-en",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 1,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "CERNCourier-en:p1:paragraph:016",
+          "member_id": "CERNCourier-en:p1:left_tail",
+          "page": 1,
+          "paragraph_id": "CERNCourier-en:p1:paragraph:016",
+          "role": "left_tail",
+          "source_text": "www."
+        },
+        {
+          "element_ref": "CERNCourier-en:p2:paragraph:001",
+          "member_id": "CERNCourier-en:p2:right_head",
+          "page": 2,
+          "paragraph_id": "CERNCourier-en:p2:paragraph:001",
+          "role": "right_head",
+          "source_text": "CERNCOURIER"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 2,
+      "seam_id": "page-seam:CERNCourier-en:1->2",
+      "source_text": {
+        "left_tail": "www.",
+        "right_head": "CERNCOURIER"
+      }
+    },
+    {
+      "annotation_note": "toc sheet -> ad + news sheet, no shared flow",
+      "document_id": "CERNCourier-en",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 2,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "CERNCourier-en:p2:paragraph:055",
+          "member_id": "CERNCourier-en:p2:left_tail",
+          "page": 2,
+          "paragraph_id": "CERNCourier-en:p2:paragraph:055",
+          "role": "left_tail",
+          "source_text": "www."
+        },
+        {
+          "element_ref": "CERNCourier-en:p3:paragraph:001",
+          "member_id": "CERNCourier-en:p3:right_head",
+          "page": 3,
+          "paragraph_id": "CERNCourier-en:p3:paragraph:001",
+          "role": "right_head",
+          "source_text": "CERNCOURIER"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 3,
+      "seam_id": "page-seam:CERNCourier-en:2->3",
+      "source_text": {
+        "left_tail": "www.",
+        "right_head": "CERNCOURIER"
+      }
+    },
+    {
+      "annotation_note": "News Analysis (issue p7) ends complete; next sheet is feature pp.24-25, non-adjacent. NB: the real continuation on p4 is INTRA-sheet (p24 col 3 -> p25 col 1), invisible to page-boundary chaining - spread limitation, flagged",
+      "document_id": "CERNCourier-en",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 3,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "CERNCourier-en:p3:paragraph:040",
+          "member_id": "CERNCourier-en:p3:left_tail",
+          "page": 3,
+          "paragraph_id": "CERNCourier-en:p3:paragraph:040",
+          "role": "left_tail",
+          "source_text": "www."
+        },
+        {
+          "element_ref": "CERNCourier-en:p4:paragraph:001",
+          "member_id": "CERNCourier-en:p4:right_head",
+          "page": 4,
+          "paragraph_id": "CERNCourier-en:p4:paragraph:001",
+          "role": "right_head",
+          "source_text": "CERNCOURIER"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 4,
+      "seam_id": "page-seam:CERNCourier-en:3->4",
+      "source_text": {
+        "left_tail": "www.",
+        "right_head": "CERNCOURIER"
+      }
+    },
+    {
+      "annotation_note": "cover -> masthead",
+      "document_id": "AramcoWorld-en-v2",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 1,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "AramcoWorld-en-v2:p1:paragraph:001",
+          "member_id": "AramcoWorld-en-v2:p1:left_tail",
+          "page": 1,
+          "paragraph_id": "AramcoWorld-en-v2:p1:paragraph:001",
+          "role": "left_tail",
+          "source_text": "Jul – Aug 2026 | Vol. 77 No. 4 | AramcoWorld.com"
+        },
+        {
+          "element_ref": "AramcoWorld-en-v2:p2:paragraph:001",
+          "member_id": "AramcoWorld-en-v2:p2:right_head",
+          "page": 2,
+          "paragraph_id": "AramcoWorld-en-v2:p2:paragraph:001",
+          "role": "right_head",
+          "source_text": "AramcoWorld inspires global connections"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 2,
+      "seam_id": "page-seam:AramcoWorld-en-v2:1->2",
+      "source_text": {
+        "left_tail": "Jul – Aug 2026 | Vol. 77 No. 4 | AramcoWorld.com",
+        "right_head": "AramcoWorld inspires global connections"
+      }
+    },
+    {
+      "annotation_note": "masthead -> contents",
+      "document_id": "AramcoWorld-en-v2",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 2,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "AramcoWorld-en-v2:p2:paragraph:041",
+          "member_id": "AramcoWorld-en-v2:p2:left_tail",
+          "page": 2,
+          "paragraph_id": "AramcoWorld-en-v2:p2:paragraph:041",
+          "role": "left_tail",
+          "source_text": "POSTMASTER: Send address changes to AramcoWorld, P.O. Box 292348, Kettering, Ohio 45429."
+        },
+        {
+          "element_ref": "AramcoWorld-en-v2:p3:paragraph:001",
+          "member_id": "AramcoWorld-en-v2:p3:right_head",
+          "page": 3,
+          "paragraph_id": "AramcoWorld-en-v2:p3:paragraph:001",
+          "role": "right_head",
+          "source_text": "Banjo on the Atlas"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 3,
+      "seam_id": "page-seam:AramcoWorld-en-v2:2->3",
+      "source_text": {
+        "left_tail": "POSTMASTER: Send address changes to AramcoWorld, P.O. Box 292348, Kettering, Ohio 45429.",
+        "right_head": "Banjo on the Atlas"
+      }
+    },
+    {
+      "annotation_note": "contents -> feature p30, non-adjacent",
+      "document_id": "AramcoWorld-en-v2",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 3,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "AramcoWorld-en-v2:p3:paragraph:016",
+          "member_id": "AramcoWorld-en-v2:p3:left_tail",
+          "page": 3,
+          "paragraph_id": "AramcoWorld-en-v2:p3:paragraph:016",
+          "role": "left_tail",
+          "source_text": "OPPOSITE: BANNING EYRE; THIS PAGE, FROM TOP: IVY JOHNSON; DANIIL USMANOV; LEON McCARRON"
+        },
+        {
+          "element_ref": "AramcoWorld-en-v2:p4:paragraph:001",
+          "member_id": "AramcoWorld-en-v2:p4:right_head",
+          "page": 4,
+          "paragraph_id": "AramcoWorld-en-v2:p4:paragraph:001",
+          "role": "right_head",
+          "source_text": "30 ARAMCOWORLD"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 4,
+      "seam_id": "page-seam:AramcoWorld-en-v2:3->4",
+      "source_text": {
+        "left_tail": "OPPOSITE: BANNING EYRE; THIS PAGE, FROM TOP: IVY JOHNSON; DANIIL USMANOV; LEON McCARRON",
+        "right_head": "30 ARAMCOWORLD"
+      }
+    },
+    {
+      "annotation_note": "Samarkand feature (issue p30) ends complete; Railway opener is issue p33, non-adjacent, different article",
+      "document_id": "AramcoWorld-en-v2",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 4,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "AramcoWorld-en-v2:p4:paragraph:016",
+          "member_id": "AramcoWorld-en-v2:p4:left_tail",
+          "page": 4,
+          "paragraph_id": "AramcoWorld-en-v2:p4:paragraph:016",
+          "role": "left_tail",
+          "source_text": "Light shows at night lend drama to the Registan complex, which has survived earthquakes, heavy rains and natural aging thanks to the continual work of conservationists."
+        },
+        {
+          "element_ref": "AramcoWorld-en-v2:p5:paragraph:001",
+          "member_id": "AramcoWorld-en-v2:p5:right_head",
+          "page": 5,
+          "paragraph_id": "AramcoWorld-en-v2:p5:paragraph:001",
+          "role": "right_head",
+          "source_text": "JULY / AUGUST 2026 33"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 5,
+      "seam_id": "page-seam:AramcoWorld-en-v2:4->5",
+      "source_text": {
+        "left_tail": "Light shows at night lend drama to the Registan complex, which has survived earthquakes, heavy rains and natural aging thanks to the continual work of conservationists.",
+        "right_head": "JULY / AUGUST 2026 33"
+      }
+    },
+    {
+      "annotation_note": "same article, adjacent issue pages, but CLEAN paragraph boundary; per semantics, per-page layout is respected, no unit is cut",
+      "document_id": "AramcoWorld-en-v2",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 5,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "AramcoWorld-en-v2:p5:paragraph:017",
+          "member_id": "AramcoWorld-en-v2:p5:left_tail",
+          "page": 5,
+          "paragraph_id": "AramcoWorld-en-v2:p5:paragraph:017",
+          "role": "left_tail",
+          "source_text": "RAILWAY? ILWAY?"
+        },
+        {
+          "element_ref": "AramcoWorld-en-v2:p6:paragraph:001",
+          "member_id": "AramcoWorld-en-v2:p6:right_head",
+          "page": 6,
+          "paragraph_id": "AramcoWorld-en-v2:p6:paragraph:001",
+          "role": "right_head",
+          "source_text": "34 ARAMCOWORLD"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 6,
+      "seam_id": "page-seam:AramcoWorld-en-v2:5->6",
+      "source_text": {
+        "left_tail": "RAILWAY? ILWAY?",
+        "right_head": "34 ARAMCOWORLD"
+      }
+    },
+    {
+      "annotation_note": "MID-SENTENCE SPLIT #2: issue p34->p35 adjacent, 'a scarcity of water along much of' -> 'the route south of the Hauran...'",
+      "document_id": "AramcoWorld-en-v2",
+      "human_label": "CONTINUES",
+      "kind": "PAGE",
+      "left_page": 6,
+      "member_hint_origin": "HUMAN_ANNOTATION_NOTE_SOURCE_FRAGMENT",
+      "members": [
+        {
+          "element_ref": "AramcoWorld-en-v2:p6:paragraph:011",
+          "member_id": "AramcoWorld-en-v2:p6:left_tail",
+          "page": 6,
+          "paragraph_id": "AramcoWorld-en-v2:p6:paragraph:011",
+          "role": "left_tail",
+          "source_text": "a scarcity of water along much of"
+        },
+        {
+          "element_ref": "AramcoWorld-en-v2:p7:paragraph:002",
+          "member_id": "AramcoWorld-en-v2:p7:right_head",
+          "page": 7,
+          "paragraph_id": "AramcoWorld-en-v2:p7:paragraph:002",
+          "role": "right_head",
+          "source_text": "the route south of the Hauran"
+        }
+      ],
+      "negative_upstream_merge_guard": false,
+      "positive": true,
+      "positive_seam_mqm_denominator": true,
+      "review_provenance": "HUMAN",
+      "right_page": 7,
+      "seam_id": "page-seam:AramcoWorld-en-v2:6->7",
+      "source_text": {
+        "left_tail": "a scarcity of water along much of",
+        "right_head": "the route south of the Hauran"
+      }
+    },
+    {
+      "annotation_note": "NEW TRAP: p35 tail dangles mid-sentence ('...where a', p36 absent); next is Reviews p40, non-adjacent",
+      "document_id": "AramcoWorld-en-v2",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 7,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "AramcoWorld-en-v2:p7:paragraph:019",
+          "member_id": "AramcoWorld-en-v2:p7:left_tail",
+          "page": 7,
+          "paragraph_id": "AramcoWorld-en-v2:p7:paragraph:019",
+          "role": "left_tail",
+          "source_text": "Damascus"
+        },
+        {
+          "element_ref": "AramcoWorld-en-v2:p8:paragraph:001",
+          "member_id": "AramcoWorld-en-v2:p8:right_head",
+          "page": 8,
+          "paragraph_id": "AramcoWorld-en-v2:p8:paragraph:001",
+          "role": "right_head",
+          "source_text": "40 ARAMCOWORLD 40 ARAMCOWORLD"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 8,
+      "seam_id": "page-seam:AramcoWorld-en-v2:7->8",
+      "source_text": {
+        "left_tail": "Damascus",
+        "right_head": "40 ARAMCOWORLD 40 ARAMCOWORLD"
+      }
+    },
+    {
+      "annotation_note": "Reviews p40->p41, nothing crosses (v1 7->8 ruling carried)",
+      "document_id": "AramcoWorld-en-v2",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 8,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "AramcoWorld-en-v2:p8:paragraph:058",
+          "member_id": "AramcoWorld-en-v2:p8:left_tail",
+          "page": 8,
+          "paragraph_id": "AramcoWorld-en-v2:p8:paragraph:058",
+          "role": "left_tail",
+          "source_text": "In The First Female Pharoah: Sobekneferu, Goddess of the Seven Stars, historian Andrew Collins offers a reassess- ment of Sobekneferu, the first woman to rule both Upper and Lower Egypt—an achievement long obscured by fragmentary evidence and mythmaking. Collins argues that her brief reign deserves recognition not as an anom- aly but as a consequential moment in ancient Egyptian leadership. Born to Amenemhat III during the Middle Kingdom, Sobekneferu, also known as Neferusobek, ascended the throne around 1798 BCE, per Collins, amid growing instability. Economic strains and the failure of the Nile to flood undermined royal authority. Drawing on sparse material evidence—broken statues, scattered inscriptions and later textual references—Collins re- constructs Sobekneferu’s reign with care. He traces her efforts to stabilize the kingdom, including completing her father’s mortuary complex at Hawara in the Fayum Oasis and elevating the crocodile god Sobek to state prominence. While the circumstances of her abrupt end in 1794 BCE remain unresolved, Collins treats uncertain- ty as part of historical record rather than a narrative flaw. The book’s greatest strength lies in its restraint. Collins transforms limited evidence into a readable, measured narrative without allowing speculation to overwhelm scholarship. His prose balances archeological detail with interpretive clarity, presenting Sobekneferu as a political actor navigating structural constraints rather than as a symbolic curiosity. Over time, Sobekneferu’s legacy fractured—absorbed into her father’s legacy and later mythologized as Nitocris, whose name Herodotus preserved in the fifth century BCE. The First Female Pharaoh invites readers to appreciate how authority, gender and memory intersect. —DIANNA WRAY"
+        },
+        {
+          "element_ref": "AramcoWorld-en-v2:p9:paragraph:001",
+          "member_id": "AramcoWorld-en-v2:p9:right_head",
+          "page": 9,
+          "paragraph_id": "AramcoWorld-en-v2:p9:paragraph:001",
+          "role": "right_head",
+          "source_text": "JULY / AUGUST 2026 41"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 9,
+      "seam_id": "page-seam:AramcoWorld-en-v2:8->9",
+      "source_text": {
+        "left_tail": "In The First Female Pharoah: Sobekneferu, Goddess of the Seven Stars, historian Andrew Collins offers a reassess- ment of Sobekneferu, the first woman to rule both Upper and Lower Egypt—an achievement long obscured by fragmentary evidence and mythmaking. Collins argues that her brief reign deserves recognition not as an anom- aly but as a consequential moment in ancient Egyptian leadership. Born to Amenemhat III during the Middle Kingdom, Sobekneferu, also known as Neferusobek, ascended the throne around 1798 BCE, per Collins, amid growing instability. Economic strains and the failure of the Nile to flood undermined royal authority. Drawing on sparse material evidence—broken statues, scattered inscriptions and later textual references—Collins re- constructs Sobekneferu’s reign with care. He traces her efforts to stabilize the kingdom, including completing her father’s mortuary complex at Hawara in the Fayum Oasis and elevating the crocodile god Sobek to state prominence. While the circumstances of her abrupt end in 1794 BCE remain unresolved, Collins treats uncertain- ty as part of historical record rather than a narrative flaw. The book’s greatest strength lies in its restraint. Collins transforms limited evidence into a readable, measured narrative without allowing speculation to overwhelm scholarship. His prose balances archeological detail with interpretive clarity, presenting Sobekneferu as a political actor navigating structural constraints rather than as a symbolic curiosity. Over time, Sobekneferu’s legacy fractured—absorbed into her father’s legacy and later mythologized as Nitocris, whose name Herodotus preserved in the fifth century BCE. The First Female Pharaoh invites readers to appreciate how authority, gender and memory intersect. —DIANNA WRAY",
+        "right_head": "JULY / AUGUST 2026 41"
+      }
+    },
+    {
+      "annotation_note": "cover -> house ad",
+      "document_id": "FD-en-v2",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 1,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "FD-en-v2:p1:paragraph:011",
+          "member_id": "FD-en-v2:p1:left_tail",
+          "page": 1,
+          "paragraph_id": "FD-en-v2:p1:paragraph:011",
+          "role": "left_tail",
+          "source_text": "JUNE 2026"
+        },
+        {
+          "element_ref": "FD-en-v2:p2:paragraph:001",
+          "member_id": "FD-en-v2:p2:right_head",
+          "page": 2,
+          "paragraph_id": "FD-en-v2:p2:paragraph:001",
+          "role": "right_head",
+          "source_text": "World Economic"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 2,
+      "seam_id": "page-seam:FD-en-v2:1->2",
+      "source_text": {
+        "left_tail": "JUNE 2026",
+        "right_head": "World Economic"
+      }
+    },
+    {
+      "annotation_note": "ad -> contents",
+      "document_id": "FD-en-v2",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 2,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "FD-en-v2:p2:paragraph:008",
+          "member_id": "FD-en-v2:p2:left_tail",
+          "page": 2,
+          "paragraph_id": "FD-en-v2:p2:paragraph:008",
+          "role": "left_tail",
+          "source_text": "PUBLICATIONS"
+        },
+        {
+          "element_ref": "FD-en-v2:p3:paragraph:001",
+          "member_id": "FD-en-v2:p3:right_head",
+          "page": 3,
+          "paragraph_id": "FD-en-v2:p3:paragraph:001",
+          "role": "right_head",
+          "source_text": "1"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 3,
+      "seam_id": "page-seam:FD-en-v2:2->3",
+      "source_text": {
+        "left_tail": "PUBLICATIONS",
+        "right_head": "1"
+      }
+    },
+    {
+      "annotation_note": "contents -> house ad",
+      "document_id": "FD-en-v2",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 3,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "FD-en-v2:p3:paragraph:026",
+          "member_id": "FD-en-v2:p3:left_tail",
+          "page": 3,
+          "paragraph_id": "FD-en-v2:p3:paragraph:026",
+          "role": "left_tail",
+          "source_text": "Finance & Development A Quarterly Publication of the International Monetary Fund June 2026 | Volume 63 | Number 2"
+        },
+        {
+          "element_ref": "FD-en-v2:p4:paragraph:001",
+          "member_id": "FD-en-v2:p4:right_head",
+          "page": 4,
+          "paragraph_id": "FD-en-v2:p4:paragraph:001",
+          "role": "right_head",
+          "source_text": "Sign up now for cutting-edge research and analysis of key economic, finance, development, and policy issues shaping the world."
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 4,
+      "seam_id": "page-seam:FD-en-v2:3->4",
+      "source_text": {
+        "left_tail": "Finance & Development A Quarterly Publication of the International Monetary Fund June 2026 | Volume 63 | Number 2",
+        "right_head": "Sign up now for cutting-edge research and analysis of key economic, finance, development, and policy issues shaping the world."
+      }
+    },
+    {
+      "annotation_note": "ad -> masthead",
+      "document_id": "FD-en-v2",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 4,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "FD-en-v2:p4:paragraph:003",
+          "member_id": "FD-en-v2:p4:left_tail",
+          "page": 4,
+          "paragraph_id": "FD-en-v2:p4:paragraph:003",
+          "role": "left_tail",
+          "source_text": "IMF WEEKEND READ"
+        },
+        {
+          "element_ref": "FD-en-v2:p5:paragraph:001",
+          "member_id": "FD-en-v2:p5:right_head",
+          "page": 5,
+          "paragraph_id": "FD-en-v2:p5:paragraph:001",
+          "role": "right_head",
+          "source_text": "Masthead"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 5,
+      "seam_id": "page-seam:FD-en-v2:4->5",
+      "source_text": {
+        "left_tail": "IMF WEEKEND READ",
+        "right_head": "Masthead"
+      }
+    },
+    {
+      "annotation_note": "masthead -> Kaleidoscope briefs",
+      "document_id": "FD-en-v2",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 5,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "FD-en-v2:p5:paragraph:030",
+          "member_id": "FD-en-v2:p5:left_tail",
+          "page": 5,
+          "paragraph_id": "FD-en-v2:p5:paragraph:030",
+          "role": "left_tail",
+          "source_text": "العربية !"
+        },
+        {
+          "element_ref": "FD-en-v2:p6:paragraph:001",
+          "member_id": "FD-en-v2:p6:right_head",
+          "page": 6,
+          "paragraph_id": "FD-en-v2:p6:paragraph:001",
+          "role": "right_head",
+          "source_text": "JUNE 2026 6"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 6,
+      "seam_id": "page-seam:FD-en-v2:5->6",
+      "source_text": {
+        "left_tail": "العربية !",
+        "right_head": "JUNE 2026 6"
+      }
+    },
+    {
+      "annotation_note": "issue p6->p7 ADJACENT, same Kaleidoscope department, but p6 ends with a complete quoted sentence - clean boundary, content affinity only, per _semantics",
+      "document_id": "FD-en-v2",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 6,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "FD-en-v2:p6:paragraph:015",
+          "member_id": "FD-en-v2:p6:left_tail",
+          "page": 6,
+          "paragraph_id": "FD-en-v2:p6:paragraph:015",
+          "role": "left_tail",
+          "source_text": "“Public debt is generally much higher than 20 years ago—including in most G20 countries—reflecting widespread neglect of fiscal consol- idation in the periods when condi- tions permitted it,” she said. “All countries must move decisively to rebuild fiscal space after this shock.”"
+        },
+        {
+          "element_ref": "FD-en-v2:p7:paragraph:001",
+          "member_id": "FD-en-v2:p7:right_head",
+          "page": 7,
+          "paragraph_id": "FD-en-v2:p7:paragraph:001",
+          "role": "right_head",
+          "source_text": "JUNE 2026 7"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 7,
+      "seam_id": "page-seam:FD-en-v2:6->7",
+      "source_text": {
+        "left_tail": "“Public debt is generally much higher than 20 years ago—including in most G20 countries—reflecting widespread neglect of fiscal consol- idation in the periods when condi- tions permitted it,” she said. “All countries must move decisively to rebuild fiscal space after this shock.”",
+        "right_head": "JUNE 2026 7"
+      }
+    },
+    {
+      "annotation_note": "issue p7->p10 non-adjacent",
+      "document_id": "FD-en-v2",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 7,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "FD-en-v2:p7:paragraph:032",
+          "member_id": "FD-en-v2:p7:left_tail",
+          "page": 7,
+          "paragraph_id": "FD-en-v2:p7:paragraph:032",
+          "role": "left_tail",
+          "source_text": "Director Dan Katz"
+        },
+        {
+          "element_ref": "FD-en-v2:p8:paragraph:001",
+          "member_id": "FD-en-v2:p8:right_head",
+          "page": 8,
+          "paragraph_id": "FD-en-v2:p8:paragraph:001",
+          "role": "right_head",
+          "source_text": "JUNE 2026 10"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 8,
+      "seam_id": "page-seam:FD-en-v2:7->8",
+      "source_text": {
+        "left_tail": "Director Dan Katz",
+        "right_head": "JUNE 2026 10"
+      }
+    },
+    {
+      "annotation_note": "PoV ends complete; p10->p72 non-adjacent (v1 7->8 carried)",
+      "document_id": "FD-en-v2",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 8,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "FD-en-v2:p8:paragraph:013",
+          "member_id": "FD-en-v2:p8:left_tail",
+          "page": 8,
+          "paragraph_id": "FD-en-v2:p8:paragraph:013",
+          "role": "left_tail",
+          "source_text": "These policies will, in some cases, reduce economic efficiency relative to a world in which we ignore geopoliti- cal risk. These are the necessary costs of resilience. Economic modeling that recognizes the trade-off can guide poli- cymakers. The challenge is to minimize the costs and ensure that crude protec- tionism is not enacted in the guise of national security."
+        },
+        {
+          "element_ref": "FD-en-v2:p9:paragraph:001",
+          "member_id": "FD-en-v2:p9:right_head",
+          "page": 9,
+          "paragraph_id": "FD-en-v2:p9:paragraph:001",
+          "role": "right_head",
+          "source_text": "MONTH 2023 72"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 9,
+      "seam_id": "page-seam:FD-en-v2:8->9",
+      "source_text": {
+        "left_tail": "These policies will, in some cases, reduce economic efficiency relative to a world in which we ignore geopoliti- cal risk. These are the necessary costs of resilience. Economic modeling that recognizes the trade-off can guide poli- cymakers. The challenge is to minimize the costs and ensure that crude protec- tionism is not enacted in the guise of national security.",
+        "right_head": "MONTH 2023 72"
+      }
+    },
+    {
+      "annotation_note": "contents/editorial -> opener",
+      "document_id": "Courier-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 1,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "Courier-zh:p1:paragraph:072",
+          "member_id": "Courier-zh:p1:left_tail",
+          "page": 1,
+          "paragraph_id": "Courier-zh:p1:paragraph:072",
+          "role": "left_tail",
+          "source_text": "2"
+        },
+        {
+          "element_ref": "Courier-zh:p2:paragraph:001",
+          "member_id": "Courier-zh:p2:right_head",
+          "page": 2,
+          "paragraph_id": "Courier-zh:p2:paragraph:001",
+          "role": "right_head",
+          "source_text": "广角"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 2,
+      "seam_id": "page-seam:Courier-zh:1->2",
+      "source_text": {
+        "left_tail": "2",
+        "right_head": "广角"
+      }
+    },
+    {
+      "annotation_note": "DISPLAY-TITLE SPLIT (zh): 时代变迁背景下的 / 土著知识 cut across the spread",
+      "document_id": "Courier-zh",
+      "human_label": "CONTINUES",
+      "kind": "PAGE",
+      "left_page": 2,
+      "member_hint_origin": "HUMAN_ANNOTATION_NOTE_SOURCE_FRAGMENT",
+      "members": [
+        {
+          "element_ref": "Courier-zh:p2:paragraph:003",
+          "member_id": "Courier-zh:p2:left_tail",
+          "page": 2,
+          "paragraph_id": "Courier-zh:p2:paragraph:003",
+          "role": "left_tail",
+          "source_text": "时代变迁背景下的"
+        },
+        {
+          "element_ref": "Courier-zh:p3:paragraph:001",
+          "member_id": "Courier-zh:p3:right_head",
+          "page": 3,
+          "paragraph_id": "Courier-zh:p3:paragraph:001",
+          "role": "right_head",
+          "source_text": "土著知识"
+        }
+      ],
+      "negative_upstream_merge_guard": false,
+      "positive": true,
+      "positive_seam_mqm_denominator": true,
+      "review_provenance": "HUMAN",
+      "right_page": 3,
+      "seam_id": "page-seam:Courier-zh:2->3",
+      "source_text": {
+        "left_tail": "时代变迁背景下的",
+        "right_head": "土著知识"
+      }
+    },
+    {
+      "annotation_note": "title-continuation page has no body tail; p4 body starts fresh",
+      "document_id": "Courier-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 3,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "Courier-zh:p3:paragraph:003",
+          "member_id": "Courier-zh:p3:left_tail",
+          "page": 3,
+          "paragraph_id": "Courier-zh:p3:paragraph:003",
+          "role": "left_tail",
+          "source_text": "© 卡洛丽娜·赞布拉诺(Carolina Zambrano)"
+        },
+        {
+          "element_ref": "Courier-zh:p4:paragraph:001",
+          "member_id": "Courier-zh:p4:right_head",
+          "page": 4,
+          "paragraph_id": "Courier-zh:p4:paragraph:001",
+          "role": "right_head",
+          "source_text": "广角"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 4,
+      "seam_id": "page-seam:Courier-zh:3->4",
+      "source_text": {
+        "left_tail": "© 卡洛丽娜·赞布拉诺(Carolina Zambrano)",
+        "right_head": "广角"
+      }
+    },
+    {
+      "annotation_note": "zh p4 -> p7 non-adjacent",
+      "document_id": "Courier-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 4,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "Courier-zh:p4:paragraph:085",
+          "member_id": "Courier-zh:p4:left_tail",
+          "page": 4,
+          "paragraph_id": "Courier-zh:p4:paragraph:085",
+          "role": "left_tail",
+          "source_text": "分地纳入土著和地方知识。"
+        },
+        {
+          "element_ref": "Courier-zh:p5:paragraph:001",
+          "member_id": "Courier-zh:p5:right_head",
+          "page": 5,
+          "paragraph_id": "Courier-zh:p5:paragraph:001",
+          "role": "right_head",
+          "source_text": "7 巴西:水之民族的启示 |"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 5,
+      "seam_id": "page-seam:Courier-zh:4->5",
+      "source_text": {
+        "left_tail": "分地纳入土著和地方知识。",
+        "right_head": "7 巴西:水之民族的启示 |"
+      }
+    },
+    {
+      "annotation_note": "TRAP: zh p7 tail dangles mid-sentence (这一联盟由巴西最古老的原->, p8 absent); next is zh p36",
+      "document_id": "Courier-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 5,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "Courier-zh:p5:paragraph:033",
+          "member_id": "Courier-zh:p5:left_tail",
+          "page": 5,
+          "paragraph_id": "Courier-zh:p5:paragraph:033",
+          "role": "left_tail",
+          "source_text": "驻巴西利亚(巴西)记者"
+        },
+        {
+          "element_ref": "Courier-zh:p6:paragraph:001",
+          "member_id": "Courier-zh:p6:right_head",
+          "page": 6,
+          "paragraph_id": "Courier-zh:p6:paragraph:001",
+          "role": "right_head",
+          "source_text": "36 | 联合国教科文组织《信使》·2026年1—3月"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 6,
+      "seam_id": "page-seam:Courier-zh:5->6",
+      "source_text": {
+        "left_tail": "驻巴西利亚(巴西)记者",
+        "right_head": "36 | 联合国教科文组织《信使》·2026年1—3月"
+      }
+    },
+    {
+      "annotation_note": "zh p36 ends complete (是否应接受化疗。); next zh p10 non-adjacent",
+      "document_id": "Courier-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 6,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "Courier-zh:p6:paragraph:056",
+          "member_id": "Courier-zh:p6:left_tail",
+          "page": 6,
+          "paragraph_id": "Courier-zh:p6:paragraph:056",
+          "role": "left_tail",
+          "source_text": "© 鲍里斯·塞梅尼亚科为联合国教科文组织《信使》创作"
+        },
+        {
+          "element_ref": "Courier-zh:p7:paragraph:001",
+          "member_id": "Courier-zh:p7:right_head",
+          "page": 7,
+          "paragraph_id": "Courier-zh:p7:paragraph:001",
+          "role": "right_head",
+          "source_text": "广角"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 7,
+      "seam_id": "page-seam:Courier-zh:6->7",
+      "source_text": {
+        "left_tail": "© 鲍里斯·塞梅尼亚科为联合国教科文组织《信使》创作",
+        "right_head": "广角"
+      }
+    },
+    {
+      "annotation_note": "MID-WORD SPLIT (official): zh p10->p11 adjacent, 协议中包 / 含惠益分享条款 - the acute zh positive, same site as the b5.3 official-edition citation",
+      "document_id": "Courier-zh",
+      "human_label": "CONTINUES",
+      "kind": "PAGE",
+      "left_page": 7,
+      "member_hint_origin": "HUMAN_ANNOTATION_NOTE_SOURCE_FRAGMENT",
+      "members": [
+        {
+          "element_ref": "Courier-zh:p7:paragraph:021",
+          "member_id": "Courier-zh:p7:left_tail",
+          "page": 7,
+          "paragraph_id": "Courier-zh:p7:paragraph:021",
+          "role": "left_tail",
+          "source_text": "协议中包"
+        },
+        {
+          "element_ref": "Courier-zh:p8:paragraph:055",
+          "member_id": "Courier-zh:p8:right_head",
+          "page": 8,
+          "paragraph_id": "Courier-zh:p8:paragraph:055",
+          "role": "right_head",
+          "source_text": "含惠益分享条款"
+        }
+      ],
+      "negative_upstream_merge_guard": false,
+      "positive": true,
+      "positive_seam_mqm_denominator": true,
+      "review_provenance": "HUMAN",
+      "right_page": 8,
+      "seam_id": "page-seam:Courier-zh:7->8",
+      "source_text": {
+        "left_tail": "协议中包",
+        "right_head": "含惠益分享条款"
+      }
+    },
+    {
+      "annotation_note": "imprint/editorial spread -> contents spread; no semantic unit crosses",
+      "document_id": "HuaweiTech-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 1,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "HuaweiTech-zh:p1:paragraph:100",
+          "member_id": "HuaweiTech-zh:p1:left_tail",
+          "page": 1,
+          "paragraph_id": "HuaweiTech-zh:p1:paragraph:100",
+          "role": "left_tail",
+          "source_text": "刊首语"
+        },
+        {
+          "element_ref": "HuaweiTech-zh:p2:paragraph:001",
+          "member_id": "HuaweiTech-zh:p2:right_head",
+          "page": 2,
+          "paragraph_id": "HuaweiTech-zh:p2:paragraph:001",
+          "role": "right_head",
+          "source_text": "目 录 3 4 2"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 2,
+      "seam_id": "page-seam:HuaweiTech-zh:1->2",
+      "source_text": {
+        "left_tail": "刊首语",
+        "right_head": "目 录 3 4 2"
+      }
+    },
+    {
+      "annotation_note": "contents spread -> section divider",
+      "document_id": "HuaweiTech-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 2,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "HuaweiTech-zh:p2:paragraph:053",
+          "member_id": "HuaweiTech-zh:p2:left_tail",
+          "page": 2,
+          "paragraph_id": "HuaweiTech-zh:p2:paragraph:053",
+          "role": "left_tail",
+          "source_text": "13"
+        },
+        {
+          "element_ref": "HuaweiTech-zh:p3:paragraph:001",
+          "member_id": "HuaweiTech-zh:p3:right_head",
+          "page": 3,
+          "paragraph_id": "HuaweiTech-zh:p3:paragraph:001",
+          "role": "right_head",
+          "source_text": "AI激发运营商B2B 新增长,拥抱 Token经营新时代"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 3,
+      "seam_id": "page-seam:HuaweiTech-zh:2->3",
+      "source_text": {
+        "left_tail": "13",
+        "right_head": "AI激发运营商B2B 新增长,拥抱 Token经营新时代"
+      }
+    },
+    {
+      "annotation_note": "section divider -> AItoB feature opener",
+      "document_id": "HuaweiTech-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 3,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "HuaweiTech-zh:p3:paragraph:003",
+          "member_id": "HuaweiTech-zh:p3:left_tail",
+          "page": 3,
+          "paragraph_id": "HuaweiTech-zh:p3:paragraph:003",
+          "role": "left_tail",
+          "source_text": "图片由AI辅助生成"
+        },
+        {
+          "element_ref": "HuaweiTech-zh:p4:paragraph:001",
+          "member_id": "HuaweiTech-zh:p4:right_head",
+          "page": 4,
+          "paragraph_id": "HuaweiTech-zh:p4:paragraph:001",
+          "role": "right_head",
+          "source_text": "10 HuaweiTech 2026年 第1期 9 HuaweiTech 2026年 第1期"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 4,
+      "seam_id": "page-seam:HuaweiTech-zh:3->4",
+      "source_text": {
+        "left_tail": "图片由AI辅助生成",
+        "right_head": "10 HuaweiTech 2026年 第1期 9 HuaweiTech 2026年 第1期"
+      }
+    },
+    {
+      "annotation_note": "same AItoB article, but p4 ends a complete sentence and p5 begins a new section",
+      "document_id": "HuaweiTech-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 4,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "HuaweiTech-zh:p4:paragraph:055",
+          "member_id": "HuaweiTech-zh:p4:left_tail",
+          "page": 4,
+          "paragraph_id": "HuaweiTech-zh:p4:paragraph:055",
+          "role": "left_tail",
+          "source_text": "当前产业面临的最大痛点。"
+        },
+        {
+          "element_ref": "HuaweiTech-zh:p5:paragraph:001",
+          "member_id": "HuaweiTech-zh:p5:right_head",
+          "page": 5,
+          "paragraph_id": "HuaweiTech-zh:p5:paragraph:001",
+          "role": "right_head",
+          "source_text": "AI激发运营商B2B新增长,拥抱Token经营新时代 AI激发运营商B2B新增长,拥抱Token经营新时代"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 5,
+      "seam_id": "page-seam:HuaweiTech-zh:4->5",
+      "source_text": {
+        "left_tail": "当前产业面临的最大痛点。",
+        "right_head": "AI激发运营商B2B新增长,拥抱Token经营新时代 AI激发运营商B2B新增长,拥抱Token经营新时代"
+      }
+    },
+    {
+      "annotation_note": "article conclusion/references -> separate feature opener",
+      "document_id": "HuaweiTech-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 5,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "HuaweiTech-zh:p5:paragraph:108",
+          "member_id": "HuaweiTech-zh:p5:left_tail",
+          "page": 5,
+          "paragraph_id": "HuaweiTech-zh:p5:paragraph:108",
+          "role": "left_tail",
+          "source_text": "动,2025-05-17."
+        },
+        {
+          "element_ref": "HuaweiTech-zh:p6:paragraph:001",
+          "member_id": "HuaweiTech-zh:p6:right_head",
+          "page": 6,
+          "paragraph_id": "HuaweiTech-zh:p6:paragraph:001",
+          "role": "right_head",
+          "source_text": "AI激发运营商B2B新增长,拥抱Token经营新时代 AI激发运营商B2B新增长,拥抱Token经营新时代"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 6,
+      "seam_id": "page-seam:HuaweiTech-zh:5->6",
+      "source_text": {
+        "left_tail": "动,2025-05-17.",
+        "right_head": "AI激发运营商B2B新增长,拥抱Token经营新时代 AI激发运营商B2B新增长,拥抱Token经营新时代"
+      }
+    },
+    {
+      "annotation_note": "cover -> graphical contents; no semantic unit crosses",
+      "document_id": "ABB-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 1,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "ABB-zh:p1:paragraph:009",
+          "member_id": "ABB-zh:p1:left_tail",
+          "page": 1,
+          "paragraph_id": "ABB-zh:p1:paragraph:009",
+          "role": "left_tail",
+          "source_text": "刊之一"
+        },
+        {
+          "element_ref": "ABB-zh:p2:paragraph:001",
+          "member_id": "ABB-zh:p2:right_head",
+          "page": 2,
+          "paragraph_id": "ABB-zh:p2:paragraph:001",
+          "role": "right_head",
+          "source_text": "02 《ABB 评论》"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 2,
+      "seam_id": "page-seam:ABB-zh:1->2",
+      "source_text": {
+        "left_tail": "刊之一",
+        "right_head": "02 《ABB 评论》"
+      }
+    },
+    {
+      "annotation_note": "graphical contents -> conventional contents; related department, but no unit is cut",
+      "document_id": "ABB-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 2,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "ABB-zh:p2:paragraph:007",
+          "member_id": "ABB-zh:p2:left_tail",
+          "page": 2,
+          "paragraph_id": "ABB-zh:p2:paragraph:007",
+          "role": "left_tail",
+          "source_text": "集中保护"
+        },
+        {
+          "element_ref": "ABB-zh:p3:paragraph:001",
+          "member_id": "ABB-zh:p3:right_head",
+          "page": 3,
+          "paragraph_id": "ABB-zh:p3:paragraph:001",
+          "role": "right_head",
+          "source_text": "01|2024 03"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 3,
+      "seam_id": "page-seam:ABB-zh:2->3",
+      "source_text": {
+        "left_tail": "集中保护",
+        "right_head": "01|2024 03"
+      }
+    },
+    {
+      "annotation_note": "contents -> section divider",
+      "document_id": "ABB-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 3,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "ABB-zh:p3:paragraph:016",
+          "member_id": "ABB-zh:p3:left_tail",
+          "page": 3,
+          "paragraph_id": "ABB-zh:p3:paragraph:016",
+          "role": "left_tail",
+          "source_text": "本期《ABB 评论》调整了 布局,仅包含一个目录。这 样精简了页数,却无损期 刊内容,也更方便浏览 pdf 版本。计划将针对后续期 刊做出进一步变更。"
+        },
+        {
+          "element_ref": "ABB-zh:p4:paragraph:001",
+          "member_id": "ABB-zh:p4:right_head",
+          "page": 4,
+          "paragraph_id": "ABB-zh:p4:paragraph:001",
+          "role": "right_head",
+          "source_text": "— 创新 ABB 作为领导型企业,致力于帮助各 个企业更好地开展运营。 这意味着须 将科学技术创新转化为产品与服务。 本期《ABB 评论》介绍了本年度精选创 新成果。这些创新成果由公司的技术领 袖精心挑选而出,在今年及以后势必产 生深刻影响。有关选定主题的深入介 绍请详见下文。"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 4,
+      "seam_id": "page-seam:ABB-zh:3->4",
+      "source_text": {
+        "left_tail": "本期《ABB 评论》调整了 布局,仅包含一个目录。这 样精简了页数,却无损期 刊内容,也更方便浏览 pdf 版本。计划将针对后续期 刊做出进一步变更。",
+        "right_head": "— 创新 ABB 作为领导型企业,致力于帮助各 个企业更好地开展运营。 这意味着须 将科学技术创新转化为产品与服务。 本期《ABB 评论》介绍了本年度精选创 新成果。这些创新成果由公司的技术领 袖精心挑选而出,在今年及以后势必产 生深刻影响。有关选定主题的深入介 绍请详见下文。"
+      }
+    },
+    {
+      "annotation_note": "section divider -> editorial; fresh text flow",
+      "document_id": "ABB-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 4,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "ABB-zh:p4:paragraph:002",
+          "member_id": "ABB-zh:p4:left_tail",
+          "page": 4,
+          "paragraph_id": "ABB-zh:p4:paragraph:002",
+          "role": "left_tail",
+          "source_text": "— 下期预告: 生产与过程"
+        },
+        {
+          "element_ref": "ABB-zh:p5:paragraph:001",
+          "member_id": "ABB-zh:p5:right_head",
+          "page": 5,
+          "paragraph_id": "ABB-zh:p5:paragraph:001",
+          "role": "right_head",
+          "source_text": "01|2024 05"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 5,
+      "seam_id": "page-seam:ABB-zh:4->5",
+      "source_text": {
+        "left_tail": "— 下期预告: 生产与过程",
+        "right_head": "01|2024 05"
+      }
+    },
+    {
+      "annotation_note": "editorial ends complete -> section divider",
+      "document_id": "ABB-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 5,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "ABB-zh:p5:paragraph:006",
+          "member_id": "ABB-zh:p5:left_tail",
+          "page": 5,
+          "paragraph_id": "ABB-zh:p5:paragraph:006",
+          "role": "left_tail",
+          "source_text": "Björn Rosengren ABB 集团首席执行官"
+        },
+        {
+          "element_ref": "ABB-zh:p6:paragraph:001",
+          "member_id": "ABB-zh:p6:right_head",
+          "page": 6,
+          "paragraph_id": "ABB-zh:p6:paragraph:001",
+          "role": "right_head",
+          "source_text": "06 《ABB 评论》 创新"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 6,
+      "seam_id": "page-seam:ABB-zh:5->6",
+      "source_text": {
+        "left_tail": "Björn Rosengren ABB 集团首席执行官",
+        "right_head": "06 《ABB 评论》 创新"
+      }
+    },
+    {
+      "annotation_note": "section divider -> innovation index",
+      "document_id": "ABB-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 6,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "ABB-zh:p6:paragraph:003",
+          "member_id": "ABB-zh:p6:left_tail",
+          "page": 6,
+          "paragraph_id": "ABB-zh:p6:paragraph:003",
+          "role": "left_tail",
+          "source_text": "— 创新"
+        },
+        {
+          "element_ref": "ABB-zh:p7:paragraph:001",
+          "member_id": "ABB-zh:p7:right_head",
+          "page": 7,
+          "paragraph_id": "ABB-zh:p7:paragraph:001",
+          "role": "right_head",
+          "source_text": "01|2024 07"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 7,
+      "seam_id": "page-seam:ABB-zh:6->7",
+      "source_text": {
+        "left_tail": "— 创新",
+        "right_head": "01|2024 07"
+      }
+    },
+    {
+      "annotation_note": "innovation index -> standalone brief",
+      "document_id": "ABB-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 7,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "ABB-zh:p7:paragraph:005",
+          "member_id": "ABB-zh:p7:left_tail",
+          "page": 7,
+          "paragraph_id": "ABB-zh:p7:paragraph:005",
+          "role": "left_tail",
+          "source_text": "08 ABB DynafinTM 09 操作员如能及时预测其行动的影响会 有什么作用? 10 扩展散绕低压电机的功率范围 11 高速电机 12 扩展以太网 APL,以将 I/O 连接到 DCS 并通过同一链路为其供电 13 VD4 evo 真空断路器提供中压保护,打 造更智能、更环保的未来 14 用于过程工业现场设备的以太网 APL 15 专业知识一手掌握 16 提高家居生活便利性 17 使用 ProKiln 进行窑炉气体取样 18 SACE Infinitus:用于直流电网的一体 化固态保护 19 机器学习解决方案实时识别过程状态 20 能源与资产管理仪表板 21 尺寸减半,效率翻倍——DS301C 紧凑 型断路器 22 凭借集中式和虚拟化解决方案,满足中 压配电变电站的保护和控制需求 23 ABB 的电机异常检测功能利用机器学 习自动执行 ABB ABILITYTM 电机监控 服务 24 大功率集成电机驱动器 25 凭借辅助定位控制 (SPC) 实现无与伦 比的路径精度"
+        },
+        {
+          "element_ref": "ABB-zh:p8:paragraph:001",
+          "member_id": "ABB-zh:p8:right_head",
+          "page": 8,
+          "paragraph_id": "ABB-zh:p8:paragraph:001",
+          "role": "right_head",
+          "source_text": "08 创新 《ABB 评论》"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 8,
+      "seam_id": "page-seam:ABB-zh:7->8",
+      "source_text": {
+        "left_tail": "08 ABB DynafinTM 09 操作员如能及时预测其行动的影响会 有什么作用? 10 扩展散绕低压电机的功率范围 11 高速电机 12 扩展以太网 APL,以将 I/O 连接到 DCS 并通过同一链路为其供电 13 VD4 evo 真空断路器提供中压保护,打 造更智能、更环保的未来 14 用于过程工业现场设备的以太网 APL 15 专业知识一手掌握 16 提高家居生活便利性 17 使用 ProKiln 进行窑炉气体取样 18 SACE Infinitus:用于直流电网的一体 化固态保护 19 机器学习解决方案实时识别过程状态 20 能源与资产管理仪表板 21 尺寸减半,效率翻倍——DS301C 紧凑 型断路器 22 凭借集中式和虚拟化解决方案,满足中 压配电变电站的保护和控制需求 23 ABB 的电机异常检测功能利用机器学 习自动执行 ABB ABILITYTM 电机监控 服务 24 大功率集成电机驱动器 25 凭借辅助定位控制 (SPC) 实现无与伦 比的路径精度",
+        "right_head": "08 创新 《ABB 评论》"
+      }
+    },
+    {
+      "annotation_note": "separate one-page briefs (ABB Dynafin -> 800xA Simulator What-if); no cross-boundary unit",
+      "document_id": "ABB-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 8,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "ABB-zh:p8:paragraph:011",
+          "member_id": "ABB-zh:p8:left_tail",
+          "page": 8,
+          "paragraph_id": "ABB-zh:p8:paragraph:011",
+          "role": "left_tail",
+          "source_text": "— 叶片以模仿鲸鱼鱼尾高效运动 的方式摆动。"
+        },
+        {
+          "element_ref": "ABB-zh:p9:paragraph:001",
+          "member_id": "ABB-zh:p9:right_head",
+          "page": 9,
+          "paragraph_id": "ABB-zh:p9:paragraph:001",
+          "role": "right_head",
+          "source_text": "精选创新故事 01|2024 09"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 9,
+      "seam_id": "page-seam:ABB-zh:8->9",
+      "source_text": {
+        "left_tail": "— 叶片以模仿鲸鱼鱼尾高效运动 的方式摆动。",
+        "right_head": "精选创新故事 01|2024 09"
+      }
+    },
+    {
+      "annotation_note": "cover -> masthead",
+      "document_id": "bull-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 1,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "bull-zh:p1:paragraph:007",
+          "member_id": "bull-zh:p1:left_tail",
+          "page": 1,
+          "paragraph_id": "bull-zh:p1:paragraph:007",
+          "role": "left_tail",
+          "source_text": "核安保"
+        },
+        {
+          "element_ref": "bull-zh:p2:paragraph:001",
+          "member_id": "bull-zh:p2:right_head",
+          "page": 2,
+          "paragraph_id": "bull-zh:p2:paragraph:001",
+          "role": "right_head",
+          "source_text": "《国际原子能机构通报》"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 2,
+      "seam_id": "page-seam:bull-zh:1->2",
+      "source_text": {
+        "left_tail": "核安保",
+        "right_head": "《国际原子能机构通报》"
+      }
+    },
+    {
+      "annotation_note": "masthead/profile -> foreword",
+      "document_id": "bull-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 2,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "bull-zh:p2:paragraph:057",
+          "member_id": "bull-zh:p2:left_tail",
+          "page": 2,
+          "paragraph_id": "bull-zh:p2:paragraph:057",
+          "role": "left_tail",
+          "source_text": "核安保"
+        },
+        {
+          "element_ref": "bull-zh:p3:paragraph:001",
+          "member_id": "bull-zh:p3:right_head",
+          "page": 3,
+          "paragraph_id": "bull-zh:p3:paragraph:001",
+          "role": "right_head",
+          "source_text": "技术在能源、医疗保健、工 业、农业和许多其他领域改善 了全球数百万人的生活。但核材料和 其他放射性物质不可避免地引起恐怖 分子和其他犯罪分子的恶意兴趣。在 这个充满不确定性、许多地区发生冲 突和紧张局势的时代,保护这些材料 不落入坏人手中至关重要。只有这 样,我们才能确保核技术促进和平与 发展的巨大利益是可持续的。"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 3,
+      "seam_id": "page-seam:bull-zh:2->3",
+      "source_text": {
+        "left_tail": "核安保",
+        "right_head": "技术在能源、医疗保健、工 业、农业和许多其他领域改善 了全球数百万人的生活。但核材料和 其他放射性物质不可避免地引起恐怖 分子和其他犯罪分子的恶意兴趣。在 这个充满不确定性、许多地区发生冲 突和紧张局势的时代,保护这些材料 不落入坏人手中至关重要。只有这 样,我们才能确保核技术促进和平与 发展的巨大利益是可持续的。"
+      }
+    },
+    {
+      "annotation_note": "foreword ends complete -> contents",
+      "document_id": "bull-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 3,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "bull-zh:p3:paragraph:021",
+          "member_id": "bull-zh:p3:left_tail",
+          "page": 3,
+          "paragraph_id": "bull-zh:p3:paragraph:021",
+          "role": "left_tail",
+          "source_text": "《国际原子能机构通报》, 2020年2月 | 1 (图/国际原子能机构)"
+        },
+        {
+          "element_ref": "bull-zh:p4:paragraph:001",
+          "member_id": "bull-zh:p4:right_head",
+          "page": 4,
+          "paragraph_id": "bull-zh:p4:paragraph:001",
+          "role": "right_head",
+          "source_text": "目 录"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 4,
+      "seam_id": "page-seam:bull-zh:3->4",
+      "source_text": {
+        "left_tail": "《国际原子能机构通报》, 2020年2月 | 1 (图/国际原子能机构)",
+        "right_head": "目 录"
+      }
+    },
+    {
+      "annotation_note": "contents continue with separate entries; no semantic unit is cut",
+      "document_id": "bull-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 4,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "bull-zh:p4:paragraph:014",
+          "member_id": "bull-zh:p4:left_tail",
+          "page": 4,
+          "paragraph_id": "bull-zh:p4:paragraph:014",
+          "role": "left_tail",
+          "source_text": "+"
+        },
+        {
+          "element_ref": "bull-zh:p5:paragraph:001",
+          "member_id": "bull-zh:p5:right_head",
+          "page": 5,
+          "paragraph_id": "bull-zh:p5:paragraph:001",
+          "role": "right_head",
+          "source_text": "目 录"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 5,
+      "seam_id": "page-seam:bull-zh:4->5",
+      "source_text": {
+        "left_tail": "+",
+        "right_head": "目 录"
+      }
+    },
+    {
+      "annotation_note": "contents -> illustrated explainer opener",
+      "document_id": "bull-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 5,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "bull-zh:p5:paragraph:015",
+          "member_id": "bull-zh:p5:left_tail",
+          "page": 5,
+          "paragraph_id": "bull-zh:p5:paragraph:015",
+          "role": "left_tail",
+          "source_text": "《国际原子能机构通报》, 2020年2月 | 3"
+        },
+        {
+          "element_ref": "bull-zh:p6:paragraph:001",
+          "member_id": "bull-zh:p6:right_head",
+          "page": 6,
+          "paragraph_id": "bull-zh:p6:paragraph:001",
+          "role": "right_head",
+          "source_text": "+"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 6,
+      "seam_id": "page-seam:bull-zh:5->6",
+      "source_text": {
+        "left_tail": "《国际原子能机构通报》, 2020年2月 | 3",
+        "right_head": "+"
+      }
+    },
+    {
+      "annotation_note": "MID-SENTENCE BODY SPLIT: 从实物保护到 / 核安保文化。这些系统和措施...",
+      "document_id": "bull-zh",
+      "human_label": "CONTINUES",
+      "kind": "PAGE",
+      "left_page": 6,
+      "member_hint_origin": "HUMAN_ANNOTATION_NOTE_SOURCE_FRAGMENT",
+      "members": [
+        {
+          "element_ref": "bull-zh:p6:paragraph:009",
+          "member_id": "bull-zh:p6:left_tail",
+          "page": 6,
+          "paragraph_id": "bull-zh:p6:paragraph:009",
+          "role": "left_tail",
+          "source_text": "从实物保护到"
+        },
+        {
+          "element_ref": "bull-zh:p7:paragraph:004",
+          "member_id": "bull-zh:p7:right_head",
+          "page": 7,
+          "paragraph_id": "bull-zh:p7:paragraph:004",
+          "role": "right_head",
+          "source_text": "核安保文化。这些系统和措施"
+        }
+      ],
+      "negative_upstream_merge_guard": false,
+      "positive": true,
+      "positive_seam_mqm_denominator": true,
+      "review_provenance": "HUMAN",
+      "right_page": 7,
+      "seam_id": "page-seam:bull-zh:6->7",
+      "source_text": {
+        "left_tail": "从实物保护到",
+        "right_head": "核安保文化。这些系统和措施"
+      }
+    },
+    {
+      "annotation_note": "explainer ends complete -> separate Senegal feature",
+      "document_id": "bull-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 7,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "bull-zh:p7:paragraph:009",
+          "member_id": "bull-zh:p7:left_tail",
+          "page": 7,
+          "paragraph_id": "bull-zh:p7:paragraph:009",
+          "role": "left_tail",
+          "source_text": "强核安保工作的中心的作用。"
+        },
+        {
+          "element_ref": "bull-zh:p8:paragraph:001",
+          "member_id": "bull-zh:p8:right_head",
+          "page": 8,
+          "paragraph_id": "bull-zh:p8:paragraph:001",
+          "role": "right_head",
+          "source_text": "内加尔加强了应对核安保威胁的 准备,部分归功于该国的“核安 保综合支助计划”。这项计划是与原子 能机构合作制定的,是塞内加尔当局正 在努力建立有效和可持续的核安保制度 的方式之一。"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 8,
+      "seam_id": "page-seam:bull-zh:7->8",
+      "source_text": {
+        "left_tail": "强核安保工作的中心的作用。",
+        "right_head": "内加尔加强了应对核安保威胁的 准备,部分归功于该国的“核安 保综合支助计划”。这项计划是与原子 能机构合作制定的,是塞内加尔当局正 在努力建立有效和可持续的核安保制度 的方式之一。"
+      }
+    },
+    {
+      "annotation_note": "PROPER-NAME SPLIT: Zéphirin / Ouédraogo说。...",
+      "document_id": "bull-zh",
+      "human_label": "CONTINUES",
+      "kind": "PAGE",
+      "left_page": 8,
+      "member_hint_origin": "HUMAN_ANNOTATION_NOTE_SOURCE_FRAGMENT",
+      "members": [
+        {
+          "element_ref": "bull-zh:p8:paragraph:009",
+          "member_id": "bull-zh:p8:left_tail",
+          "page": 8,
+          "paragraph_id": "bull-zh:p8:paragraph:009",
+          "role": "left_tail",
+          "source_text": "Zéphirin"
+        },
+        {
+          "element_ref": "bull-zh:p9:paragraph:001",
+          "member_id": "bull-zh:p9:right_head",
+          "page": 9,
+          "paragraph_id": "bull-zh:p9:paragraph:001",
+          "role": "right_head",
+          "source_text": "Ouédraogo说。"
+        }
+      ],
+      "negative_upstream_merge_guard": false,
+      "positive": true,
+      "positive_seam_mqm_denominator": true,
+      "review_provenance": "HUMAN",
+      "right_page": 9,
+      "seam_id": "page-seam:bull-zh:8->9",
+      "source_text": {
+        "left_tail": "Zéphirin",
+        "right_head": "Ouédraogo说。"
+      }
+    },
+    {
+      "annotation_note": "cover -> imprint/contents",
+      "document_id": "fd-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 1,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "fd-zh:p1:paragraph:005",
+          "member_id": "fd-zh:p1:left_tail",
+          "page": 1,
+          "paragraph_id": "fd-zh:p1:paragraph:005",
+          "role": "left_tail",
+          "source_text": "国 际 货 币 基 金 组 织"
+        },
+        {
+          "element_ref": "fd-zh:p2:paragraph:001",
+          "member_id": "fd-zh:p2:right_head",
+          "page": 2,
+          "paragraph_id": "fd-zh:p2:paragraph:001",
+          "role": "right_head",
+          "source_text": "2"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 2,
+      "seam_id": "page-seam:fd-zh:1->2",
+      "source_text": {
+        "left_tail": "国 际 货 币 基 金 组 织",
+        "right_head": "2"
+      }
+    },
+    {
+      "annotation_note": "contents continue with complete entries; editor's letter starts fresh",
+      "document_id": "fd-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 2,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "fd-zh:p2:paragraph:057",
+          "member_id": "fd-zh:p2:left_tail",
+          "page": 2,
+          "paragraph_id": "fd-zh:p2:paragraph:057",
+          "role": "left_tail",
+          "source_text": "中文版由 翻译出版。 地址:北京海淀区阜成路甲28号新知大厦 电话:88190916 传真:88190916 邮政编码:100142 网址:http://www.cfeph.cn 中文版刊号:ISSN 0256-2561"
+        },
+        {
+          "element_ref": "fd-zh:p3:paragraph:001",
+          "member_id": "fd-zh:p3:right_head",
+          "page": 3,
+          "paragraph_id": "fd-zh:p3:paragraph:001",
+          "role": "right_head",
+          "source_text": "FROM THE EDITOR"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 3,
+      "seam_id": "page-seam:fd-zh:2->3",
+      "source_text": {
+        "left_tail": "中文版由 翻译出版。 地址:北京海淀区阜成路甲28号新知大厦 电话:88190916 传真:88190916 邮政编码:100142 网址:http://www.cfeph.cn 中文版刊号:ISSN 0256-2561",
+        "right_head": "FROM THE EDITOR"
+      }
+    },
+    {
+      "annotation_note": "contents/editorial -> feature opener",
+      "document_id": "fd-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 3,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "fd-zh:p3:paragraph:030",
+          "member_id": "fd-zh:p3:left_tail",
+          "page": 3,
+          "paragraph_id": "fd-zh:p3:paragraph:030",
+          "role": "left_tail",
+          "source_text": "1 《金融与发展》 2017年3月号"
+        },
+        {
+          "element_ref": "fd-zh:p4:paragraph:001",
+          "member_id": "fd-zh:p4:right_head",
+          "page": 4,
+          "paragraph_id": "fd-zh:p4:paragraph:001",
+          "role": "right_head",
+          "source_text": "技术进步的速度似乎比以往任何时候 都要快,无人驾驶汽车、机器人律师、三 维打印人体器官等发明逐渐普及的前景预 示着新一轮技术进步浪潮的来临。通过让 我们用更少的资本和时间就可以生产出更 多的商品和服务(即更高的生产效率),这 些技术进步将提高我们的生活水平。但是, 正如诺贝尔奖得主罗伯特·索洛的那句名 言所说,我们随处可见这些新技术的存在, 却不见生产力统计数据。"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 4,
+      "seam_id": "page-seam:fd-zh:3->4",
+      "source_text": {
+        "left_tail": "1 《金融与发展》 2017年3月号",
+        "right_head": "技术进步的速度似乎比以往任何时候 都要快,无人驾驶汽车、机器人律师、三 维打印人体器官等发明逐渐普及的前景预 示着新一轮技术进步浪潮的来临。通过让 我们用更少的资本和时间就可以生产出更 多的商品和服务(即更高的生产效率),这 些技术进步将提高我们的生活水平。但是, 正如诺贝尔奖得主罗伯特·索洛的那句名 言所说,我们随处可见这些新技术的存在, 却不见生产力统计数据。"
+      }
+    },
+    {
+      "annotation_note": "MID-SENTENCE BODY SPLIT: 如果这种情况持续下去，疲弱 / 的生产力增长将严重威胁到...",
+      "document_id": "fd-zh",
+      "human_label": "CONTINUES",
+      "kind": "PAGE",
+      "left_page": 4,
+      "member_hint_origin": "HUMAN_ANNOTATION_NOTE_SOURCE_FRAGMENT",
+      "members": [
+        {
+          "element_ref": "fd-zh:p4:paragraph:004",
+          "member_id": "fd-zh:p4:left_tail",
+          "page": 4,
+          "paragraph_id": "fd-zh:p4:paragraph:004",
+          "role": "left_tail",
+          "source_text": "如果这种情况持续下去,疲弱"
+        },
+        {
+          "element_ref": "fd-zh:p5:paragraph:001",
+          "member_id": "fd-zh:p5:right_head",
+          "page": 5,
+          "paragraph_id": "fd-zh:p5:paragraph:001",
+          "role": "right_head",
+          "source_text": "的生产力增长将严重威胁到"
+        }
+      ],
+      "negative_upstream_merge_guard": false,
+      "positive": true,
+      "positive_seam_mqm_denominator": true,
+      "review_provenance": "HUMAN",
+      "right_page": 5,
+      "seam_id": "page-seam:fd-zh:4->5",
+      "source_text": {
+        "left_tail": "如果这种情况持续下去,疲弱",
+        "right_head": "的生产力增长将严重威胁到"
+      }
+    },
+    {
+      "annotation_note": "same article, but p5 ends a complete sentence and p6 starts a new paragraph",
+      "document_id": "fd-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 5,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "fd-zh:p5:paragraph:039",
+          "member_id": "fd-zh:p5:left_tail",
+          "page": 5,
+          "paragraph_id": "fd-zh:p5:paragraph:039",
+          "role": "left_tail",
+          "source_text": "11 《金融与发展》 2017年3月号"
+        },
+        {
+          "element_ref": "fd-zh:p6:paragraph:001",
+          "member_id": "fd-zh:p6:right_head",
+          "page": 6,
+          "paragraph_id": "fd-zh:p6:paragraph:001",
+          "role": "right_head",
+          "source_text": "但是,信贷紧缩为什么会对现有公司的生产力造成如 此持久的伤害呢?我们的证据表明,突然的流动性紧缩和 相关的营运资金融资困难,可能已迫使陷入困境的公司开 始出售资产、裁员、削减无形资产投资或者破产,因而对 生产力造成了持久的不利影响。例如,在雷曼破产之后, 相比于资产负债情况良好的公司,原先存在脆弱资产负 债表的公司对无形资产的投资要少得多(Duval、Hong 和 Timmer,即将发表)。更广泛地看,信贷紧缩还导致公司 将投资支出转移到短期、低风险、低回报的项目上(Aghion 等人,2012)。"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 6,
+      "seam_id": "page-seam:fd-zh:5->6",
+      "source_text": {
+        "left_tail": "11 《金融与发展》 2017年3月号",
+        "right_head": "但是,信贷紧缩为什么会对现有公司的生产力造成如 此持久的伤害呢?我们的证据表明,突然的流动性紧缩和 相关的营运资金融资困难,可能已迫使陷入困境的公司开 始出售资产、裁员、削减无形资产投资或者破产,因而对 生产力造成了持久的不利影响。例如,在雷曼破产之后, 相比于资产负债情况良好的公司,原先存在脆弱资产负 债表的公司对无形资产的投资要少得多(Duval、Hong 和 Timmer,即将发表)。更广泛地看,信贷紧缩还导致公司 将投资支出转移到短期、低风险、低回报的项目上(Aghion 等人,2012)。"
+      }
+    },
+    {
+      "annotation_note": "cover -> editorial",
+      "document_id": "ITU-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 1,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "ITU-zh:p1:paragraph:003",
+          "member_id": "ITU-zh:p1:left_tail",
+          "page": 1,
+          "paragraph_id": "ITU-zh:p1:paragraph:003",
+          "role": "left_tail",
+          "source_text": "亦可关注: 国际电联新闻150年 1869-2019年"
+        },
+        {
+          "element_ref": "ITU-zh:p2:paragraph:001",
+          "member_id": "ITU-zh:p2:right_head",
+          "page": 2,
+          "paragraph_id": "ITU-zh:p2:paragraph:001",
+          "role": "right_head",
+          "source_text": "为更加美好的未来铺平道路"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 2,
+      "seam_id": "page-seam:ITU-zh:1->2",
+      "source_text": {
+        "left_tail": "亦可关注: 国际电联新闻150年 1869-2019年",
+        "right_head": "为更加美好的未来铺平道路"
+      }
+    },
+    {
+      "annotation_note": "editorial ends complete -> contents/imprint",
+      "document_id": "ITU-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 2,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "ITU-zh:p2:paragraph:028",
+          "member_id": "ITU-zh:p2:left_tail",
+          "page": 2,
+          "paragraph_id": "ITU-zh:p2:paragraph:028",
+          "role": "left_tail",
+          "source_text": "刊首语"
+        },
+        {
+          "element_ref": "ITU-zh:p3:paragraph:001",
+          "member_id": "ITU-zh:p3:right_head",
+          "page": 3,
+          "paragraph_id": "ITU-zh:p3:paragraph:001",
+          "role": "right_head",
+          "source_text": "2019年世界无线电通信大会的"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 3,
+      "seam_id": "page-seam:ITU-zh:2->3",
+      "source_text": {
+        "left_tail": "刊首语",
+        "right_head": "2019年世界无线电通信大会的"
+      }
+    },
+    {
+      "annotation_note": "contents -> conference-highlights opener",
+      "document_id": "ITU-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 3,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "ITU-zh:p3:paragraph:029",
+          "member_id": "ITU-zh:p3:left_tail",
+          "page": 3,
+          "paragraph_id": "ITU-zh:p3:paragraph:029",
+          "role": "left_tail",
+          "source_text": "目录"
+        },
+        {
+          "element_ref": "ITU-zh:p4:paragraph:001",
+          "member_id": "ITU-zh:p4:right_head",
+          "page": 4,
+          "paragraph_id": "ITU-zh:p4:paragraph:001",
+          "role": "right_head",
+          "source_text": "WRC-19喜迎 国际电联各成员国"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 4,
+      "seam_id": "page-seam:ITU-zh:3->4",
+      "source_text": {
+        "left_tail": "目录",
+        "right_head": "WRC-19喜迎 国际电联各成员国"
+      }
+    },
+    {
+      "annotation_note": "same conference gallery, but no semantic unit crosses the boundary",
+      "document_id": "ITU-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 4,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "ITU-zh:p4:paragraph:009",
+          "member_id": "ITU-zh:p4:left_tail",
+          "page": 4,
+          "paragraph_id": "ITU-zh:p4:paragraph:009",
+          "role": "left_tail",
+          "source_text": "WRC-19集锦"
+        },
+        {
+          "element_ref": "ITU-zh:p5:paragraph:001",
+          "member_id": "ITU-zh:p5:right_head",
+          "page": 5,
+          "paragraph_id": "ITU-zh:p5:paragraph:001",
+          "role": "right_head",
+          "source_text": "国际电联秘书长赵厚麟"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 5,
+      "seam_id": "page-seam:ITU-zh:4->5",
+      "source_text": {
+        "left_tail": "WRC-19集锦",
+        "right_head": "国际电联秘书长赵厚麟"
+      }
+    },
+    {
+      "annotation_note": "separate complete quotation/caption pages; no cut unit",
+      "document_id": "ITU-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 5,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "ITU-zh:p5:paragraph:010",
+          "member_id": "ITU-zh:p5:left_tail",
+          "page": 5,
+          "paragraph_id": "ITU-zh:p5:paragraph:010",
+          "role": "left_tail",
+          "source_text": "WRC-19集锦"
+        },
+        {
+          "element_ref": "ITU-zh:p6:paragraph:001",
+          "member_id": "ITU-zh:p6:right_head",
+          "page": 6,
+          "paragraph_id": "ITU-zh:p6:paragraph:001",
+          "role": "right_head",
+          "source_text": "国际电联无线电通信局主任马里奥•马尼维奇"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 6,
+      "seam_id": "page-seam:ITU-zh:5->6",
+      "source_text": {
+        "left_tail": "WRC-19集锦",
+        "right_head": "国际电联无线电通信局主任马里奥•马尼维奇"
+      }
+    },
+    {
+      "annotation_note": "portrait quotation page -> new article opener",
+      "document_id": "ITU-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 6,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "ITU-zh:p6:paragraph:013",
+          "member_id": "ITU-zh:p6:left_tail",
+          "page": 6,
+          "paragraph_id": "ITU-zh:p6:paragraph:013",
+          "role": "left_tail",
+          "source_text": "Listen to podcast speech."
+        },
+        {
+          "element_ref": "ITU-zh:p7:paragraph:001",
+          "member_id": "ITU-zh:p7:right_head",
+          "page": 7,
+          "paragraph_id": "ITU-zh:p7:paragraph:001",
+          "role": "right_head",
+          "source_text": "在埃及就未来的数字通信达成共识"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 7,
+      "seam_id": "page-seam:ITU-zh:6->7",
+      "source_text": {
+        "left_tail": "Listen to podcast speech.",
+        "right_head": "在埃及就未来的数字通信达成共识"
+      }
+    },
+    {
+      "annotation_note": "same article, but the quoted sentence ends on p7 and p8 begins a new paragraph",
+      "document_id": "ITU-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 7,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "ITU-zh:p7:paragraph:033",
+          "member_id": "ITU-zh:p7:left_tail",
+          "page": 7,
+          "paragraph_id": "ITU-zh:p7:paragraph:033",
+          "role": "left_tail",
+          "source_text": "WRC-19集锦"
+        },
+        {
+          "element_ref": "ITU-zh:p8:paragraph:001",
+          "member_id": "ITU-zh:p8:right_head",
+          "page": 8,
+          "paragraph_id": "ITU-zh:p8:paragraph:001",
+          "role": "right_head",
+          "source_text": "马尼维奇先生继续表示,“随着我们进入到"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 8,
+      "seam_id": "page-seam:ITU-zh:7->8",
+      "source_text": {
+        "left_tail": "WRC-19集锦",
+        "right_head": "马尼维奇先生继续表示,“随着我们进入到"
+      }
+    },
+    {
+      "annotation_note": "feature display opener/standfirst -> article body; no cut unit",
+      "document_id": "WIPO-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 1,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "WIPO-zh:p1:paragraph:003",
+          "member_id": "WIPO-zh:p1:left_tail",
+          "page": 1,
+          "paragraph_id": "WIPO-zh:p1:paragraph:003",
+          "role": "left_tail",
+          "source_text": "作者:WIPO学院"
+        },
+        {
+          "element_ref": "WIPO-zh:p2:paragraph:001",
+          "member_id": "WIPO-zh:p2:right_head",
+          "page": 2,
+          "paragraph_id": "WIPO-zh:p2:paragraph:001",
+          "role": "right_head",
+          "source_text": "3"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 2,
+      "seam_id": "page-seam:WIPO-zh:1->2",
+      "source_text": {
+        "left_tail": "作者:WIPO学院",
+        "right_head": "3"
+      }
+    },
+    {
+      "annotation_note": "MID-SENTENCE BODY SPLIT: 他还与多个品牌合作， / 在观众中推广它们的产品。...",
+      "document_id": "WIPO-zh",
+      "human_label": "CONTINUES",
+      "kind": "PAGE",
+      "left_page": 2,
+      "member_hint_origin": "HUMAN_ANNOTATION_NOTE_SOURCE_FRAGMENT",
+      "members": [
+        {
+          "element_ref": "WIPO-zh:p2:paragraph:043",
+          "member_id": "WIPO-zh:p2:left_tail",
+          "page": 2,
+          "paragraph_id": "WIPO-zh:p2:paragraph:043",
+          "role": "left_tail",
+          "source_text": "他还与多个品牌合作,"
+        },
+        {
+          "element_ref": "WIPO-zh:p3:paragraph:011",
+          "member_id": "WIPO-zh:p3:right_head",
+          "page": 3,
+          "paragraph_id": "WIPO-zh:p3:paragraph:011",
+          "role": "right_head",
+          "source_text": "在观众中推广它们的产品。"
+        }
+      ],
+      "negative_upstream_merge_guard": false,
+      "positive": true,
+      "positive_seam_mqm_denominator": true,
+      "review_provenance": "HUMAN",
+      "right_page": 3,
+      "seam_id": "page-seam:WIPO-zh:2->3",
+      "source_text": {
+        "left_tail": "他还与多个品牌合作,",
+        "right_head": "在观众中推广它们的产品。"
+      }
+    },
+    {
+      "annotation_note": "body text ends complete -> pull-quote/photo page",
+      "document_id": "WIPO-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 3,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "WIPO-zh:p3:paragraph:027",
+          "member_id": "WIPO-zh:p3:left_tail",
+          "page": 3,
+          "paragraph_id": "WIPO-zh:p3:paragraph:027",
+          "role": "left_tail",
+          "source_text": "对于像我这样的艺术家来说,知识产 权不应仅仅始于版权,也不应仅仅止 于版权。商标也很重要。"
+        },
+        {
+          "element_ref": "WIPO-zh:p4:paragraph:001",
+          "member_id": "WIPO-zh:p4:right_head",
+          "page": 4,
+          "paragraph_id": "WIPO-zh:p4:paragraph:001",
+          "role": "right_head",
+          "source_text": "5"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 4,
+      "seam_id": "page-seam:WIPO-zh:3->4",
+      "source_text": {
+        "left_tail": "对于像我这样的艺术家来说,知识产 权不应仅仅始于版权,也不应仅仅止 于版权。商标也很重要。",
+        "right_head": "5"
+      }
+    },
+    {
+      "annotation_note": "V'ghn profile -> separate music-merchandise feature",
+      "document_id": "WIPO-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 4,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "WIPO-zh:p4:paragraph:005",
+          "member_id": "WIPO-zh:p4:left_tail",
+          "page": 4,
+          "paragraph_id": "WIPO-zh:p4:paragraph:005",
+          "role": "left_tail",
+          "source_text": "图:V'ghn"
+        },
+        {
+          "element_ref": "WIPO-zh:p5:paragraph:001",
+          "member_id": "WIPO-zh:p5:right_head",
+          "page": 5,
+          "paragraph_id": "WIPO-zh:p5:paragraph:001",
+          "role": "right_head",
+          "source_text": "WIPO杂志 10"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 5,
+      "seam_id": "page-seam:WIPO-zh:4->5",
+      "source_text": {
+        "left_tail": "图:V'ghn",
+        "right_head": "WIPO杂志 10"
+      }
+    },
+    {
+      "annotation_note": "feature opener/standfirst -> article body begins cleanly",
+      "document_id": "WIPO-zh",
+      "human_label": "DOES_NOT_CONTINUE",
+      "kind": "PAGE",
+      "left_page": 5,
+      "member_hint_origin": null,
+      "members": [
+        {
+          "element_ref": "WIPO-zh:p5:paragraph:005",
+          "member_id": "WIPO-zh:p5:left_tail",
+          "page": 5,
+          "paragraph_id": "WIPO-zh:p5:paragraph:005",
+          "role": "left_tail",
+          "source_text": "图:Alamy Stock Photo/SOPA Images Limited"
+        },
+        {
+          "element_ref": "WIPO-zh:p6:paragraph:001",
+          "member_id": "WIPO-zh:p6:right_head",
+          "page": 6,
+          "paragraph_id": "WIPO-zh:p6:paragraph:001",
+          "role": "right_head",
+          "source_text": "11"
+        }
+      ],
+      "negative_upstream_merge_guard": true,
+      "positive": false,
+      "positive_seam_mqm_denominator": false,
+      "review_provenance": "HUMAN",
+      "right_page": 6,
+      "seam_id": "page-seam:WIPO-zh:5->6",
+      "source_text": {
+        "left_tail": "图:Alamy Stock Photo/SOPA Images Limited",
+        "right_head": "11"
+      }
+    }
+  ],
+  "stage": "E01/P03"
+}

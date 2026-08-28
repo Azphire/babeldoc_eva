@@ -1,0 +1,4489 @@
+{
+  "pages": [
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 23,
+            "x_ratio": 0.1125
+          },
+          {
+            "paragraphs": 7,
+            "x_ratio": 0.5048
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.6524
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.8165
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "Courier-en",
+      "drop_caps": [],
+      "fixed_image_count": 0,
+      "height": 841.89,
+      "human_page_kind": "toc",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 1,
+      "page_id": "Courier-en:p1",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "toc",
+        "editorial"
+      ],
+      "paragraph_count": 33,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 3313,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 2,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 5,
+            "x_ratio": 0.091
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.4635
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "Courier-en",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 841.89,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 2,
+      "page_id": "Courier-en:p2",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "article_opener"
+      ],
+      "paragraph_count": 6,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 682,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.0952
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.6295
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.91
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "Courier-en",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 841.89,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 3,
+      "page_id": "Courier-en:p3",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "photo_spread",
+        "section_divider"
+      ],
+      "paragraph_count": 3,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 76,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 9,
+            "x_ratio": 0.1
+          },
+          {
+            "paragraphs": 5,
+            "x_ratio": 0.3903
+          },
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.5143
+          },
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.6429
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "Courier-en",
+      "drop_caps": [
+        {
+          "decision": "keep",
+          "element_ref": "p4#3",
+          "review_provenance": "HUMAN"
+        }
+      ],
+      "fixed_image_count": 0,
+      "height": 841.89,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 4,
+      "page_id": "Courier-en:p4",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "article_body"
+      ],
+      "paragraph_count": 21,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 3972,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 6,
+            "x_ratio": 0.0828
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.3738
+          },
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.6634
+          },
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.8653
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "Courier-en",
+      "drop_caps": [
+        {
+          "decision": "keep",
+          "element_ref": "p5#5",
+          "review_provenance": "HUMAN"
+        }
+      ],
+      "fixed_image_count": 1,
+      "height": 841.89,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 5,
+      "page_id": "Courier-en:p5",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "article_opener"
+      ],
+      "paragraph_count": 14,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1390,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 8,
+            "x_ratio": 0.0906
+          },
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.3738
+          },
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.6668
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "Courier-en",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 841.89,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 6,
+      "page_id": "Courier-en:p6",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "article_body"
+      ],
+      "paragraph_count": 15,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 2974,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 8,
+            "x_ratio": 0.0918
+          },
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.3786
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.6524
+          },
+          {
+            "paragraphs": 9,
+            "x_ratio": 0.8164
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "Courier-en",
+      "drop_caps": [
+        {
+          "decision": "keep",
+          "element_ref": "p7#8",
+          "review_provenance": "HUMAN"
+        }
+      ],
+      "fixed_image_count": 0,
+      "height": 841.89,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 7,
+      "page_id": "Courier-en:p7",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "article_opener"
+      ],
+      "paragraph_count": 23,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 3696,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 6,
+            "x_ratio": 0.0841
+          },
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.3738
+          },
+          {
+            "paragraphs": 6,
+            "x_ratio": 0.6894
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "Courier-en",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 841.89,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 8,
+      "page_id": "Courier-en:p8",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "article_body"
+      ],
+      "paragraph_count": 16,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 3508,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 1,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.0363
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        576.0,
+        783.0
+      ],
+      "document_id": "Vogue-en",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 783.0,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        576.0,
+        783.0
+      ],
+      "page": 1,
+      "page_id": "Vogue-en:p1",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "advertisement"
+      ],
+      "paragraph_count": 1,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 33,
+      "width": 576.0
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 0,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": []
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        576.0,
+        783.0
+      ],
+      "document_id": "Vogue-en",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 783.0,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        576.0,
+        783.0
+      ],
+      "page": 2,
+      "page_id": "Vogue-en:p2",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "advertisement"
+      ],
+      "paragraph_count": 0,
+      "pure_image_page": true,
+      "rotation": 0,
+      "searchability_class": "PURE_IMAGE",
+      "source_extraction_error": null,
+      "visible_text_characters": 0,
+      "width": 576.0
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 7,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 7,
+            "x_ratio": 0.0918
+          },
+          {
+            "paragraphs": 5,
+            "x_ratio": 0.2531
+          },
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.3933
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.5202
+          },
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.6519
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.7786
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.9578
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        576.0,
+        783.0
+      ],
+      "document_id": "Vogue-en",
+      "drop_caps": [],
+      "fixed_image_count": 3,
+      "height": 783.0,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        576.0,
+        783.0
+      ],
+      "page": 3,
+      "page_id": "Vogue-en:p3",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "toc"
+      ],
+      "paragraph_count": 25,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1939,
+      "width": 576.0
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 11,
+            "x_ratio": 0.0497
+          },
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.5133
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.7377
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        1024.0,
+        768.0
+      ],
+      "document_id": "CERNCourier-en",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 768.0,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        1024.0,
+        768.0
+      ],
+      "page": 1,
+      "page_id": "CERNCourier-en:p1",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "editorial",
+        "front_cover"
+      ],
+      "paragraph_count": 16,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1509,
+      "width": 1024.0
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 8,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 10,
+            "x_ratio": 0.0212
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.1473
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.2795
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.4296
+          },
+          {
+            "paragraphs": 10,
+            "x_ratio": 0.5327
+          },
+          {
+            "paragraphs": 13,
+            "x_ratio": 0.6951
+          },
+          {
+            "paragraphs": 16,
+            "x_ratio": 0.8478
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.9682
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        1024.0,
+        768.0
+      ],
+      "document_id": "CERNCourier-en",
+      "drop_caps": [],
+      "fixed_image_count": 20,
+      "height": 768.0,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        1024.0,
+        768.0
+      ],
+      "page": 2,
+      "page_id": "CERNCourier-en:p2",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "advertisement",
+        "toc"
+      ],
+      "paragraph_count": 55,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 2523,
+      "width": 1024.0
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 7,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 13,
+            "x_ratio": 0.0243
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.1091
+          },
+          {
+            "paragraphs": 7,
+            "x_ratio": 0.2941
+          },
+          {
+            "paragraphs": 10,
+            "x_ratio": 0.5327
+          },
+          {
+            "paragraphs": 5,
+            "x_ratio": 0.6747
+          },
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.8268
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.9676
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        1024.0,
+        768.0
+      ],
+      "document_id": "CERNCourier-en",
+      "drop_caps": [],
+      "fixed_image_count": 14,
+      "height": 768.0,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        1024.0,
+        768.0
+      ],
+      "page": 3,
+      "page_id": "CERNCourier-en:p3",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "advertisement",
+        "article_opener"
+      ],
+      "paragraph_count": 40,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 5588,
+      "width": 1024.0
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 6,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 10,
+            "x_ratio": 0.0353
+          },
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.264
+          },
+          {
+            "paragraphs": 8,
+            "x_ratio": 0.5247
+          },
+          {
+            "paragraphs": 7,
+            "x_ratio": 0.7242
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.8276
+          },
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.9294
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        1024.0,
+        768.0
+      ],
+      "document_id": "CERNCourier-en",
+      "drop_caps": [],
+      "fixed_image_count": 5,
+      "height": 768.0,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        1024.0,
+        768.0
+      ],
+      "page": 4,
+      "page_id": "CERNCourier-en:p4",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "article_body"
+      ],
+      "paragraph_count": 32,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 6694,
+      "width": 1024.0
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 1,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.152
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        607.46,
+        783.0
+      ],
+      "document_id": "AramcoWorld-en-v2",
+      "drop_caps": [],
+      "fixed_image_count": 12,
+      "height": 783.0,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        607.46,
+        783.0
+      ],
+      "page": 1,
+      "page_id": "AramcoWorld-en-v2:p1",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "front_cover"
+      ],
+      "paragraph_count": 1,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 38,
+      "width": 607.46
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 1,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 41,
+            "x_ratio": 0.1116
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        599.54,
+        783.0
+      ],
+      "document_id": "AramcoWorld-en-v2",
+      "drop_caps": [],
+      "fixed_image_count": 7,
+      "height": 783.0,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        599.54,
+        783.0
+      ],
+      "page": 2,
+      "page_id": "AramcoWorld-en-v2:p2",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "masthead"
+      ],
+      "paragraph_count": 41,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1327,
+      "width": 599.54
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.1137
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.2068
+          },
+          {
+            "paragraphs": 11,
+            "x_ratio": 0.4757
+          }
+        ]
+      },
+      "crop_box": [
+        24.0,
+        0.0,
+        631.5,
+        783.0
+      ],
+      "document_id": "AramcoWorld-en-v2",
+      "drop_caps": [],
+      "fixed_image_count": 3,
+      "height": 783.0,
+      "human_page_kind": null,
+      "media_box": [
+        24.0,
+        24.0,
+        631.5,
+        807.0
+      ],
+      "page": 3,
+      "page_id": "AramcoWorld-en-v2:p3",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "toc"
+      ],
+      "paragraph_count": 16,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1422,
+      "width": 607.5
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.1099
+          },
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.2593
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.3508
+          },
+          {
+            "paragraphs": 8,
+            "x_ratio": 0.602
+          }
+        ]
+      },
+      "crop_box": [
+        24.0,
+        0.0,
+        631.5,
+        783.0
+      ],
+      "document_id": "AramcoWorld-en-v2",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 783.0,
+      "human_page_kind": null,
+      "media_box": [
+        24.0,
+        24.0,
+        631.5,
+        807.0
+      ],
+      "page": 4,
+      "page_id": "AramcoWorld-en-v2:p4",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "article_body"
+      ],
+      "paragraph_count": 16,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1610,
+      "width": 607.5
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 12,
+            "x_ratio": 0.0847
+          },
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.4296
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.7835
+          }
+        ]
+      },
+      "crop_box": [
+        24.0,
+        0.0,
+        631.5,
+        783.0
+      ],
+      "document_id": "AramcoWorld-en-v2",
+      "drop_caps": [],
+      "fixed_image_count": 6,
+      "height": 783.0,
+      "human_page_kind": null,
+      "media_box": [
+        24.0,
+        24.0,
+        631.5,
+        807.0
+      ],
+      "page": 5,
+      "page_id": "AramcoWorld-en-v2:p5",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "article_opener"
+      ],
+      "paragraph_count": 17,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 3122,
+      "width": 607.5
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.0889
+          },
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.2782
+          },
+          {
+            "paragraphs": 7,
+            "x_ratio": 0.6
+          }
+        ]
+      },
+      "crop_box": [
+        24.0,
+        0.0,
+        631.5,
+        783.0
+      ],
+      "document_id": "AramcoWorld-en-v2",
+      "drop_caps": [],
+      "fixed_image_count": 2,
+      "height": 783.0,
+      "human_page_kind": null,
+      "media_box": [
+        24.0,
+        24.0,
+        631.5,
+        807.0
+      ],
+      "page": 6,
+      "page_id": "AramcoWorld-en-v2:p6",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "article_body"
+      ],
+      "paragraph_count": 12,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 3091,
+      "width": 607.5
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 6,
+            "x_ratio": 0.0819
+          },
+          {
+            "paragraphs": 7,
+            "x_ratio": 0.4413
+          },
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.5543
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.7836
+          }
+        ]
+      },
+      "crop_box": [
+        24.0,
+        0.0,
+        631.5,
+        783.0
+      ],
+      "document_id": "AramcoWorld-en-v2",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 783.0,
+      "human_page_kind": null,
+      "media_box": [
+        24.0,
+        24.0,
+        631.5,
+        807.0
+      ],
+      "page": 7,
+      "page_id": "AramcoWorld-en-v2:p7",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "article_body"
+      ],
+      "paragraph_count": 19,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 2352,
+      "width": 607.5
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 39,
+            "x_ratio": 0.0889
+          },
+          {
+            "paragraphs": 11,
+            "x_ratio": 0.1847
+          },
+          {
+            "paragraphs": 8,
+            "x_ratio": 0.5786
+          }
+        ]
+      },
+      "crop_box": [
+        24.0,
+        0.0,
+        631.5,
+        783.0
+      ],
+      "document_id": "AramcoWorld-en-v2",
+      "drop_caps": [],
+      "fixed_image_count": 6,
+      "height": 783.0,
+      "human_page_kind": null,
+      "media_box": [
+        24.0,
+        24.0,
+        631.5,
+        807.0
+      ],
+      "page": 8,
+      "page_id": "AramcoWorld-en-v2:p8",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "article_body"
+      ],
+      "paragraph_count": 58,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 4618,
+      "width": 607.5
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 5,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 9,
+            "x_ratio": 0.1508
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.3376
+          },
+          {
+            "paragraphs": 41,
+            "x_ratio": 0.4616
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.6298
+          },
+          {
+            "paragraphs": 40,
+            "x_ratio": 0.7163
+          }
+        ]
+      },
+      "crop_box": [
+        24.0,
+        0.0,
+        631.5,
+        783.0
+      ],
+      "document_id": "AramcoWorld-en-v2",
+      "drop_caps": [],
+      "fixed_image_count": 39,
+      "height": 783.0,
+      "human_page_kind": null,
+      "media_box": [
+        24.0,
+        24.0,
+        631.5,
+        807.0
+      ],
+      "page": 9,
+      "page_id": "AramcoWorld-en-v2:p9",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "article_body"
+      ],
+      "paragraph_count": 92,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 3463,
+      "width": 607.5
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.0547
+          },
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.4384
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.6138
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.8205
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        576.0,
+        774.0
+      ],
+      "document_id": "FD-en-v2",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 774.0,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        576.0,
+        774.0
+      ],
+      "page": 1,
+      "page_id": "FD-en-v2:p1",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "front_cover"
+      ],
+      "paragraph_count": 11,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 212,
+      "width": 576.0
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.0455
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.1887
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.3363
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.8462
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        576.0,
+        774.0
+      ],
+      "document_id": "FD-en-v2",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 774.0,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        576.0,
+        774.0
+      ],
+      "page": 2,
+      "page_id": "FD-en-v2:p2",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "advertisement"
+      ],
+      "paragraph_count": 8,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 735,
+      "width": 576.0
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 6,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 9,
+            "x_ratio": 0.0795
+          },
+          {
+            "paragraphs": 7,
+            "x_ratio": 0.3755
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.4958
+          },
+          {
+            "paragraphs": 6,
+            "x_ratio": 0.6716
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.7699
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.9127
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        576.0,
+        774.0
+      ],
+      "document_id": "FD-en-v2",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 774.0,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        576.0,
+        774.0
+      ],
+      "page": 3,
+      "page_id": "FD-en-v2:p3",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "toc"
+      ],
+      "paragraph_count": 26,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1435,
+      "width": 576.0
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 1,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.0626
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        576.0,
+        774.0
+      ],
+      "document_id": "FD-en-v2",
+      "drop_caps": [],
+      "fixed_image_count": 2,
+      "height": 774.0,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        576.0,
+        774.0
+      ],
+      "page": 4,
+      "page_id": "FD-en-v2:p4",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "advertisement"
+      ],
+      "paragraph_count": 3,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 134,
+      "width": 576.0
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 5,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 5,
+            "x_ratio": 0.0948
+          },
+          {
+            "paragraphs": 6,
+            "x_ratio": 0.2611
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.3982
+          },
+          {
+            "paragraphs": 16,
+            "x_ratio": 0.5786
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.7324
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        576.0,
+        774.0
+      ],
+      "document_id": "FD-en-v2",
+      "drop_caps": [],
+      "fixed_image_count": 13,
+      "height": 774.0,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        576.0,
+        774.0
+      ],
+      "page": 5,
+      "page_id": "FD-en-v2:p5",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "masthead"
+      ],
+      "paragraph_count": 30,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1679,
+      "width": 576.0
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 7,
+            "x_ratio": 0.0664
+          },
+          {
+            "paragraphs": 5,
+            "x_ratio": 0.3724
+          },
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.6829
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        576.0,
+        774.0
+      ],
+      "document_id": "FD-en-v2",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 774.0,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        576.0,
+        774.0
+      ],
+      "page": 6,
+      "page_id": "FD-en-v2:p6",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "article_opener"
+      ],
+      "paragraph_count": 15,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1975,
+      "width": 576.0
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 13,
+            "x_ratio": 0.1098
+          },
+          {
+            "paragraphs": 15,
+            "x_ratio": 0.4243
+          },
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.7351
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        576.0,
+        774.0
+      ],
+      "document_id": "FD-en-v2",
+      "drop_caps": [],
+      "fixed_image_count": 4,
+      "height": 774.0,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        576.0,
+        774.0
+      ],
+      "page": 7,
+      "page_id": "FD-en-v2:p7",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "infographic",
+        "sidebar_heavy"
+      ],
+      "paragraph_count": 32,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1074,
+      "width": 576.0
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 6,
+            "x_ratio": 0.0629
+          },
+          {
+            "paragraphs": 6,
+            "x_ratio": 0.6624
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.9436
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        576.0,
+        774.0
+      ],
+      "document_id": "FD-en-v2",
+      "drop_caps": [
+        {
+          "decision": "keep",
+          "element_ref": "p8#9",
+          "review_provenance": "HUMAN"
+        }
+      ],
+      "fixed_image_count": 2,
+      "height": 774.0,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        576.0,
+        774.0
+      ],
+      "page": 8,
+      "page_id": "FD-en-v2:p8",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "article_opener"
+      ],
+      "paragraph_count": 13,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1798,
+      "width": 576.0
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 15,
+            "x_ratio": 0.064
+          },
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.5053
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.7706
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.9436
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        576.0,
+        774.0
+      ],
+      "document_id": "FD-en-v2",
+      "drop_caps": [],
+      "fixed_image_count": 2,
+      "height": 774.0,
+      "human_page_kind": null,
+      "media_box": [
+        0.0,
+        0.0,
+        576.0,
+        774.0
+      ],
+      "page": 9,
+      "page_id": "FD-en-v2:p9",
+      "page_kind_review_provenance": null,
+      "page_labels": [
+        "article_opener"
+      ],
+      "paragraph_count": 21,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 2877,
+      "width": 576.0
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 5,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 5,
+            "x_ratio": 0.0482
+          },
+          {
+            "paragraphs": 30,
+            "x_ratio": 0.131
+          },
+          {
+            "paragraphs": 35,
+            "x_ratio": 0.509
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.6805
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.8789
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "Courier-zh",
+      "drop_caps": [],
+      "fixed_image_count": 0,
+      "height": 841.89,
+      "human_page_kind": "toc",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 1,
+      "page_id": "Courier-zh:p1",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "toc",
+        "editorial"
+      ],
+      "paragraph_count": 72,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1643,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 2,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 13,
+            "x_ratio": 0.0933
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.4635
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "Courier-zh",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 841.89,
+      "human_page_kind": "article_opener",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 2,
+      "page_id": "Courier-zh:p2",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_opener"
+      ],
+      "paragraph_count": 14,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 312,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.0952
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.727
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.9092
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "Courier-zh",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 841.89,
+      "human_page_kind": "photo_spread",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 3,
+      "page_id": "Courier-zh:p3",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "photo_spread"
+      ],
+      "paragraph_count": 3,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 46,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 39,
+            "x_ratio": 0.1025
+          },
+          {
+            "paragraphs": 9,
+            "x_ratio": 0.3939
+          },
+          {
+            "paragraphs": 15,
+            "x_ratio": 0.5179
+          },
+          {
+            "paragraphs": 22,
+            "x_ratio": 0.6496
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "Courier-zh",
+      "drop_caps": [],
+      "fixed_image_count": 0,
+      "height": 841.89,
+      "human_page_kind": "article_body",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 4,
+      "page_id": "Courier-zh:p4",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_body"
+      ],
+      "paragraph_count": 85,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1552,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 14,
+            "x_ratio": 0.0901
+          },
+          {
+            "paragraphs": 8,
+            "x_ratio": 0.3777
+          },
+          {
+            "paragraphs": 8,
+            "x_ratio": 0.6562
+          },
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.7493
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "Courier-zh",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 841.89,
+      "human_page_kind": "article_opener",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 5,
+      "page_id": "Courier-zh:p5",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_opener"
+      ],
+      "paragraph_count": 33,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 617,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 21,
+            "x_ratio": 0.0902
+          },
+          {
+            "paragraphs": 26,
+            "x_ratio": 0.3762
+          },
+          {
+            "paragraphs": 9,
+            "x_ratio": 0.6571
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "Courier-zh",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 841.89,
+      "human_page_kind": "article_body",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 6,
+      "page_id": "Courier-zh:p6",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_body"
+      ],
+      "paragraph_count": 56,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1050,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 34,
+            "x_ratio": 0.0972
+          },
+          {
+            "paragraphs": 18,
+            "x_ratio": 0.3766
+          },
+          {
+            "paragraphs": 19,
+            "x_ratio": 0.654
+          },
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.7907
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "Courier-zh",
+      "drop_caps": [],
+      "fixed_image_count": 0,
+      "height": 841.89,
+      "human_page_kind": "article_opener",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 7,
+      "page_id": "Courier-zh:p7",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_opener"
+      ],
+      "paragraph_count": 75,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1276,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 27,
+            "x_ratio": 0.0951
+          },
+          {
+            "paragraphs": 26,
+            "x_ratio": 0.3747
+          },
+          {
+            "paragraphs": 29,
+            "x_ratio": 0.6581
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.7539
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "Courier-zh",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 841.89,
+      "human_page_kind": "article_body",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 8,
+      "page_id": "Courier-zh:p8",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_body"
+      ],
+      "paragraph_count": 83,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1395,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 6,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 34,
+            "x_ratio": 0.0433
+          },
+          {
+            "paragraphs": 14,
+            "x_ratio": 0.1763
+          },
+          {
+            "paragraphs": 24,
+            "x_ratio": 0.5687
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.6701
+          },
+          {
+            "paragraphs": 25,
+            "x_ratio": 0.7637
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.9314
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        1031.8101,
+        728.504
+      ],
+      "document_id": "HuaweiTech-zh",
+      "drop_caps": [],
+      "fixed_image_count": 5,
+      "height": 728.504,
+      "human_page_kind": "article_opener",
+      "media_box": [
+        0.0,
+        0.0,
+        1031.8101,
+        728.504
+      ],
+      "page": 1,
+      "page_id": "HuaweiTech-zh:p1",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "masthead",
+        "article_opener"
+      ],
+      "paragraph_count": 100,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1781,
+      "width": 1031.8101
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 7,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 7,
+            "x_ratio": 0.0493
+          },
+          {
+            "paragraphs": 14,
+            "x_ratio": 0.2437
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.3397
+          },
+          {
+            "paragraphs": 8,
+            "x_ratio": 0.447
+          },
+          {
+            "paragraphs": 7,
+            "x_ratio": 0.5503
+          },
+          {
+            "paragraphs": 12,
+            "x_ratio": 0.7525
+          },
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.9484
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        1031.8101,
+        728.504
+      ],
+      "document_id": "HuaweiTech-zh",
+      "drop_caps": [],
+      "fixed_image_count": 0,
+      "height": 728.504,
+      "human_page_kind": "toc",
+      "media_box": [
+        0.0,
+        0.0,
+        1031.8101,
+        728.504
+      ],
+      "page": 2,
+      "page_id": "HuaweiTech-zh:p2",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "toc"
+      ],
+      "paragraph_count": 53,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1250,
+      "width": 1031.8101
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 2,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.5687
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.9382
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        1031.8101,
+        728.504
+      ],
+      "document_id": "HuaweiTech-zh",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 728.504,
+      "human_page_kind": "photo_spread",
+      "media_box": [
+        0.0,
+        0.0,
+        1031.8101,
+        728.504
+      ],
+      "page": 3,
+      "page_id": "HuaweiTech-zh:p3",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "photo_spread"
+      ],
+      "paragraph_count": 3,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 38,
+      "width": 1031.8101
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.0512
+          },
+          {
+            "paragraphs": 6,
+            "x_ratio": 0.1996
+          },
+          {
+            "paragraphs": 23,
+            "x_ratio": 0.571
+          },
+          {
+            "paragraphs": 22,
+            "x_ratio": 0.7621
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        1031.8101,
+        728.504
+      ],
+      "document_id": "HuaweiTech-zh",
+      "drop_caps": [],
+      "fixed_image_count": 3,
+      "height": 728.504,
+      "human_page_kind": "article_opener",
+      "media_box": [
+        0.0,
+        0.0,
+        1031.8101,
+        728.504
+      ],
+      "page": 4,
+      "page_id": "HuaweiTech-zh:p4",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_opener",
+        "article_body"
+      ],
+      "paragraph_count": 55,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1111,
+      "width": 1031.8101
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 35,
+            "x_ratio": 0.0544
+          },
+          {
+            "paragraphs": 36,
+            "x_ratio": 0.25
+          },
+          {
+            "paragraphs": 22,
+            "x_ratio": 0.5687
+          },
+          {
+            "paragraphs": 15,
+            "x_ratio": 0.7637
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        1031.8101,
+        728.504
+      ],
+      "document_id": "HuaweiTech-zh",
+      "drop_caps": [],
+      "fixed_image_count": 2,
+      "height": 728.504,
+      "human_page_kind": "article_body",
+      "media_box": [
+        0.0,
+        0.0,
+        1031.8101,
+        728.504
+      ],
+      "page": 5,
+      "page_id": "HuaweiTech-zh:p5",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_body"
+      ],
+      "paragraph_count": 108,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 2295,
+      "width": 1031.8101
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 6,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 23,
+            "x_ratio": 0.0591
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.1519
+          },
+          {
+            "paragraphs": 23,
+            "x_ratio": 0.2569
+          },
+          {
+            "paragraphs": 37,
+            "x_ratio": 0.5788
+          },
+          {
+            "paragraphs": 24,
+            "x_ratio": 0.7701
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.8732
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        1031.8101,
+        728.504
+      ],
+      "document_id": "HuaweiTech-zh",
+      "drop_caps": [],
+      "fixed_image_count": 2,
+      "height": 728.504,
+      "human_page_kind": "article_opener",
+      "media_box": [
+        0.0,
+        0.0,
+        1031.8101,
+        728.504
+      ],
+      "page": 6,
+      "page_id": "HuaweiTech-zh:p6",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_opener",
+        "article_body"
+      ],
+      "paragraph_count": 110,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1951,
+      "width": 1031.8101
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 5,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.0658
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.3903
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.5226
+          },
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.8227
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.9186
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "ABB-zh",
+      "drop_caps": [],
+      "fixed_image_count": 3,
+      "height": 841.89,
+      "human_page_kind": "front_cover",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 1,
+      "page_id": "ABB-zh:p1",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "front_cover"
+      ],
+      "paragraph_count": 9,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 60,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.0714
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.2476
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.3967
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.8379
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "ABB-zh",
+      "drop_caps": [],
+      "fixed_image_count": 3,
+      "height": 841.89,
+      "human_page_kind": "toc",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 2,
+      "page_id": "ABB-zh:p2",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "toc"
+      ],
+      "paragraph_count": 7,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 30,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 7,
+            "x_ratio": 0.0952
+          },
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.2381
+          },
+          {
+            "paragraphs": 6,
+            "x_ratio": 0.5714
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "ABB-zh",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 841.89,
+      "human_page_kind": "toc",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 3,
+      "page_id": "ABB-zh:p3",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "toc"
+      ],
+      "paragraph_count": 16,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 511,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 1,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.0714
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "ABB-zh",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 841.89,
+      "human_page_kind": "section_divider",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 4,
+      "page_id": "ABB-zh:p4",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "section_divider"
+      ],
+      "paragraph_count": 2,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 138,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.0952
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.2381
+          },
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.3809
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "ABB-zh",
+      "drop_caps": [],
+      "fixed_image_count": 3,
+      "height": 841.89,
+      "human_page_kind": "editorial",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 5,
+      "page_id": "ABB-zh:p5",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "editorial"
+      ],
+      "paragraph_count": 6,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 284,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 2,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.0633
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.7173
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "ABB-zh",
+      "drop_caps": [],
+      "fixed_image_count": 2,
+      "height": 841.89,
+      "human_page_kind": "section_divider",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 6,
+      "page_id": "ABB-zh:p6",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "section_divider"
+      ],
+      "paragraph_count": 3,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 16,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.2381
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.4164
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.5952
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "ABB-zh",
+      "drop_caps": [],
+      "fixed_image_count": 3,
+      "height": 841.89,
+      "human_page_kind": "toc",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 7,
+      "page_id": "ABB-zh:p7",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "toc"
+      ],
+      "paragraph_count": 5,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 466,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 2,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 6,
+            "x_ratio": 0.131
+          },
+          {
+            "paragraphs": 5,
+            "x_ratio": 0.5
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "ABB-zh",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 841.89,
+      "human_page_kind": "article_opener",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 8,
+      "page_id": "ABB-zh:p8",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_opener"
+      ],
+      "paragraph_count": 11,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 604,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 5,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 9,
+            "x_ratio": 0.1852
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.3982
+          },
+          {
+            "paragraphs": 5,
+            "x_ratio": 0.5308
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.6529
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.7331
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "ABB-zh",
+      "drop_caps": [],
+      "fixed_image_count": 0,
+      "height": 841.89,
+      "human_page_kind": "article_opener",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 9,
+      "page_id": "ABB-zh:p9",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_opener",
+        "infographic"
+      ],
+      "paragraph_count": 18,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 824,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.0605
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.2962
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.8532
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "bull-zh",
+      "drop_caps": [],
+      "fixed_image_count": 6036,
+      "height": 841.89,
+      "human_page_kind": "front_cover",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 1,
+      "page_id": "bull-zh:p1",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "front_cover"
+      ],
+      "paragraph_count": 7,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 131,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 25,
+            "x_ratio": 0.0717
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.1774
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.3162
+          },
+          {
+            "paragraphs": 29,
+            "x_ratio": 0.4951
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "bull-zh",
+      "drop_caps": [],
+      "fixed_image_count": 6042,
+      "height": 841.89,
+      "human_page_kind": "masthead",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 2,
+      "page_id": "bull-zh:p2",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "masthead"
+      ],
+      "paragraph_count": 57,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1130,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 10,
+            "x_ratio": 0.0525
+          },
+          {
+            "paragraphs": 5,
+            "x_ratio": 0.4059
+          },
+          {
+            "paragraphs": 5,
+            "x_ratio": 0.7524
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.8842
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "bull-zh",
+      "drop_caps": [],
+      "fixed_image_count": 4,
+      "height": 841.89,
+      "human_page_kind": "editorial",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 3,
+      "page_id": "bull-zh:p3",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "editorial"
+      ],
+      "paragraph_count": 21,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1132,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.0546
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.1935
+          },
+          {
+            "paragraphs": 10,
+            "x_ratio": 0.4309
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "bull-zh",
+      "drop_caps": [],
+      "fixed_image_count": 13,
+      "height": 841.89,
+      "human_page_kind": "toc",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 4,
+      "page_id": "bull-zh:p4",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "toc"
+      ],
+      "paragraph_count": 14,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 153,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 8,
+            "x_ratio": 0.1342
+          },
+          {
+            "paragraphs": 5,
+            "x_ratio": 0.4048
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.7217
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.8849
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "bull-zh",
+      "drop_caps": [],
+      "fixed_image_count": 3,
+      "height": 841.89,
+      "human_page_kind": "toc",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 5,
+      "page_id": "bull-zh:p5",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "toc"
+      ],
+      "paragraph_count": 15,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 177,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.0636
+          },
+          {
+            "paragraphs": 7,
+            "x_ratio": 0.302
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.7715
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "bull-zh",
+      "drop_caps": [],
+      "fixed_image_count": 6,
+      "height": 841.89,
+      "human_page_kind": "article_opener",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 6,
+      "page_id": "bull-zh:p6",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "infographic",
+        "article_opener"
+      ],
+      "paragraph_count": 11,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 219,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 7,
+            "x_ratio": 0.0636
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.7217
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.8765
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "bull-zh",
+      "drop_caps": [],
+      "fixed_image_count": 6,
+      "height": 841.89,
+      "human_page_kind": "article_body",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 7,
+      "page_id": "bull-zh:p7",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "infographic",
+        "article_body"
+      ],
+      "paragraph_count": 9,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 209,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.0481
+          },
+          {
+            "paragraphs": 7,
+            "x_ratio": 0.2857
+          },
+          {
+            "paragraphs": 5,
+            "x_ratio": 0.6333
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "bull-zh",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 841.89,
+      "human_page_kind": "article_opener",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 8,
+      "page_id": "bull-zh:p8",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_opener"
+      ],
+      "paragraph_count": 16,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 855,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 7,
+            "x_ratio": 0.0626
+          },
+          {
+            "paragraphs": 7,
+            "x_ratio": 0.4048
+          },
+          {
+            "paragraphs": 8,
+            "x_ratio": 0.7457
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.8765
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "bull-zh",
+      "drop_caps": [],
+      "fixed_image_count": 0,
+      "height": 841.89,
+      "human_page_kind": "article_body",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 9,
+      "page_id": "bull-zh:p9",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_body"
+      ],
+      "paragraph_count": 23,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1414,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 2,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.0725
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.3451
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        581.102,
+        779.528
+      ],
+      "document_id": "fd-zh",
+      "drop_caps": [],
+      "fixed_image_count": 6,
+      "height": 779.528,
+      "human_page_kind": "front_cover",
+      "media_box": [
+        0.0,
+        0.0,
+        581.102,
+        779.528
+      ],
+      "page": 1,
+      "page_id": "fd-zh:p1",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "front_cover"
+      ],
+      "paragraph_count": 5,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 48,
+      "width": 581.102
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 34,
+            "x_ratio": 0.0361
+          },
+          {
+            "paragraphs": 16,
+            "x_ratio": 0.3315
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.4687
+          },
+          {
+            "paragraphs": 5,
+            "x_ratio": 0.7451
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        581.102,
+        779.528
+      ],
+      "document_id": "fd-zh",
+      "drop_caps": [],
+      "fixed_image_count": 6,
+      "height": 779.528,
+      "human_page_kind": "toc",
+      "media_box": [
+        0.0,
+        0.0,
+        581.102,
+        779.528
+      ],
+      "page": 2,
+      "page_id": "fd-zh:p2",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "toc",
+        "masthead"
+      ],
+      "paragraph_count": 57,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1759,
+      "width": 581.102
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 5,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 13,
+            "x_ratio": 0.0889
+          },
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.3793
+          },
+          {
+            "paragraphs": 10,
+            "x_ratio": 0.5382
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.7436
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.8833
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        581.102,
+        779.528
+      ],
+      "document_id": "fd-zh",
+      "drop_caps": [],
+      "fixed_image_count": 7,
+      "height": 779.528,
+      "human_page_kind": "editorial",
+      "media_box": [
+        0.0,
+        0.0,
+        581.102,
+        779.528
+      ],
+      "page": 3,
+      "page_id": "fd-zh:p3",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "toc",
+        "editorial"
+      ],
+      "paragraph_count": 30,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 2172,
+      "width": 581.102
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.0823
+          },
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.2891
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.6363
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        581.102,
+        779.528
+      ],
+      "document_id": "fd-zh",
+      "drop_caps": [],
+      "fixed_image_count": 2,
+      "height": 779.528,
+      "human_page_kind": "article_opener",
+      "media_box": [
+        0.0,
+        0.0,
+        581.102,
+        779.528
+      ],
+      "page": 4,
+      "page_id": "fd-zh:p4",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_opener"
+      ],
+      "paragraph_count": 8,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 512,
+      "width": 581.102
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 6,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 26,
+            "x_ratio": 0.0992
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.2683
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.3668
+          },
+          {
+            "paragraphs": 5,
+            "x_ratio": 0.5155
+          },
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.677
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.7828
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        581.102,
+        779.528
+      ],
+      "document_id": "fd-zh",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 779.528,
+      "human_page_kind": "article_body",
+      "media_box": [
+        0.0,
+        0.0,
+        581.102,
+        779.528
+      ],
+      "page": 5,
+      "page_id": "fd-zh:p5",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_body",
+        "infographic"
+      ],
+      "paragraph_count": 39,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1727,
+      "width": 581.102
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 16,
+            "x_ratio": 0.0972
+          },
+          {
+            "paragraphs": 6,
+            "x_ratio": 0.2886
+          },
+          {
+            "paragraphs": 8,
+            "x_ratio": 0.5155
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        581.102,
+        779.528
+      ],
+      "document_id": "fd-zh",
+      "drop_caps": [],
+      "fixed_image_count": 0,
+      "height": 779.528,
+      "human_page_kind": "article_body",
+      "media_box": [
+        0.0,
+        0.0,
+        581.102,
+        779.528
+      ],
+      "page": 6,
+      "page_id": "fd-zh:p6",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_body"
+      ],
+      "paragraph_count": 30,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 1883,
+      "width": 581.102
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 2,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.0698
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.186
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        609.449,
+        790.866
+      ],
+      "document_id": "ITU-zh",
+      "drop_caps": [],
+      "fixed_image_count": 2,
+      "height": 790.866,
+      "human_page_kind": "front_cover",
+      "media_box": [
+        0.0,
+        0.0,
+        609.449,
+        790.866
+      ],
+      "page": 1,
+      "page_id": "ITU-zh:p1",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "front_cover"
+      ],
+      "paragraph_count": 3,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 52,
+      "width": 609.449
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 18,
+            "x_ratio": 0.0912
+          },
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.1836
+          },
+          {
+            "paragraphs": 5,
+            "x_ratio": 0.7261
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.9557
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        609.449,
+        790.866
+      ],
+      "document_id": "ITU-zh",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 790.866,
+      "human_page_kind": "editorial",
+      "media_box": [
+        0.0,
+        0.0,
+        609.449,
+        790.866
+      ],
+      "page": 2,
+      "page_id": "ITU-zh:p2",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "editorial"
+      ],
+      "paragraph_count": 28,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 467,
+      "width": 609.449
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 17,
+            "x_ratio": 0.1149
+          },
+          {
+            "paragraphs": 10,
+            "x_ratio": 0.6695
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.9557
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        609.449,
+        790.866
+      ],
+      "document_id": "ITU-zh",
+      "drop_caps": [],
+      "fixed_image_count": 2,
+      "height": 790.866,
+      "human_page_kind": "toc",
+      "media_box": [
+        0.0,
+        0.0,
+        609.449,
+        790.866
+      ],
+      "page": 3,
+      "page_id": "ITU-zh:p3",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "toc",
+        "masthead"
+      ],
+      "paragraph_count": 29,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 714,
+      "width": 609.449
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.0415
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.2794
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.6768
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.9557
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        609.449,
+        790.866
+      ],
+      "document_id": "ITU-zh",
+      "drop_caps": [],
+      "fixed_image_count": 4,
+      "height": 790.866,
+      "human_page_kind": "article_opener",
+      "media_box": [
+        0.0,
+        0.0,
+        609.449,
+        790.866
+      ],
+      "page": 4,
+      "page_id": "ITU-zh:p4",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_opener"
+      ],
+      "paragraph_count": 9,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 131,
+      "width": 609.449
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 6,
+            "x_ratio": 0.0998
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.3505
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.9557
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        609.449,
+        790.866
+      ],
+      "document_id": "ITU-zh",
+      "drop_caps": [],
+      "fixed_image_count": 2,
+      "height": 790.866,
+      "human_page_kind": "photo_spread",
+      "media_box": [
+        0.0,
+        0.0,
+        609.449,
+        790.866
+      ],
+      "page": 5,
+      "page_id": "ITU-zh:p5",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "photo_spread"
+      ],
+      "paragraph_count": 10,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 121,
+      "width": 609.449
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 8,
+            "x_ratio": 0.0824
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.2726
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.5605
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.9557
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        609.449,
+        790.866
+      ],
+      "document_id": "ITU-zh",
+      "drop_caps": [],
+      "fixed_image_count": 2,
+      "height": 790.866,
+      "human_page_kind": "photo_spread",
+      "media_box": [
+        0.0,
+        0.0,
+        609.449,
+        790.866
+      ],
+      "page": 6,
+      "page_id": "ITU-zh:p6",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "photo_spread"
+      ],
+      "paragraph_count": 13,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 221,
+      "width": 609.449
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 5,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.0322
+          },
+          {
+            "paragraphs": 13,
+            "x_ratio": 0.1163
+          },
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.2073
+          },
+          {
+            "paragraphs": 13,
+            "x_ratio": 0.493
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.9512
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        609.449,
+        790.866
+      ],
+      "document_id": "ITU-zh",
+      "drop_caps": [],
+      "fixed_image_count": 1,
+      "height": 790.866,
+      "human_page_kind": "article_opener",
+      "media_box": [
+        0.0,
+        0.0,
+        609.449,
+        790.866
+      ],
+      "page": 7,
+      "page_id": "ITU-zh:p7",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_opener"
+      ],
+      "paragraph_count": 33,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 511,
+      "width": 609.449
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 24,
+            "x_ratio": 0.114
+          },
+          {
+            "paragraphs": 15,
+            "x_ratio": 0.5163
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.9512
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        609.449,
+        790.866
+      ],
+      "document_id": "ITU-zh",
+      "drop_caps": [],
+      "fixed_image_count": 3,
+      "height": 790.866,
+      "human_page_kind": "article_body",
+      "media_box": [
+        0.0,
+        0.0,
+        609.449,
+        790.866
+      ],
+      "page": 8,
+      "page_id": "ITU-zh:p8",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_body",
+        "sidebar_heavy"
+      ],
+      "paragraph_count": 41,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 687,
+      "width": 609.449
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 1,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.071
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "WIPO-zh",
+      "drop_caps": [],
+      "fixed_image_count": 2,
+      "height": 841.89,
+      "human_page_kind": "article_opener",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 1,
+      "page_id": "WIPO-zh:p1",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_opener"
+      ],
+      "paragraph_count": 3,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 133,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 20,
+            "x_ratio": 0.2179
+          },
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.3171
+          },
+          {
+            "paragraphs": 21,
+            "x_ratio": 0.5855
+          },
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.9243
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "WIPO-zh",
+      "drop_caps": [],
+      "fixed_image_count": 3,
+      "height": 841.89,
+      "human_page_kind": "article_body",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 2,
+      "page_id": "WIPO-zh:p2",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_body"
+      ],
+      "paragraph_count": 46,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 854,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 3,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.0679
+          },
+          {
+            "paragraphs": 17,
+            "x_ratio": 0.3583
+          },
+          {
+            "paragraphs": 9,
+            "x_ratio": 0.6566
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "WIPO-zh",
+      "drop_caps": [],
+      "fixed_image_count": 3,
+      "height": 841.89,
+      "human_page_kind": "article_body",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 3,
+      "page_id": "WIPO-zh:p3",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_body"
+      ],
+      "paragraph_count": 27,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 458,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 2,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 2,
+            "x_ratio": 0.1089
+          },
+          {
+            "paragraphs": 3,
+            "x_ratio": 0.9406
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "WIPO-zh",
+      "drop_caps": [],
+      "fixed_image_count": 2,
+      "height": 841.89,
+      "human_page_kind": "photo_spread",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 4,
+      "page_id": "WIPO-zh:p4",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "photo_spread"
+      ],
+      "paragraph_count": 5,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 42,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 2,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.0528
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.3631
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "WIPO-zh",
+      "drop_caps": [],
+      "fixed_image_count": 2,
+      "height": 841.89,
+      "human_page_kind": "article_opener",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 5,
+      "page_id": "WIPO-zh:p5",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_opener"
+      ],
+      "paragraph_count": 5,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 169,
+      "width": 595.276
+    },
+    {
+      "base_grid_candidate": {
+        "column_count_candidate": 4,
+        "method": "paragraph_x_anchor_clusters",
+        "x_anchors": [
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.128
+          },
+          {
+            "paragraphs": 20,
+            "x_ratio": 0.5101
+          },
+          {
+            "paragraphs": 4,
+            "x_ratio": 0.6224
+          },
+          {
+            "paragraphs": 1,
+            "x_ratio": 0.9171
+          }
+        ]
+      },
+      "crop_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "document_id": "WIPO-zh",
+      "drop_caps": [],
+      "fixed_image_count": 2,
+      "height": 841.89,
+      "human_page_kind": "article_body",
+      "media_box": [
+        0.0,
+        0.0,
+        595.276,
+        841.89
+      ],
+      "page": 6,
+      "page_id": "WIPO-zh:p6",
+      "page_kind_review_provenance": "HUMAN",
+      "page_labels": [
+        "article_body"
+      ],
+      "paragraph_count": 26,
+      "pure_image_page": false,
+      "rotation": 0,
+      "searchability_class": "TEXT_PRESENT",
+      "source_extraction_error": null,
+      "visible_text_characters": 550,
+      "width": 595.276
+    }
+  ],
+  "schema_version": 1,
+  "stage": "E01/P03"
+}
