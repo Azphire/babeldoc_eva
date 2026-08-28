@@ -1,0 +1,171 @@
+{
+  "babeldoc_cli": {
+    "entry_point": "babeldoc.main:cli",
+    "entry_point_declared": true,
+    "error": null,
+    "parameters": {
+      "glossary": {
+        "action": "store",
+        "default": null,
+        "dest": "glossary_files",
+        "option_strings": [
+          "--glossary-files"
+        ],
+        "required": false,
+        "status": "EXPOSED"
+      },
+      "input": {
+        "action": "append",
+        "default": null,
+        "dest": "files",
+        "option_strings": [
+          "--files"
+        ],
+        "required": false,
+        "status": "EXPOSED"
+      },
+      "model": {
+        "action": "store",
+        "default": "gpt-4o-mini",
+        "dest": "openai_model",
+        "option_strings": [
+          "--openai-model"
+        ],
+        "required": false,
+        "status": "EXPOSED"
+      },
+      "output_directory": {
+        "action": "store",
+        "default": null,
+        "dest": "output",
+        "option_strings": [
+          "--output",
+          "-o"
+        ],
+        "required": false,
+        "status": "EXPOSED"
+      },
+      "target_language": {
+        "action": "store",
+        "default": "zh",
+        "dest": "lang_out",
+        "option_strings": [
+          "--lang-out",
+          "-lo"
+        ],
+        "required": false,
+        "status": "EXPOSED"
+      },
+      "tracking_debug_trigger": {
+        "action": "store_true",
+        "default": null,
+        "dest": "debug",
+        "option_strings": [
+          "--debug"
+        ],
+        "required": false,
+        "status": "EXPOSED"
+      },
+      "tracking_working_directory": {
+        "action": "store",
+        "default": null,
+        "dest": "working_dir",
+        "option_strings": [
+          "--working-dir"
+        ],
+        "required": false,
+        "status": "EXPOSED"
+      }
+    },
+    "probe_mode": "read-only AST inspection of create_parser declarations; CLI execution was not invoked",
+    "status": "AVAILABLE"
+  },
+  "glossary_from_csv": {
+    "adaptation": "lossless CSV serialization only; Glossary implementation is reused unchanged",
+    "class_method": "babeldoc.glossary.Glossary.from_csv",
+    "human_decision_format": "JSON source-to-target mappings",
+    "human_terms_loadable": true,
+    "input_contract": "CSV columns source,target,tgt_lng",
+    "per_sample": [
+      {
+        "input_terms": 14,
+        "lossless_csv_compatible": true,
+        "sample": "Courier-en"
+      },
+      {
+        "input_terms": 5,
+        "lossless_csv_compatible": true,
+        "sample": "FD-en-v2"
+      },
+      {
+        "input_terms": 9,
+        "lossless_csv_compatible": true,
+        "sample": "HuaweiTech-zh"
+      },
+      {
+        "input_terms": 1,
+        "lossless_csv_compatible": true,
+        "sample": "ABB-zh"
+      },
+      {
+        "input_terms": 11,
+        "lossless_csv_compatible": true,
+        "sample": "bull-zh"
+      },
+      {
+        "input_terms": 46,
+        "lossless_csv_compatible": true,
+        "sample": "fd-zh"
+      },
+      {
+        "input_terms": 11,
+        "lossless_csv_compatible": true,
+        "sample": "ITU-zh"
+      },
+      {
+        "input_terms": 10,
+        "lossless_csv_compatible": true,
+        "sample": "WIPO-zh"
+      }
+    ],
+    "probe_mode": "read-only method-contract inspection plus lossless CSV roundtrip",
+    "runtime_matcher_backend_imported": false,
+    "source_contract": {
+      "arguments": [
+        "cls",
+        "file_path",
+        "target_lang_out"
+      ],
+      "class_found": true,
+      "classmethod": true,
+      "method_found": true,
+      "required_columns_declared": true,
+      "target_language_column_declared": true
+    },
+    "status": "INPUT_CONTRACT_COMPATIBLE",
+    "term_bearing_documents_probed": 8
+  },
+  "network_or_api_calls": "NONE",
+  "pdf_evaluation_tool": {
+    "decision": "record only; do not fork",
+    "directly_reusable": false,
+    "ordinary_file": false,
+    "path": "tools/eval_report.py",
+    "status": "ABSENT"
+  },
+  "schema_version": 1,
+  "stage": "E01/P01",
+  "tracking": {
+    "P01_internal_metrics_supported": false,
+    "P01_sidecars_read": false,
+    "cli_control": "--working-dir preserves per-input working artifacts; --debug also triggers tracking writes",
+    "declared_sidecars": {
+      "term_extractor_freq.json": true,
+      "term_extractor_tracking.json": true,
+      "translate_tracking.json": true
+    },
+    "dedicated_tracking_switch": "NOT_EXPOSED",
+    "policy": "READ_ONLY_IF_PRESENT_IN_A_FUTURE_EVALUATED_RUN",
+    "status": "CODE_SUPPORTED_BUT_NO_P01_SIDECAR_INPUT"
+  }
+}

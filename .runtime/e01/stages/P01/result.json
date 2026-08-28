@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "experiment": "E01",
+  "stage": "P01",
+  "status": "PASS",
+  "baseline_commit": "5e2e537cef95d39c16773bc0bd109258fa51b351",
+  "implementation": "evaluation/e01/audit.py",
+  "outputs": [
+    "evaluation/e01/frozen/audit/input_manifest.json",
+    "evaluation/e01/frozen/audit/annotation_inventory.json",
+    "evaluation/e01/frozen/audit/upstream_capabilities.json",
+    "evaluation/e01/frozen/audit/tool_decisions.json",
+    ".runtime/e01/stages/P01/result.json"
+  ],
+  "verification": [
+    {
+      "command": "python -B -m evaluation.e01.audit --repo-root . --verify",
+      "exit_code": 0,
+      "result": "PASS"
+    },
+    {
+      "command": "python -B -m evaluation.e01.audit --repo-root . --summary",
+      "exit_code": 0,
+      "result": "PASS"
+    }
+  ],
+  "inventory": {
+    "documents": 12,
+    "pages": 85,
+    "directions": {
+      "en->zh": 5,
+      "zh->en": 7
+    },
+    "page_boundaries": {
+      "total": 73,
+      "positive": 9,
+      "negative": 64
+    },
+    "column_candidates": {
+      "total": 24,
+      "continue": 16,
+      "no": 8
+    },
+    "human_terms": 107,
+    "human_page_kinds": 53,
+    "human_drop_caps": 4
+  },
+  "capabilities": {
+    "babeldoc_cli": "AVAILABLE",
+    "glossary_from_csv": "INPUT_CONTRACT_COMPATIBLE",
+    "tracking_sidecar_for_P01": "NOT_AVAILABLE",
+    "direct_pdf_evaluation_tool": "ABSENT"
+  },
+  "guards": {
+    "scores_computed": false,
+    "api_calls": false,
+    "historical_translation_pdfs_read": false,
+    "historical_translation_pdfs_inventoried": false,
+    "historical_translation_pdfs_scored": false,
+    "product_code_modified": false,
+    "next_stage_started": false
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "P01_scoring": "NONE",
+  "decisions": [
+    {
+      "constraints": [
+        "no fork",
+        "no monkeypatch"
+      ],
+      "decision": "REUSE_UNCHANGED",
+      "object": "BabelDOC CLI"
+    },
+    {
+      "constraints": [
+        "do not copy implementation"
+      ],
+      "decision": "REUSE_UNCHANGED",
+      "object": "Glossary.from_csv()"
+    },
+    {
+      "decision": "READ_ONLY_IF_PRESENT",
+      "fallback": "mark related internal metrics unsupported when absent",
+      "object": "upstream tracking sidecar"
+    },
+    {
+      "constraints": [
+        "do not fork"
+      ],
+      "decision": "RECORD_CAPABILITY_ONLY",
+      "object": "tools/eval_report.py"
+    },
+    {
+      "constraints": [
+        "do not modify BabelDOC"
+      ],
+      "decision": "BUILD_MINIMAL_LATER",
+      "location": "evaluation/e01",
+      "object": "PDF/continuity/terminology evaluators"
+    },
+    {
+      "decision": "DO_NOT_PORT",
+      "later_work": "capability probes only",
+      "object": "ArticleIR/Repair/two-pass HITL"
+    }
+  ],
+  "historical_translation_pdf_use": "NONE",
+  "schema_version": 1,
+  "stage": "E01/P01"
+}

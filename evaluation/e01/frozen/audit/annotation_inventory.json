@@ -1,0 +1,294 @@
+{
+  "actual_counts": {
+    "column_candidates": 24,
+    "column_continue": 16,
+    "column_no": 8,
+    "human_drop_caps": 4,
+    "human_page_kinds": 53,
+    "human_terms": 107,
+    "page_boundaries": 73,
+    "page_boundary_negative": 64,
+    "page_boundary_positive": 9
+  },
+  "artifact_classes": {
+    "html_displays": {
+      "count": 12,
+      "files": [
+        "reviews/ABB-zh.review.html",
+        "reviews/AramcoWorld-en-v2.review.html",
+        "reviews/bull-zh.review.html",
+        "reviews/CERNCourier-en.review.html",
+        "reviews/Courier-en.review.html",
+        "reviews/Courier-zh.review.html",
+        "reviews/FD-en-v2.review.html",
+        "reviews/fd-zh.review.html",
+        "reviews/HuaweiTech-zh.review.html",
+        "reviews/ITU-zh.review.html",
+        "reviews/Vogue-en.review.html",
+        "reviews/WIPO-zh.review.html"
+      ],
+      "pattern": "reviews/*.review.html",
+      "role": "HTML displays; not annotation input"
+    },
+    "human_decisions": {
+      "count": 9,
+      "files": [
+        "reviews/ABB-zh.decisions.json",
+        "reviews/bull-zh.decisions.json",
+        "reviews/Courier-en.decisions.json",
+        "reviews/Courier-zh.decisions.json",
+        "reviews/FD-en-v2.decisions.json",
+        "reviews/fd-zh.decisions.json",
+        "reviews/HuaweiTech-zh.decisions.json",
+        "reviews/ITU-zh.decisions.json",
+        "reviews/WIPO-zh.decisions.json"
+      ],
+      "pattern": "reviews/*.decisions.json",
+      "role": "human-authored decisions used as ground truth"
+    },
+    "machine_drafts": {
+      "count": 12,
+      "files": [
+        "reviews/ABB-zh.review.json",
+        "reviews/AramcoWorld-en-v2.review.json",
+        "reviews/bull-zh.review.json",
+        "reviews/CERNCourier-en.review.json",
+        "reviews/Courier-en.review.json",
+        "reviews/Courier-zh.review.json",
+        "reviews/FD-en-v2.review.json",
+        "reviews/fd-zh.review.json",
+        "reviews/HuaweiTech-zh.review.json",
+        "reviews/ITU-zh.review.json",
+        "reviews/Vogue-en.review.json",
+        "reviews/WIPO-zh.review.json"
+      ],
+      "pattern": "reviews/*.review.json",
+      "role": "machine-generated drafts; not human ground truth"
+    }
+  },
+  "column_declared_counts": {
+    "continues": 16,
+    "does_not_continue": 8,
+    "pairs": 24
+  },
+  "counts_match": {
+    "column_candidates": true,
+    "column_continue": true,
+    "column_no": true,
+    "human_drop_caps": true,
+    "human_page_kinds": true,
+    "human_terms": true,
+    "page_boundaries": true,
+    "page_boundary_negative": true,
+    "page_boundary_positive": true
+  },
+  "expected_counts": {
+    "column_candidates": 24,
+    "column_continue": 16,
+    "column_no": 8,
+    "human_drop_caps": 4,
+    "human_page_kinds": 53,
+    "human_terms": 107,
+    "page_boundaries": 73,
+    "page_boundary_negative": 64,
+    "page_boundary_positive": 9
+  },
+  "page_boundaries_by_sample": [
+    {
+      "negative": 5,
+      "positive": 2,
+      "sample": "Courier-en",
+      "total": 7
+    },
+    {
+      "negative": 2,
+      "positive": 0,
+      "sample": "Vogue-en",
+      "total": 2
+    },
+    {
+      "negative": 3,
+      "positive": 0,
+      "sample": "CERNCourier-en",
+      "total": 3
+    },
+    {
+      "negative": 7,
+      "positive": 1,
+      "sample": "AramcoWorld-en-v2",
+      "total": 8
+    },
+    {
+      "negative": 8,
+      "positive": 0,
+      "sample": "FD-en-v2",
+      "total": 8
+    },
+    {
+      "negative": 5,
+      "positive": 2,
+      "sample": "Courier-zh",
+      "total": 7
+    },
+    {
+      "negative": 5,
+      "positive": 0,
+      "sample": "HuaweiTech-zh",
+      "total": 5
+    },
+    {
+      "negative": 8,
+      "positive": 0,
+      "sample": "ABB-zh",
+      "total": 8
+    },
+    {
+      "negative": 6,
+      "positive": 2,
+      "sample": "bull-zh",
+      "total": 8
+    },
+    {
+      "negative": 4,
+      "positive": 1,
+      "sample": "fd-zh",
+      "total": 5
+    },
+    {
+      "negative": 7,
+      "positive": 0,
+      "sample": "ITU-zh",
+      "total": 7
+    },
+    {
+      "negative": 4,
+      "positive": 1,
+      "sample": "WIPO-zh",
+      "total": 5
+    }
+  ],
+  "page_label_inventory": {
+    "documents": 12,
+    "labeled_pages": 85,
+    "note": "These corpus page labels are inventoried separately from human page-kind decisions."
+  },
+  "per_sample_human_decisions": [
+    {
+      "decision_file": "reviews/Courier-en.decisions.json",
+      "drop_caps": 3,
+      "expected_terms": 14,
+      "page_kinds": 1,
+      "sample": "Courier-en",
+      "terms": 14,
+      "terms_match": true
+    },
+    {
+      "decision_file": null,
+      "drop_caps": 0,
+      "expected_terms": 0,
+      "page_kinds": 0,
+      "sample": "Vogue-en",
+      "terms": 0,
+      "terms_match": true
+    },
+    {
+      "decision_file": null,
+      "drop_caps": 0,
+      "expected_terms": 0,
+      "page_kinds": 0,
+      "sample": "CERNCourier-en",
+      "terms": 0,
+      "terms_match": true
+    },
+    {
+      "decision_file": null,
+      "drop_caps": 0,
+      "expected_terms": 0,
+      "page_kinds": 0,
+      "sample": "AramcoWorld-en-v2",
+      "terms": 0,
+      "terms_match": true
+    },
+    {
+      "decision_file": "reviews/FD-en-v2.decisions.json",
+      "drop_caps": 1,
+      "expected_terms": 5,
+      "page_kinds": 0,
+      "sample": "FD-en-v2",
+      "terms": 5,
+      "terms_match": true
+    },
+    {
+      "decision_file": "reviews/Courier-zh.decisions.json",
+      "drop_caps": 0,
+      "expected_terms": 0,
+      "page_kinds": 8,
+      "sample": "Courier-zh",
+      "terms": 0,
+      "terms_match": true
+    },
+    {
+      "decision_file": "reviews/HuaweiTech-zh.decisions.json",
+      "drop_caps": 0,
+      "expected_terms": 9,
+      "page_kinds": 6,
+      "sample": "HuaweiTech-zh",
+      "terms": 9,
+      "terms_match": true
+    },
+    {
+      "decision_file": "reviews/ABB-zh.decisions.json",
+      "drop_caps": 0,
+      "expected_terms": 1,
+      "page_kinds": 9,
+      "sample": "ABB-zh",
+      "terms": 1,
+      "terms_match": true
+    },
+    {
+      "decision_file": "reviews/bull-zh.decisions.json",
+      "drop_caps": 0,
+      "expected_terms": 11,
+      "page_kinds": 9,
+      "sample": "bull-zh",
+      "terms": 11,
+      "terms_match": true
+    },
+    {
+      "decision_file": "reviews/fd-zh.decisions.json",
+      "drop_caps": 0,
+      "expected_terms": 46,
+      "page_kinds": 6,
+      "sample": "fd-zh",
+      "terms": 46,
+      "terms_match": true
+    },
+    {
+      "decision_file": "reviews/ITU-zh.decisions.json",
+      "drop_caps": 0,
+      "expected_terms": 11,
+      "page_kinds": 8,
+      "sample": "ITU-zh",
+      "terms": 11,
+      "terms_match": true
+    },
+    {
+      "decision_file": "reviews/WIPO-zh.decisions.json",
+      "drop_caps": 0,
+      "expected_terms": 10,
+      "page_kinds": 6,
+      "sample": "WIPO-zh",
+      "terms": 10,
+      "terms_match": true
+    }
+  ],
+  "schema_version": 1,
+  "sources": {
+    "column_candidates": "reviews/column_pairs.adjudication.json",
+    "corpus_manifest": "corpus/manifest.json",
+    "page_boundaries": "corpus/chain_labels.user.json",
+    "page_labels": "corpus/page_labels.json",
+    "registry": "corpus/registry.user.json"
+  },
+  "stage": "E01/P01"
+}
