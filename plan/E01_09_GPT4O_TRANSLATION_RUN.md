@@ -163,7 +163,7 @@ PYTHONDONTWRITEBYTECODE=1 python -B evaluation/e01/bootstrap/verify_p01.py --rep
 
 source SHA、方向、argv digest、glossary path/hash、output/working path只能取自 `evaluation/e01/frozen/run/run_manifest.lock.json`。表格仅用于核对，不得覆盖锁。
 
-12份 source 均来自仓库内 `example/ci`；人工术语的原始 authority 位于仓库根的 `reviews/`、`corpus/`，但本阶段只使用 P07 已冻结并由 run manifest引用的 glossary CSV/hash，不得临时重读原始标注后改写运行输入。
+12份 source 均来自仓库内 `examples/ci`；人工术语的原始 authority 位于仓库根的 `reviews/`、`corpus/`，但本阶段只使用 P07 已冻结并由 run manifest引用的 glossary CSV/hash，不得临时重读原始标注后改写运行输入。
 
 ## 4. 首次启动与恢复状态机
 
@@ -234,7 +234,7 @@ jq -er '.control_state' "$E01_BATCH_STATUS"
 - durable intent 后却明确 `process_spawn_count=0` 的行是 batch blocker，不是可进入 P10 的 data failure；
 - intent 与 spawn 间无法消歧时停止所有新启动，绝不自动重跑该行；
 - 不新增外层 API retry；上游内部 retry保持原样；
-- 不复用历史翻译 cache，不覆盖 `example/ci/output_baseline`；
+- 不复用历史翻译 cache，不覆盖 `examples/ci/output_baseline`；
 - 不改变 qps、workers、prompt、temperature、fallback、layout、debug 或 endpoint；
 - 密钥只存在于 P08 bridge 的受控进程内，不进入 argv、manifest、receipt、日志或 Git。
 
@@ -317,7 +317,7 @@ stage action必须引用P02 immutable object ID和evidence refs；“执行已�
 允许：
 
 ```text
-example/ci/output_gpt4o_terms_once_v1/**
+examples/ci/output_gpt4o_terms_once_v1/**
 .runtime/e01/$E01_BATCH_ID/translation/**
 evaluation/e01/reports/$E01_BATCH_ID/launch_accounting.lock.json
 evaluation/e01/reports/$E01_BATCH_ID/translation_run_summary.json

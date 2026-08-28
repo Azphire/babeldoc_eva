@@ -102,8 +102,8 @@ ignore_cache=true
 auto_extract_glossary=false
 dual_output=false
 watermark_output_mode=no_watermark
-output_dir=example/ci/output_gpt4o_terms_once_v1/samples/{sample_id}/pdf
-working_dir=example/ci/output_gpt4o_terms_once_v1/samples/{sample_id}/working
+output_dir=examples/ci/output_gpt4o_terms_once_v1/samples/{sample_id}/pdf
+working_dir=examples/ci/output_gpt4o_terms_once_v1/samples/{sample_id}/working
 expected_tracking_capability=SUPPORTED_REQUIRED | UNSUPPORTED_CAPABILITY_ABSENT
 ```
 

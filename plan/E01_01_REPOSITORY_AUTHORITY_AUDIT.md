@@ -32,9 +32,9 @@ if [ "$E01_ATTEMPT_MODE" = NEW_AFTER_DISPOSITION ]; then : "${E01_BATCH_ID:?cont
 
 ```text
 <repo-root>/babeldoc/**                         # 上游产品，只读
-<repo-root>/example/ci/<12 exact PDFs>          # 源语料，只读
-<repo-root>/example/ci/output_baseline/**       # 12 份历史结果，只读
-<repo-root>/example/ci/output_gpt4o_terms_once_v1/  # 本阶段必须不存在
+<repo-root>/examples/ci/<12 exact PDFs>          # 源语料，只读
+<repo-root>/examples/ci/output_baseline/**       # 12 份历史结果，只读
+<repo-root>/examples/ci/output_gpt4o_terms_once_v1/  # 本阶段必须不存在
 <repo-root>/reviews/**                          # 标注与机器 review，原文件只读
 <repo-root>/corpus/**                           # 语料元数据与人工标签，只读
 <repo-root>/plan/**                             # 执行计划，只读
@@ -43,7 +43,7 @@ if [ "$E01_ATTEMPT_MODE" = NEW_AFTER_DISPOSITION ]; then : "${E01_BATCH_ID:?cont
 <repo-root>/.runtime/e01/<batch_id>/**          # runtime 写入区
 ```
 
-不得使用 manifest 内嵌的旧 `examples/output/baseline` 路径；历史结果唯一根是 `example/ci/output_baseline`。
+不得使用 manifest 内嵌的旧 `examples/output/baseline` 路径；历史结果唯一根是 `examples/ci/output_baseline`。
 
 ## 3. 本阶段要回答什么
 
@@ -79,7 +79,7 @@ P01 不计算质量分数。它要证明后续测评的输入身份和能力边�
 
 ### 4.1 历史 PDF 的固定选择表
 
-历史 PDF 不允许靠“最像的文件名”、mtime 或目录遍历顺序择优。P01 只能从 `example/ci/output_baseline` 根下选择下表给出的精确相对路径，并核对固定 SHA-256；表外 PDF 只登记为 `UNEXPECTED_UNSELECTED`，不能替代任一行。路径必须是普通文件，拒绝 symlink、大小写替代、重复 hardlink identity 和 realpath 越界。
+历史 PDF 不允许靠“最像的文件名”、mtime 或目录遍历顺序择优。P01 只能从 `examples/ci/output_baseline` 根下选择下表给出的精确相对路径，并核对固定 SHA-256；表外 PDF 只登记为 `UNEXPECTED_UNSELECTED`，不能替代任一行。路径必须是普通文件，拒绝 symlink、大小写替代、重复 hardlink identity 和 realpath 越界。
 
 | sample_id | 固定历史相对路径 | 固定 SHA-256 |
 | --- | --- | --- |
@@ -153,7 +153,7 @@ evaluation/e01/frozen/audit/**
 - 修改 Git remote、push、fetch 后自动切换引用；
 - 访问真实 API、读取或打印 `OPENAI_API_KEY`；
 - 创建新 output root；
-- 从 `example/ci` 递归发现 source；只能使用 manifest 的 12 个精确文件；
+- 从 `examples/ci` 递归发现 source；只能使用 manifest 的 12 个精确文件；
 - 以当前树自己的 hash 证明产品纯净。
 
 ## 8. 原子执行步骤

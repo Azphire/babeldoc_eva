@@ -198,8 +198,8 @@ evaluation/e01/frozen/target/automated_mqm_anonymous_universe.lock.json
 .runtime/e01/$E01_BATCH_ID/blind/sealed_automated_mqm_map.json
 evaluation/e01/reports/$E01_BATCH_ID/ledgers/P12_operand_states.jsonl
 evaluation/e01/reports/$E01_BATCH_ID/ledgers/P12_items.jsonl
-example/ci/output_baseline/**
-example/ci/output_gpt4o_terms_once_v1/**
+examples/ci/output_baseline/**
+examples/ci/output_gpt4o_terms_once_v1/**
 ```
 
 manifest必须恰好50个唯一`anonymous_packet_id`，且集合与 P10 的`automated_mqm_anonymous_universe.lock.json`完全相同。每个 request只含：匿名 ID、source/target language、完整 source unit、固定左右 source context、匿名 target window、source/target Unicode code-point offsets和 deterministic completeness status。禁止含 direction、arm、真实 document/item ID、路径、模型来源、glossary状态、历史/新标签、另一臂文本或评价结果；direction只在结果全锁后由 automated-MQM sealed map恢复用于聚合。

@@ -1,6 +1,6 @@
 # E01 主控计划：纯上游 BabelDOC 全语料评测
 
-- 计划集版本：2026-08-28 rev.7
+- 计划集版本：2026-08-28 rev.8
 - 计划文件：本目录 `E01_00` 至 `E01_16`，共17份
 - 替代关系：旧的单文件 E01 计划已经失效，不得作为执行入口或补充说明
 - 启动条件：17份计划均已提交，启动后 `plan/**` hash固定
@@ -31,10 +31,10 @@
 ## 2. 固定实验边界
 
 - 被测对象：当前仓库中的纯上游 BabelDOC 产品代码。
-- 允许存在的项目新增内容：`example/ci` 中的语料、`reviews/`、`corpus/`、`plan/` 和本轮新建的 `evaluation/e01/`。
-- 源语料：`<repo-root>/example/ci` 中 manifest 精确列出的 12 份 PDF，共 85 页。
-- 历史结果：`<repo-root>/example/ci/output_baseline`，必须有 12 份唯一、可打开且页数匹配的历史 PDF。
-- 新结果：`<repo-root>/example/ci/output_gpt4o_terms_once_v1`。
+- 允许存在的项目新增内容：`examples/ci` 中的语料、`reviews/`、`corpus/`、`plan/` 和本轮新建的 `evaluation/e01/`。
+- 源语料：`<repo-root>/examples/ci` 中 manifest 精确列出的 12 份 PDF，共 85 页。
+- 历史结果：`<repo-root>/examples/ci/output_baseline`，必须有 12 份唯一、可打开且页数匹配的历史 PDF。
+- 新结果：`<repo-root>/examples/ci/output_gpt4o_terms_once_v1`。
 - 人工 authority：`<repo-root>/reviews/*.decisions.json`、`reviews/column_pairs.adjudication.json` 和 `<repo-root>/corpus/` 中的直接标注。
 - 翻译模型：`gpt-4o`。
 - 翻译预算：每个样本最多一个 BabelDOC 进程启动；一个进程可产生多个 API 请求和上游内部重试。

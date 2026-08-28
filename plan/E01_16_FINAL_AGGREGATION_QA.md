@@ -649,7 +649,7 @@ report_tables/claim_readiness.csv
 
 ## 10. 产品、输入、Git 与 secret 复核
 
-重新哈希 P01 保护集合：当前仓库原有 tracked 产品文件、12 source PDFs、`reviews/**`、`corpus/**`、`example/ci/output_baseline/**`、`plan/**`。必须逐 blob 等于 P01/start lock。新 output、evaluation reports 与 runtime 使用独立 manifest，不混入 reference。
+重新哈希 P01 保护集合：当前仓库原有 tracked 产品文件、12 source PDFs、`reviews/**`、`corpus/**`、`examples/ci/output_baseline/**`、`plan/**`。必须逐 blob 等于 P01/start lock。新 output、evaluation reports 与 runtime 使用独立 manifest，不混入 reference。
 
 检查产品入口不 import `evaluation/e01`，产品默认运行语义未变；branch/worktree/remote 不变，无 push 或新 worktree证据。
 

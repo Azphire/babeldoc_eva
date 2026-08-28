@@ -196,8 +196,8 @@ jq -e '
 
 | P02 `arm_id` | 描述性 `arm_label` | 根路径 | 准确语义 |
 | --- | --- | --- | --- |
-| `historical` | `upstream_historical_run` | `example/ci/output_baseline` | 用户先前运行的纯上游输出；配置和 sidecar 只按留存证据陈述 |
-| `new` | `upstream_gpt4o_human_glossary_once` | `example/ci/output_gpt4o_terms_once_v1` | 未修改上游代码、GPT-4o、8 文档传人工 glossary、4 文档不传、auto glossary off 的一次配置运行 |
+| `historical` | `upstream_historical_run` | `examples/ci/output_baseline` | 用户先前运行的纯上游输出；配置和 sidecar 只按留存证据陈述 |
+| `new` | `upstream_gpt4o_human_glossary_once` | `examples/ci/output_gpt4o_terms_once_v1` | 未修改上游代码、GPT-4o、8 文档传人工 glossary、4 文档不传、auto glossary off 的一次配置运行 |
 
 不得把新臂叫“默认 upstream”，不得把任何一臂叫 article-level、Repair 或 HITL treatment。两臂配置是否足够可比只由本阶段的证据门禁判断。
 

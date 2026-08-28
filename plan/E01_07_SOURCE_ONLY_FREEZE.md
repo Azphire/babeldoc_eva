@@ -103,7 +103,7 @@ GuardedFS 只允许：
 8. P01–P06 accepted locks/contracts/code/fixtures；
 9. 本阶段自己在 `evaluation/e01/frozen/source/**` 和 `E01_SOURCE_REVIEW_ROOT` 写出的文件。
 
-不能把 `reviews/**`、`corpus/**` 或 `example/ci/**` 整棵加入 allowlist。每次 open 必须匹配 canonical resolved path和 expected SHA/schema pointer。
+不能把 `reviews/**`、`corpus/**` 或 `examples/ci/**` 整棵加入 allowlist。每次 open 必须匹配 canonical resolved path和 expected SHA/schema pointer。
 
 ### 4.2 明确禁止
 
@@ -111,8 +111,8 @@ GuardedFS 只允许：
 reviews/*.review.json
 reviews/*.review.html
 P01 标为 MACHINE_REVIEW_DRAFT 或 DERIVED_REVIEW_HTML 的任何文件
-example/ci/output_baseline/**
-example/ci/output_gpt4o_terms_once_v1/**
+examples/ci/output_baseline/**
+examples/ci/output_gpt4o_terms_once_v1/**
 任何 target PDF、target screenshot、target sidecar、tracking、log、cache、旧报告
 ```
 

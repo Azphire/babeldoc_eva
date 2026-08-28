@@ -408,7 +408,7 @@ ${E01_HANDOFF_PATH}
 ${E01_RECEIPT_PATH}
 ```
 
-唯一 tracked 写入范围是 `evaluation/e01/**` 中上述 P03 文件；共享 `cli.py`、`pyproject.toml`、`uv.lock` 只能追加本节所需 command registration 和已冻结 PyMuPDF dependency，不得顺带重排或升级其他依赖。不得创建新翻译 output root，不得打开 `example/ci/output_baseline/**` 内容，不得读取 reviewer target side，不得改 root dependency、产品、source、annotation 或 P02 registry。
+唯一 tracked 写入范围是 `evaluation/e01/**` 中上述 P03 文件；共享 `cli.py`、`pyproject.toml`、`uv.lock` 只能追加本节所需 command registration 和已冻结 PyMuPDF dependency，不得顺带重排或升级其他依赖。不得创建新翻译 output root，不得打开 `examples/ci/output_baseline/**` 内容，不得读取 reviewer target side，不得改 root dependency、产品、source、annotation 或 P02 registry。
 
 ## 11. Golden 与测试
 

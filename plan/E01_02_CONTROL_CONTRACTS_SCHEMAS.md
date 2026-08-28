@@ -10,9 +10,9 @@
 
 - 纯上游产品：`babeldoc/**` 及 P01 `product_tree.lock.json` 所列全部产品文件，只读。
 - 12 份 source、85 页、5 en→zh、7 zh→en，只读。
-- 历史结果：`example/ci/output_baseline`，只读；本阶段不得打开目标内容。
+- 历史结果：`examples/ci/output_baseline`，只读；本阶段不得打开目标内容。
 - 标注：`reviews/**`、`corpus/**`，只读；本阶段仅使用 P01 的计数和 schema inventory。
-- 新输出根：`example/ci/output_gpt4o_terms_once_v1`，本阶段不得创建。
+- 新输出根：`examples/ci/output_gpt4o_terms_once_v1`，本阶段不得创建。
 - 前置 artifact：
 
 ```text
