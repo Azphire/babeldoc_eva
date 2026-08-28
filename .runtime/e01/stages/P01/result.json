@@ -2,7 +2,7 @@
   "schema_version": 1,
   "experiment": "E01",
   "stage": "P01",
-  "status": "PASS",
+  "status": "READY",
   "baseline_commit": "5e2e537cef95d39c16773bc0bd109258fa51b351",
   "implementation": "evaluation/e01/audit.py",
   "outputs": [
