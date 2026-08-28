@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-29a7265d8b859734",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "08 ABB DynafinTM 09 操作员如能及时预测其行动的影响会 有什么作用? 10 扩展散绕低压电机的功率范围 11 高速电机 12 扩展以太网 APL,以将 I/O 连接到 DCS 并通过同一链路为其供电 13 VD4 evo 真空断路器提供中压保护,打 造更智能、更环保的未来 14 用于过程工业现场设备的以太网 APL 15 专业知识一手掌握 16 提高家居生活便利性 17 使用 ProKiln 进行窑炉气体取样 18 SACE Infinitus:用于直流电网的一体 化固态保护 19 机器学习解决方案实时识别过程状态 20 能源与资产管理仪表板 21 尺寸减半,效率翻倍——DS301C 紧凑 型断路器 22 凭借集中式和虚拟化解决方案,满足中 压配电变电站的保护和控制需求 23 ABB 的电机异常检测功能利用机器学 习自动执行 ABB ABILITYTM 电机监控 服务 24 大功率集成电机驱动器 25 凭借辅助定位控制 (SPC) 实现无与伦 比的路径精度"
+    },
+    {
+      "role": "right_head",
+      "text": "08 创新 《ABB 评论》"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "08 ABB Dynafin<style id='1'>TM</style>09 What is the impact if operators can predict the effects of their actions in a timely manner? 10 Extending the power range of low-voltage motors with extended winding 11 High-speed motors 12 Expanding Ethernet APL to connect I/O to DCS and power it through the same link 13 VD4 evo vacuum circuit breaker provides medium voltage protection, creating a smarter and more sustainable future 14 Ethernet APL for field devices in process industries 15 Expertise at your fingertips 16 Enhancing home convenience 17 Gas sampling in kilns using ProKiln 18 SACE Infinitus: Integrated solid-state protection for DC grids 19 Machine learning solutions for real-time process state identification 20 Energy and asset management dashboard 21 Halved size, doubled efficiency—DS301C compact circuit breaker 22 Meeting protection and control needs of medium voltage distribution substations with centralized and virtualized solutions 23 ABB's motor anomaly detection feature uses machine learning to automatically perform ABB ABILITY<style id='3'>TM</style> motor monitoring service 24 High-power integrated motor drives 25 Unmatched path accuracy with auxiliary positioning control (SPC)"
+      ],
+      "role": "left_tail",
+      "text": "08 ABB Dynafin<style id='1'>TM</style>09 What is the impact if operators can predict the effects of their actions in a timely manner? 10 Extending the power range of low-voltage motors with extended winding 11 High-speed motors 12 Expanding Ethernet APL to connect I/O to DCS and power it through the same link 13 VD4 evo vacuum circuit breaker provides medium voltage protection, creating a smarter and more sustainable future 14 Ethernet APL for field devices in process industries 15 Expertise at your fingertips 16 Enhancing home convenience 17 Gas sampling in kilns using ProKiln 18 SACE Infinitus: Integrated solid-state protection for DC grids 19 Machine learning solutions for real-time process state identification 20 Energy and asset management dashboard 21 Halved size, doubled efficiency—DS301C compact circuit breaker 22 Meeting protection and control needs of medium voltage distribution substations with centralized and virtualized solutions 23 ABB's motor anomaly detection feature uses machine learning to automatically perform ABB ABILITY<style id='3'>TM</style> motor monitoring service 24 High-power integrated motor drives 25 Unmatched path accuracy with auxiliary positioning control (SPC)"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-8970df9531841367",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "工业专网智能体: 让连接叠加AI,激发B2B新增长 华为云核心网产品线副总裁、首席营销官 刘智"
+  ],
+  "source_language": "zh",
+  "source_term": "华为",
+  "target_language": "en"
+}

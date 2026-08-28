@@ -1,0 +1,34 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "E01-MQM-9e014f5706e691e0",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "tail",
+      "text": "fuel imports and rising food and fertilizer"
+    },
+    {
+      "role": "head",
+      "text": "costs that are worsening poverty"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [
+        "乔治耶娃表示，除了波斯湾的战乱国家外，撒哈拉以南非洲和小岛屿国家也是最容易受到影响的地区之一，她指出这些地区对燃料进口的高度依赖以及不断上涨的食品和化肥成本。"
+      ],
+      "role": "tail",
+      "text": "乔治耶娃表示，除了波斯湾的战乱国家外，撒哈拉以南非洲和小岛屿国家也是最容易受到影响的地区之一，她指出这些地区对燃料进口的高度依赖以及不断上涨的食品和化肥成本。"
+    },
+    {
+      "candidates": [
+        "这些成本正在加剧贫困和粮食不安全。她说，位于全球航运路线末端的岛屿经济体也面临燃料短缺的更大风险。"
+      ],
+      "role": "head",
+      "text": "这些成本正在加剧贫困和粮食不安全。她说，位于全球航运路线末端的岛屿经济体也面临燃料短缺的更大风险。"
+    }
+  ]
+}

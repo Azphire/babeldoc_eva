@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-6527e6b7b2adb70b",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "ISSN 1020–4148 itunews.itu.int 每年6期 版权:©国际电联2019年"
+  ],
+  "source_language": "zh",
+  "source_term": "国际电联",
+  "target_language": "en"
+}

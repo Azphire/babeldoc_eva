@@ -1,0 +1,18 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-6ad536a52a4b1d82",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "图:Alamy Stock Photo/SOPA Images Limited"
+    },
+    {
+      "role": "right_head",
+      "text": "11"
+    }
+  ],
+  "target_candidates": []
+}

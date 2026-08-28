@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-4c9159d650da9a0e",
+  "raw_candidates": [
+    "The ITU Secretary-General thanked the Egyptian government for hosting one of ITU's milestone conferences in Sharm El-Sheikh."
+  ],
+  "reason": "raw literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "国际电联秘书长感谢埃及政府在沙姆沙伊赫"
+  ],
+  "source_language": "zh",
+  "source_term": "国际电联",
+  "target_language": "en"
+}

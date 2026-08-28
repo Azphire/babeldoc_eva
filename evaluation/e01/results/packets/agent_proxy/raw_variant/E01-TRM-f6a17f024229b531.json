@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-f6a17f024229b531",
+  "raw_candidates": [
+    "The content of this material is for reference only and is provided \"as is.\" Unless required by applicable law, Huawei Technologies Co., Ltd. makes no express or implied warranties regarding the content of this material, including but not limited to warranties of merchantability or fitness for a particular purpose. To the extent permitted by law, Huawei Technologies Co., Ltd. shall not be liable for any special, incidental, indirect, or consequential damages arising from the use of any content in this material, nor for any loss of profits, data, goodwill, or anticipated savings."
+  ],
+  "reason": "raw literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "适用法要求,华为技术有限公司对本资料所有"
+  ],
+  "source_language": "zh",
+  "source_term": "华为技术有限公司",
+  "target_language": "en"
+}

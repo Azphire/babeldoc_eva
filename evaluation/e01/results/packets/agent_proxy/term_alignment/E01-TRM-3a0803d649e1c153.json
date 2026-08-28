@@ -1,0 +1,39 @@
+{
+  "family": "term_alignment",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          58.90010070800781,
+          146.9893798828125,
+          102.85835266113281,
+          154.13987731933594
+        ]
+      ],
+      "target_page": 2
+    },
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          84.69681549072266,
+          438.2213439941406,
+          146.08432006835938,
+          448.43634033203125
+        ]
+      ],
+      "target_page": 3
+    }
+  ],
+  "packet_id": "E01-TRM-3a0803d649e1c153",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "50元纸币 特立尼达和多巴哥为纪念 其中央银行成立50周年发行了新的50元纸币 玛丽·布尔西夸特"
+  ],
+  "source_language": "zh",
+  "source_term": "玛丽·布尔西夸特",
+  "target_language": "en"
+}

@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-59a4150ef502e6d7",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "原子能机构总部设在维也纳国际中心。外地和联络办事"
+  ],
+  "source_language": "zh",
+  "source_term": "原子能机构",
+  "target_language": "en"
+}

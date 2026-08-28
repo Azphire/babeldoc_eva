@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-9a4f1637a4771516",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "脆弱的资产负债表因严酷的金融环境而恶化。事实 上,雷曼兄弟破产之后信贷迅速枯竭以及后来的欧元区危 机,使全球金融危机与以往的衰退不同。这两种因素的结 合对生产力产生了明显的影响,尤其是在金融环境最紧缩 的国家。在这些经济体中,那些在危机开始时持有大量到 期贷款的公司与再融资需求较小的公司之间在危机后时期 的生产力差异最引人关注。简单的计算表明,平均来说, 发达经济体的公司在危机后其生产力放缓,原先存在的公 司脆弱资产负债表与紧缩的信贷环境之间的相互作用的影 响占了1/3 的份额。"
+  ],
+  "source_language": "zh",
+  "source_term": "雷曼兄弟",
+  "target_language": "en"
+}

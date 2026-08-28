@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-beaf85f9996d8c71",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "© Boris Séméniako for The UNESCO Courier"
+  ],
+  "source_language": "en",
+  "source_term": "The UNESCO Courier",
+  "target_language": "zh"
+}

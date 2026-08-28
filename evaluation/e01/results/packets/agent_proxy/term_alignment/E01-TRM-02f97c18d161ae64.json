@@ -1,0 +1,71 @@
+{
+  "family": "term_alignment",
+  "final_candidates": [
+    {
+      "literal_count": 5,
+      "target_bboxes": [
+        [
+          40.3973503112793,
+          468.188232421875,
+          109.34037017822266,
+          474.86248779296875
+        ],
+        [
+          94.2472915649414,
+          474.55865478515625,
+          154.52650451660156,
+          481.23291015625
+        ],
+        [
+          22.560073852539062,
+          480.92913818359375,
+          31.223892211914062,
+          487.6033935546875
+        ],
+        [
+          300.20159912109375,
+          486.36712646484375,
+          318.7641296386719,
+          493.0413818359375
+        ],
+        [
+          182.0737762451172,
+          492.737548828125,
+          232.4542694091797,
+          499.41180419921875
+        ],
+        [
+          182.0737762451172,
+          518.2193603515625,
+          251.0167999267578,
+          524.8936157226562
+        ],
+        [
+          81.5342788696289,
+          53.7639045715332,
+          100.09680938720703,
+          60.43818283081055
+        ],
+        [
+          23.29361915588379,
+          60.1343879699707,
+          73.67411804199219,
+          66.80867004394531
+        ]
+      ],
+      "target_page": 1
+    }
+  ],
+  "packet_id": "E01-TRM-02f97c18d161ae64",
+  "raw_candidates": [
+    "© 2026 Huawei Technologies Co., Ltd. All rights reserved. Without the written consent of Huawei Technologies Co., Ltd., no organization or individual is permitted to excerpt, copy, or disseminate any part or all of this material in any form."
+  ],
+  "reason": "raw literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "版权所有 2026 华为技术有限公司,"
+  ],
+  "source_language": "zh",
+  "source_term": "华为技术有限公司",
+  "target_language": "en"
+}

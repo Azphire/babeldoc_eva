@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-edcfafc9a552b470",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "对于像我这样的艺术家来说,知识产 权不应仅仅始于版权,也不应仅仅止 于版权。商标也很重要。"
+    },
+    {
+      "role": "right_head",
+      "text": "5"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "For artists like me, intellectual property should not only begin with copyright, nor should it end there. Trademarks are also important."
+      ],
+      "role": "left_tail",
+      "text": "For artists like me, intellectual property should not only begin with copyright, nor should it end there. Trademarks are also important."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-e59ef902830b43c1",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "— 创新"
+    },
+    {
+      "role": "right_head",
+      "text": "01|2024 07"
+    }
+  ],
+  "target_candidates": []
+}

@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-0c17085ef05e311a",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "作为“核安保综合支助计划”"
+  ],
+  "source_language": "zh",
+  "source_term": "核安保综合支助计划",
+  "target_language": "en"
+}

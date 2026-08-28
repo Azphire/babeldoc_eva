@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "column",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-bc19a25446ebf220",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "tail",
+      "text": "却发现空空如也。眼看生计没了着落，"
+    },
+    {
+      "role": "head",
+      "text": "民族。”2009 年，世界上最大的淡水"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "On the Purus River, as twilight fades, the heat still lingers over the water's surface, and a giant arapaima surfaces, gulping air. This deep, moist, ancient-sounding noise awakens the nearly extinct vitality of this land. \"Nature is calling for our help,\" recalls young fisherman Chico Paumari, \"When we rushed to the lake, we found it empty. Seeing our livelihood slipping away,\""
+      ],
+      "role": "tail",
+      "text": "On the Purus River, as twilight fades, the heat still lingers over the water's surface, and a giant arapaima surfaces, gulping air. This deep, moist, ancient-sounding noise awakens the nearly extinct vitality of this land. \"Nature is calling for our help,\" recalls young fisherman Chico Paumari, \"When we rushed to the lake, we found it empty. Seeing our livelihood slipping away,\""
+    }
+  ]
+}

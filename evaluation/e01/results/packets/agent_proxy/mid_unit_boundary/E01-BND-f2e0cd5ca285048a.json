@@ -1,0 +1,34 @@
+{
+  "boundary_kind": "page",
+  "check": "visible_semantic_unit_break",
+  "family": "mid_unit_boundary",
+  "human_continuation": true,
+  "packet_id": "E01-BND-f2e0cd5ca285048a",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "如果这种情况持续下去,疲弱"
+    },
+    {
+      "role": "right_head",
+      "text": "的生产力增长将严重威胁到"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "left_tail",
+      "text": null
+    },
+    {
+      "candidates": [
+        "The growth in productivity will severely threaten the improvement of global living standards, the sustainability of personal and public debt, the viability of social security systems, and the ability of economic policies to respond to future shocks. Indeed, it is unwise to idly wait for cutting-edge technologies like artificial intelligence to trigger a hypothetical productivity revival, but to cure the pain, one must first diagnose its root causes."
+      ],
+      "role": "right_head",
+      "text": "The growth in productivity will severely threaten the improvement of global living standards, the sustainability of personal and public debt, the viability of social security systems, and the ability of economic policies to respond to future shocks. Indeed, it is unwise to idly wait for cutting-edge technologies like artificial intelligence to trigger a hypothetical productivity revival, but to cure the pain, one must first diagnose its root causes."
+    }
+  ]
+}

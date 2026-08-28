@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-7c986176e775e750",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "Jul – Aug 2026 | Vol. 77 No. 4 | AramcoWorld.com"
+    },
+    {
+      "role": "right_head",
+      "text": "AramcoWorld inspires global connections"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "7月 – 8月 {v1}第77卷 第{v2}期 AramcoWorld.com"
+      ],
+      "role": "left_tail",
+      "text": "7月 – 8月 {v1}第77卷 第{v2}期 AramcoWorld.com"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "boundary_kind": "page",
+  "check": "visible_semantic_unit_break",
+  "family": "mid_unit_boundary",
+  "human_continuation": true,
+  "packet_id": "E01-BND-e01cdb69ef227f7c",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "时代变迁背景下的"
+    },
+    {
+      "role": "right_head",
+      "text": "土著知识"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [
+        "In the Context of Changing Times"
+      ],
+      "role": "left_tail",
+      "text": "In the Context of Changing Times"
+    },
+    {
+      "candidates": [
+        "<style id='1'>3 </style>Indigenous Knowledge in the Context of Changing Times {v3}"
+      ],
+      "role": "right_head",
+      "text": "<style id='1'>3 </style>Indigenous Knowledge in the Context of Changing Times {v3}"
+    }
+  ]
+}

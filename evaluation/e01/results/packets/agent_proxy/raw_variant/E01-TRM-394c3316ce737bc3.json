@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-394c3316ce737bc3",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "AI赋能运维转型, AUTIN筑牢B2B服务保障 华为网络保障与运维服务营销工程部部长 许乐"
+  ],
+  "source_language": "zh",
+  "source_term": "华为",
+  "target_language": "en"
+}

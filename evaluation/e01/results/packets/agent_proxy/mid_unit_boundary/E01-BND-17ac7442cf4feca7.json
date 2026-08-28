@@ -1,0 +1,36 @@
+{
+  "boundary_kind": "column",
+  "check": "visible_semantic_unit_break",
+  "family": "mid_unit_boundary",
+  "human_continuation": true,
+  "packet_id": "E01-BND-17ac7442cf4feca7",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "tail",
+      "text": "riphery of Ottoman territory back to the center, where"
+    },
+    {
+      "role": "head",
+      "text": "his control was strongest. Militarily, the railway  "
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [
+        "这条铁路预计将发挥三个功能。从政治上讲，阿卜杜勒·哈米德希望将奥斯曼帝国领土的边缘重新连接到他控制最强的中心。"
+      ],
+      "role": "tail",
+      "text": "这条铁路预计将发挥三个功能。从政治上讲，阿卜杜勒·哈米德希望将奥斯曼帝国领土的边缘重新连接到他控制最强的中心。"
+    },
+    {
+      "candidates": [
+        "从军事上讲，这条铁路将作为对抗欧洲帝国主义的堡垒，使地中海和红海的防御阵地能够得到加强。从宗教上讲，它将取代传统的前往麦加和麦地那的朝觐骆驼商队。通过将朝觐时间从单程40天缩短到仅需三天，苏丹在艰难时期可以获得急需的合法性。"
+      ],
+      "role": "head",
+      "text": "从军事上讲，这条铁路将作为对抗欧洲帝国主义的堡垒，使地中海和红海的防御阵地能够得到加强。从宗教上讲，它将取代传统的前往麦加和麦地那的朝觐骆驼商队。通过将朝觐时间从单程40天缩短到仅需三天，苏丹在艰难时期可以获得急需的合法性。"
+    }
+  ]
+}

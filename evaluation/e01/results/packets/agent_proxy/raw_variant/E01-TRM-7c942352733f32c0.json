@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-7c942352733f32c0",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "AI数据基础设施: 构建运营商Token经营的数据底座 华为数据存储产品线副总裁、首席营销官 肖德刚"
+  ],
+  "source_language": "zh",
+  "source_term": "华为",
+  "target_language": "en"
+}

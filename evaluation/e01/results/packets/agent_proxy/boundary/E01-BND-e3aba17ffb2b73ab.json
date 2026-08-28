@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-e3aba17ffb2b73ab",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "Damascus"
+    },
+    {
+      "role": "right_head",
+      "text": "40 ARAMCOWORLD 40 ARAMCOWORLD"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "我们大约在沙特阿拉伯西部的阿勒乌拉以南80英里（129公里）处。我于2024年春天前往那里，研究希贾兹铁路。这条铁路在20世纪初期从叙利亚的大马士革延伸至麦地那，全长约800英里（1,287公里）。在这一天，面对希贾兹这个向四面八方延伸的崎岖山地，我很难想象这样的壮举。当地部落的首领阿尔·朱哈尼主动提出带我看看遗留的部分。"
+      ],
+      "role": "left_tail",
+      "text": "我们大约在沙特阿拉伯西部的阿勒乌拉以南80英里（129公里）处。我于2024年春天前往那里，研究希贾兹铁路。这条铁路在20世纪初期从叙利亚的大马士革延伸至麦地那，全长约800英里（1,287公里）。在这一天，面对希贾兹这个向四面八方延伸的崎岖山地，我很难想象这样的壮举。当地部落的首领阿尔·朱哈尼主动提出带我看看遗留的部分。"
+    }
+  ]
+}

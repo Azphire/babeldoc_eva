@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "page",
+  "family": "positive_seam_mqm",
+  "packet_id": "E01-MQM-acbd47cee655bcfa",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "协议中包"
+    },
+    {
+      "role": "right_head",
+      "text": "含惠益分享条款"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "left_tail",
+      "text": null
+    },
+    {
+      "candidates": [],
+      "role": "right_head",
+      "text": null
+    }
+  ]
+}

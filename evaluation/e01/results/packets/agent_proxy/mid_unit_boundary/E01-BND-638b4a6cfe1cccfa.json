@@ -1,0 +1,36 @@
+{
+  "boundary_kind": "column",
+  "check": "visible_semantic_unit_break",
+  "family": "mid_unit_boundary",
+  "human_continuation": false,
+  "packet_id": "E01-BND-638b4a6cfe1cccfa",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "tail",
+      "text": "cal purposes but should consider the"
+    },
+    {
+      "role": "head",
+      "text": "Geopolitical rivalry does not end the"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [
+        "各国政府出于地缘政治目的使用关税或制裁是有充分理由的，但应考虑其权衡<style id='1'>Jeffry Frieden</style>"
+      ],
+      "role": "tail",
+      "text": "各国政府出于地缘政治目的使用关税或制裁是有充分理由的，但应考虑其权衡<style id='1'>Jeffry Frieden</style>"
+    },
+    {
+      "candidates": [
+        "地缘政治竞争并不意味着贸易合作的终结，但多边体系必须适应变化<style id='1'>Aaditya Mattoo, Michele Ruta, and Robert W. Staiger</style>"
+      ],
+      "role": "head",
+      "text": "地缘政治竞争并不意味着贸易合作的终结，但多边体系必须适应变化<style id='1'>Aaditya Mattoo, Michele Ruta, and Robert W. Staiger</style>"
+    }
+  ]
+}

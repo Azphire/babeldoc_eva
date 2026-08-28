@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-edeabc2856016ebd",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "OPPOSITE: BANNING EYRE; THIS PAGE, FROM TOP: IVY JOHNSON; DANIIL USMANOV; LEON McCARRON"
+    },
+    {
+      "role": "right_head",
+      "text": "30 ARAMCOWORLD"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "<style id='1'>30 </style>ARAMCOWORLD"
+      ],
+      "role": "right_head",
+      "text": "<style id='1'>30 </style>ARAMCOWORLD"
+    }
+  ]
+}

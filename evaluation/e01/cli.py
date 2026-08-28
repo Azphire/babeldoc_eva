@@ -20,6 +20,12 @@ from .source_freeze import verify_source_freeze
 from .terminology import evaluate_terms
 
 
+def _add_stage_p05_inputs(parser: argparse.ArgumentParser) -> None:
+    """Accept the frozen-directory P05 contract while retaining P02 inputs."""
+    parser.add_argument("--source-lock", type=Path)
+    parser.add_argument("--arms", nargs="+")
+
+
 def _write_results(path: Path, results: list[dict[str, Any]]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(
@@ -42,22 +48,25 @@ def _parser() -> argparse.ArgumentParser:
     commands = parser.add_subparsers(dest="command", required=True)
 
     pdf = commands.add_parser("pdf-eval", help="evaluate PDF and layout metrics")
-    pdf.add_argument("--source-manifest", required=True, type=Path)
-    pdf.add_argument("--arm-manifest", required=True, type=Path)
+    pdf.add_argument("--source-manifest", type=Path)
+    pdf.add_argument("--arm-manifest", type=Path)
+    _add_stage_p05_inputs(pdf)
     pdf.add_argument("--out", required=True, type=Path)
 
     continuity = commands.add_parser(
         "continuity-eval", help="evaluate human page/column seam cases"
     )
     continuity.add_argument("--source-lock", required=True, type=Path)
-    continuity.add_argument("--arm-manifest", required=True, type=Path)
+    continuity.add_argument("--arm-manifest", type=Path)
+    continuity.add_argument("--arms", nargs="+")
     continuity.add_argument("--out", required=True, type=Path)
 
     term = commands.add_parser(
         "term-eval", help="evaluate glossary delivery, compliance, and LTCR"
     )
     term.add_argument("--source-lock", required=True, type=Path)
-    term.add_argument("--arm-manifest", required=True, type=Path)
+    term.add_argument("--arm-manifest", type=Path)
+    term.add_argument("--arms", nargs="+")
     term.add_argument("--out", required=True, type=Path)
 
     packets = commands.add_parser(
@@ -93,18 +102,46 @@ def _parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     args = _parser().parse_args(argv)
     if args.command == "pdf-eval":
+        if args.source_lock is not None or args.arms is not None:
+            if args.source_lock is None or args.arms is None:
+                raise SystemExit("pdf-eval requires both --source-lock and --arms")
+            from .stage_p05 import run_pdf_evaluation
+
+            run_pdf_evaluation(args.source_lock, args.arms, args.out)
+            return 0
+        if args.source_manifest is None or args.arm_manifest is None:
+            raise SystemExit(
+                "pdf-eval requires --source-lock/--arms or "
+                "--source-manifest/--arm-manifest"
+            )
         _write_results(
             args.out,
             evaluate_pdf_manifests(args.source_manifest, args.arm_manifest),
         )
         return 0
     if args.command == "continuity-eval":
+        if args.arms is not None:
+            from .stage_p05 import run_continuity_evaluation
+
+            run_continuity_evaluation(args.source_lock, args.arms, args.out)
+            return 0
+        if args.arm_manifest is None:
+            raise SystemExit(
+                "continuity-eval requires --arms or --arm-manifest"
+            )
         _write_results(
             args.out,
             evaluate_continuity(args.source_lock, args.arm_manifest),
         )
         return 0
     if args.command == "term-eval":
+        if args.arms is not None:
+            from .stage_p05 import run_term_evaluation
+
+            run_term_evaluation(args.source_lock, args.arms, args.out)
+            return 0
+        if args.arm_manifest is None:
+            raise SystemExit("term-eval requires --arms or --arm-manifest")
         _write_results(
             args.out,
             evaluate_terms(args.source_lock, args.arm_manifest),
@@ -118,6 +155,17 @@ def main(argv: list[str] | None = None) -> int:
         write_aggregate(aggregate_results(load_result_files(args.inputs)), args.out)
         return 0
     if args.command == "verify-results":
+        if args.input.is_dir():
+            from .stage_p05 import verify_stage_results
+
+            errors = verify_stage_results(args.input)
+            if errors:
+                print("INVALID")
+                for error in errors:
+                    print(f"- {error}")
+                return 1
+            print("VALID")
+            return 0
         payload = json.loads(args.input.read_text(encoding="utf-8"))
         errors = validate_results(payload)
         if errors:

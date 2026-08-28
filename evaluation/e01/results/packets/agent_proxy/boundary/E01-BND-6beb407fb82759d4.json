@@ -1,0 +1,18 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-6beb407fb82759d4",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "2"
+    },
+    {
+      "role": "right_head",
+      "text": "广角"
+    }
+  ],
+  "target_candidates": []
+}

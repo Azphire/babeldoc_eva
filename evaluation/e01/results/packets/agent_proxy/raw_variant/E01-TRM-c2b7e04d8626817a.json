@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-c2b7e04d8626817a",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "国际原子能机构总干事拉斐"
+  ],
+  "source_language": "zh",
+  "source_term": "国际原子能机构",
+  "target_language": "en"
+}

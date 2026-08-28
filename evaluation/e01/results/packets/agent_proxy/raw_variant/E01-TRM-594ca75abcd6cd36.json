@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-594ca75abcd6cd36",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "ADVISORS TO THE EDITOR S M Ali Abbas Aqib Aslam James Astill Helge Berger Yan Carriere-Swallow Oya Celasun Martin Cihak Rupa Duttagupta Davide Furceri Deniz Igan"
+  ],
+  "source_language": "en",
+  "source_term": "S M Ali Abbas",
+  "target_language": "zh"
+}

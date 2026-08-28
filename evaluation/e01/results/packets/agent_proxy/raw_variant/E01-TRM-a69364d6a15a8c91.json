@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-a69364d6a15a8c91",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "40 保护森林,促进增长 森林是气候稳定的关键资产,巴西 的实践表明保护森林与发展可以并行 弗朗西丝·西摩、乔纳·布施"
+  ],
+  "source_language": "zh",
+  "source_term": "弗朗西丝·西摩",
+  "target_language": "en"
+}

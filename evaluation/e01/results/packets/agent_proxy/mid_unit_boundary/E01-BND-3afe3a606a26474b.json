@@ -1,0 +1,36 @@
+{
+  "boundary_kind": "column",
+  "check": "visible_semantic_unit_break",
+  "family": "mid_unit_boundary",
+  "human_continuation": false,
+  "packet_id": "E01-BND-3afe3a606a26474b",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "tail",
+      "text": "Medieval architecture did not merely surround worship;"
+    },
+    {
+      "role": "head",
+      "text": "Andrew Collins. Bear & Company, 2023."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [
+        "从开篇起，保罗·宾斯基的《<style id='1'>建筑与</style><style id='3'>情</style><style id='5'>感在中世纪</style>》便将读者带入一个丰富的、多感官的世界。书中揭示了一个核心观点：中世纪的建筑不仅仅是围绕着崇拜而存在；"
+      ],
+      "role": "tail",
+      "text": "从开篇起，保罗·宾斯基的《<style id='1'>建筑与</style><style id='3'>情</style><style id='5'>感在中世纪</style>》便将读者带入一个丰富的、多感官的世界。书中揭示了一个核心观点：中世纪的建筑不仅仅是围绕着崇拜而存在；"
+    },
+    {
+      "candidates": [
+        "安德鲁·柯林斯。Bear & Company，2023年。"
+      ],
+      "role": "head",
+      "text": "安德鲁·柯林斯。Bear & Company，2023年。"
+    }
+  ]
+}

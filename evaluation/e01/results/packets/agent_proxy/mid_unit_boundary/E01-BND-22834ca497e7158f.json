@@ -1,0 +1,34 @@
+{
+  "boundary_kind": "column",
+  "check": "visible_semantic_unit_break",
+  "family": "mid_unit_boundary",
+  "human_continuation": false,
+  "packet_id": "E01-BND-22834ca497e7158f",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "tail",
+      "text": "土著知识在科学调研、产品开发或商"
+    },
+    {
+      "role": "head",
+      "text": "spinosa L.） 坚果提取的油脂则是又"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [
+        "However, biological exploration has been criticized for \"free-riding,\" accused of exploiting the knowledge achievements of indigenous peoples and other local groups without compensation. When indigenous knowledge is used in scientific research, product development, or commerce,"
+      ],
+      "role": "tail",
+      "text": "However, biological exploration has been criticized for \"free-riding,\" accused of exploiting the knowledge achievements of indigenous peoples and other local groups without compensation. When indigenous knowledge is used in scientific research, product development, or commerce,"
+    },
+    {
+      "candidates": [],
+      "role": "head",
+      "text": null
+    }
+  ]
+}

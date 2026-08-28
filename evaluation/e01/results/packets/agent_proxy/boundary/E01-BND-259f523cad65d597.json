@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-259f523cad65d597",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "These policies will, in some cases, reduce economic efficiency relative to a world in which we ignore geopoliti- cal risk. These are the necessary costs of resilience. Economic modeling that recognizes the trade-off can guide poli- cymakers. The challenge is to minimize the costs and ensure that crude protec- tionism is not enacted in the guise of national security."
+    },
+    {
+      "role": "right_head",
+      "text": "MONTH 2023 72"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "这些政策在某些情况下会降低经济效率，相对于我们忽视地缘政治风险的世界而言。这些是增强韧性所需的必要成本。承认这种权衡的经济模型可以为政策制定者提供指导。挑战在于尽量减少成本，并确保不会以国家安全的名义实施粗暴的保护主义。"
+      ],
+      "role": "left_tail",
+      "text": "这些政策在某些情况下会降低经济效率，相对于我们忽视地缘政治风险的世界而言。这些是增强韧性所需的必要成本。承认这种权衡的经济模型可以为政策制定者提供指导。挑战在于尽量减少成本，并确保不会以国家安全的名义实施粗暴的保护主义。"
+    }
+  ]
+}

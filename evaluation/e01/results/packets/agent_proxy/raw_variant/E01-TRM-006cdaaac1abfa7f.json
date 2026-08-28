@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-006cdaaac1abfa7f",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "46 国家的财富不可燃烧 应对气候变化的成功行动可能会让很多世界上 最贫困国家的化石燃料资源价值缩水 詹姆斯·卡斯特、大卫·曼利、乔吉娅·切基纳托"
+  ],
+  "source_language": "zh",
+  "source_term": "大卫·曼利",
+  "target_language": "en"
+}

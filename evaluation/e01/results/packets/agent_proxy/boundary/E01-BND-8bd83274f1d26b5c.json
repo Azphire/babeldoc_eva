@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-8bd83274f1d26b5c",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "《国际原子能机构通报》, 2020年2月 | 1 (图/国际原子能机构)"
+    },
+    {
+      "role": "right_head",
+      "text": "目 录"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "IAEA Bulletin, February 2020 {v1}"
+      ],
+      "role": "left_tail",
+      "text": "IAEA Bulletin, February 2020 {v1}"
+    }
+  ]
+}

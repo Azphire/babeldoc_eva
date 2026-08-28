@@ -1,0 +1,27 @@
+{
+  "family": "final_variant",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          427.94970703125,
+          211.0275421142578,
+          466.8822326660156,
+          221.24253845214844
+        ]
+      ],
+      "target_page": 2
+    }
+  ],
+  "packet_id": "E01-TRM-0d5be1e8dc86d6dd",
+  "raw_candidates": [],
+  "reason": "final literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "7 老龄化的成本 随着人口老龄化,富裕国家的GDP增长放缓,老年人支助成本上升,政 府预算倍感压力 罗纳德·李、安德鲁·梅森"
+  ],
+  "source_language": "zh",
+  "source_term": "罗纳德·李",
+  "target_language": "en"
+}

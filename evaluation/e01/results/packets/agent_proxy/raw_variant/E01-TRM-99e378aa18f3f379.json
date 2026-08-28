@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-99e378aa18f3f379",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "Ouédraogo说。迄今为止,已有114个 国家起草、定稿或批准了“核安保综 合支助计划”。其中,84个国家已正式 核准“核安保综合支助计划”并已将 其付诸实施。"
+  ],
+  "source_language": "zh",
+  "source_term": "核安保综合支助计划",
+  "target_language": "en"
+}

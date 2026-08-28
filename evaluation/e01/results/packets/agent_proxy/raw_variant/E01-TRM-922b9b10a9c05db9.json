@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-922b9b10a9c05db9",
+  "raw_candidates": [
+    "The International Atomic Energy Agency's International Conference on Nuclear Security: Sustaining and Strengthening Efforts, to be held from February 10 to 14, 2020, is an important opportunity for ministers, policymakers, senior officials, and experts to discuss current nuclear security programs and priorities."
+  ],
+  "reason": "strict literal target is absent",
+  "schema_version": 1,
+  "source_context": [
+    "原子能机构将于2020年2月10日至 14日举行的“核安保:保持和加强努 力”国际大会是各国部长、决策者、 高级官员和专家讨论当前核安保方案 和优先事项的重要机会。"
+  ],
+  "source_language": "zh",
+  "source_term": "原子能机构",
+  "target_language": "en"
+}

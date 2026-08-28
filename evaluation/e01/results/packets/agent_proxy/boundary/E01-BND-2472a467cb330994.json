@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-2472a467cb330994",
+  "reason": "non_unique_tracking_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "他还与多个品牌合作,"
+    },
+    {
+      "role": "right_head",
+      "text": "在观众中推广它们的产品。"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "Like most artists, 60% of his income comes from performances, while streaming revenue accounts for only 15%. He also collaborates with multiple brands."
+      ],
+      "role": "left_tail",
+      "text": "Like most artists, 60% of his income comes from performances, while streaming revenue accounts for only 15%. He also collaborates with multiple brands."
+    }
+  ]
+}

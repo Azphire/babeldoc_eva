@@ -1,0 +1,33 @@
+{
+  "family": "term_alignment",
+  "final_candidates": [
+    {
+      "literal_count": 2,
+      "target_bboxes": [
+        [
+          63.60800552368164,
+          313.8562316894531,
+          148.0279998779297,
+          322.43682861328125
+        ],
+        [
+          417.0030212402344,
+          669.8148803710938,
+          510.80303955078125,
+          679.348876953125
+        ]
+      ],
+      "target_page": 2
+    }
+  ],
+  "packet_id": "E01-TRM-74d1ecc965150df5",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "地 址:维也纳国际中心"
+  ],
+  "source_language": "zh",
+  "source_term": "维也纳国际中心",
+  "target_language": "en"
+}

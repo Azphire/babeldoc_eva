@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-a527f534eb2855e3",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "AI WAN:构筑AI-Centric IP承载网, 激活B2B增长新引擎 华为数据通信产品线总裁 王雷"
+  ],
+  "source_language": "zh",
+  "source_term": "华为",
+  "target_language": "en"
+}

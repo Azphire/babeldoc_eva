@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "experiment": "E01",
+  "stage": "P05",
+  "status": "READY",
+  "baseline_commit": "ebecf3b633055be8e72ef1af402166c1e634dcd7",
+  "arm": "gpt4o_terms",
+  "translation_output": "examples/ci/output_gpt4o_terms_once_v1",
+  "implementation": [
+    "evaluation/e01/cli.py",
+    "evaluation/e01/stage_p05.py"
+  ],
+  "outputs": [
+    "evaluation/e01/results/deterministic/item_results.jsonl",
+    "evaluation/e01/results/deterministic/metric_rows.json",
+    "evaluation/e01/results/deterministic/data_failures.json",
+    "evaluation/e01/results/deterministic/coverage_summary.json",
+    "evaluation/e01/results/packets/mqm",
+    "evaluation/e01/results/packets/agent_proxy",
+    "evaluation/e01/results/packets/blind_map.json",
+    ".runtime/e01/stages/P05/result.json"
+  ],
+  "verification": [
+    {
+      "command": "D:/Codes/BabelDOC/.venv/Scripts/python.exe -B -m evaluation.e01.cli pdf-eval --source-lock evaluation/e01/frozen/source --arms gpt4o_terms --out evaluation/e01/results/deterministic",
+      "exit_code": 0,
+      "result": "PASS"
+    },
+    {
+      "command": "D:/Codes/BabelDOC/.venv/Scripts/python.exe -B -m evaluation.e01.cli continuity-eval --source-lock evaluation/e01/frozen/source --arms gpt4o_terms --out evaluation/e01/results/deterministic",
+      "exit_code": 0,
+      "result": "PASS"
+    },
+    {
+      "command": "D:/Codes/BabelDOC/.venv/Scripts/python.exe -B -m evaluation.e01.cli term-eval --source-lock evaluation/e01/frozen/source --arms gpt4o_terms --out evaluation/e01/results/deterministic",
+      "exit_code": 0,
+      "result": "PASS"
+    },
+    {
+      "command": "D:/Codes/BabelDOC/.venv/Scripts/python.exe -B -m evaluation.e01.cli verify-results --input evaluation/e01/results/deterministic",
+      "exit_code": 0,
+      "result": "VALID"
+    }
+  ],
+  "summary": {
+    "documents": 12,
+    "atomic_items": 43562,
+    "terminal_status_counts": {
+      "SCORED": 40855,
+      "N_A_NO_CASE": 215,
+      "NOT_EVALUABLE": 2492,
+      "N_A_UNSUPPORTED": 0,
+      "RUNTIME_FAILED": 0
+    },
+    "fixed_denominators": {
+      "positive_page_seams": 9,
+      "negative_page_seams": 64,
+      "column_candidates": 24,
+      "continue_column_boundaries": 16,
+      "human_terms": 107,
+      "term_occurrences": 293
+    },
+    "mqm_packets": {
+      "total": 25,
+      "page": 9,
+      "column": 16
+    },
+    "agent_proxy_packets": {
+      "boundary_alignment": 55,
+      "term_alignment": 164,
+      "raw_variant": 181,
+      "final_variant": 190,
+      "page_visual": 85,
+      "page_kind": 53,
+      "drop_cap": 4,
+      "mid_unit_boundary": 33
+    },
+    "blind_map_items": 790
+  },
+  "guards": {
+    "single_arm_only": true,
+    "historical_output_baseline_read": false,
+    "historical_output_baseline_scored": false,
+    "metric_formulas_modified": false,
+    "p01_p03_frozen_denominators_modified": false,
+    "translation_outputs_modified": false,
+    "product_code_modified": false,
+    "next_stage_started": false
+  },
+  "notes": [
+    "The PATH Python lacked PyMuPDF, so all successful real runs used the existing project virtual environment recorded by P04.",
+    "Ambiguous mappings retain NOT_EVALUABLE terminal states and corresponding P07 packets; none were replaced with zero."
+  ]
+}

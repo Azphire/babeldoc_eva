@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-4b79e1253e13b94c",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "尽管一个国家的核安保完全取决于该国本身,但国际原子能机构应"
+  ],
+  "source_language": "zh",
+  "source_term": "国际原子能机构",
+  "target_language": "en"
+}

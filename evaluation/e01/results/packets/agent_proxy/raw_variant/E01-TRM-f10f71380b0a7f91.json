@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-f10f71380b0a7f91",
+  "raw_candidates": [
+    "<style id='1'>February</style> <style id='3'>2020</style> IAEA Flagship Publication"
+  ],
+  "reason": "strict literal target is absent",
+  "schema_version": 1,
+  "source_context": [
+    "2020年2月 国际原子能机构旗舰出版物"
+  ],
+  "source_language": "zh",
+  "source_term": "国际原子能机构",
+  "target_language": "en"
+}

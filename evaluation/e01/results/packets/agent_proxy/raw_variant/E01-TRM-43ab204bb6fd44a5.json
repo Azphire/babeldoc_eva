@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-43ab204bb6fd44a5",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "F&D Kaleidoscope A global view, in brief"
+  ],
+  "source_language": "en",
+  "source_term": "F&D",
+  "target_language": "zh"
+}

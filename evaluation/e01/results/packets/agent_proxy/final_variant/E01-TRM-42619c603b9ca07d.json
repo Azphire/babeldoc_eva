@@ -1,0 +1,63 @@
+{
+  "family": "final_variant",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          62.07912826538086,
+          804.5133666992188,
+          141.87911987304688,
+          814.0628051757812
+        ]
+      ],
+      "target_page": 2
+    },
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          62.07912826538086,
+          804.5133666992188,
+          141.87911987304688,
+          814.0628051757812
+        ]
+      ],
+      "target_page": 4
+    },
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          62.07912826538086,
+          804.5133666992188,
+          141.87911987304688,
+          814.0628051757812
+        ]
+      ],
+      "target_page": 6
+    },
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          62.07912826538086,
+          804.5133666992188,
+          141.87911987304688,
+          814.0628051757812
+        ]
+      ],
+      "target_page": 7
+    }
+  ],
+  "packet_id": "E01-TRM-42619c603b9ca07d",
+  "raw_candidates": [],
+  "reason": "final literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "| The UNESCO Courier • January-March 2026 12"
+  ],
+  "source_language": "en",
+  "source_term": "The UNESCO Courier",
+  "target_language": "zh"
+}

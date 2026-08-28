@@ -1,0 +1,32 @@
+{
+  "boundary_kind": "page",
+  "check": "visible_semantic_unit_break",
+  "family": "mid_unit_boundary",
+  "human_continuation": true,
+  "packet_id": "E01-BND-64ff1a76c5e0e6af",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "a composite material from"
+    },
+    {
+      "role": "right_head",
+      "text": "the grass has been patented"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "left_tail",
+      "text": null
+    },
+    {
+      "candidates": [],
+      "role": "right_head",
+      "text": null
+    }
+  ]
+}

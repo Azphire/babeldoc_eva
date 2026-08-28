@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-ecc1a320c0b5b2a3",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "《国际原子能机构通报》, 2020年2月 | 1 (图/国际原子能机构)"
+  ],
+  "source_language": "zh",
+  "source_term": "国际原子能机构",
+  "target_language": "en"
+}

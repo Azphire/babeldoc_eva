@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-eecc67d9aacc8204",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "通信大会(WRC-19),同时还有国际电联"
+  ],
+  "source_language": "zh",
+  "source_term": "国际电联",
+  "target_language": "en"
+}

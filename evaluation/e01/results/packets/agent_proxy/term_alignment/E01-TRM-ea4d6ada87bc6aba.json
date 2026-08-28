@@ -1,0 +1,27 @@
+{
+  "family": "term_alignment",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          75.52210235595703,
+          375.5915222167969,
+          133.1230010986328,
+          384.172119140625
+        ]
+      ],
+      "target_page": 4
+    }
+  ],
+  "packet_id": "E01-TRM-ea4d6ada87bc6aba",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "埃及总统阿卜杜勒·法塔赫·塞西(左);"
+  ],
+  "source_language": "zh",
+  "source_term": "阿卜杜勒·法塔赫·塞西",
+  "target_language": "en"
+}

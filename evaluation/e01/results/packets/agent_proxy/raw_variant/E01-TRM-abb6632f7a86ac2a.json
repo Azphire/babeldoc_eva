@@ -1,0 +1,17 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-abb6632f7a86ac2a",
+  "raw_candidates": [
+    "马塞洛·席尔瓦·德·索萨"
+  ],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "Marcelo Silva",
+    "de Sousa"
+  ],
+  "source_language": "en",
+  "source_term": "Marcelo Silva de Sousa",
+  "target_language": "zh"
+}

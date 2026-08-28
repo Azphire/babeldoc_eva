@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-f503a0c27679115c",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "在本地13号码头工人调度大厅内等待被分配工作的工人,美国 加州洛杉矶。 10 《金融与发展》 2017年3月号"
+  ],
+  "source_language": "zh",
+  "source_term": "金融与发展",
+  "target_language": "en"
+}

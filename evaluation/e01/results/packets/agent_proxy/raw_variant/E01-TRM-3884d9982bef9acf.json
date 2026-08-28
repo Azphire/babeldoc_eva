@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-3884d9982bef9acf",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "AI+Industry 打造亚太运营商B2B增长新范式 华为亚太ICT Marketing与解决方案销售部长 陶璟"
+  ],
+  "source_language": "zh",
+  "source_term": "华为",
+  "target_language": "en"
+}

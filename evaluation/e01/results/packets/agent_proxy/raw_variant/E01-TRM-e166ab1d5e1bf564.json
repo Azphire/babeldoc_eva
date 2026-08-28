@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-e166ab1d5e1bf564",
+  "raw_candidates": [
+    "Excerpts from IAEA materials contained in the IAEA Bulletin may be freely used elsewhere, but the source must be acknowledged. Works by non-IAEA staff require permission from the author or originating unit for reproduction, except for purposes of commentary."
+  ],
+  "reason": "raw literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "原子能机构工作人员的作品,必须征得作者或创作单"
+  ],
+  "source_language": "zh",
+  "source_term": "原子能机构",
+  "target_language": "en"
+}

@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-296cbd6aa7c0d6ce",
+  "raw_candidates": [
+    "The Integrated Nuclear Security Support Plan involves all aspects related to strengthening and maintaining nuclear security. This includes a country's legislative and regulatory framework, threat and risk assessment, physical protection systems, and the detection and response to crimes and unauthorized acts involving materials out of regulatory control. Regular updates are necessary to maintain the relevance and sustainability of the Integrated Nuclear Security Support Plan."
+  ],
+  "reason": "raw literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "“核安保综合支助计划”涉及与加 强和维持核安保有关的所有方面。这 包括一个国家的立法和监管框架、威 胁和风险评估、实物保护制度,以及 对涉及脱离监管控制物质的犯罪和未 经授权行为的探知和应对处置。要进 行定期修订,以保持“核安保综合支 助计划”的相关性和可持续性。"
+  ],
+  "source_language": "zh",
+  "source_term": "核安保综合支助计划",
+  "target_language": "en"
+}

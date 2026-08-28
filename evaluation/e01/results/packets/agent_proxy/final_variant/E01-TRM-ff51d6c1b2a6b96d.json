@@ -1,0 +1,14 @@
+{
+  "family": "final_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-ff51d6c1b2a6b96d",
+  "raw_candidates": [],
+  "reason": "strict literal target is absent",
+  "schema_version": 1,
+  "source_context": [
+    "向往如此。泰勒•斯威夫特(Taylor Swift)最"
+  ],
+  "source_language": "zh",
+  "source_term": "泰勒•斯威夫特",
+  "target_language": "en"
+}

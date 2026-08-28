@@ -1,0 +1,27 @@
+{
+  "family": "term_alignment",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          395.12884521484375,
+          661.2353515625,
+          438.4938659667969,
+          671.4503784179688
+        ]
+      ],
+      "target_page": 2
+    }
+  ],
+  "packet_id": "E01-TRM-7da19ba20c3d2dd1",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "34 更广泛地推广普惠金融 如果有更多的个人和公司能够获得金融服务,那么整个社会都将受益 阿道尔夫·巴拉加斯、马丁·奇哈克、拉特纳·萨海"
+  ],
+  "source_language": "zh",
+  "source_term": "拉特纳·萨海",
+  "target_language": "en"
+}

@@ -1,0 +1,36 @@
+{
+  "boundary_kind": "column",
+  "check": "visible_semantic_unit_break",
+  "family": "mid_unit_boundary",
+  "human_continuation": false,
+  "packet_id": "E01-BND-4bcb1c6aeebaf3ad",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "tail",
+      "text": "obtain  permission or to  share  benefits"
+    },
+    {
+      "role": "head",
+      "text": "require prospective users of Indigenous"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [
+        "在人类历史的大部分时间里，国际法将此类生物资源视为“人类共同遗产”，这意味着任何人都可以获取和使用它们，而无需获得许可或分享利益。"
+      ],
+      "role": "tail",
+      "text": "在人类历史的大部分时间里，国际法将此类生物资源视为“人类共同遗产”，这意味着任何人都可以获取和使用它们，而无需获得许可或分享利益。"
+    },
+    {
+      "candidates": [
+        "明确同意"
+      ],
+      "role": "head",
+      "text": "明确同意"
+    }
+  ]
+}

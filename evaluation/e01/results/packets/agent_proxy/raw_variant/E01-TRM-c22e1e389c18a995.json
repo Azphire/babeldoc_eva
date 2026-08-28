@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-c22e1e389c18a995",
+  "raw_candidates": [
+    "For subscriptions, submissions, suggestions, and feedback, please contact the HuaweiTech Editorial Department. Email: HWtech@huawei.com Address: Huawei Base, Bantian, Longgang District, Shenzhen, G1, Postal Code: 518129 Phone: (0755) 89241326 Publication License Number: Yue B L0240114"
+  ],
+  "reason": "raw literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "地址:深圳市龙岗区坂田华为基地 G1"
+  ],
+  "source_language": "zh",
+  "source_term": "华为",
+  "target_language": "en"
+}

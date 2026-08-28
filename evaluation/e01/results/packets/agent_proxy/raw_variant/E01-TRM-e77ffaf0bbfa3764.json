@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-e77ffaf0bbfa3764",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "编印单位 华为技术有限公司"
+  ],
+  "source_language": "zh",
+  "source_term": "华为技术有限公司",
+  "target_language": "en"
+}

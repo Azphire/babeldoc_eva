@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-8d8fa84fe4255703",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "《国际原子能机构通报》任何署名文章中表达的"
+  ],
+  "source_language": "zh",
+  "source_term": "国际原子能机构通报",
+  "target_language": "en"
+}

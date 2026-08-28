@@ -1,0 +1,33 @@
+{
+  "family": "term_alignment",
+  "final_candidates": [
+    {
+      "literal_count": 2,
+      "target_bboxes": [
+        [
+          63.60800552368164,
+          313.8562316894531,
+          148.0279998779297,
+          322.43682861328125
+        ],
+        [
+          417.0030212402344,
+          669.8148803710938,
+          510.80303955078125,
+          679.348876953125
+        ]
+      ],
+      "target_page": 2
+    }
+  ],
+  "packet_id": "E01-TRM-31cff1ec1b6d7dcb",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "原子能机构总部设在维也纳国际中心。外地和联络办事"
+  ],
+  "source_language": "zh",
+  "source_term": "维也纳国际中心",
+  "target_language": "en"
+}

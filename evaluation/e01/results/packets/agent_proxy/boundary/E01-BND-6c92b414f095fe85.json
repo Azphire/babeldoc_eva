@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-6c92b414f095fe85",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "Björn Rosengren ABB 集团首席执行官"
+    },
+    {
+      "role": "right_head",
+      "text": "06 《ABB 评论》 创新"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "Björn Rosengren, CEO of ABB Group"
+      ],
+      "role": "left_tail",
+      "text": "Björn Rosengren, CEO of ABB Group"
+    }
+  ]
+}

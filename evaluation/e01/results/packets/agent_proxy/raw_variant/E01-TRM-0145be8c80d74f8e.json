@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-0145be8c80d74f8e",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "马里奥•马尼维奇"
+  ],
+  "source_language": "zh",
+  "source_term": "马里奥•马尼维奇",
+  "target_language": "en"
+}

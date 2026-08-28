@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-0565556b5381052a",
+  "raw_candidates": [
+    "The IAEA safety standards provide a set of fundamental safety principles, reflecting the international consensus on the high level of safety required to protect people and the environment from the harmful effects of ionizing radiation. These IAEA safety standards are developed for various nuclear facilities and activities serving peaceful purposes, as well as protective actions to reduce existing radiation risks."
+  ],
+  "reason": "raw literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "原子能机构安全标准提供一套基本安全原则,反映就构成"
+  ],
+  "source_language": "zh",
+  "source_term": "原子能机构",
+  "target_language": "en"
+}

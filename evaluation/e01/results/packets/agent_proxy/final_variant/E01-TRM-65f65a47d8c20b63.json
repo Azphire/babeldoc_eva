@@ -1,0 +1,14 @@
+{
+  "family": "final_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-65f65a47d8c20b63",
+  "raw_candidates": [],
+  "reason": "strict literal target is absent",
+  "schema_version": 1,
+  "source_context": [
+    "The Sámi people, indispensable guardians of climate change................20 Anna Ruohonen"
+  ],
+  "source_language": "en",
+  "source_term": "Anna Ruohonen",
+  "target_language": "zh"
+}

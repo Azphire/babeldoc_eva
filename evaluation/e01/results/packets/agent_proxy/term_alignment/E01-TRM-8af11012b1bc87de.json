@@ -1,0 +1,27 @@
+{
+  "family": "term_alignment",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          361.868896484375,
+          347.1504211425781,
+          509.1763916015625,
+          357.36541748046875
+        ]
+      ],
+      "target_page": 2
+    }
+  ],
+  "packet_id": "E01-TRM-8af11012b1bc87de",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "为世界知识产权组织(产权组织)新的知识产权"
+  ],
+  "source_language": "zh",
+  "source_term": "世界知识产权组织",
+  "target_language": "en"
+}

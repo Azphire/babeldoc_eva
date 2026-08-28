@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-14d4fce844ccb7cf",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "联通工业智能化的探索与实践 中国联通集团大数据首席科学家 范济安"
+  ],
+  "source_language": "zh",
+  "source_term": "中国联通",
+  "target_language": "en"
+}

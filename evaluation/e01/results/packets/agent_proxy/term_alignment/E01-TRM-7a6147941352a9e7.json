@@ -1,0 +1,33 @@
+{
+  "family": "term_alignment",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          221.01950073242188,
+          491.0419006347656,
+          242.99600219726562,
+          501.0526123046875
+        ],
+        [
+          71.35880279541016,
+          500.5968933105469,
+          112.3864974975586,
+          510.60760498046875
+        ]
+      ],
+      "target_page": 7
+    }
+  ],
+  "packet_id": "E01-TRM-7a6147941352a9e7",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "对《无线电规则》这一规范管理"
+  ],
+  "source_language": "zh",
+  "source_term": "无线电规则",
+  "target_language": "en"
+}

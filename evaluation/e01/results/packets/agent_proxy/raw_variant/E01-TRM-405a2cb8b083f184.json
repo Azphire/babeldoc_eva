@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-405a2cb8b083f184",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "国际电联新闻杂志 06/2019"
+  ],
+  "source_language": "zh",
+  "source_term": "国际电联新闻杂志",
+  "target_language": "en"
+}

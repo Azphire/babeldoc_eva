@@ -1,0 +1,34 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "E01-MQM-489ecf4339cbd9ab",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "tail",
+      "text": "ing up energy prices and disrupting sup-"
+    },
+    {
+      "role": "head",
+      "text": "ply chains. “A resilient world economy is"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [
+        "在国际货币基金组织四月春季会议前，格奥尔基耶娃表示，冲突已经削减了全球石油和天然气的流动，推高了能源价格并扰乱了供应链。"
+      ],
+      "role": "tail",
+      "text": "在国际货币基金组织四月春季会议前，格奥尔基耶娃表示，冲突已经削减了全球石油和天然气的流动，推高了能源价格并扰乱了供应链。"
+    },
+    {
+      "candidates": [
+        "她说：“一个有韧性的世界经济再次受到中东战争的考验。”她警告称，不会有“整洁和干净的回归”到战前的情况。"
+      ],
+      "role": "head",
+      "text": "她说：“一个有韧性的世界经济再次受到中东战争的考验。”她警告称，不会有“整洁和干净的回归”到战前的情况。"
+    }
+  ]
+}

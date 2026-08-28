@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-1b456b4f92264548",
+  "raw_candidates": [
+    "The opinions expressed in this publication are those of the authors and do not necessarily reflect the views of the ITU. The designations employed and the presentation of material (including maps) in this publication do not imply the expression of any opinion whatsoever on the part of the ITU concerning the legal status of any country, territory, city, or area, or of its authorities, or concerning the delimitation of its frontiers or boundaries. The mention of specific companies or products does not imply that they are endorsed or recommended by the ITU in preference to others of a similar nature that are not mentioned."
+  ],
+  "reason": "raw literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "免责声明: 本出版物中所表达的意见为作者意见,与国 际电联无关。本出版物中所采用的名称和材 料的表述(包括地图)并不代表国际电联对 于任何国家、领土、城市或地区的法律地 位、或其边境或边界的划定的任何意见。对 于任何具体公司或某些产品而非其它类似公 司或产品的提及,并不表示国际电联赞同或 推荐这些公司或这些产品,而非其它未提及 的公司或产品。"
+  ],
+  "source_language": "zh",
+  "source_term": "国际电联",
+  "target_language": "en"
+}

@@ -1,0 +1,34 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "E01-MQM-497a0f5f24be22e1",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "tail",
+      "text": "positive change. Today, many countries"
+    },
+    {
+      "role": "head",
+      "text": "require prospective users of Indigenous"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [
+        "过去30年间建立的强化国际规则和协议框架，已经带来了一些积极的变化。如今，许多国家"
+      ],
+      "role": "tail",
+      "text": "过去30年间建立的强化国际规则和协议框架，已经带来了一些积极的变化。如今，许多国家"
+    },
+    {
+      "candidates": [
+        "明确同意"
+      ],
+      "role": "head",
+      "text": "明确同意"
+    }
+  ]
+}

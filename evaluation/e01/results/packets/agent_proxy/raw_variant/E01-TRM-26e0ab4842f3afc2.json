@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-26e0ab4842f3afc2",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "专家们在2019年11月于塞 内加尔达喀尔举行的讲习 班上讨论“核安保综合支 助计划”的实施情况。 (图/ 国际原子能机构B ."
+  ],
+  "source_language": "zh",
+  "source_term": "国际原子能机构",
+  "target_language": "en"
+}

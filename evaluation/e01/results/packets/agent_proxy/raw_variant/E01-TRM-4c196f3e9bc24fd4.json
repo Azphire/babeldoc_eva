@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-4c196f3e9bc24fd4",
+  "raw_candidates": [
+    "The work of the IAEA is multifaceted, involving the participation of a wide range of partners at national, regional, and international levels. The IAEA's programs and budget are formulated through decisions made by its decision-making bodies—the Board of Governors, consisting of 35 members, and the General Conference, comprising all member states."
+  ],
+  "reason": "raw literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "原子能机构的工作具有多面性,涉及国家、地区和国际各"
+  ],
+  "source_language": "zh",
+  "source_term": "原子能机构",
+  "target_language": "en"
+}

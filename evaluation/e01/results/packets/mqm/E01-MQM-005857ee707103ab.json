@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "page",
+  "family": "positive_seam_mqm",
+  "packet_id": "E01-MQM-005857ee707103ab",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "a composite material from"
+    },
+    {
+      "role": "right_head",
+      "text": "the grass has been patented"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "left_tail",
+      "text": null
+    },
+    {
+      "candidates": [],
+      "role": "right_head",
+      "text": null
+    }
+  ]
+}

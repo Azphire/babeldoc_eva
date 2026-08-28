@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-a280853089fe3393",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "www."
+    },
+    {
+      "role": "right_head",
+      "text": "CERNCOURIER"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "<style id='1'>ERN</style><style id='3'>快报</style>"
+      ],
+      "role": "right_head",
+      "text": "<style id='1'>ERN</style><style id='3'>快报</style>"
+    }
+  ]
+}

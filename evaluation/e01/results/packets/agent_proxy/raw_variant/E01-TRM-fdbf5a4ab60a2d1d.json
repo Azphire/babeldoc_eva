@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-fdbf5a4ab60a2d1d",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "“‘核安保综合支助计划’的价值 得到了许多国家的认可,无论它们只 是刚刚起步建立适当的核安保立法框 架,还是已经运行核电厂几十年。” 国际原子能机构核安保官员Zéphirin"
+  ],
+  "source_language": "zh",
+  "source_term": "核安保综合支助计划",
+  "target_language": "en"
+}

@@ -1,0 +1,63 @@
+{
+  "family": "final_variant",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          612.5553588867188,
+          531.3060302734375,
+          651.2457885742188,
+          538.9332275390625
+        ]
+      ],
+      "target_page": 1
+    },
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          372.38629150390625,
+          153.9892578125,
+          400.02227783203125,
+          159.437255859375
+        ]
+      ],
+      "target_page": 2
+    },
+    {
+      "literal_count": 2,
+      "target_bboxes": [
+        [
+          826.9010009765625,
+          439.1585693359375,
+          865.0732421875,
+          446.6836242675781
+        ],
+        [
+          934.7601928710938,
+          490.4886474609375,
+          952.2947998046875,
+          498.592529296875
+        ],
+        [
+          788.2890014648438,
+          498.2236328125,
+          811.8629150390625,
+          506.3275146484375
+        ]
+      ],
+      "target_page": 4
+    }
+  ],
+  "packet_id": "E01-TRM-4ceba1b432f7b58d",
+  "raw_candidates": [],
+  "reason": "final literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "中国电信依托FTTO全光网络融合轻量AI算法,为中小"
+  ],
+  "source_language": "zh",
+  "source_term": "中国电信",
+  "target_language": "en"
+}

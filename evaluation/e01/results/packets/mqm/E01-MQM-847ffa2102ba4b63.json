@@ -1,0 +1,34 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "E01-MQM-847ffa2102ba4b63",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "tail",
+      "text": "却发现空空如也。眼看生计没了着落，"
+    },
+    {
+      "role": "head",
+      "text": "令人心碎，真不知道该怎么养活孩子。”"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [
+        "On the Purus River, as twilight fades, the heat still lingers over the water's surface, and a giant arapaima surfaces, gulping air. This deep, moist, ancient-sounding noise awakens the nearly extinct vitality of this land. \"Nature is calling for our help,\" recalls young fisherman Chico Paumari, \"When we rushed to the lake, we found it empty. Seeing our livelihood slipping away,\""
+      ],
+      "role": "tail",
+      "text": "On the Purus River, as twilight fades, the heat still lingers over the water's surface, and a giant arapaima surfaces, gulping air. This deep, moist, ancient-sounding noise awakens the nearly extinct vitality of this land. \"Nature is calling for our help,\" recalls young fisherman Chico Paumari, \"When we rushed to the lake, we found it empty. Seeing our livelihood slipping away,\""
+    },
+    {
+      "candidates": [
+        "It's heartbreaking, I really don't know how to feed the children."
+      ],
+      "role": "head",
+      "text": "It's heartbreaking, I really don't know how to feed the children."
+    }
+  ]
+}

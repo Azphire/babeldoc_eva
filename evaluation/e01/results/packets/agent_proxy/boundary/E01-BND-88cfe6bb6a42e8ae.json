@@ -1,0 +1,18 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-88cfe6bb6a42e8ae",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "集中保护"
+    },
+    {
+      "role": "right_head",
+      "text": "01|2024 03"
+    }
+  ],
+  "target_candidates": []
+}

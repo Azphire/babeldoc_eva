@@ -1,0 +1,20 @@
+{
+  "family": "term_alignment",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [],
+      "target_page": 1
+    }
+  ],
+  "packet_id": "E01-TRM-a194d9cb26847498",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "Welcome to the second quantum revolution.........................................36 Jim Al-Khalili"
+  ],
+  "source_language": "en",
+  "source_term": "Jim Al-Khalili",
+  "target_language": "zh"
+}

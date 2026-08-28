@@ -1,0 +1,27 @@
+{
+  "family": "term_alignment",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          733.203125,
+          340.91180419921875,
+          749.8512573242188,
+          349.01568603515625
+        ]
+      ],
+      "target_page": 4
+    }
+  ],
+  "packet_id": "E01-TRM-ba76e31085704a13",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "行各业新型工业化转型。根据中国信通院测算,"
+  ],
+  "source_language": "zh",
+  "source_term": "中国信通院",
+  "target_language": "en"
+}

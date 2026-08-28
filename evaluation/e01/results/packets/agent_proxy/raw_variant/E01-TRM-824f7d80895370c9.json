@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-824f7d80895370c9",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "50元纸币 特立尼达和多巴哥为纪念 其中央银行成立50周年发行了新的50元纸币 玛丽·布尔西夸特"
+  ],
+  "source_language": "zh",
+  "source_term": "玛丽·布尔西夸特",
+  "target_language": "en"
+}

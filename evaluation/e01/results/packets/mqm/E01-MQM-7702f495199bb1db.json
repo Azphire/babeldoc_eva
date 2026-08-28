@@ -1,0 +1,32 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "E01-MQM-7702f495199bb1db",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "tail",
+      "text": "水之民族，是唯一真正生活在水中的"
+    },
+    {
+      "role": "head",
+      "text": "民族。”2009 年，世界上最大的淡水"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [
+        "At dawn, the air is filled with a rusty, humid scent, intertwined with the smell of charcoal smoke. The Paumari people are an indigenous group of about two thousand, residing on the vast lands of the Amazonas state in northwestern Brazil. Their definition of themselves cannot be found in scientific textbooks: \"We are the people of the water, the only ones truly living in the water.\""
+      ],
+      "role": "tail",
+      "text": "At dawn, the air is filled with a rusty, humid scent, intertwined with the smell of charcoal smoke. The Paumari people are an indigenous group of about two thousand, residing on the vast lands of the Amazonas state in northwestern Brazil. Their definition of themselves cannot be found in scientific textbooks: \"We are the people of the water, the only ones truly living in the water.\""
+    },
+    {
+      "candidates": [],
+      "role": "head",
+      "text": null
+    }
+  ]
+}

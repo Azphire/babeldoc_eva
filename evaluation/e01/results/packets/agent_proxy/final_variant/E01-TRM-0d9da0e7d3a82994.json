@@ -1,0 +1,51 @@
+{
+  "family": "final_variant",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          813.8113403320312,
+          318.64129638671875,
+          848.2737426757812,
+          326.26849365234375
+        ]
+      ],
+      "target_page": 1
+    },
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          822.7266235351562,
+          153.95065307617188,
+          842.41943359375,
+          158.30906677246094
+        ]
+      ],
+      "target_page": 2
+    },
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          811.9938354492188,
+          521.4286499023438,
+          848.610107421875,
+          529.5325317382812
+        ]
+      ],
+      "target_page": 4
+    }
+  ],
+  "packet_id": "E01-TRM-0d9da0e7d3a82994",
+  "raw_candidates": [],
+  "reason": "final literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "AI驱动低空网联, 激活运营商B2B新增长 中国移动(成都)产业研究院副院长、 GSMA无人机工作组主席、 IEEE无人机应用与通信标准委员会秘书长、 中国通信学会低空信息通信专业委员会主任委员 苏郁"
+  ],
+  "source_language": "zh",
+  "source_term": "中国移动",
+  "target_language": "en"
+}

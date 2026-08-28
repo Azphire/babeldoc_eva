@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-063ecc0c2ec65aca",
+  "raw_candidates": [
+    "16 Rethinking GDP"
+  ],
+  "reason": "strict literal target is absent",
+  "schema_version": 1,
+  "source_context": [
+    "16 重新考虑国内生产总值 现在也许是时候设计缺陷更少的衡量经济 福利的新方法了 黛安·科伊尔"
+  ],
+  "source_language": "zh",
+  "source_term": "黛安·科伊尔",
+  "target_language": "en"
+}

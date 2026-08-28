@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-62326b2a8371b1b9",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "电信运营商AItoB发展策略演进研究 中国信息通信研究院副总工程师 许志远"
+  ],
+  "source_language": "zh",
+  "source_term": "中国信息通信研究院",
+  "target_language": "en"
+}

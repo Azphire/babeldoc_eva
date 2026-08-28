@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-042007d8527d32c2",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "RAILWAY? ILWAY?"
+    },
+    {
+      "role": "right_head",
+      "text": "34 ARAMCOWORLD"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "<style id='1'>34</style><style id='3'> </style>ARAMCOWORLD"
+      ],
+      "role": "right_head",
+      "text": "<style id='1'>34</style><style id='3'> </style>ARAMCOWORLD"
+    }
+  ]
+}

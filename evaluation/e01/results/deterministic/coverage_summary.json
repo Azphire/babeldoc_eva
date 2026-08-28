@@ -1,0 +1,174 @@
+{
+  "arm": "gpt4o_terms",
+  "atomic_items": 43562,
+  "by_document": {
+    "ABB-zh": {
+      "NOT_EVALUABLE": 104,
+      "N_A_NO_CASE": 4,
+      "SCORED": 197
+    },
+    "AramcoWorld-en-v2": {
+      "NOT_EVALUABLE": 266,
+      "N_A_NO_CASE": 8,
+      "SCORED": 581
+    },
+    "CERNCourier-en": {
+      "NOT_EVALUABLE": 140,
+      "N_A_NO_CASE": 6,
+      "SCORED": 297
+    },
+    "Courier-en": {
+      "NOT_EVALUABLE": 164,
+      "N_A_NO_CASE": 30,
+      "SCORED": 274
+    },
+    "Courier-zh": {
+      "NOT_EVALUABLE": 310,
+      "N_A_NO_CASE": 20,
+      "SCORED": 629
+    },
+    "FD-en-v2": {
+      "NOT_EVALUABLE": 165,
+      "N_A_NO_CASE": 10,
+      "SCORED": 356
+    },
+    "HuaweiTech-zh": {
+      "NOT_EVALUABLE": 443,
+      "N_A_NO_CASE": 8,
+      "SCORED": 636
+    },
+    "ITU-zh": {
+      "NOT_EVALUABLE": 244,
+      "N_A_NO_CASE": 11,
+      "SCORED": 371
+    },
+    "Vogue-en": {
+      "NOT_EVALUABLE": 28,
+      "N_A_NO_CASE": 7,
+      "SCORED": 61
+    },
+    "WIPO-zh": {
+      "NOT_EVALUABLE": 120,
+      "N_A_NO_CASE": 12,
+      "SCORED": 272
+    },
+    "bull-zh": {
+      "NOT_EVALUABLE": 291,
+      "N_A_NO_CASE": 15,
+      "SCORED": 36723
+    },
+    "fd-zh": {
+      "NOT_EVALUABLE": 217,
+      "N_A_NO_CASE": 84,
+      "SCORED": 458
+    }
+  },
+  "by_metric": {
+    "conservation.fixed_asset_presence": {
+      "N_A_NO_CASE": 10,
+      "SCORED": 12353
+    },
+    "conservation.formula_placeholder": {
+      "N_A_NO_CASE": 9,
+      "SCORED": 6
+    },
+    "conservation.page_count": {
+      "SCORED": 12
+    },
+    "conservation.page_dimensions": {
+      "SCORED": 85
+    },
+    "conservation.reading_order": {
+      "NOT_EVALUABLE": 1810,
+      "SCORED": 384
+    },
+    "conservation.source_to_translation": {
+      "SCORED": 2278
+    },
+    "defects.final_deterministic_census": {
+      "SCORED": 85
+    },
+    "glossary.final_pdf_strict_compliance": {
+      "NOT_EVALUABLE": 172,
+      "N_A_NO_CASE": 4,
+      "SCORED": 121
+    },
+    "glossary.loader_delivery": {
+      "N_A_NO_CASE": 4,
+      "SCORED": 107
+    },
+    "glossary.prompt_delivery": {
+      "NOT_EVALUABLE": 134,
+      "N_A_NO_CASE": 4,
+      "SCORED": 159
+    },
+    "glossary.raw_strict_compliance": {
+      "NOT_EVALUABLE": 164,
+      "N_A_NO_CASE": 4,
+      "SCORED": 129
+    },
+    "layout.alignment": {
+      "NOT_EVALUABLE": 2,
+      "SCORED": 83
+    },
+    "layout.fixed_asset_position": {
+      "N_A_NO_CASE": 10,
+      "SCORED": 12353
+    },
+    "layout.fixed_image_iou": {
+      "N_A_NO_CASE": 10,
+      "SCORED": 12353
+    },
+    "layout.overlap": {
+      "NOT_EVALUABLE": 1,
+      "SCORED": 84
+    },
+    "layout.primary_grid_preservation": {
+      "NOT_EVALUABLE": 85
+    },
+    "ltcr.cross_page": {
+      "NOT_EVALUABLE": 23,
+      "N_A_NO_CASE": 78,
+      "SCORED": 10
+    },
+    "ltcr.document": {
+      "NOT_EVALUABLE": 23,
+      "N_A_NO_CASE": 74,
+      "SCORED": 14
+    },
+    "mid_unit_column_break_rate": {
+      "NOT_EVALUABLE": 5,
+      "N_A_NO_CASE": 8,
+      "SCORED": 11
+    },
+    "mid_unit_page_break_rate": {
+      "NOT_EVALUABLE": 6,
+      "SCORED": 3
+    },
+    "seam.capture": {
+      "NOT_EVALUABLE": 11,
+      "SCORED": 14
+    },
+    "seam.negative_false_join": {
+      "NOT_EVALUABLE": 44,
+      "SCORED": 28
+    },
+    "seam.output_completeness": {
+      "NOT_EVALUABLE": 11,
+      "SCORED": 14
+    },
+    "text_layer.searchable": {
+      "SCORED": 85
+    },
+    "text_layer.selectable": {
+      "NOT_EVALUABLE": 1,
+      "SCORED": 84
+    }
+  },
+  "schema_version": 1,
+  "status_counts": {
+    "NOT_EVALUABLE": 2492,
+    "N_A_NO_CASE": 215,
+    "SCORED": 40855
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "boundary_kind": "page",
+  "family": "positive_seam_mqm",
+  "packet_id": "E01-MQM-ae946ab2a388b87b",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "How Indigenous knowledge drives"
+    },
+    {
+      "role": "right_head",
+      "text": "scientific discovery"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [
+        "土著知识如何驱动"
+      ],
+      "role": "left_tail",
+      "text": "土著知识如何驱动"
+    },
+    {
+      "candidates": [
+        "科学发现"
+      ],
+      "role": "right_head",
+      "text": "科学发现"
+    }
+  ]
+}

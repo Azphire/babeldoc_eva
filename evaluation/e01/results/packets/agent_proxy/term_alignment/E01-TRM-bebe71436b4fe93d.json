@@ -1,0 +1,27 @@
+{
+  "family": "term_alignment",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          20.29193878173828,
+          74.77886962890625,
+          73.54513549804688,
+          81.45266723632812
+        ]
+      ],
+      "target_page": 2
+    }
+  ],
+  "packet_id": "E01-TRM-bebe71436b4fe93d",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "卡米拉·伦德·安德森Camilla Lund Anderson"
+  ],
+  "source_language": "zh",
+  "source_term": "卡米拉·伦德·安德森",
+  "target_language": "en"
+}

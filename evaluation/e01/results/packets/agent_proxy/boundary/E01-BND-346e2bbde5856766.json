@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-346e2bbde5856766",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "PUBLICATIONS"
+    },
+    {
+      "role": "right_head",
+      "text": "1"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "出版物"
+      ],
+      "role": "left_tail",
+      "text": "出版物"
+    }
+  ]
+}

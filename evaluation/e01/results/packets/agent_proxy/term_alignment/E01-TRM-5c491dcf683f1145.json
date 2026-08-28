@@ -1,0 +1,27 @@
+{
+  "family": "term_alignment",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          183.6974639892578,
+          574.11083984375,
+          225.5777587890625,
+          584.12158203125
+        ]
+      ],
+      "target_page": 3
+    }
+  ],
+  "packet_id": "E01-TRM-5c491dcf683f1145",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "55 书评 《知者:艾伦·格林斯潘的生涯》,塞巴斯蒂 安·马拉比 《消失的中产阶级:二元经济结构下的偏见与 力量》,彼得·特敏 《增长文化:现代经济的起源》,乔尔·莫基尔"
+  ],
+  "source_language": "zh",
+  "source_term": "彼得·特敏",
+  "target_language": "en"
+}

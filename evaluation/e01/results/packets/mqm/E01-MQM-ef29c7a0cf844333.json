@@ -1,0 +1,34 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "E01-MQM-ef29c7a0cf844333",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "tail",
+      "text": "entire  Universe.  Everything  everywhere"
+    },
+    {
+      "role": "head",
+      "text": "down in the quantum realm is constantly"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [
+        "这种量子纠缠远非一种在自然界中罕见的新现象，也不仅限于两个分离粒子之间的“神秘”心灵感应连接。相反，它是整个宇宙中最普遍的过程之一，甚至可以说是<style id='1'>最</style>普遍的过程之一。无处不在的万物"
+      ],
+      "role": "tail",
+      "text": "这种量子纠缠远非一种在自然界中罕见的新现象，也不仅限于两个分离粒子之间的“神秘”心灵感应连接。相反，它是整个宇宙中最普遍的过程之一，甚至可以说是<style id='1'>最</style>普遍的过程之一。无处不在的万物"
+    },
+    {
+      "candidates": [
+        "在量子领域中不断与其他一切纠缠和解纠缠。涉及直接利用量子叠加和纠缠的技术的新量子革命已经在稳步进行中，毫无疑问将会改变我们的世界。"
+      ],
+      "role": "head",
+      "text": "在量子领域中不断与其他一切纠缠和解纠缠。涉及直接利用量子叠加和纠缠的技术的新量子革命已经在稳步进行中，毫无疑问将会改变我们的世界。"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-b7a5359725c29ec9",
+  "raw_candidates": [
+    "© 2026 Huawei Technologies Co., Ltd. All rights reserved. Without the written consent of Huawei Technologies Co., Ltd., no organization or individual is permitted to excerpt, copy, or disseminate any part or all of this material in any form."
+  ],
+  "reason": "raw literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "版权所有 2026 华为技术有限公司,"
+  ],
+  "source_language": "zh",
+  "source_term": "华为技术有限公司",
+  "target_language": "en"
+}

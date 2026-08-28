@@ -1,0 +1,32 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "E01-MQM-eae9b3ce508e7ab0",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "tail",
+      "text": "这种技术依赖两种光的量子纠缠：一种"
+    },
+    {
+      "role": "head",
+      "text": "是红外光，它非常适合生物成像，能"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [
+        "Another exciting application of quantum sensors in the medical field is the 'entangled camera,' which is currently being used for imaging breast cancer tissue samples. The scientific principle behind it sounds almost magical. This technology relies on the quantum entanglement of two types of light: one"
+      ],
+      "role": "tail",
+      "text": "Another exciting application of quantum sensors in the medical field is the 'entangled camera,' which is currently being used for imaging breast cancer tissue samples. The scientific principle behind it sounds almost magical. This technology relies on the quantum entanglement of two types of light: one"
+    },
+    {
+      "candidates": [],
+      "role": "head",
+      "text": null
+    }
+  ]
+}

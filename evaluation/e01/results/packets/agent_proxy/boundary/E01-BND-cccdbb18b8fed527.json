@@ -1,0 +1,18 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-cccdbb18b8fed527",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "العربية !"
+    },
+    {
+      "role": "right_head",
+      "text": "JUNE 2026 6"
+    }
+  ],
+  "target_candidates": []
+}

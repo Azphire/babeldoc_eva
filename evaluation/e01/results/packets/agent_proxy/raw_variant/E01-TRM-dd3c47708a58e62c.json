@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-dd3c47708a58e62c",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "“Our knowledge has long been regarded as folklore”..........................23 An interview with Ora Marek-Martinez"
+  ],
+  "source_language": "en",
+  "source_term": "Ora Marek-Martinez",
+  "target_language": "zh"
+}

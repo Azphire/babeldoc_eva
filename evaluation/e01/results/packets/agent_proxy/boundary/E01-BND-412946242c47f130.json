@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-412946242c47f130",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "刊首语"
+    },
+    {
+      "role": "right_head",
+      "text": "2019年世界无线电通信大会的"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "Main Outcomes of the 2019 World Radiocommunication Conference"
+      ],
+      "role": "right_head",
+      "text": "Main Outcomes of the 2019 World Radiocommunication Conference"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "family": "final_variant",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          470.84222412109375,
+          211.0275421142578,
+          500.0547180175781,
+          221.24253845214844
+        ],
+        [
+          228.46112060546875,
+          220.58253479003906,
+          252.23611450195312,
+          230.7975311279297
+        ]
+      ],
+      "target_page": 2
+    }
+  ],
+  "packet_id": "E01-TRM-74109d780bbce88e",
+  "raw_candidates": [],
+  "reason": "final literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "进一步探究生产力增长缓慢的原因。IMF 的经济 学家古斯塔沃·阿德勒和罗曼·杜瓦尔从全球金融危机 找到了根源—信用紧缩不仅破坏了企业的生产力,还 严重影响了经济体改变资本流动方向的能力。其他诸多 因素也造成了生产力增长缓慢,如人口老龄化。加州大 学伯克利分校的罗纳德·李和夏威夷大学马诺阿分校的 安德鲁·梅森言辞凿凿地指出,人口增长缓慢必将导致 国家收入和GDP 增长放缓。但是,他们也指出对于个 人的影响—在人均收入和消费方面的影响—将取决 于经济政策。"
+  ],
+  "source_language": "zh",
+  "source_term": "安德鲁·梅森",
+  "target_language": "en"
+}

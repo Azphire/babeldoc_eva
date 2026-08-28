@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-77d83b9b467be72d",
+  "raw_candidates": [
+    "“The primary responsibility for nuclear security lies with each country. However, this threat is global in nature and requires a global response.”"
+  ],
+  "reason": "strict literal target is absent",
+  "schema_version": 1,
+  "source_context": [
+    "核安保的首要责任在于每个国 家。但这种威胁是全球性的,需要全 球共同应对。原子能机构通过提供实 际援助,并将政治领导人和技术专家 聚焦在一起分享经验,为全球核安保 作出了重要贡献,帮助各国在防范核 恐怖主义方面保持领先地位。"
+  ],
+  "source_language": "zh",
+  "source_term": "原子能机构",
+  "target_language": "en"
+}

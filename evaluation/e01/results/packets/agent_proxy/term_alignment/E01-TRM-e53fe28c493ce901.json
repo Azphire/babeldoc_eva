@@ -1,0 +1,39 @@
+{
+  "family": "term_alignment",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          908.4976196289062,
+          235.35292053222656,
+          945.31201171875,
+          242.98011779785156
+        ]
+      ],
+      "target_page": 2
+    },
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          818.0687866210938,
+          544.6336059570312,
+          857.18408203125,
+          552.7374877929688
+        ]
+      ],
+      "target_page": 4
+    }
+  ],
+  "packet_id": "E01-TRM-e53fe28c493ce901",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "联通工业智能化的探索与实践 中国联通集团大数据首席科学家 范济安"
+  ],
+  "source_language": "zh",
+  "source_term": "中国联通",
+  "target_language": "en"
+}

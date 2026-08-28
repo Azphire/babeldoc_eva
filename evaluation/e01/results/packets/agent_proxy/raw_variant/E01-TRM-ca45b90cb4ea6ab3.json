@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-ca45b90cb4ea6ab3",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "是一位28岁的索卡音乐人、词曲创作者和制作"
+  ],
+  "source_language": "zh",
+  "source_term": "索卡",
+  "target_language": "en"
+}

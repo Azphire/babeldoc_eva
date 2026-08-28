@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-e35d2c44bfcb3487",
+  "raw_candidates": [
+    "<style id='1'>10 Stagnation</style> To revive global productivity, we must address the aftermath of the financial crisis"
+  ],
+  "reason": "strict literal target is absent",
+  "schema_version": 1,
+  "source_context": [
+    "10 停滞不前 要复兴全球生产力,就要从处理金融危机的后遗症开始 古斯塔沃·阿德勒、罗曼·杜瓦尔"
+  ],
+  "source_language": "zh",
+  "source_term": "罗曼·杜瓦尔",
+  "target_language": "en"
+}

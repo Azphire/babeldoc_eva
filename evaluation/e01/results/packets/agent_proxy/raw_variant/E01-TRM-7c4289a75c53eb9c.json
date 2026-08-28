@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-7c4289a75c53eb9c",
+  "raw_candidates": [
+    "This issue of the IAEA Bulletin outlines our work in this field. You can learn how Senegal is collaborating with the IAEA to develop an Integrated Nuclear Security Support Plan to strengthen its national nuclear security regime (page 6), and how Romania is using IAEA support to conduct nuclear forensic investigations of criminals involved in the illicit use of radioactive materials (page 20)."
+  ],
+  "reason": "raw literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "本期《国际原子能机构通报》概 述我们在这一领域的工作。你可以了 解塞内加尔如何与原子能机构合作制 定“核安保综合支助计划”,以加强其 国家核安保制度(第6页),并了解罗 马尼亚如何利用原子能机构的支持对 非法使用放射性材料的罪犯进行核法 证调查(第20页)。"
+  ],
+  "source_language": "zh",
+  "source_term": "原子能机构",
+  "target_language": "en"
+}

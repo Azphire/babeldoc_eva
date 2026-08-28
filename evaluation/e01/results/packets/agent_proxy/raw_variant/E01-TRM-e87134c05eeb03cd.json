@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-e87134c05eeb03cd",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "中国信息通信研究院副总工程师"
+  ],
+  "source_language": "zh",
+  "source_term": "中国信息通信研究院",
+  "target_language": "en"
+}

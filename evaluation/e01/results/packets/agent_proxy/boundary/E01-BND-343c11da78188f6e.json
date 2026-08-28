@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-343c11da78188f6e",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "Director Dan Katz"
+    },
+    {
+      "role": "right_head",
+      "text": "JUNE 2026 10"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "——国际货币基金组织第一副总裁丹·卡茨"
+      ],
+      "role": "left_tail",
+      "text": "——国际货币基金组织第一副总裁丹·卡茨"
+    }
+  ]
+}

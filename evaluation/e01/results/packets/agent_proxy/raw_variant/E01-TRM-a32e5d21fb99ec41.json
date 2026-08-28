@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-a32e5d21fb99ec41",
+  "raw_candidates": [
+    "Established in 1957 as an autonomous organization under the United Nations, the IAEA is the only organization within the UN system with specialized nuclear technology expertise. The IAEA's unique professional laboratories help disseminate knowledge and specialized technology in areas such as human health, food, water, industry, and the environment to IAEA member states."
+  ],
+  "reason": "raw literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "独特的专业实验室帮助向原子能机构成员国传播人体健康、粮"
+  ],
+  "source_language": "zh",
+  "source_term": "原子能机构",
+  "target_language": "en"
+}

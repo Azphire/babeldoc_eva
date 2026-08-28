@@ -1,0 +1,9 @@
+{
+  "check": "visible_page_kind_preservation",
+  "family": "page_kind",
+  "packet_id": "E01-PGE-969873c6c31025b4",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_page_kind": "photo_spread",
+  "target_language": "en"
+}

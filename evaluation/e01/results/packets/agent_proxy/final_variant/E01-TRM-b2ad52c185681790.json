@@ -1,0 +1,39 @@
+{
+  "family": "final_variant",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          37.48775100708008,
+          161.80938720703125,
+          78.39574432373047,
+          168.9598846435547
+        ]
+      ],
+      "target_page": 2
+    },
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          118.67909240722656,
+          357.1171875,
+          173.9990997314453,
+          367.3321838378906
+        ]
+      ],
+      "target_page": 3
+    }
+  ],
+  "packet_id": "E01-TRM-b2ad52c185681790",
+  "raw_candidates": [],
+  "reason": "final literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "女孩力量 帮助女性加入劳动力大军的政策受益于每个人 玛利亚·约瓦诺维奇"
+  ],
+  "source_language": "zh",
+  "source_term": "玛利亚·约瓦诺维奇",
+  "target_language": "en"
+}

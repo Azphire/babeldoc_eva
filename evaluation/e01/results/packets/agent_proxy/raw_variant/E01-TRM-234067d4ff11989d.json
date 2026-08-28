@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-234067d4ff11989d",
+  "raw_candidates": [
+    "During the implementation of the “Integrated Nuclear Security Support Plan” starting in 2014, Senegalese authorities received equipment and training from the International Atomic Energy Agency, such as training in regulatory inspection techniques, and hosted regional training courses on topics like transport security and human resource development. They also worked with the International Atomic Energy Agency to develop comprehensive nuclear legislation covering security regulations, as the country's existing legislative and regulatory framework primarily focused on safety and radiation protection."
+  ],
+  "reason": "raw literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "在2014年开始实施“核安保综 合支助计划”期间,塞内加尔当局得 到了国际原子能机构提供的设备和培 训,如监管检查技术培训,并主办了 关于运输安保和人力资源发展等主题 的地区培训班。他们还与国际原子能 机构合作制定了涵盖安保规定的全面 核法律,因为该国现有的立法和监管 框架主要集中在安全和辐射防护方 面。"
+  ],
+  "source_language": "zh",
+  "source_term": "国际原子能机构",
+  "target_language": "en"
+}

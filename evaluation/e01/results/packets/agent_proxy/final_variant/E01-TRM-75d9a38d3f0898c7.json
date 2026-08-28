@@ -1,0 +1,45 @@
+{
+  "family": "final_variant",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          355.4915466308594,
+          372.0994873046875,
+          397.1915588378906,
+          382.3144836425781
+        ]
+      ],
+      "target_page": 2
+    },
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          500.7756042480469,
+          488.0973205566406,
+          523.193115234375,
+          498.1080322265625
+        ],
+        [
+          306.11822509765625,
+          497.6523132324219,
+          325.2355651855469,
+          507.66302490234375
+        ]
+      ],
+      "target_page": 3
+    }
+  ],
+  "packet_id": "E01-TRM-75d9a38d3f0898c7",
+  "raw_candidates": [],
+  "reason": "final literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "首先,我们必须要以正确的标准进行衡量。曼切斯 特大学的戴安·科伊尔探讨了用GDP 衡量经济福利的利 与弊。"
+  ],
+  "source_language": "zh",
+  "source_term": "戴安·科伊尔",
+  "target_language": "en"
+}

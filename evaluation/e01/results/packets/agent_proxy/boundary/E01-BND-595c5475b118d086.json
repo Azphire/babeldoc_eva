@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-595c5475b118d086",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "— 叶片以模仿鲸鱼鱼尾高效运动 的方式摆动。"
+    },
+    {
+      "role": "right_head",
+      "text": "精选创新故事 01|2024 09"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "The blades move in a manner that efficiently mimics the motion of a whale's tail."
+      ],
+      "role": "left_tail",
+      "text": "The blades move in a manner that efficiently mimics the motion of a whale's tail."
+    }
+  ]
+}

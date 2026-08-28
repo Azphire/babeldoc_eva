@@ -1,0 +1,36 @@
+{
+  "boundary_kind": "column",
+  "check": "visible_semantic_unit_break",
+  "family": "mid_unit_boundary",
+  "human_continuation": true,
+  "packet_id": "E01-BND-da86ea1c21c50ae5",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "tail",
+      "text": "Switzerland replaces its banknotes every 15–20 years. The"
+    },
+    {
+      "role": "head",
+      "text": "forthcoming series—the bank’s 10th—preserves another Swiss"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [
+        "瑞士每隔15到20年更换一次纸币。"
+      ],
+      "role": "tail",
+      "text": "瑞士每隔15到20年更换一次纸币。"
+    },
+    {
+      "candidates": [
+        "即将推出的系列——该银行的第十套——保留了另一个瑞士的独特之处，即1,000法郎纸币（约1,250美元），这是全球流通中面额最大的纸币。"
+      ],
+      "role": "head",
+      "text": "即将推出的系列——该银行的第十套——保留了另一个瑞士的独特之处，即1,000法郎纸币（约1,250美元），这是全球流通中面额最大的纸币。"
+    }
+  ]
+}

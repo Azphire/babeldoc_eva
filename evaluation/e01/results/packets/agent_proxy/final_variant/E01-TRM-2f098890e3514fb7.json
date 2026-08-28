@@ -1,0 +1,39 @@
+{
+  "family": "final_variant",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          378.1617126464844,
+          597.7135009765625,
+          405.23126220703125,
+          607.0568237304688
+        ]
+      ],
+      "target_page": 5
+    },
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          79.84020233154297,
+          395.56964111328125,
+          108.84330749511719,
+          405.5803527832031
+        ]
+      ],
+      "target_page": 6
+    }
+  ],
+  "packet_id": "E01-TRM-2f098890e3514fb7",
+  "raw_candidates": [],
+  "reason": "final literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "但是,信贷紧缩为什么会对现有公司的生产力造成如 此持久的伤害呢?我们的证据表明,突然的流动性紧缩和 相关的营运资金融资困难,可能已迫使陷入困境的公司开 始出售资产、裁员、削减无形资产投资或者破产,因而对 生产力造成了持久的不利影响。例如,在雷曼破产之后, 相比于资产负债情况良好的公司,原先存在脆弱资产负 债表的公司对无形资产的投资要少得多(Duval、Hong 和 Timmer,即将发表)。更广泛地看,信贷紧缩还导致公司 将投资支出转移到短期、低风险、低回报的项目上(Aghion 等人,2012)。"
+  ],
+  "source_language": "zh",
+  "source_term": "雷曼",
+  "target_language": "en"
+}

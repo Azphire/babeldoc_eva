@@ -1,0 +1,18 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-9385d06d788236b9",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "© 卡洛丽娜·赞布拉诺(Carolina Zambrano)"
+    },
+    {
+      "role": "right_head",
+      "text": "广角"
+    }
+  ],
+  "target_candidates": []
+}

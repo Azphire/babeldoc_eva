@@ -1,0 +1,39 @@
+{
+  "family": "final_variant",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          208.275390625,
+          273.2694396972656,
+          257.8428955078125,
+          283.48443603515625
+        ]
+      ],
+      "target_page": 2
+    },
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          169.26953125,
+          177.63975524902344,
+          233.707275390625,
+          190.91925048828125
+        ]
+      ],
+      "target_page": 4
+    }
+  ],
+  "packet_id": "E01-TRM-6228d92bef261815",
+  "raw_candidates": [],
+  "reason": "final literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "10 停滞不前 要复兴全球生产力,就要从处理金融危机的后遗症开始 古斯塔沃·阿德勒、罗曼·杜瓦尔"
+  ],
+  "source_language": "zh",
+  "source_term": "古斯塔沃·阿德勒",
+  "target_language": "en"
+}

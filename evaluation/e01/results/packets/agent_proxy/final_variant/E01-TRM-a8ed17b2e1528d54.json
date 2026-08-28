@@ -1,0 +1,14 @@
+{
+  "family": "final_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-a8ed17b2e1528d54",
+  "raw_candidates": [],
+  "reason": "strict literal target is absent",
+  "schema_version": 1,
+  "source_context": [
+    "ART DIRECTION AND DESIGN 2communiqué"
+  ],
+  "source_language": "en",
+  "source_term": "2communiqué",
+  "target_language": "zh"
+}

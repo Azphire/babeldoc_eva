@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-4daeb2ccd81e173e",
+  "raw_candidates": [
+    "In 2013, at the Grenada National Soca Monarch competition, he rose to fame as a solo artist at the age of 16. Six years later, he won an award at the International Soca Monarch competition held in Trinidad and Tobago, becoming the first musician from Grenada to ever place in the top three. His song \"Trouble in the Morning\" won in the \"Groovy\" category."
+  ],
+  "reason": "raw literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "尼达和多巴哥举行的国际索卡之王大赛上获"
+  ],
+  "source_language": "zh",
+  "source_term": "索卡",
+  "target_language": "en"
+}

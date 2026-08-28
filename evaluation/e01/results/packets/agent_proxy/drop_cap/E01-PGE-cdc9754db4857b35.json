@@ -1,0 +1,9 @@
+{
+  "check": "visible_decision_compliance",
+  "family": "drop_cap",
+  "packet_id": "E01-PGE-cdc9754db4857b35",
+  "schema_version": 1,
+  "source_decision": "keep",
+  "source_language": "en",
+  "target_language": "zh"
+}

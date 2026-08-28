@@ -1,0 +1,33 @@
+{
+  "family": "term_alignment",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          482.8026123046875,
+          94.85639953613281,
+          551.0451049804688,
+          105.07140350341797
+        ],
+        [
+          391.902587890625,
+          104.60639953613281,
+          534.8226318359375,
+          114.82140350341797
+        ]
+      ],
+      "target_page": 3
+    }
+  ],
+  "packet_id": "E01-TRM-0639936cbf4c3668",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "V'ghn是东加勒比音乐版权集体组织"
+  ],
+  "source_language": "zh",
+  "source_term": "东加勒比音乐版权集体组织",
+  "target_language": "en"
+}

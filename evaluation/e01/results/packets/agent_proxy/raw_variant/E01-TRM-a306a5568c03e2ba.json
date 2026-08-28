@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-a306a5568c03e2ba",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "F&D"
+  ],
+  "source_language": "en",
+  "source_term": "F&D",
+  "target_language": "zh"
+}

@@ -1,0 +1,14 @@
+{
+  "family": "term_alignment",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-61fa49d52efc460d",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "技术进步的速度似乎比以往任何时候 都要快,无人驾驶汽车、机器人律师、三 维打印人体器官等发明逐渐普及的前景预 示着新一轮技术进步浪潮的来临。通过让 我们用更少的资本和时间就可以生产出更 多的商品和服务(即更高的生产效率),这 些技术进步将提高我们的生活水平。但是, 正如诺贝尔奖得主罗伯特·索洛的那句名 言所说,我们随处可见这些新技术的存在, 却不见生产力统计数据。"
+  ],
+  "source_language": "zh",
+  "source_term": "罗伯特·索洛",
+  "target_language": "en"
+}

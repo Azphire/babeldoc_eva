@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-b389624d4b087721",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "收藏HuaweiTech,"
+  ],
+  "source_language": "zh",
+  "source_term": "HuaweiTech",
+  "target_language": "en"
+}

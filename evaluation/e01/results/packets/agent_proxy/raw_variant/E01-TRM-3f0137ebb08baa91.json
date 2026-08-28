@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-3f0137ebb08baa91",
+  "raw_candidates": [
+    "The IAEA also serves as a global platform for strengthening nuclear security. The IAEA has developed the Nuclear Security Series, a set of internationally agreed guidelines on nuclear security. The IAEA's work also focuses on assisting in minimizing the risk of nuclear materials and other radioactive substances falling into the hands of terrorists and criminals or nuclear facilities being subjected to malicious acts."
+  ],
+  "reason": "raw literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "原子能机构还作为加强核安保的全球平台。原子能机构编"
+  ],
+  "source_language": "zh",
+  "source_term": "原子能机构",
+  "target_language": "en"
+}

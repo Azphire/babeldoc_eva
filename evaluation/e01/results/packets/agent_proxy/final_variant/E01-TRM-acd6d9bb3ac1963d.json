@@ -1,0 +1,39 @@
+{
+  "family": "final_variant",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          261.8028869628906,
+          273.2694396972656,
+          310.8078918457031,
+          283.48443603515625
+        ]
+      ],
+      "target_page": 2
+    },
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          238.85528564453125,
+          177.63975524902344,
+          302.5617980957031,
+          190.91925048828125
+        ]
+      ],
+      "target_page": 4
+    }
+  ],
+  "packet_id": "E01-TRM-acd6d9bb3ac1963d",
+  "raw_candidates": [],
+  "reason": "final literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "古斯塔沃·阿德勒、罗曼·杜瓦尔"
+  ],
+  "source_language": "zh",
+  "source_term": "罗曼·杜瓦尔",
+  "target_language": "en"
+}

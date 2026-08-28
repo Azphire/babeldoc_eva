@@ -1,0 +1,14 @@
+{
+  "family": "final_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-354393376819d369",
+  "raw_candidates": [],
+  "reason": "strict literal target is absent",
+  "schema_version": 1,
+  "source_context": [
+    "CREATIVE AND MARKETING Marta Doroszczyk Natalia Venegas Figueroa Huong (Vanessa) Le"
+  ],
+  "source_language": "en",
+  "source_term": "Huong (Vanessa) Le",
+  "target_language": "zh"
+}

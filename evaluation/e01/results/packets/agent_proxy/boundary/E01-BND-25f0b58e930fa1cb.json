@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-25f0b58e930fa1cb",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "中文版由 翻译出版。 地址:北京海淀区阜成路甲28号新知大厦 电话:88190916 传真:88190916 邮政编码:100142 网址:http://www.cfeph.cn 中文版刊号:ISSN 0256-2561"
+    },
+    {
+      "role": "right_head",
+      "text": "FROM THE EDITOR"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "Address: Xinzhi Building, No. 28A Fucheng Road, Haidian District, Beijing"
+      ],
+      "role": "left_tail",
+      "text": "Address: Xinzhi Building, No. 28A Fucheng Road, Haidian District, Beijing"
+    }
+  ]
+}

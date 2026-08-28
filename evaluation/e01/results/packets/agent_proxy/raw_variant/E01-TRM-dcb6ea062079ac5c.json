@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-dcb6ea062079ac5c",
+  "raw_candidates": [
+    "The views expressed in any signed articles in the IAEA Bulletin do not necessarily represent those of the IAEA, and the IAEA does not bear responsibility for them."
+  ],
+  "reason": "raw literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "观点不一定代表原子能机构的观点,原子能机构不对"
+  ],
+  "source_language": "zh",
+  "source_term": "原子能机构",
+  "target_language": "en"
+}

@@ -1,0 +1,36 @@
+{
+  "boundary_kind": "page",
+  "check": "visible_semantic_unit_break",
+  "family": "mid_unit_boundary",
+  "human_continuation": true,
+  "packet_id": "E01-BND-6566a0f1737d2956",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "a scarcity of water along much of"
+    },
+    {
+      "role": "right_head",
+      "text": "the route south of the Hauran"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [
+        "“铁路工人必须克服许多技术难题，”尼科尔森写道。具有讽刺意味的是，这些难题还包括沿途大部分地区水资源的匮乏。"
+      ],
+      "role": "left_tail",
+      "text": "“铁路工人必须克服许多技术难题，”尼科尔森写道。具有讽刺意味的是，这些难题还包括沿途大部分地区水资源的匮乏。"
+    },
+    {
+      "candidates": [
+        "哈兰以南的路线以及当地可用燃料资源的严重短缺。"
+      ],
+      "role": "right_head",
+      "text": "哈兰以南的路线以及当地可用燃料资源的严重短缺。"
+    }
+  ]
+}

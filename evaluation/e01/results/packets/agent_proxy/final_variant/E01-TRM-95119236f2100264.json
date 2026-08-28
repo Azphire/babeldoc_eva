@@ -1,0 +1,14 @@
+{
+  "family": "final_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-95119236f2100264",
+  "raw_candidates": [],
+  "reason": "strict literal target is absent",
+  "schema_version": 1,
+  "source_context": [
+    "泰勒•斯威夫特(Taylor Swift)和蕾哈娜(Rihanna) 等音乐人如何在音乐之外建立价值数十亿美元的知 识产权帝国,同时面对商标挑战,在创意控制权与商 业成功之间取得平衡。"
+  ],
+  "source_language": "zh",
+  "source_term": "泰勒•斯威夫特",
+  "target_language": "en"
+}

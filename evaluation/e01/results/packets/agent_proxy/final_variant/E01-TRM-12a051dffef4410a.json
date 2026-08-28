@@ -1,0 +1,27 @@
+{
+  "family": "final_variant",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          499.5098876953125,
+          141.20880126953125,
+          552.0098876953125,
+          155.5688018798828
+        ]
+      ],
+      "target_page": 7
+    }
+  ],
+  "packet_id": "E01-TRM-12a051dffef4410a",
+  "raw_candidates": [],
+  "reason": "final literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "When biopiracy takes root...................12 Daniel Robinson and David Jefferson"
+  ],
+  "source_language": "en",
+  "source_term": "David Jefferson",
+  "target_language": "zh"
+}

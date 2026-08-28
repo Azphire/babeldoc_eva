@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-883917ee4c732f7c",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "国际电联无线电通信局主任马里奥•马尼维奇"
+  ],
+  "source_language": "zh",
+  "source_term": "马里奥•马尼维奇",
+  "target_language": "en"
+}

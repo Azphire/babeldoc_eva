@@ -1,0 +1,14 @@
+{
+  "family": "final_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-df53d4e3e2d5cde5",
+  "raw_candidates": [],
+  "reason": "strict literal target is absent",
+  "schema_version": 1,
+  "source_context": [
+    "国际电联新闻杂志 06/2019"
+  ],
+  "source_language": "zh",
+  "source_term": "国际电联新闻杂志",
+  "target_language": "en"
+}

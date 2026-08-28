@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-af847d0ae8f1e057",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "13"
+    },
+    {
+      "role": "right_head",
+      "text": "AI激发运营商B2B 新增长,拥抱 Token经营新时代"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "<style id='1'>AI</style> stimulates new growth in operators' <style id='3'>B2B</style> sector, embracing the new era of <style id='5'>Token</style> management."
+      ],
+      "role": "right_head",
+      "text": "<style id='1'>AI</style> stimulates new growth in operators' <style id='3'>B2B</style> sector, embracing the new era of <style id='5'>Token</style> management."
+    }
+  ]
+}

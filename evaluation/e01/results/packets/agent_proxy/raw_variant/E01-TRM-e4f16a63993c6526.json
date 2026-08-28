@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-e4f16a63993c6526",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "国际电联无线电通信局主任"
+  ],
+  "source_language": "zh",
+  "source_term": "国际电联无线电通信局",
+  "target_language": "en"
+}

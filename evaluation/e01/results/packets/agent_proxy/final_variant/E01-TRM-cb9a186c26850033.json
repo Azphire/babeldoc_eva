@@ -1,0 +1,45 @@
+{
+  "family": "final_variant",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          201.5824432373047,
+          752.9227294921875,
+          323.658447265625,
+          765.1807250976562
+        ]
+      ],
+      "target_page": 1
+    },
+    {
+      "literal_count": 2,
+      "target_bboxes": [
+        [
+          279.6321105957031,
+          19.456262588500977,
+          383.9815979003906,
+          29.61160659790039
+        ],
+        [
+          21.328365325927734,
+          580.4427490234375,
+          112.88536834716797,
+          589.63623046875
+        ]
+      ],
+      "target_page": 2
+    }
+  ],
+  "packet_id": "E01-TRM-cb9a186c26850033",
+  "raw_candidates": [],
+  "reason": "final literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "国际货币基金组织季刊"
+  ],
+  "source_language": "zh",
+  "source_term": "国际货币基金组织",
+  "target_language": "en"
+}

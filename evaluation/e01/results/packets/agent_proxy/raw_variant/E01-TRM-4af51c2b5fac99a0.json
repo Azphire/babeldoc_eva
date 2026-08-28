@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-4af51c2b5fac99a0",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "— 创新 ABB 作为领导型企业,致力于帮助各 个企业更好地开展运营。 这意味着须 将科学技术创新转化为产品与服务。 本期《ABB 评论》介绍了本年度精选创 新成果。这些创新成果由公司的技术领 袖精心挑选而出,在今年及以后势必产 生深刻影响。有关选定主题的深入介 绍请详见下文。"
+  ],
+  "source_language": "zh",
+  "source_term": "ABB 评论",
+  "target_language": "en"
+}

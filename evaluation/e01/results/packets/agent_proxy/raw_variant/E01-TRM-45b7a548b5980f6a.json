@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-45b7a548b5980f6a",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "古斯塔沃·阿德勒、罗曼·杜瓦尔"
+  ],
+  "source_language": "zh",
+  "source_term": "古斯塔沃·阿德勒",
+  "target_language": "en"
+}

@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-99f7170b08d45a03",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "卡米拉·伦德·安德森Camilla Lund Anderson"
+  ],
+  "source_language": "zh",
+  "source_term": "卡米拉·伦德·安德森",
+  "target_language": "en"
+}

@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-dcefbb79d26cb078",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": ""
+    },
+    {
+      "role": "right_head",
+      "text": "Winter 2025"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "2025年冬季"
+      ],
+      "role": "right_head",
+      "text": "2025年冬季"
+    }
+  ]
+}

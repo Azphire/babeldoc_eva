@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-7a0d1b30df9df532",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "本期《ABB 评论》调整了 布局,仅包含一个目录。这 样精简了页数,却无损期 刊内容,也更方便浏览 pdf 版本。计划将针对后续期 刊做出进一步变更。"
+  ],
+  "source_language": "zh",
+  "source_term": "ABB 评论",
+  "target_language": "en"
+}

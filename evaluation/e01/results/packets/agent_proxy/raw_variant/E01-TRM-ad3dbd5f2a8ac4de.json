@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-ad3dbd5f2a8ac4de",
+  "raw_candidates": [
+    "\"Today, although billions of people and devices are connected to the internet, enhancing the efficiency of various industries and enterprises, half of the world's population is still not connected,\" said Mr. Mario {v1} Maniewicz, Director of the ITU Radiocommunication Bureau."
+  ],
+  "reason": "strict literal target is absent",
+  "schema_version": 1,
+  "source_context": [
+    "无线电通信局主任马里奥•马尼维奇先生如"
+  ],
+  "source_language": "zh",
+  "source_term": "马里奥•马尼维奇",
+  "target_language": "en"
+}

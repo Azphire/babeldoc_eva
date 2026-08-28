@@ -1,0 +1,51 @@
+{
+  "family": "term_alignment",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          84.53900146484375,
+          33.315101623535156,
+          100.24299621582031,
+          40.39750289916992
+        ],
+        [
+          84.53900146484375,
+          40.075111389160156,
+          108.52659606933594,
+          47.15751266479492
+        ]
+      ],
+      "target_page": 3
+    },
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          84.53900146484375,
+          33.315101623535156,
+          100.24299621582031,
+          40.39750289916992
+        ],
+        [
+          84.53900146484375,
+          40.075111389160156,
+          108.52659606933594,
+          47.15751266479492
+        ]
+      ],
+      "target_page": 5
+    }
+  ],
+  "packet_id": "E01-TRM-a6d5da56262e1ba5",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "WIPO杂志 10"
+  ],
+  "source_language": "zh",
+  "source_term": "WIPO杂志",
+  "target_language": "en"
+}

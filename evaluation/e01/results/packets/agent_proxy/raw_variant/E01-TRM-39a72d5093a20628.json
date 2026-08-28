@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-39a72d5093a20628",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "地 址:维也纳国际中心"
+  ],
+  "source_language": "zh",
+  "source_term": "维也纳国际中心",
+  "target_language": "en"
+}

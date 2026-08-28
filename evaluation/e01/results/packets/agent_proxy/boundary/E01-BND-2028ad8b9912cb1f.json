@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "column",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-2028ad8b9912cb1f",
+  "reason": "non_unique_tracking_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "tail",
+      "text": "defining themselves that can’t be found"
+    },
+    {
+      "role": "head",
+      "text": "in  any  scientific  textbook: “We  are  the"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "黎明散发出一种铁锈般的潮湿气味，夹杂着火盆的烟雾。帕乌马里人是生活在该国西北部亚马孙州广阔地区的一个约两千人的土著民族，他们有一种定义自己的方式，这种方式无法在其他地方找到。"
+      ],
+      "role": "tail",
+      "text": "黎明散发出一种铁锈般的潮湿气味，夹杂着火盆的烟雾。帕乌马里人是生活在该国西北部亚马孙州广阔地区的一个约两千人的土著民族，他们有一种定义自己的方式，这种方式无法在其他地方找到。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-b4b7fd0e4525fd97",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "对《无线电规则》这一规范管理"
+  ],
+  "source_language": "zh",
+  "source_term": "无线电规则",
+  "target_language": "en"
+}

@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-d327a99f5dae8b61",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "© 2026 by the International Monetary Fund. All rights reserved. For permission to reproduce any F&D content, submit a request via online form (imf.org/external/terms.htm) or by e-mail to copyright@ IMF.org. Permission for commercial purposes also available from the Copyright Clearance Center (copyright.com) for a nominal fee."
+  ],
+  "source_language": "en",
+  "source_term": "F&D",
+  "target_language": "zh"
+}

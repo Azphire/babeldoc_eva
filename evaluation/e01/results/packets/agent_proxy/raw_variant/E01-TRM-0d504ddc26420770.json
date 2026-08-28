@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-0d504ddc26420770",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "10 HuaweiTech 2026年 第1期 9 HuaweiTech 2026年 第1期"
+  ],
+  "source_language": "zh",
+  "source_term": "HuaweiTech",
+  "target_language": "en"
+}

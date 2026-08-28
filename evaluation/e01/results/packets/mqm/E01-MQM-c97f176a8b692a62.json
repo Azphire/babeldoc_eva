@@ -1,0 +1,32 @@
+{
+  "boundary_kind": "page",
+  "family": "positive_seam_mqm",
+  "packet_id": "E01-MQM-c97f176a8b692a62",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "从实物保护到"
+    },
+    {
+      "role": "right_head",
+      "text": "核安保文化。这些系统和措施"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "left_tail",
+      "text": null
+    },
+    {
+      "candidates": [
+        "nuclear security culture. These systems and measures are crucial components of a country's national nuclear security regime, playing an important role in ensuring the sustainability of the peaceful use of nuclear science and technology."
+      ],
+      "role": "right_head",
+      "text": "nuclear security culture. These systems and measures are crucial components of a country's national nuclear security regime, playing an important role in ensuring the sustainability of the peaceful use of nuclear science and technology."
+    }
+  ]
+}

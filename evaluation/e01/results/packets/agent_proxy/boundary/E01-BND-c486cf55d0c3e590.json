@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "column",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-c486cf55d0c3e590",
+  "reason": "non_unique_tracking_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "tail",
+      "text": "多国家要求，土著知识的潜在使用者"
+    },
+    {
+      "role": "head",
+      "text": "必 须 首 先 获 得 知 识 持 有 者 的 明 确同"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "The enhanced international rules and agreement framework, built over 30 years, has brought about positive changes. Nowadays, many countries require potential users of indigenous knowledge"
+      ],
+      "role": "tail",
+      "text": "The enhanced international rules and agreement framework, built over 30 years, has brought about positive changes. Nowadays, many countries require potential users of indigenous knowledge"
+    }
+  ]
+}

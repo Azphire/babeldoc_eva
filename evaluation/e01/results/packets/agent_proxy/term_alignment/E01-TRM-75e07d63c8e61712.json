@@ -1,0 +1,27 @@
+{
+  "family": "term_alignment",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          472.8421936035156,
+          199.8435516357422,
+          524.7857055664062,
+          208.4241485595703
+        ]
+      ],
+      "target_page": 4
+    }
+  ],
+  "packet_id": "E01-TRM-75e07d63c8e61712",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "联合国秘书长安东尼奥·古特雷斯向"
+  ],
+  "source_language": "zh",
+  "source_term": "安东尼奥·古特雷斯",
+  "target_language": "en"
+}

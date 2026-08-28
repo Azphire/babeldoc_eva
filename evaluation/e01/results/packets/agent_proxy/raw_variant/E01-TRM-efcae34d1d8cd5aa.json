@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-efcae34d1d8cd5aa",
+  "raw_candidates": [
+    "37 Equality Makes Us Trust Each Other More"
+  ],
+  "reason": "strict literal target is absent",
+  "schema_version": 1,
+  "source_context": [
+    "37 平等让我们彼此更信任 美国和欧洲的不平等损害了人与人之间的信任,并且可能会抑制经济增长 埃里克·D. 古尔德、亚历山大·海曾"
+  ],
+  "source_language": "zh",
+  "source_term": "亚历山大·海曾",
+  "target_language": "en"
+}

@@ -1,0 +1,45 @@
+{
+  "family": "final_variant",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          373.9586486816406,
+          400.7644958496094,
+          407.5286560058594,
+          410.9794921875
+        ],
+        [
+          192.8581085205078,
+          410.7095031738281,
+          220.27810668945312,
+          420.92449951171875
+        ]
+      ],
+      "target_page": 2
+    },
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          305.9656982421875,
+          643.0599365234375,
+          366.5150146484375,
+          653.0706787109375
+        ]
+      ],
+      "target_page": 3
+    }
+  ],
+  "packet_id": "E01-TRM-f22650a29928370f",
+  "raw_candidates": [],
+  "reason": "final literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "再次,我们不能鲁莽行事。全球贸易是生产力增长 的重要推动力,阻碍全球贸易的壁垒将对所有经济体造 成伤害,不管是大型还是小型经济体。经济学家和政策 制定者必须要解决其经济体所面临的挑战,而不是寻找 简单的答案。正如伯克利的经济学家布拉德福德·德隆 所说,“只有当我们切实做些什么,在九年后我们才有可 能不再提及长期停滞。”"
+  ],
+  "source_language": "zh",
+  "source_term": "布拉德福德·德隆",
+  "target_language": "en"
+}

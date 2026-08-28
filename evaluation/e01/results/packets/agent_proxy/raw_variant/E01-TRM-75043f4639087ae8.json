@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-75043f4639087ae8",
+  "raw_candidates": [
+    "Nicholas {v1} Crafts from the University of Warwick points out that the decline in productivity growth began long before the crisis erupted, and this is the main reason for slow economic growth and declining incomes. This issue of Finance & Development explores the causes of this situation and whether developed economies can escape long-term stagnation, with the hope that the right policies can help restore productivity and achieve sustained economic growth."
+  ],
+  "reason": "strict literal target is absent",
+  "schema_version": 1,
+  "source_context": [
+    "华威大学的尼古拉斯• 克拉夫茨指出,生产力增长 的下降早在危机爆发前很长时间就出现了,而这正是导 致经济增长缓慢和收入下降的主要原因。本期《金融与 发展》探讨了造成这种情况的原因,以及发达经济体是 否能够摆脱长期停滞,并希望正确的政策能够帮助恢复 生产力并实现经济的持续增长。"
+  ],
+  "source_language": "zh",
+  "source_term": "尼古拉斯• 克拉夫茨",
+  "target_language": "en"
+}

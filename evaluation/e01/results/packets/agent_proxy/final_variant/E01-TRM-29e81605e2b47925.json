@@ -1,0 +1,14 @@
+{
+  "family": "final_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-29e81605e2b47925",
+  "raw_candidates": [],
+  "reason": "strict literal target is absent",
+  "schema_version": 1,
+  "source_context": [
+    "格林纳达冉冉升起的索卡 音乐明星V’ghn正在全球 舞台上崭露头角,不仅因 为他的关注者越来越多, 而且因为他是产权组织最 新的知识产权青年大使。 了解他对音乐家如何将艺 术创作转化为持久生计的 见解。"
+  ],
+  "source_language": "zh",
+  "source_term": "知识产权青年大使",
+  "target_language": "en"
+}

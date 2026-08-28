@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-70ed5e2ea2b51cb6",
+  "raw_candidates": [
+    "Further explore the reasons for the slow growth in productivity. IMF economists Gustavo<style id='1'>·</style>Adler and Romain<style id='3'>·</style>Duval traced the roots back to the global financial crisis<style id='5'>—</style>credit tightening not only undermined corporate productivity but also severely affected the ability of economies to change the direction of capital flows. Many other factors have also contributed to the slow growth in productivity, such as an aging population. Ronald<style id='7'>·</style>Lee from the University of California, Berkeley, and Andrew<style id='9'>·</style>Mason from the University of Hawaii at Manoa emphatically pointed out that slow population growth will inevitably lead to a slowdown in national income and GDP growth. However, they also noted the impact on individuals<style id='11'>—</style>the impact on per capita income and consumption<style id='13'>—</style>will depend on economic policy."
+  ],
+  "reason": "strict literal target is absent",
+  "schema_version": 1,
+  "source_context": [
+    "进一步探究生产力增长缓慢的原因。IMF 的经济 学家古斯塔沃·阿德勒和罗曼·杜瓦尔从全球金融危机 找到了根源—信用紧缩不仅破坏了企业的生产力,还 严重影响了经济体改变资本流动方向的能力。其他诸多 因素也造成了生产力增长缓慢,如人口老龄化。加州大 学伯克利分校的罗纳德·李和夏威夷大学马诺阿分校的 安德鲁·梅森言辞凿凿地指出,人口增长缓慢必将导致 国家收入和GDP 增长放缓。但是,他们也指出对于个 人的影响—在人均收入和消费方面的影响—将取决 于经济政策。"
+  ],
+  "source_language": "zh",
+  "source_term": "安德鲁·梅森",
+  "target_language": "en"
+}

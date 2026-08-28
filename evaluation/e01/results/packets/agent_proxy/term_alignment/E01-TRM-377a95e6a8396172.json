@@ -1,0 +1,27 @@
+{
+  "family": "term_alignment",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          85.12770080566406,
+          493.3111267089844,
+          152.04769897460938,
+          503.3631286621094
+        ]
+      ],
+      "target_page": 1
+    }
+  ],
+  "packet_id": "E01-TRM-377a95e6a8396172",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "“Our knowledge has long been regarded as folklore”..........................23 An interview with Ora Marek-Martinez"
+  ],
+  "source_language": "en",
+  "source_term": "Ora Marek-Martinez",
+  "target_language": "zh"
+}

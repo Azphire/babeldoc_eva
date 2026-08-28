@@ -1,0 +1,36 @@
+{
+  "boundary_kind": "column",
+  "check": "visible_semantic_unit_break",
+  "family": "mid_unit_boundary",
+  "human_continuation": true,
+  "packet_id": "E01-BND-e87ecbd0deace99a",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "tail",
+      "text": "rail connection between Makkah and Madinah,"
+    },
+    {
+      "role": "head",
+      "text": "dramatically reducing journey times for millions of  "
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [
+        "自2018年全面开放以来，沙特阿拉伯的哈拉曼高铁实现了奥斯曼时代的希贾兹铁路未能实现的目标：建立了麦加和麦地那之间的直接铁路连接，"
+      ],
+      "role": "tail",
+      "text": "自2018年全面开放以来，沙特阿拉伯的哈拉曼高铁实现了奥斯曼时代的希贾兹铁路未能实现的目标：建立了麦加和麦地那之间的直接铁路连接，"
+    },
+    {
+      "candidates": [
+        "大幅缩短了数百万朝觐者的旅程时间。在一个截然不同的技术和政治时代，它仍然呼应了最初项目背后的核心目标之一：缩短希贾兹地区的距离。"
+      ],
+      "role": "head",
+      "text": "大幅缩短了数百万朝觐者的旅程时间。在一个截然不同的技术和政治时代，它仍然呼应了最初项目背后的核心目标之一：缩短希贾兹地区的距离。"
+    }
+  ]
+}

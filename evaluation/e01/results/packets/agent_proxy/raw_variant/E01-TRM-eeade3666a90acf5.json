@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-eeade3666a90acf5",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "2019年世界无线电通信大会的"
+  ],
+  "source_language": "zh",
+  "source_term": "世界无线电通信大会",
+  "target_language": "en"
+}

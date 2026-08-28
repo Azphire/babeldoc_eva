@@ -1,0 +1,34 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "E01-MQM-affa4eb8bd69340f",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "tail",
+      "text": "遗产”，这意味着任何人都可获取并"
+    },
+    {
+      "role": "head",
+      "text": "使用这些资源，无需获得资源提供者"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [
+        "For most of human history, international law has regarded such biological resources as the 'common heritage of mankind,' meaning that anyone could access and"
+      ],
+      "role": "tail",
+      "text": "For most of human history, international law has regarded such biological resources as the 'common heritage of mankind,' meaning that anyone could access and"
+    },
+    {
+      "candidates": [
+        "The use of these resources does not require the permission of the resource providers, nor is there a need to share benefits with them. However, since the mid-20th century, with new advancements in genetics, biodiversity or related products derived from it have begun to be regarded as 'genetic resources.' This coincides with the innovation in the valuation of biodiversity—its value is no longer solely dependent on actual use but extends to potential applications."
+      ],
+      "role": "head",
+      "text": "The use of these resources does not require the permission of the resource providers, nor is there a need to share benefits with them. However, since the mid-20th century, with new advancements in genetics, biodiversity or related products derived from it have begun to be regarded as 'genetic resources.' This coincides with the innovation in the valuation of biodiversity—its value is no longer solely dependent on actual use but extends to potential applications."
+    }
+  ]
+}

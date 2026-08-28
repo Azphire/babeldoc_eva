@@ -1,0 +1,51 @@
+{
+  "family": "final_variant",
+  "final_candidates": [
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          813.8113403320312,
+          318.64129638671875,
+          848.2737426757812,
+          326.26849365234375
+        ]
+      ],
+      "target_page": 1
+    },
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          822.7266235351562,
+          153.95065307617188,
+          842.41943359375,
+          158.30906677246094
+        ]
+      ],
+      "target_page": 2
+    },
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          811.9938354492188,
+          521.4286499023438,
+          848.610107421875,
+          529.5325317382812
+        ]
+      ],
+      "target_page": 4
+    }
+  ],
+  "packet_id": "E01-TRM-d04da5c5d0794c94",
+  "raw_candidates": [],
+  "reason": "final literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "中国移动构建了“九天”体系,涵盖基础大模型、"
+  ],
+  "source_language": "zh",
+  "source_term": "中国移动",
+  "target_language": "en"
+}

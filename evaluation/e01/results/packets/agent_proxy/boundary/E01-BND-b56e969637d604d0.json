@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-b56e969637d604d0",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "作者:WIPO学院"
+    },
+    {
+      "role": "right_head",
+      "text": "3"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "Author: WIPO Academy"
+      ],
+      "role": "left_tail",
+      "text": "Author: WIPO Academy"
+    }
+  ]
+}

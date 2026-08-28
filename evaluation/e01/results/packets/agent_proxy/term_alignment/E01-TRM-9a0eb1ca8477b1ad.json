@@ -1,0 +1,33 @@
+{
+  "family": "term_alignment",
+  "final_candidates": [
+    {
+      "literal_count": 2,
+      "target_bboxes": [
+        [
+          148.91490173339844,
+          442.673095703125,
+          208.6273956298828,
+          454.2500915527344
+        ],
+        [
+          347.9638977050781,
+          523.3014526367188,
+          407.6763916015625,
+          534.87841796875
+        ]
+      ],
+      "target_page": 2
+    }
+  ],
+  "packet_id": "E01-TRM-9a0eb1ca8477b1ad",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "还与维珍唱片公司签约。他在此分享了自己在音"
+  ],
+  "source_language": "zh",
+  "source_term": "维珍唱片",
+  "target_language": "en"
+}

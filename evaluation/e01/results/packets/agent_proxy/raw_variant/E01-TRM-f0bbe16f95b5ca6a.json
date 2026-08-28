@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-f0bbe16f95b5ca6a",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "还与维珍唱片公司签约。他在此分享了自己在音"
+  ],
+  "source_language": "zh",
+  "source_term": "维珍唱片",
+  "target_language": "en"
+}

@@ -1,0 +1,36 @@
+{
+  "boundary_kind": "page",
+  "check": "visible_semantic_unit_break",
+  "family": "mid_unit_boundary",
+  "human_continuation": true,
+  "packet_id": "E01-BND-054f562314b28515",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "How Indigenous knowledge drives"
+    },
+    {
+      "role": "right_head",
+      "text": "scientific discovery"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [
+        "土著知识如何驱动"
+      ],
+      "role": "left_tail",
+      "text": "土著知识如何驱动"
+    },
+    {
+      "candidates": [
+        "科学发现"
+      ],
+      "role": "right_head",
+      "text": "科学发现"
+    }
+  ]
+}

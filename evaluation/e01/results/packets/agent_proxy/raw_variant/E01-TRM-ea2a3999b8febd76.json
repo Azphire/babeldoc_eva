@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-ea2a3999b8febd76",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "行各业新型工业化转型。根据中国信通院测算,"
+  ],
+  "source_language": "zh",
+  "source_term": "中国信通院",
+  "target_language": "en"
+}

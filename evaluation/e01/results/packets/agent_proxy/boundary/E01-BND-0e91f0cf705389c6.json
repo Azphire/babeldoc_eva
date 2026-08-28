@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-0e91f0cf705389c6",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "“Public debt is generally much higher than 20 years ago—including in most G20 countries—reflecting widespread neglect of fiscal consol- idation in the periods when condi- tions permitted it,” she said. “All countries must move decisively to rebuild fiscal space after this shock.”"
+    },
+    {
+      "role": "right_head",
+      "text": "JUNE 2026 7"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "“公共债务普遍比20年前高得多——包括大多数G20国家——这反映出在条件允许时普遍忽视了财政整顿，”她说。“所有国家必须果断行动，在这次冲击后重建财政空间。”"
+      ],
+      "role": "left_tail",
+      "text": "“公共债务普遍比20年前高得多——包括大多数G20国家——这反映出在条件允许时普遍忽视了财政整顿，”她说。“所有国家必须果断行动，在这次冲击后重建财政空间。”"
+    }
+  ]
+}

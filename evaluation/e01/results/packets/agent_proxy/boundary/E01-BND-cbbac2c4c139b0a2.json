@@ -1,0 +1,18 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-cbbac2c4c139b0a2",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "© 鲍里斯·塞梅尼亚科为联合国教科文组织《信使》创作"
+    },
+    {
+      "role": "right_head",
+      "text": "广角"
+    }
+  ],
+  "target_candidates": []
+}

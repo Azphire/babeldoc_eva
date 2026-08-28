@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "page",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-ef62dc027274fa10",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "left_tail",
+      "text": "国 际 货 币 基 金 组 织"
+    },
+    {
+      "role": "right_head",
+      "text": "2"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "International Monetary Fund"
+      ],
+      "role": "left_tail",
+      "text": "International Monetary Fund"
+    }
+  ]
+}

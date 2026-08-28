@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-b94c8cdd746807ec",
+  "raw_candidates": [],
+  "reason": "raw occurrence alignment is not unique",
+  "schema_version": 1,
+  "source_context": [
+    "02 《ABB 评论》"
+  ],
+  "source_language": "zh",
+  "source_term": "ABB 评论",
+  "target_language": "en"
+}

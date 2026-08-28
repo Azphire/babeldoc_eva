@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-2ff5c9ffe7e447fd",
+  "raw_candidates": [
+    "Supporting countries worldwide in strengthening nuclear security is one of the important functions of the IAEA. The IAEA's Nuclear Security Series publications provide consensus guidelines to countries for this purpose. The structure of the \"Integrated Nuclear Security Support Plan\" is based on the nuclear security regulations recommended by these publications, meaning that all recommended actions within the \"Integrated Nuclear Security Support Plan\" are aimed at helping establish, maintain, and sustain a country's nuclear security regime."
+  ],
+  "reason": "raw literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "支持世界各国加强核安保是国际 原子能机构的重要职能之一。国际原 子能机构《核安保丛书》出版物为此 目的向各国提供协商一致导则。“核安 保综合支助计划”的结构以该丛书出 版物建议的核安保规定为基础,这意 味着“核安保综合支助计划”中的所 有建议行动都是为了帮助建立、维护 和维持一个国家的核安保制度。"
+  ],
+  "source_language": "zh",
+  "source_term": "核安保综合支助计划",
+  "target_language": "en"
+}

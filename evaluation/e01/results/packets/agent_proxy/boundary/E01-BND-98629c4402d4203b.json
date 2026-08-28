@@ -1,0 +1,26 @@
+{
+  "boundary_kind": "column",
+  "family": "boundary_alignment",
+  "packet_id": "E01-BND-98629c4402d4203b",
+  "reason": "non_unique_negative_alignment",
+  "schema_version": 1,
+  "source_members": [
+    {
+      "role": "tail",
+      "text": "遗产”，这意味着任何人都可获取并"
+    },
+    {
+      "role": "head",
+      "text": "必 须 首 先 获 得 知 识 持 有 者 的 明 确同"
+    }
+  ],
+  "target_candidates": [
+    {
+      "candidates": [
+        "For most of human history, international law has regarded such biological resources as the 'common heritage of mankind,' meaning that anyone could access and"
+      ],
+      "role": "tail",
+      "text": "For most of human history, international law has regarded such biological resources as the 'common heritage of mankind,' meaning that anyone could access and"
+    }
+  ]
+}

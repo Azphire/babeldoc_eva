@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-c4a8652c2121a4bb",
+  "raw_candidates": [
+    "We express our gratitude for the hard work of the WRC-19 delegates from around the world. They uphold the 154-year tradition of the ITU, reaching consensus on practical solutions to ensure that people worldwide can benefit from the latest communication technologies available."
+  ],
+  "reason": "raw literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "谢。他们秉承国际电联154年来的传统,即就切实可行的解决方案"
+  ],
+  "source_language": "zh",
+  "source_term": "国际电联",
+  "target_language": "en"
+}

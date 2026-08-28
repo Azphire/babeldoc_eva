@@ -1,0 +1,51 @@
+{
+  "family": "final_variant",
+  "final_candidates": [
+    {
+      "literal_count": 2,
+      "target_bboxes": [
+        [
+          57.355899810791016,
+          215.84271240234375,
+          133.0133056640625,
+          228.23692321777344
+        ],
+        [
+          480.4858093261719,
+          502.03741455078125,
+          538.683837890625,
+          511.5714111328125
+        ]
+      ],
+      "target_page": 2
+    },
+    {
+      "literal_count": 1,
+      "target_bboxes": [
+        [
+          159.74940490722656,
+          292.6468200683594,
+          179.46209716796875,
+          301.2274169921875
+        ],
+        [
+          71.6061019897461,
+          300.8368225097656,
+          104.27159881591797,
+          309.41741943359375
+        ]
+      ],
+      "target_page": 3
+    }
+  ],
+  "packet_id": "E01-TRM-61d4a786a013cce1",
+  "raw_candidates": [],
+  "reason": "final literal matches cannot be assigned to individual occurrences",
+  "schema_version": 1,
+  "source_context": [
+    "无线电通信局主任马里奥•马尼维奇先生如"
+  ],
+  "source_language": "zh",
+  "source_term": "马里奥•马尼维奇",
+  "target_language": "en"
+}

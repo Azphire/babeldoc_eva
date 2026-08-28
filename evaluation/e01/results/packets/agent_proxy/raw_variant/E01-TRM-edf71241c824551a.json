@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "final_candidates": [],
+  "packet_id": "E01-TRM-edf71241c824551a",
+  "raw_candidates": [
+    "万花筒"
+  ],
+  "reason": "strict literal target is absent",
+  "schema_version": 1,
+  "source_context": [
+    "F&D Kaleidoscope"
+  ],
+  "source_language": "en",
+  "source_term": "F&D",
+  "target_language": "zh"
+}
