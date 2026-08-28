@@ -4,7 +4,7 @@
 
 实现后续实际会调用的 PDF、连续性、术语、状态记账和汇总工具。只实现测评需要的功能，不建设通用框架。
 
-执行 Agent：`e01_p02_executor`。读取 P01 五个 audit JSON；不得读取新译文目录。完成后写 `.runtime/e01/stages/P02/result.json` 并停止。
+执行 Agent：`e01_p02_executor`。读取 P01 四个 audit JSON；不得读取新译文目录或历史译文。完成后写 `.runtime/e01/stages/P02/result.json` 并停止。
 
 ## 2. 实现位置和工具
 
@@ -32,7 +32,7 @@ evaluation/e01/tests/test_minimal_metrics.py
 ```json
 {
   "metric_id": "...",
-  "arm": "historical|gpt4o_terms",
+  "arm": "gpt4o_terms",
   "document_id": "...",
   "item_id": "...",
   "status": "SCORED|N_A_UNSUPPORTED|N_A_NO_CASE|NOT_EVALUABLE|RUNTIME_FAILED",

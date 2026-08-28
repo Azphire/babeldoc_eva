@@ -12,11 +12,11 @@
 2. 跨页/跨栏边界处是否发生遗漏、重复、残句或错误拼接？
 3. 同一术语跨出现位置是否保持一致，人工规定译法是否从loader一直保留到最终PDF？
 4. 自动GPT-4o评分与独立Agent代理评分是否一致？
-5. 哪些可见缺陷最常见，集中在哪些文档、方向、页面类型或arm？
+5. 哪些可见缺陷最常见，集中在哪些文档、方向或页面类型？
 6. 纯上游不具备哪些新增项目机制，因此哪些测评只能得到`N_A_UNSUPPORTED`？
-7. historical和gpt4o_terms在配置可比范围内有何描述性差异？
+7. 哪些结论受到 tracking、PDF缺失或运行失败的coverage限制？
 
-不执行留一刊物，不把描述性paired delta写成因果结论。
+不执行留一刊物，不读取或比较历史译文，不作跨系统或因果结论。
 
 ## 3. 聚合规则
 
@@ -24,26 +24,21 @@
 - 页/文档连续分数报告document macro，同时提供document值和coverage。
 - seam、term occurrence、pair、boundary指标按合同micro聚合。
 - 每项按document、direction、arm、overall报告；无分母写`N_A_NO_CASE`。
-- arm缺PDF或运行失败写`NOT_EVALUABLE`并报告coverage，不用0填充。
+- 文档缺PDF或运行失败写`NOT_EVALUABLE`并报告coverage，不用0填充。
 - 上游无能力写`N_A_UNSUPPORTED`，不得参与均值或排名。
 - P06标记`AUTOMATED_GPT4O`；P07标记`AGENT_PROXY`；两者都不得写human。
 
-## 4. Historical vs new可比性
+## 4. 单臂结论边界
 
-历史结果可能使用不同模型、参数或没有人工glossary。P08先生成配置可比性表：模型、语言方向、source hash、BabelDOC版本、glossary、已知flags和tracking证据。
-
-- source hash、方向和输出定义相同的PDF可见指标：允许报告描述性paired delta；
-- glossary delivery、raw compliance等历史未捕获内部证据：不比较；
-- 模型/配置未知：明确标记`DESCRIPTIVE_ONLY`；
-- 不声称差异由人工术语或任何单一功能造成。
+本轮只有 `gpt4o_terms` arm。P08记录模型、语言方向、source hash、BabelDOC版本、glossary、已知flags和tracking证据，用于界定结果适用范围。不得读取历史译文生成基线、paired delta、排名或因果结论。
 
 ## 5. 完整性核对
 
 最终检查只包含：
 
-1. 12份source和两个arm的文档状态均出现；
+1. 12份source和唯一 `gpt4o_terms` arm的文档状态均出现；
 2. P02列出的每个指标在适用arm有合法终态；
-3. 50个自动MQM item和固定Agent任务全部记账；
+3. 25个自动MQM item和固定Agent任务全部记账；
 4. A/B/C聚合可从原始响应回算；
 5. 每个最终数值可回溯原子item；
 6. `babeldoc/**`、`reviews/**`、`corpus/**`、`output_baseline/**`无修改；
@@ -58,7 +53,6 @@ evaluation/e01/final/metric_ledger.jsonl
 evaluation/e01/final/metrics_by_document.csv
 evaluation/e01/final/metrics_by_direction.csv
 evaluation/e01/final/metrics_by_arm.csv
-evaluation/e01/final/paired_descriptive.csv
 evaluation/e01/final/coverage_and_failures.csv
 evaluation/e01/final/agent_agreement.json
 evaluation/e01/final/capability_matrix.csv
@@ -68,7 +62,7 @@ evaluation/e01/final/run_summary.json
 .runtime/e01/stages/P08/result.json
 ```
 
-`evaluation_report.md`至少包含：数据集与方向、运行完成度、确定性版面结果、接缝/连续性、LTCR、人工术语遵从、自动MQM、Agent代理评分与一致性、能力N/A、病理案例、historical-vs-new限制、数据失败与coverage。
+`evaluation_report.md`至少包含：数据集与方向、运行完成度、确定性版面结果、接缝/连续性、LTCR、人工术语遵从、自动MQM、Agent代理评分与一致性、能力N/A、病理案例、单臂结论边界、数据失败与coverage。
 
 ## 7. 验收命令
 

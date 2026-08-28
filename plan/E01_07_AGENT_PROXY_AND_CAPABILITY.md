@@ -23,7 +23,7 @@ Agent调用失败时允许同一个task重试一次；仍失败则该item记`REV
 
 ### 3.1 Seam MQM代理评分
 
-对与P06相同的50个匿名seam packet评adequacy、fluency、coherence、omission、duplication、boundary break和MQM错误。主值取A/B分数均值；分类分歧由C裁决。报告A/B一致性以及与P06自动评分的相关性，但P07不读取自动分数直到自己的评分全部锁定。
+对与P06相同的25个匿名seam packet评adequacy、fluency、coherence、omission、duplication、boundary break和MQM错误。主值取A/B分数均值；分类分歧由C裁决。报告A/B一致性以及与P06自动评分的相关性，但P07不读取自动分数直到自己的评分全部锁定。
 
 ### 3.2 术语对齐和遵从
 

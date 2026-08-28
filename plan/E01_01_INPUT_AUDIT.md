@@ -2,14 +2,13 @@
 
 ## 1. 阶段目标
 
-确认后续测评实际使用的 source、人工标注、历史译文和 BabelDOC CLI。P01 不计算分数、不调用 API、不修改产品代码。
+确认后续测评实际使用的 source、人工标注和 BabelDOC CLI。P01 不计算分数、不调用 API、不读取或盘点历史译文、不修改产品代码。
 
 执行 Agent：`e01_p01_executor`。完成后写 `.runtime/e01/stages/P01/result.json` 并停止。
 
 ## 2. 输入
 
 - source：`examples/ci/<sample>.pdf`
-- 历史译文：`examples/ci/output_baseline/<fixed filename>`
 - 人工标注：`reviews/*.decisions.json`、`reviews/column_pairs.adjudication.json`
 - 语料标注：`corpus/manifest.json`、`registry.user.json`、`page_labels.json`、`chain_labels.user.json`
 - 被测产品：当前 `babeldoc/**`
@@ -33,34 +32,18 @@
 
 守恒：12 documents、85 pages、5 en→zh、7 zh→en、8份含术语文档、107条人工术语。
 
-固定历史文件：
-
-| sample | 历史文件 |
-| --- | --- |
-| Courier-en | `Courier-en.b2_2.pdf` |
-| Vogue-en | `Vogue-en.b2_2.pdf` |
-| CERNCourier-en | `CERNCourier-en.b2_2.pdf` |
-| AramcoWorld-en-v2 | `AramcoWorld-en-v2.b7_5.pdf` |
-| FD-en-v2 | `FD-en-v2.b7_5.pdf` |
-| Courier-zh | `Courier-zh.b7_5.pdf` |
-| HuaweiTech-zh | `HuaweiTech-zh.b2_2.pdf` |
-| ABB-zh | `ABB-zh.b11_9.pdf` |
-| bull-zh | `bull-zh.b11_9.pdf` |
-| fd-zh | `fd-zh.b11_9.pdf` |
-| ITU-zh | `ITU-zh.b11_9.pdf` |
-| WIPO-zh | `WIPO-zh.b11_9.pdf` |
-
 ## 3. 执行内容
 
 在 `evaluation/e01/audit.py` 实现并运行一次盘点：
 
 1. 按上表逐个检查普通文件存在、SHA-256和页数；不遍历寻找替代文件；
-2. 打开12份历史 PDF，记录页数、文件大小和SHA-256；
-3. 重算人工标注计数：73个页界（9 positive、64 negative）、24个栏候选（16 continue、8 no）、107术语、53 page-kind、4 drop-cap；
-4. 区分 `*.decisions.json` 人工决定、`*.review.json` 机器草稿和HTML展示文件；
-5. 只读探测 BabelDOC CLI 的输入、目标语言、模型、glossary、输出目录和tracking相关参数；
-6. 探测 `babeldoc.glossary.Glossary.from_csv()` 是否可直接加载人工词表；
-7. 记录当前 checkout 是否存在可直接复用的 PDF 评价工具。
+2. 重算人工标注计数：73个页界（9 positive、64 negative）、24个栏候选（16 continue、8 no）、107术语、53 page-kind、4 drop-cap；
+3. 区分 `*.decisions.json` 人工决定、`*.review.json` 机器草稿和HTML展示文件；
+4. 只读探测 BabelDOC CLI 的输入、目标语言、模型、glossary、输出目录和tracking相关参数；
+5. 探测 `babeldoc.glossary.Glossary.from_csv()` 是否可直接加载人工词表；
+6. 记录当前 checkout 是否存在可直接复用的 PDF 评价工具。
+
+历史翻译 PDF（包括 `examples/ci/output_baseline/pdf/**`）完全不纳入本轮输入审计、评分或比较；不得因其路径、数量或身份暂停阶段。
 
 不测试 symlink、hardlink、realpath、mtime、大小写碰撞、跨平台安装或 Git 文件模式。
 
@@ -80,7 +63,6 @@
 ```text
 evaluation/e01/frozen/audit/input_manifest.json
 evaluation/e01/frozen/audit/annotation_inventory.json
-evaluation/e01/frozen/audit/historical_outputs.json
 evaluation/e01/frozen/audit/upstream_capabilities.json
 evaluation/e01/frozen/audit/tool_decisions.json
 .runtime/e01/stages/P01/result.json
@@ -97,6 +79,6 @@ python -B -m evaluation.e01.audit --repo-root . --verify
 python -B -m evaluation.e01.audit --repo-root . --summary
 ```
 
-验收：12/85、方向、SHA、历史文件、标注计数全部明确；CLI/glossary能力没有 `UNKNOWN`；未调用API；未修改保护目录。
+验收：12/85、方向、SHA和标注计数全部明确；CLI/glossary能力没有 `UNKNOWN`；未调用API；未读取历史译文；未修改保护目录。
 
 允许写入：`evaluation/e01/**`、`.runtime/e01/stages/P01/**`。完成后提交并停止。

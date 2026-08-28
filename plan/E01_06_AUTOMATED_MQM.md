@@ -2,7 +2,7 @@
 
 ## 1. 阶段目标
 
-对P05冻结的50个匿名positive seam packet运行一次GPT-4o自动评分，比较同一接缝在historical与gpt4o_terms两臂中的翻译完整性和接缝质量。
+对P05冻结的25个匿名positive seam packet运行一次GPT-4o自动评分，评价本轮 `gpt4o_terms` 译文的翻译完整性和接缝质量，不与历史译文比较。
 
 执行 Agent：`e01_p06_executor`。模型固定`gpt-4o`，key从`OPENAI_API_KEY`读取。不得解盲、改packet、删掉低质量样本或重写译文。完成后写 `.runtime/e01/stages/P06/result.json` 并停止。
 
@@ -35,7 +35,7 @@
 
 ## 4. 运行账本
 
-`.runtime/e01/mqm/run.json` 对50个packet分别保存：packet hash、started、request ID（若提供）、响应路径、usage、terminal status。`started=true`的item不得再次发送。
+`.runtime/e01/mqm/run.json` 对25个packet分别保存：packet hash、started、request ID（若提供）、响应路径、usage、terminal status。`started=true`的item不得再次发送。
 
 终态：`SCORED|INVALID_RESPONSE|REQUEST_FAILED|NOT_STARTED_EXTERNAL_STOP|SUBMISSION_AMBIGUOUS`。
 
@@ -52,7 +52,7 @@ evaluation/e01/results/automated_mqm/coverage_summary.json
 .runtime/e01/stages/P06/result.json
 ```
 
-解盲只在全部响应锁定后执行。按document、direction、arm和overall报告adequacy/fluency/coherence均值、MQM penalty均值、omission/duplication/boundary-break率及coverage。两臂使用同一固定seam全集。
+解盲只在全部响应锁定后执行。按document、direction和overall报告adequacy/fluency/coherence均值、MQM penalty均值、omission/duplication/boundary-break率及coverage。唯一arm使用P03冻结的固定positive seam全集。
 
 ## 6. 工具决策与验收
 
@@ -66,6 +66,6 @@ python -B -m evaluation.e01.mqm run --packets evaluation/e01/results/packets/mqm
 python -B -m evaluation.e01.mqm aggregate --blind-map evaluation/e01/results/packets/blind_map.json
 ```
 
-验收：50项各有唯一终态；成功响应schema合法；started项未重复；聚合能从item回算；解盲发生在响应锁定后。
+验收：25项各有唯一终态；成功响应schema合法；started项未重复；聚合能从item回算；解盲发生在响应锁定后。
 
 禁止增加崩溃窗口、attach/reconcile、cache-key矩阵、秘密扫描、symlink或并发压力测试。允许写入 `evaluation/e01/mqm/**`、`evaluation/e01/results/automated_mqm/**`、`.runtime/e01/mqm/**`、阶段result。完成后提交并停止。

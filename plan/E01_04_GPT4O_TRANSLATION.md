@@ -12,7 +12,6 @@
 - glossary：`evaluation/e01/frozen/source/glossaries/<sample>.csv`
 - 上游能力：`evaluation/e01/frozen/audit/upstream_capabilities.json`
 - 新输出根：`examples/ci/output_gpt4o_terms_once_v1/`
-- 历史结果：`examples/ci/output_baseline/`，只读且不得覆盖
 - 运行账本：`.runtime/e01/translation/run_manifest.json`
 
 固定顺序：Courier-en、Vogue-en、CERNCourier-en、AramcoWorld-en-v2、FD-en-v2、Courier-zh、HuaweiTech-zh、ABB-zh、bull-zh、fd-zh、ITU-zh、WIPO-zh。
@@ -75,6 +74,6 @@ python -B -m evaluation.e01.run_translation verify --run-manifest .runtime/e01/t
 
 CLI可按实际入口微调，但必须把最终exact argv写入manifest。
 
-验收：12行全部有终态；每行最多一次process start；成功PDF可打开；没有覆盖历史结果；未修改产品代码；共享外部阻塞未被伪装成完成。
+验收：12行全部有终态；每行最多一次process start；成功PDF可打开；未读取或覆盖范围外的历史结果；未修改产品代码；共享外部阻塞未被伪装成完成。
 
 允许写入：`evaluation/e01/run_translation.py`、新输出根、`.runtime/e01/translation/**`、`.runtime/e01/stages/P04/**`。完成后提交评价脚本；生成PDF和日志是否提交按仓库现有忽略规则处理。停止，不启动P05。

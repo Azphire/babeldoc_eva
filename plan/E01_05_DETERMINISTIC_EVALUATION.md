@@ -2,16 +2,15 @@
 
 ## 1. 阶段目标
 
-对历史arm `output_baseline` 和新arm `output_gpt4o_terms_once_v1` 运行全部无需主观评分的测评，并为P06/P07生成固定匿名评分packet。
+只对本轮新arm `output_gpt4o_terms_once_v1` 运行全部无需主观评分的测评，并为P06/P07生成固定匿名评分packet。历史翻译 PDF 不读取、不评分、不比较。
 
 执行 Agent：`e01_p05_executor`。不得修改指标公式、source冻结分母或翻译产物。完成后写 `.runtime/e01/stages/P05/result.json` 并停止。
 
-## 2. 两个arm
+## 2. 唯一arm
 
-- `historical`：P01固定的12份历史PDF；没有事先注入本轮人工glossary，因此不计算glossary delivery，只做可观察PDF/文本结果和描述性对照。
 - `gpt4o_terms`：P04新结果；计算全部可用指标。
 
-每个文档独立处理。PDF缺失或打不开时，该文档相关结果写`NOT_EVALUABLE`并继续其他文档；不得用0代替整份arm缺失。
+每个文档独立处理。PDF缺失或打不开时，该文档相关结果写`NOT_EVALUABLE`并继续其他文档；不得用0代替缺失文档。
 
 ## 3. 实跑内容
 
@@ -34,13 +33,12 @@
 - 唯一对齐的occurrence直接计算strict术语遵从和LTCR；
 - 多候选、同义变体或可能遗漏的occurrence生成P07 packet；
 - 新arm记录loader、prompt、raw、final PDF四层证据；证据缺失不能互相推断；
-- 历史arm只计算最终PDF可观察的strict match和LTCR，不虚构prompt delivery。
 
 ### 3.4 盲化packet
 
 生成匿名ID，packet中不出现arm名、模型名、source文件名或规定译法泄漏：
 
-- 50个positive seam×arm的自动MQM packet，固定交给P06；
+- 25个positive seam（9个positive页界和16个continue栏界）在唯一arm上的自动MQM packet，固定交给P06；
 - 需要Agent对齐的term occurrence；
 - raw/final PDF术语变体判断；
 - page visual、page-kind、drop-cap、mid-unit boundary；
@@ -64,13 +62,13 @@ evaluation/e01/results/packets/blind_map.json
 ## 5. 最小验收
 
 ```bash
-python -B -m evaluation.e01.cli pdf-eval --source-lock evaluation/e01/frozen/source --arms historical,gpt4o_terms --out evaluation/e01/results/deterministic
-python -B -m evaluation.e01.cli continuity-eval --source-lock evaluation/e01/frozen/source --arms historical,gpt4o_terms --out evaluation/e01/results/deterministic
-python -B -m evaluation.e01.cli term-eval --source-lock evaluation/e01/frozen/source --arms historical,gpt4o_terms --out evaluation/e01/results/deterministic
+python -B -m evaluation.e01.cli pdf-eval --source-lock evaluation/e01/frozen/source --arms gpt4o_terms --out evaluation/e01/results/deterministic
+python -B -m evaluation.e01.cli continuity-eval --source-lock evaluation/e01/frozen/source --arms gpt4o_terms --out evaluation/e01/results/deterministic
+python -B -m evaluation.e01.cli term-eval --source-lock evaluation/e01/frozen/source --arms gpt4o_terms --out evaluation/e01/results/deterministic
 python -B -m evaluation.e01.cli verify-results --input evaluation/e01/results/deterministic
 ```
 
-验收只检查：每个可用文档进入每类指标；所有固定item有唯一终态；聚合可由item回算；50个MQM packet存在且盲化；没有改公式或source分母。
+验收只检查：每个可用文档进入每类指标；所有固定item有唯一终态；聚合可由item回算；25个MQM packet存在且盲化；没有改公式或source分母。
 
 不做symlink、权限、崩溃、重复运行字节一致、穷举schema、性能压测或全平台测试。
 
