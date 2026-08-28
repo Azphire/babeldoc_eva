@@ -1,0 +1,252 @@
+{
+  "agent_proxy": {
+    "fixed_tasks": 790,
+    "source_type": "AGENT_PROXY"
+  },
+  "aggregate_rows": {
+    "arm_and_overall": 104,
+    "direction": 104,
+    "document": 624
+  },
+  "arm": "gpt4o_terms",
+  "automated_mqm": {
+    "fixed_items": 25,
+    "source_type": "AUTOMATED_GPT4O"
+  },
+  "babeldoc_version": "0.6.4",
+  "capability_status_counts": {
+    "N_A_UNSUPPORTED": 5,
+    "SUPPORTED": 1,
+    "SUPPORTED_DIAGNOSTIC_ONLY": 1
+  },
+  "documents": [
+    {
+      "direction": "en->zh",
+      "document_id": "Courier-en",
+      "frozen_glossary_sha256": "504a53310a6c2e809d1998e61ae4b98de8c320cfe15125cd82759eb377588d5e",
+      "output_pages": 8,
+      "output_pdf_sha256": "73510874607285233db0fc58b9a4025507dde8fee64fcfa7a6d82df7286e2e74",
+      "run_glossary_sha256": "946092739e4dc766982d86e527c26a39523c0e72fcff3a2507798132029b46c7",
+      "source_pages": 8,
+      "source_sha256": "9fcb6b5e7d5a51972d766b98518554c64ef39080371ec98b4d04570402ea275a",
+      "tracking_sidecars": [
+        ".runtime\\e01\\translation\\working\\Courier-en\\Courier-en\\translate_tracking.json"
+      ],
+      "translation_terminal_status": "SUCCESS"
+    },
+    {
+      "direction": "en->zh",
+      "document_id": "Vogue-en",
+      "frozen_glossary_sha256": null,
+      "output_pages": 3,
+      "output_pdf_sha256": "f1754d937c219dc0fbee94e67256c59410108e426b50c27333548a377bfe0675",
+      "run_glossary_sha256": null,
+      "source_pages": 3,
+      "source_sha256": "d1bfee53834180de22e3c890a08a7f7fc7cc708024189a7df265248a4f9024d9",
+      "tracking_sidecars": [
+        ".runtime\\e01\\translation\\working\\Vogue-en\\Vogue-en\\translate_tracking.json"
+      ],
+      "translation_terminal_status": "SUCCESS"
+    },
+    {
+      "direction": "en->zh",
+      "document_id": "CERNCourier-en",
+      "frozen_glossary_sha256": null,
+      "output_pages": 4,
+      "output_pdf_sha256": "abd2fb4575da037ab45cd84ce6627fe26d45fcdc57647a7b524ef2c5fe4ad7a7",
+      "run_glossary_sha256": null,
+      "source_pages": 4,
+      "source_sha256": "c099e0094adf0782bd45746860c95cef6934e919f4cc7c527f48bd01a4eb0929",
+      "tracking_sidecars": [
+        ".runtime\\e01\\translation\\working\\CERNCourier-en\\CERNCourier-en\\translate_tracking.json"
+      ],
+      "translation_terminal_status": "SUCCESS"
+    },
+    {
+      "direction": "en->zh",
+      "document_id": "AramcoWorld-en-v2",
+      "frozen_glossary_sha256": null,
+      "output_pages": 9,
+      "output_pdf_sha256": "9ec36b0c2df194e4e79809a5fa3635657df5735fff7f66541fafda704e073353",
+      "run_glossary_sha256": null,
+      "source_pages": 9,
+      "source_sha256": "174cf0480ded6fb10bbbaa6368dc6b578bfd54835e2d2ff886073a23ae873663",
+      "tracking_sidecars": [
+        ".runtime\\e01\\translation\\working\\AramcoWorld-en-v2\\AramcoWorld-en-v2\\translate_tracking.json"
+      ],
+      "translation_terminal_status": "SUCCESS"
+    },
+    {
+      "direction": "en->zh",
+      "document_id": "FD-en-v2",
+      "frozen_glossary_sha256": "780e019175caa07b12b0796cd9d93cdfbbd4d515730e5f36fbad0ee19aee0652",
+      "output_pages": 9,
+      "output_pdf_sha256": "8d1e792e4ad19900478ad983db4f3ea0d877b8ec3a5d3e83f48996ad5ad70558",
+      "run_glossary_sha256": "ba1b7b13d53d54fcca921a416dc5a0f57e99296925b235e08796f41b5aa33aaf",
+      "source_pages": 9,
+      "source_sha256": "15e00ca85f0ee3ad9e3ae7a71af8808b57da6bb57f63708943b2a6b9dad4d622",
+      "tracking_sidecars": [
+        ".runtime\\e01\\translation\\working\\FD-en-v2\\FD-en-v2\\translate_tracking.json"
+      ],
+      "translation_terminal_status": "SUCCESS"
+    },
+    {
+      "direction": "zh->en",
+      "document_id": "Courier-zh",
+      "frozen_glossary_sha256": null,
+      "output_pages": 8,
+      "output_pdf_sha256": "c04c782baa1e3694ccc082dde26336febc0cec41c17df89b44a7af170d9416d4",
+      "run_glossary_sha256": null,
+      "source_pages": 8,
+      "source_sha256": "2975c623b0bc604a4deb15f36229de512d295f69e171462f083b3c7d494bbaf1",
+      "tracking_sidecars": [
+        ".runtime\\e01\\translation\\working\\Courier-zh\\Courier-zh\\translate_tracking.json"
+      ],
+      "translation_terminal_status": "SUCCESS"
+    },
+    {
+      "direction": "zh->en",
+      "document_id": "HuaweiTech-zh",
+      "frozen_glossary_sha256": "de5fff86ecf54afc323760df61fbd54ec94780b30806ec30098304a64b28d7d6",
+      "output_pages": 6,
+      "output_pdf_sha256": "9b54d0b80d47a6582fb88f1838c330ac9cc25324529c0cd496baf0fd41505d63",
+      "run_glossary_sha256": "d565250bd2dce36250ecd3c9676a186a5ce3a41f94fa8c9702d9f166ef6b9309",
+      "source_pages": 6,
+      "source_sha256": "2b94ce0595b233eefe12b3baa2dbcee83ae18843ace427bcd6e70cdbe6876633",
+      "tracking_sidecars": [
+        ".runtime\\e01\\translation\\working\\HuaweiTech-zh\\HuaweiTech-zh\\translate_tracking.json"
+      ],
+      "translation_terminal_status": "SUCCESS"
+    },
+    {
+      "direction": "zh->en",
+      "document_id": "ABB-zh",
+      "frozen_glossary_sha256": "8dc44d04cf9f5fa45e57c98bf2bccd5f9c0d6a1d89625763dd362f2bba1a1da1",
+      "output_pages": 9,
+      "output_pdf_sha256": "e86d99f7b218a8b3d6ff164aa56f9c3014886ac90064098d5cd58c5421576940",
+      "run_glossary_sha256": "f0d9fe1caea4833712bc1888a13409f621ef6ca81ac432e00a4250b5412990b2",
+      "source_pages": 9,
+      "source_sha256": "e8249e884bea2f35239f708247367105aac029e1b758d1905eda6d5f90802f97",
+      "tracking_sidecars": [
+        ".runtime\\e01\\translation\\working\\ABB-zh\\ABB-zh\\translate_tracking.json"
+      ],
+      "translation_terminal_status": "SUCCESS"
+    },
+    {
+      "direction": "zh->en",
+      "document_id": "bull-zh",
+      "frozen_glossary_sha256": "a739f07f0cf832f83d83bbb0819fb8aea5997869045043eb7f4cf4c2783a534d",
+      "output_pages": 9,
+      "output_pdf_sha256": "f41b8719b0ad43480dabf642d2b921ee3c2ab47d46156faec6eac5f03ce459a5",
+      "run_glossary_sha256": "643a4a3e3e4eb3a9799152cddce462311f9b3b579a26e9262f257eac9a517e01",
+      "source_pages": 9,
+      "source_sha256": "c558d56210f59d35ef6ab52a7ae8e995ba7e7c82c2e400ecbf64033fe7970ce5",
+      "tracking_sidecars": [
+        ".runtime\\e01\\translation\\working\\bull-zh\\bull-zh\\translate_tracking.json"
+      ],
+      "translation_terminal_status": "SUCCESS"
+    },
+    {
+      "direction": "zh->en",
+      "document_id": "fd-zh",
+      "frozen_glossary_sha256": "581ad315f1af5a12642d52aba1623690bba92a30f5d97893b80da96cfe25818a",
+      "output_pages": 6,
+      "output_pdf_sha256": "8e177cd0c29662c6ef4a536d66315521212195ab0ec9636c4f534d3e2756c4ed",
+      "run_glossary_sha256": "c893eb43a471f078498889e95e50e7e8de325136131a4d5b7e45aeb71034e592",
+      "source_pages": 6,
+      "source_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "tracking_sidecars": [
+        ".runtime\\e01\\translation\\working\\fd-zh\\fd-zh\\translate_tracking.json"
+      ],
+      "translation_terminal_status": "SUCCESS"
+    },
+    {
+      "direction": "zh->en",
+      "document_id": "ITU-zh",
+      "frozen_glossary_sha256": "ff2bf6952f5c5f8d5bdcdb757118538cdad211755c8faadf2f912b0458f9292a",
+      "output_pages": 8,
+      "output_pdf_sha256": "f5da95bd9b9e091d452062bce7d17f0992d9aeb306329ac9536695270e4c21f2",
+      "run_glossary_sha256": "992be9f5b3c5ed5be41da3f7457e64a77faa1d3f7f6eaa3c005f3e81c3e34f34",
+      "source_pages": 8,
+      "source_sha256": "7439fda916c675e26b57b11fdcf66b4aa8f15324bf48f8cc980afa66a75c25f3",
+      "tracking_sidecars": [
+        ".runtime\\e01\\translation\\working\\ITU-zh\\ITU-zh\\translate_tracking.json"
+      ],
+      "translation_terminal_status": "SUCCESS"
+    },
+    {
+      "direction": "zh->en",
+      "document_id": "WIPO-zh",
+      "frozen_glossary_sha256": "0127b030e6c38e9187600969d2102e62d924dbe1f702a4e30da1701a64d3cdbf",
+      "output_pages": 6,
+      "output_pdf_sha256": "88a597c5b05f81e73b2c5a44b473becd4ee842d68f60d95ab900973c1b1ed080",
+      "run_glossary_sha256": "0f988d75c1363a792264d17adbe34dac47e71a170c52f897827e4c1c535d70e7",
+      "source_pages": 6,
+      "source_sha256": "7f3d8f31f17aab47464690c7d1c4aaaa3970525ed006ffaeec579214e3562800",
+      "tracking_sidecars": [
+        ".runtime\\e01\\translation\\working\\WIPO-zh\\WIPO-zh\\translate_tracking.json"
+      ],
+      "translation_terminal_status": "SUCCESS"
+    }
+  ],
+  "experiment": "E01",
+  "guards": {
+    "atomic_results_modified": false,
+    "automated_and_agent_sources_separate": true,
+    "baseline_ranking_generated": false,
+    "cross_system_or_causal_claims": false,
+    "historical_translations_inventoried": false,
+    "historical_translations_read": false,
+    "leave_one_journal_executed": false,
+    "n_a_treated_as_zero": false,
+    "paired_delta_generated": false,
+    "single_arm_only": true
+  },
+  "known_flags": [
+    "--openai",
+    "--openai-model gpt-4o",
+    "--no-auto-extract-glossary",
+    "--glossary-files (8 documents)"
+  ],
+  "language_directions": {
+    "en->zh": 5,
+    "zh->en": 7
+  },
+  "ledger": {
+    "rows": 47302,
+    "source_type_counts": {
+      "AGENT_PROXY": 3565,
+      "AUTOMATED_GPT4O": 175,
+      "DETERMINISTIC": 43562
+    },
+    "status_counts": {
+      "NOT_EVALUABLE": 2640,
+      "N_A_NO_CASE": 215,
+      "SCORED": 44447
+    },
+    "unique_keys": 47302
+  },
+  "model": "gpt-4o",
+  "outputs": [
+    "metric_ledger.jsonl",
+    "metrics_by_document.csv",
+    "metrics_by_direction.csv",
+    "metrics_by_arm.csv",
+    "coverage_and_failures.csv",
+    "agent_agreement.json",
+    "capability_matrix.csv",
+    "pathology_summary.csv",
+    "evaluation_report.md",
+    "run_summary.json"
+  ],
+  "pathology_cases": 32,
+  "schema_version": 1,
+  "scope": "SINGLE_ARM_DESCRIPTIVE",
+  "stage": "P08",
+  "tracking_evidence": {
+    "documents_total": 12,
+    "documents_with_recorded_sidecars": 12,
+    "limitation": "metric-level tracking ambiguity is retained as NOT_EVALUABLE"
+  },
+  "translation_output_id": "output_gpt4o_terms_once_v1"
+}

@@ -1,0 +1,111 @@
+{
+  "agent_review_type": "AGENT_PROXY",
+  "agent_source_type": "AGENT_PROXY",
+  "automated_mqm_post_lock_correlation": {
+    "access_phase": "POST_LOCK_ONLY",
+    "agent_mqm_vs_negative_automatic_penalty_pearson": 0.3086500036156705,
+    "categorical_observed_agreement": {
+      "boundary_break": 0.72,
+      "duplication": 0.88,
+      "omission": 0.76
+    },
+    "component_pearson": {
+      "adequacy": 0.7766591392092133,
+      "coherence": 0.47408813069797867,
+      "fluency": 0.5045570914116357
+    },
+    "paired_packets": 25,
+    "review_type": "AGENT_PROXY"
+  },
+  "automated_source_type": "AUTOMATED_GPT4O",
+  "families": {
+    "boundary_alignment": {
+      "categorical_agreement": 31,
+      "items": 55,
+      "numeric_pearson": {},
+      "observed_agreement": 0.5636363636363636,
+      "review_failed": 0,
+      "substantive_disagreements": 24
+    },
+    "drop_cap": {
+      "categorical_agreement": 4,
+      "items": 4,
+      "numeric_pearson": {},
+      "observed_agreement": 1.0,
+      "review_failed": 0,
+      "substantive_disagreements": 0
+    },
+    "final_variant": {
+      "categorical_agreement": 189,
+      "items": 190,
+      "numeric_pearson": {},
+      "observed_agreement": 0.9947368421052631,
+      "review_failed": 0,
+      "substantive_disagreements": 1
+    },
+    "mid_unit_boundary": {
+      "categorical_agreement": 22,
+      "items": 33,
+      "numeric_pearson": {},
+      "observed_agreement": 0.6666666666666666,
+      "review_failed": 0,
+      "substantive_disagreements": 11
+    },
+    "page_kind": {
+      "categorical_agreement": 52,
+      "items": 53,
+      "numeric_pearson": {},
+      "observed_agreement": 0.9811320754716981,
+      "review_failed": 0,
+      "substantive_disagreements": 1
+    },
+    "page_visual": {
+      "categorical_agreement": 49,
+      "items": 85,
+      "numeric_pearson": {
+        "layout_quality": 0.5716474778310053
+      },
+      "observed_agreement": 0.5764705882352941,
+      "review_failed": 0,
+      "substantive_disagreements": 36
+    },
+    "positive_seam_mqm": {
+      "categorical_agreement": 24,
+      "items": 25,
+      "numeric_pearson": {
+        "adequacy": 0.9789761830444281,
+        "boundary_integrity": 0.9737850067721193,
+        "coherence": 0.9699639096292836,
+        "duplication": 0.8915508775231246,
+        "fluency": 0.9252536699756787,
+        "mqm": 0.980623398432119,
+        "omission": 0.9869943215969992
+      },
+      "observed_agreement": 0.96,
+      "review_failed": 0,
+      "substantive_disagreements": 1
+    },
+    "raw_variant": {
+      "categorical_agreement": 180,
+      "items": 181,
+      "numeric_pearson": {},
+      "observed_agreement": 0.994475138121547,
+      "review_failed": 0,
+      "substantive_disagreements": 1
+    },
+    "term_alignment": {
+      "categorical_agreement": 148,
+      "items": 164,
+      "numeric_pearson": {},
+      "observed_agreement": 0.9024390243902439,
+      "review_failed": 0,
+      "substantive_disagreements": 16
+    }
+  },
+  "schema_version": 1,
+  "source_paths": {
+    "agent_agreement": "evaluation/e01/results/agent_proxy/agreement.json",
+    "agent_ratings": "evaluation/e01/results/agent_proxy/adjudicated_items.jsonl",
+    "automated_items": "evaluation/e01/results/automated_mqm/item_results.jsonl"
+  }
+}

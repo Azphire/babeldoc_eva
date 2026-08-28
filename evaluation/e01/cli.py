@@ -111,6 +111,10 @@ def _parser() -> argparse.ArgumentParser:
         "verify-pathology", help="verify E01/P07 pathology selections"
     )
     verify_pathology.add_argument("--input", required=True, type=Path)
+    verify_final = commands.add_parser(
+        "verify-final", help="verify E01/P08 final single-arm aggregation"
+    )
+    verify_final.add_argument("--input", required=True, type=Path)
     return parser
 
 
@@ -167,6 +171,12 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(index, ensure_ascii=False, sort_keys=True))
         return 0
     if args.command == "aggregate":
+        if len(args.inputs) == 1 and args.inputs[0].is_dir():
+            from .final_aggregation import write_final_aggregation
+
+            summary = write_final_aggregation(args.inputs[0], args.out)
+            print(json.dumps(summary["aggregate_rows"], ensure_ascii=False, sort_keys=True))
+            return 0
         write_aggregate(aggregate_results(load_result_files(args.inputs)), args.out)
         return 0
     if args.command == "verify-results":
@@ -218,6 +228,17 @@ def main(argv: list[str] | None = None) -> int:
             errors = verify_capability(args.input)
         else:
             errors = verify_pathology(args.input)
+        if errors:
+            print("INVALID")
+            for error in errors:
+                print(f"- {error}")
+            return 1
+        print("VALID")
+        return 0
+    if args.command == "verify-final":
+        from .final_aggregation import verify_final
+
+        errors = verify_final(args.input)
         if errors:
             print("INVALID")
             for error in errors:

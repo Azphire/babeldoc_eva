@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "experiment": "E01",
+  "stage": "P08",
+  "status": "READY",
+  "baseline_commit": "1e17ea034e36270152fe5ddd91791d0e0aa2d2e5",
+  "arm": "gpt4o_terms",
+  "scope": "SINGLE_ARM_DESCRIPTIVE",
+  "implementation": [
+    "evaluation/e01/final_aggregation.py",
+    "evaluation/e01/cli.py"
+  ],
+  "outputs": [
+    "evaluation/e01/final/metric_ledger.jsonl",
+    "evaluation/e01/final/metrics_by_document.csv",
+    "evaluation/e01/final/metrics_by_direction.csv",
+    "evaluation/e01/final/metrics_by_arm.csv",
+    "evaluation/e01/final/coverage_and_failures.csv",
+    "evaluation/e01/final/agent_agreement.json",
+    "evaluation/e01/final/capability_matrix.csv",
+    "evaluation/e01/final/pathology_summary.csv",
+    "evaluation/e01/final/evaluation_report.md",
+    "evaluation/e01/final/run_summary.json",
+    ".runtime/e01/stages/P08/result.json"
+  ],
+  "verification": [
+    {
+      "command": "python -B -m evaluation.e01.cli aggregate --inputs evaluation/e01/results --out evaluation/e01/final",
+      "exit_code": 0,
+      "result": "PASS"
+    },
+    {
+      "command": "python -B -m evaluation.e01.cli verify-final --input evaluation/e01/final",
+      "exit_code": 0,
+      "result": "VALID"
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "result": "PASS"
+    }
+  ],
+  "summary": {
+    "documents": 12,
+    "directions": 2,
+    "translation_terminal_status_counts": {
+      "SUCCESS": 12
+    },
+    "ledger_rows": 47302,
+    "unique_ledger_keys": 47302,
+    "ledger_source_type_counts": {
+      "DETERMINISTIC": 43562,
+      "AUTOMATED_GPT4O": 175,
+      "AGENT_PROXY": 3565
+    },
+    "aggregate_rows": {
+      "document": 624,
+      "direction": 104,
+      "arm_and_overall": 104
+    },
+    "automated_mqm_items": 25,
+    "agent_proxy_tasks": 790,
+    "agent_proxy_disagreements_with_C": 91,
+    "capabilities_n_a_unsupported": 5,
+    "pathology_cases": 32
+  },
+  "guards": {
+    "single_arm_only": true,
+    "historical_translation_outputs_read": false,
+    "historical_translation_outputs_inventoried": false,
+    "paired_delta_generated": false,
+    "baseline_ranking_generated": false,
+    "cross_system_or_causal_claims": false,
+    "leave_one_journal_executed": false,
+    "atomic_results_modified": false,
+    "translation_outputs_modified": false,
+    "frozen_inputs_modified": false,
+    "product_code_modified": false,
+    "n_a_treated_as_zero": false,
+    "agent_proxy_described_as_human": false,
+    "automated_and_agent_sources_separate": true,
+    "next_stage_started": false
+  },
+  "notes": [
+    "The pre-existing aggregate command treated a directory as a JSON file and had no final-output contract; P08 added only the necessary directory aggregation and verify-final implementation.",
+    "All aggregate numbers are reproduced from atomic P05-P07 inputs without rescoring; unavailable and unsupported states remain non-numeric."
+  ]
+}
