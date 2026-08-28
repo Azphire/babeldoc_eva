@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://babeldoc.local/evaluation/e01/result_file.schema.json",
+  "title": "E01 evaluator result file",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "arm", "results"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "arm": {"const": "gpt4o_terms"},
+    "results": {
+      "type": "array",
+      "items": {"$ref": "atomic_result.schema.json"}
+    }
+  }
+}

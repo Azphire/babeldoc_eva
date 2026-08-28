@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://babeldoc.local/evaluation/e01/atomic_result.schema.json",
+  "title": "E01 atomic evaluator result",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "metric_id",
+    "arm",
+    "document_id",
+    "item_id",
+    "status",
+    "value",
+    "reason",
+    "evidence"
+  ],
+  "properties": {
+    "metric_id": {"type": "string", "minLength": 1},
+    "arm": {"const": "gpt4o_terms"},
+    "document_id": {"type": "string", "minLength": 1},
+    "item_id": {"type": "string", "minLength": 1},
+    "status": {
+      "enum": [
+        "SCORED",
+        "N_A_UNSUPPORTED",
+        "N_A_NO_CASE",
+        "NOT_EVALUABLE",
+        "RUNTIME_FAILED"
+      ]
+    },
+    "value": {"type": ["number", "null"]},
+    "reason": {"type": ["string", "null"]},
+    "evidence": {"type": "object"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"status": {"const": "SCORED"}}},
+      "then": {"properties": {"value": {"type": "number"}}},
+      "else": {"properties": {"value": {"type": "null"}}}
+    }
+  ]
+}

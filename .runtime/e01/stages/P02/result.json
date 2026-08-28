@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "experiment": "E01",
+  "stage": "P02",
+  "status": "READY",
+  "baseline_commit": "99894a3f9d7c49fac1724d96db8d4dde61fb153f",
+  "arm": "gpt4o_terms",
+  "implementation": [
+    "evaluation/e01/__init__.py",
+    "evaluation/e01/cli.py",
+    "evaluation/e01/pdf_metrics.py",
+    "evaluation/e01/continuity.py",
+    "evaluation/e01/terminology.py",
+    "evaluation/e01/packets.py",
+    "evaluation/e01/aggregate.py"
+  ],
+  "contracts": [
+    "evaluation/e01/contracts/atomic_result.schema.json",
+    "evaluation/e01/contracts/result_file.schema.json",
+    "evaluation/e01/contracts/input_manifest.schema.json"
+  ],
+  "tests": "evaluation/e01/tests/test_minimal_metrics.py",
+  "cli": {
+    "pdf_eval": "python -B -m evaluation.e01.cli pdf-eval --source-manifest SOURCE.json --arm-manifest ARM.json --out RESULTS.json",
+    "continuity_eval": "python -B -m evaluation.e01.cli continuity-eval --source-lock SOURCE_LOCK.json --arm-manifest ARM.json --out RESULTS.json",
+    "term_eval": "python -B -m evaluation.e01.cli term-eval --source-lock SOURCE_LOCK.json --arm-manifest ARM.json --out RESULTS.json",
+    "build_review_packets": "python -B -m evaluation.e01.cli build-review-packets --results RESULTS.json [RESULTS.json ...] --out-dir PACKETS",
+    "aggregate": "python -B -m evaluation.e01.cli aggregate --inputs RESULTS.json [RESULTS.json ...] --out AGGREGATE.json",
+    "verify_results": "python -B -m evaluation.e01.cli verify-results --input RESULTS.json"
+  },
+  "verification": [
+    {
+      "command": "python -B -m unittest evaluation.e01.tests.test_minimal_metrics",
+      "exit_code": 0,
+      "result": "PASS: 4 tests"
+    },
+    {
+      "command": "python -B -m evaluation.e01.cli --help",
+      "exit_code": 0,
+      "result": "PASS: six required subcommands listed"
+    },
+    {
+      "command": "D:/Codes/BabelDOC/.venv/Scripts/python.exe -m ruff check evaluation/e01/<P02 files>",
+      "exit_code": 0,
+      "result": "PASS"
+    },
+    {
+      "command": "D:/Codes/BabelDOC/.venv/Scripts/python.exe -B -m evaluation.e01.cli <all six subcommands> (temporary source-PDF-only smoke fixture)",
+      "exit_code": 0,
+      "result": "PASS: 3 result files valid, aggregate and review packet built"
+    }
+  ],
+  "aggregation": {
+    "document_macro_for_page_and_document_metrics": true,
+    "atomic_micro_for_seam_term_and_boundary_metrics": true,
+    "levels": ["document", "direction", "arm", "overall"],
+    "coverage_fields": ["eligible", "scored", "unknown", "coverage"],
+    "intermediate_rounding": false
+  },
+  "guards": {
+    "p01_audit_json_files_read": 4,
+    "p01_frozen_inputs_modified": false,
+    "new_translation_directory_read": false,
+    "historical_translation_pdfs_read": false,
+    "babeldoc_modified": false,
+    "reviews_modified": false,
+    "corpus_modified": false,
+    "baseline_outputs_modified": false,
+    "api_calls": false,
+    "next_stage_started": false
+  },
+  "outputs": [
+    "evaluation/e01/__init__.py",
+    "evaluation/e01/cli.py",
+    "evaluation/e01/pdf_metrics.py",
+    "evaluation/e01/continuity.py",
+    "evaluation/e01/terminology.py",
+    "evaluation/e01/packets.py",
+    "evaluation/e01/aggregate.py",
+    "evaluation/e01/contracts/atomic_result.schema.json",
+    "evaluation/e01/contracts/result_file.schema.json",
+    "evaluation/e01/contracts/input_manifest.schema.json",
+    "evaluation/e01/tests/__init__.py",
+    "evaluation/e01/tests/test_minimal_metrics.py",
+    ".runtime/e01/stages/P02/result.json"
+  ]
+}

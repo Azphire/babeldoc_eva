@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://babeldoc.local/evaluation/e01/input_manifest.schema.json",
+  "title": "E01 source-lock or arm manifest envelope",
+  "type": "object",
+  "required": ["documents"],
+  "properties": {
+    "schema_version": {"type": "integer"},
+    "arm": {"const": "gpt4o_terms"},
+    "documents": {
+      "oneOf": [
+        {"type": "array", "items": {"type": "object"}},
+        {"type": "object", "additionalProperties": {"type": "object"}}
+      ]
+    }
+  }
+}

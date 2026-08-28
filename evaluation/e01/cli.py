@@ -1,0 +1,121 @@
+"""Command line entry point for the minimal E01 evaluators."""
+
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+from typing import Any
+
+from . import ARM
+from .aggregate import aggregate_results
+from .aggregate import load_result_files
+from .aggregate import validate_results
+from .aggregate import write_aggregate
+from .continuity import evaluate_continuity
+from .packets import build_review_packets
+from .pdf_metrics import evaluate_pdf_manifests
+from .terminology import evaluate_terms
+
+
+def _write_results(path: Path, results: list[dict[str, Any]]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(
+        json.dumps(
+            {"schema_version": 1, "arm": ARM, "results": results},
+            ensure_ascii=False,
+            indent=2,
+            sort_keys=True,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+
+
+def _parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(
+        prog="python -m evaluation.e01.cli",
+        description="Deterministic PDF, continuity, and terminology evaluation for E01.",
+    )
+    commands = parser.add_subparsers(dest="command", required=True)
+
+    pdf = commands.add_parser("pdf-eval", help="evaluate PDF and layout metrics")
+    pdf.add_argument("--source-manifest", required=True, type=Path)
+    pdf.add_argument("--arm-manifest", required=True, type=Path)
+    pdf.add_argument("--out", required=True, type=Path)
+
+    continuity = commands.add_parser(
+        "continuity-eval", help="evaluate human page/column seam cases"
+    )
+    continuity.add_argument("--source-lock", required=True, type=Path)
+    continuity.add_argument("--arm-manifest", required=True, type=Path)
+    continuity.add_argument("--out", required=True, type=Path)
+
+    term = commands.add_parser(
+        "term-eval", help="evaluate glossary delivery, compliance, and LTCR"
+    )
+    term.add_argument("--source-lock", required=True, type=Path)
+    term.add_argument("--arm-manifest", required=True, type=Path)
+    term.add_argument("--out", required=True, type=Path)
+
+    packets = commands.add_parser(
+        "build-review-packets", help="group result items into review packets"
+    )
+    packets.add_argument("--results", required=True, nargs="+", type=Path)
+    packets.add_argument("--out-dir", required=True, type=Path)
+
+    aggregate = commands.add_parser(
+        "aggregate", help="aggregate atomic results without intermediate rounding"
+    )
+    aggregate.add_argument("--inputs", required=True, nargs="+", type=Path)
+    aggregate.add_argument("--out", required=True, type=Path)
+
+    verify = commands.add_parser(
+        "verify-results", help="verify the minimal atomic result contract"
+    )
+    verify.add_argument("--input", required=True, type=Path)
+    return parser
+
+
+def main(argv: list[str] | None = None) -> int:
+    args = _parser().parse_args(argv)
+    if args.command == "pdf-eval":
+        _write_results(
+            args.out,
+            evaluate_pdf_manifests(args.source_manifest, args.arm_manifest),
+        )
+        return 0
+    if args.command == "continuity-eval":
+        _write_results(
+            args.out,
+            evaluate_continuity(args.source_lock, args.arm_manifest),
+        )
+        return 0
+    if args.command == "term-eval":
+        _write_results(
+            args.out,
+            evaluate_terms(args.source_lock, args.arm_manifest),
+        )
+        return 0
+    if args.command == "build-review-packets":
+        index = build_review_packets(args.results, args.out_dir)
+        print(json.dumps(index, ensure_ascii=False, sort_keys=True))
+        return 0
+    if args.command == "aggregate":
+        write_aggregate(aggregate_results(load_result_files(args.inputs)), args.out)
+        return 0
+    if args.command == "verify-results":
+        payload = json.loads(args.input.read_text(encoding="utf-8"))
+        errors = validate_results(payload)
+        if errors:
+            print("INVALID")
+            for error in errors:
+                print(f"- {error}")
+            return 1
+        print("VALID")
+        return 0
+    raise AssertionError(f"unhandled command: {args.command}")
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
