@@ -1,0 +1,488 @@
+{
+  "baseline_identities": {
+    "Courier-en": {
+      "output_pdf": "examples/ci/output_gpt4o_terms_once_v1/Courier-en/Courier-en.zh.mono.pdf",
+      "output_pdf_sha256": "73510874607285233db0fc58b9a4025507dde8fee64fcfa7a6d82df7286e2e74",
+      "tracking_sidecar": ".runtime/e01/translation/working/Courier-en/Courier-en/translate_tracking.json",
+      "tracking_sidecar_sha256": "b0ab2a50392d196bf331b31f1fa440e62399f4025fbed9a4fe79fc7d746dc5d4"
+    },
+    "FD-en-v2": {
+      "output_pdf": "examples/ci/output_gpt4o_terms_once_v1/FD-en-v2/FD-en-v2.zh.mono.pdf",
+      "output_pdf_sha256": "8d1e792e4ad19900478ad983db4f3ea0d877b8ec3a5d3e83f48996ad5ad70558",
+      "tracking_sidecar": ".runtime/e01/translation/working/FD-en-v2/FD-en-v2/translate_tracking.json",
+      "tracking_sidecar_sha256": "30f720d023b0af83dd4aaef76fd9b9c9177e806fd7f29b4191a64fcdbce297b4"
+    }
+  },
+  "baseline_manifest": ".runtime/e01/translation/run_manifest.json",
+  "chain_bindings": [
+    {
+      "baseline_packet_id": "BASE-T3-MQM-397ed1668f4ee053b91f",
+      "baseline_packet_sha256": "c47aa78bf146423a878116e76376f1382c1c283cb140c5871a37b23c7090c34b",
+      "boundary_kind": "page",
+      "chain_id": "chain-bb259157de175710158b83efc171f4c1cc3bd849f9e5f6bb5a32da3dc02b9749",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t3_packet_id": "T3-MQM-b8df74458bb0bc94d7c6",
+      "t3_packet_sha256": "b968abd88d299a07ba2a661ab02b98e09510f7fd6dd28fb327cd854a973a5cf1"
+    },
+    {
+      "baseline_packet_id": "BASE-T3-MQM-3645d2d9d14a194394e8",
+      "baseline_packet_sha256": "033b737e6328928691c801eeb22e676e649ef1a504564f325d9a3fd80d861a62",
+      "boundary_kind": "column",
+      "chain_id": "chain-08dfd19892f672418cfe178b1afd6904ba332acbafa924d494885dcd1a78369e",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t3_packet_id": "T3-MQM-8e6a8a1519778ef46a57",
+      "t3_packet_sha256": "d567a26e0127e5a4531b6377c852a2faf9b97e088f70ab7a73d03bfdf229be3e"
+    },
+    {
+      "baseline_packet_id": "BASE-T3-MQM-cbff35b6b44d9db0d432",
+      "baseline_packet_sha256": "cae299e449410fcbc21252c504ec2e8d18b0294b23606a1ef784bfe5aae74ae7",
+      "boundary_kind": "column",
+      "chain_id": "chain-2094799736f4f390079e131da83f043e569d62fb85fe41ef6157afb43cdf3ebc",
+      "document_id": "Courier-en",
+      "member_count": 3,
+      "roles": [
+        "member_1",
+        "member_2",
+        "member_3"
+      ],
+      "t3_packet_id": "T3-MQM-95566945ebb42bc58de2",
+      "t3_packet_sha256": "a2254908a443cc5e327cb9241f73e4dfd026e6d5d525396e99c9ee724165e762"
+    },
+    {
+      "baseline_packet_id": "BASE-T3-MQM-c3552207d2fb1e98b2c0",
+      "baseline_packet_sha256": "1012ce2d503d3a73c796d5358b04bf5777ff8eac7f33f54677d1971c5a350fd0",
+      "boundary_kind": "column",
+      "chain_id": "chain-b9d3ae9ef10504164762b0f0f795d83b8c39ae51734775e60e2ef3ad80e22637",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t3_packet_id": "T3-MQM-52ea4d492c8fdc3ab431",
+      "t3_packet_sha256": "65e5210a409403fbd60463d15b6da2205472122efbf4f50939e920b1302e69cd"
+    },
+    {
+      "baseline_packet_id": "BASE-T3-MQM-93f81e7d55c4a376d846",
+      "baseline_packet_sha256": "74fcc53e05a50dcdf84ed64c2b4f16f3b2eb35243c14624a75f12f3cc12f521c",
+      "boundary_kind": "column",
+      "chain_id": "chain-4edcd9c0b6db258e2b89c0f08b68f783d2eb7175d8cd00527e39c85cd3d6f017",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t3_packet_id": "T3-MQM-b8eb03cd5c9317c6c3ca",
+      "t3_packet_sha256": "abbdbb00fd3f7ed7821286afa876cc1e35ae679e250c9454bd5140446af598a3"
+    },
+    {
+      "baseline_packet_id": "BASE-T3-MQM-d7d87d0284ed07660736",
+      "baseline_packet_sha256": "71acc84323f0b8f9500a4d8d8a8cbd5b9a009fc24f38d92bfb41db80f1be972e",
+      "boundary_kind": "column",
+      "chain_id": "chain-2a195b6b201c13fa3be4edc23e3fa9e0bb165e4b7714ef116010f779917c1d1c",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t3_packet_id": "T3-MQM-a4c0caa5cd5acb3ee83e",
+      "t3_packet_sha256": "50f92ed1e14d2a244975c5144ac43d985b16daa3e205e83c1fc4a7f2a32e70c9"
+    },
+    {
+      "baseline_packet_id": "BASE-T3-MQM-49381b6518be4847782c",
+      "baseline_packet_sha256": "3d2c4cd6c0e823a211c461da64c503793fd94ae0976f168a67d66478dc385bd2",
+      "boundary_kind": "column",
+      "chain_id": "chain-7dc6fa7387ff19729850e8bef93e1749f2f675125c1ee407b351b1be39dcb3ec",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t3_packet_id": "T3-MQM-9bb30d8bf850631b3010",
+      "t3_packet_sha256": "59be89267adc006f04babd2cfe9586839d669ec2ae74da3d0ad53b68a6d42584"
+    },
+    {
+      "baseline_packet_id": "BASE-T3-MQM-5c4c20d0b339a8d987e8",
+      "baseline_packet_sha256": "0d50404406e22f5c2f3fcfac11f756d1a9dfe41ecf2d1f105dc1cf88bb9ee249",
+      "boundary_kind": "column",
+      "chain_id": "chain-bd3b8f5e21564575d76a923e2a3ea7214473fd6637fc1e84e9f46ccd08a3d3ec",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t3_packet_id": "T3-MQM-63817c0f3d3cbcc2acbc",
+      "t3_packet_sha256": "ab2193f93755ebc9e7319681910af629170db4dfd157e09e88f7c3156cf78e14"
+    },
+    {
+      "baseline_packet_id": "BASE-T3-MQM-284b46eb76e567395b85",
+      "baseline_packet_sha256": "fd6b83742ae2276d7eb76b3e79c6e23aef7a589244c5dc594081a2e0052ada8a",
+      "boundary_kind": "column",
+      "chain_id": "chain-b2c73d0ead297bfaf32caf70e05f5e2d5044849984352f96268aaf11af70ab6f",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t3_packet_id": "T3-MQM-230ba25634d7fd58babd",
+      "t3_packet_sha256": "48b0fcf958e5cf113bb68d88a06f1c2b9713d169f7d0a29265bf86c606440dae"
+    },
+    {
+      "baseline_packet_id": "BASE-T3-MQM-49f0fbae36fca7fa0c1b",
+      "baseline_packet_sha256": "faa657c9c0c193cd1217ac821e2a0768124120c923b5b3ffcfa48a937b51bbd3",
+      "boundary_kind": "column",
+      "chain_id": "chain-d21292f34c5f76002141470ce06de542343e85cf22456f65854c1a7b5beab10b",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t3_packet_id": "T3-MQM-212dbeb86057648d5447",
+      "t3_packet_sha256": "35b40d4426a64fa7f5553602c68577be23879b9309342460819944bc385265cf"
+    },
+    {
+      "baseline_packet_id": "BASE-T3-MQM-9d3352b804477f4cb03b",
+      "baseline_packet_sha256": "3618db16302e913f4875ee58f99504d1f1cbc225aa83b511ced72445fa976408",
+      "boundary_kind": "page",
+      "chain_id": "chain-f437e8c32f8a034f0d3b2771bc25f8c7dd4ad804435735c25d936a546c76d099",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t3_packet_id": "T3-MQM-13c5c3fcbed8b7f8e17a",
+      "t3_packet_sha256": "162c63bd8553069cae15642568bdb1e41b37d54f35dc801c6190605f56b2ad78"
+    },
+    {
+      "baseline_packet_id": "BASE-T3-MQM-bfd58eb7d9c004c7310b",
+      "baseline_packet_sha256": "7654622225dc13ed04a5193ea51dc4ee8806271b36713dbe131cc36d8654734f",
+      "boundary_kind": "column",
+      "chain_id": "chain-04ed20197273619151b4bbaf98a6e6b9d467e331b634a1bed2355ebc01bada18",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t3_packet_id": "T3-MQM-2d761313878977bc504a",
+      "t3_packet_sha256": "b7789248352499c25ed862c911b3f02b002b7febae11fcf689344d7b15fea887"
+    },
+    {
+      "baseline_packet_id": "BASE-T3-MQM-3344792494fe3bedd48f",
+      "baseline_packet_sha256": "31da794714e0d831f38bf8fe456de8a8a0aae45e9135a19f3d8485860291e1c2",
+      "boundary_kind": "column",
+      "chain_id": "chain-2e23feadc924099b9aa1920421ddf3a98f1e51996f91b9291555a23e4f4f5530",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t3_packet_id": "T3-MQM-73769a7dca9c44732f4c",
+      "t3_packet_sha256": "0192cd729f8220b17b868efbf4f595de574da17c31bab083f69c127e10fc37f0"
+    },
+    {
+      "baseline_packet_id": "BASE-T3-MQM-89345e5b6583bb637a88",
+      "baseline_packet_sha256": "e82a2e37c121a20e5244c31c49871d55a1c4c71860f1425d5247128d81d6ea95",
+      "boundary_kind": "column",
+      "chain_id": "chain-b91d9aaaac7b915d5bea39be2764dca9d5f576f8127f0f8bd8dd7cbf1593311d",
+      "document_id": "FD-en-v2",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t3_packet_id": "T3-MQM-9b0b9ee9b26b65a45618",
+      "t3_packet_sha256": "eab13cc8c7e95f98340adfcc434f54cd0b3d0a0b5947b0a0cdbe3490eb9bd9a4"
+    },
+    {
+      "baseline_packet_id": "BASE-T3-MQM-485a1ff5d41297897cee",
+      "baseline_packet_sha256": "4182dae4a36313daf36e01e648fe06bafa9570d7d977fb7532f7322cc602a237",
+      "boundary_kind": "column",
+      "chain_id": "chain-9d60894dc6a4bee26149b84f9a068833bfa3f8238b318a733ea6d051bcb93832",
+      "document_id": "FD-en-v2",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t3_packet_id": "T3-MQM-32215113b5e2c6ad1c22",
+      "t3_packet_sha256": "779d0902304014d254f5ba3f35ca78542a233fa50a2831213d76af19dc13137d"
+    },
+    {
+      "baseline_packet_id": "BASE-T3-MQM-6adc291ab987dba5191c",
+      "baseline_packet_sha256": "bfc2a73b5a2e56d25e2af0f73a1adb09fadedc22b3fa9fc51cd01d967039e10c",
+      "boundary_kind": "column",
+      "chain_id": "chain-1a3e54fe322e416620c71a2d924d95aadf11bc690d0ea542d6b5ae3964fdc854",
+      "document_id": "FD-en-v2",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t3_packet_id": "T3-MQM-73359cfdcf2c49a0ad48",
+      "t3_packet_sha256": "b5af037d9054c2529436752947fc6ec4ed78531fc38d974a926c0a73df9d83df"
+    }
+  ],
+  "mapping": {
+    "failed_members": 0,
+    "failure_items": [],
+    "mapped_members": 33
+  },
+  "packets": {
+    "expected": 16,
+    "generated": 16
+  },
+  "paired": {
+    "coverage": [
+      {
+        "document_id": "Courier-en",
+        "mapped_members": 27,
+        "scored_chains": 13,
+        "total_chains": 13,
+        "total_members": 27
+      },
+      {
+        "document_id": "FD-en-v2",
+        "mapped_members": 6,
+        "scored_chains": 3,
+        "total_chains": 3,
+        "total_members": 6
+      },
+      {
+        "document_id": "ALL",
+        "mapped_members": 33,
+        "scored_chains": 16,
+        "total_chains": 16,
+        "total_members": 33
+      }
+    ],
+    "groups": [
+      {
+        "chains": 13,
+        "directional_metric_counts": {
+          "BASELINE": 6,
+          "TIE": 1
+        },
+        "document_id": "Courier-en",
+        "metrics": {
+          "adequacy": {
+            "baseline_mean": 3.8461538461538463,
+            "delta_t3_minus_baseline": -0.3846153846153846,
+            "higher_is_better": true,
+            "t3_mean": 3.4615384615384617,
+            "winner": "BASELINE"
+          },
+          "boundary_break": {
+            "baseline_mean": 0.0,
+            "delta_t3_minus_baseline": 0.23076923076923078,
+            "higher_is_better": false,
+            "t3_mean": 0.23076923076923078,
+            "winner": "BASELINE"
+          },
+          "coherence": {
+            "baseline_mean": 3.8461538461538463,
+            "delta_t3_minus_baseline": -0.23076923076923084,
+            "higher_is_better": true,
+            "t3_mean": 3.6153846153846154,
+            "winner": "BASELINE"
+          },
+          "duplication": {
+            "baseline_mean": 0.0,
+            "delta_t3_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t3_mean": 0.0,
+            "winner": "TIE"
+          },
+          "fluency": {
+            "baseline_mean": 3.923076923076923,
+            "delta_t3_minus_baseline": -0.15384615384615374,
+            "higher_is_better": true,
+            "t3_mean": 3.769230769230769,
+            "winner": "BASELINE"
+          },
+          "omission": {
+            "baseline_mean": 0.07692307692307693,
+            "delta_t3_minus_baseline": 0.38461538461538464,
+            "higher_is_better": false,
+            "t3_mean": 0.46153846153846156,
+            "winner": "BASELINE"
+          },
+          "penalty": {
+            "baseline_mean": 0.3076923076923077,
+            "delta_t3_minus_baseline": 1.9230769230769231,
+            "higher_is_better": false,
+            "t3_mean": 2.230769230769231,
+            "winner": "BASELINE"
+          }
+        },
+        "verdict": "BASELINE_BETTER"
+      },
+      {
+        "chains": 3,
+        "directional_metric_counts": {
+          "BASELINE": 5,
+          "TIE": 2
+        },
+        "document_id": "FD-en-v2",
+        "metrics": {
+          "adequacy": {
+            "baseline_mean": 4.0,
+            "delta_t3_minus_baseline": -0.3333333333333335,
+            "higher_is_better": true,
+            "t3_mean": 3.6666666666666665,
+            "winner": "BASELINE"
+          },
+          "boundary_break": {
+            "baseline_mean": 0.0,
+            "delta_t3_minus_baseline": 0.3333333333333333,
+            "higher_is_better": false,
+            "t3_mean": 0.3333333333333333,
+            "winner": "BASELINE"
+          },
+          "coherence": {
+            "baseline_mean": 4.0,
+            "delta_t3_minus_baseline": -0.3333333333333335,
+            "higher_is_better": true,
+            "t3_mean": 3.6666666666666665,
+            "winner": "BASELINE"
+          },
+          "duplication": {
+            "baseline_mean": 0.0,
+            "delta_t3_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t3_mean": 0.0,
+            "winner": "TIE"
+          },
+          "fluency": {
+            "baseline_mean": 4.0,
+            "delta_t3_minus_baseline": -0.3333333333333335,
+            "higher_is_better": true,
+            "t3_mean": 3.6666666666666665,
+            "winner": "BASELINE"
+          },
+          "omission": {
+            "baseline_mean": 0.0,
+            "delta_t3_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t3_mean": 0.0,
+            "winner": "TIE"
+          },
+          "penalty": {
+            "baseline_mean": 0.0,
+            "delta_t3_minus_baseline": 2.0,
+            "higher_is_better": false,
+            "t3_mean": 2.0,
+            "winner": "BASELINE"
+          }
+        },
+        "verdict": "BASELINE_BETTER"
+      },
+      {
+        "chains": 16,
+        "directional_metric_counts": {
+          "BASELINE": 6,
+          "TIE": 1
+        },
+        "document_id": "ALL",
+        "metrics": {
+          "adequacy": {
+            "baseline_mean": 3.875,
+            "delta_t3_minus_baseline": -0.375,
+            "higher_is_better": true,
+            "t3_mean": 3.5,
+            "winner": "BASELINE"
+          },
+          "boundary_break": {
+            "baseline_mean": 0.0,
+            "delta_t3_minus_baseline": 0.25,
+            "higher_is_better": false,
+            "t3_mean": 0.25,
+            "winner": "BASELINE"
+          },
+          "coherence": {
+            "baseline_mean": 3.875,
+            "delta_t3_minus_baseline": -0.25,
+            "higher_is_better": true,
+            "t3_mean": 3.625,
+            "winner": "BASELINE"
+          },
+          "duplication": {
+            "baseline_mean": 0.0,
+            "delta_t3_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t3_mean": 0.0,
+            "winner": "TIE"
+          },
+          "fluency": {
+            "baseline_mean": 3.9375,
+            "delta_t3_minus_baseline": -0.1875,
+            "higher_is_better": true,
+            "t3_mean": 3.75,
+            "winner": "BASELINE"
+          },
+          "omission": {
+            "baseline_mean": 0.0625,
+            "delta_t3_minus_baseline": 0.3125,
+            "higher_is_better": false,
+            "t3_mean": 0.375,
+            "winner": "BASELINE"
+          },
+          "penalty": {
+            "baseline_mean": 0.25,
+            "delta_t3_minus_baseline": 1.9375,
+            "higher_is_better": false,
+            "t3_mean": 2.1875,
+            "winner": "BASELINE"
+          }
+        },
+        "verdict": "BASELINE_BETTER"
+      }
+    ],
+    "rows": 16
+  },
+  "schema_version": 1,
+  "scoring": {
+    "baseline_terminal_status_counts": {
+      "SCORED": 16
+    },
+    "t3_terminal_status_counts": {
+      "SCORED": 16
+    }
+  },
+  "source_comparability_sha256": "6aee8740b97e71b53bc0dbfd00aac479667e0d9e9c4a042dcaca1d491e1537fa",
+  "status": "COMPLETE",
+  "t3_chain_metrics_sha256": "48dcc638bbd6e617c5ca53316b21dd45adfde0543ff2eeb38a74e775aa6be224",
+  "t3_item_results_sha256": "d166328748fc3a3aff3662b4c848643ded5b22d2995d564138aeddc0a098b720",
+  "universe": {
+    "chains": 16,
+    "documents": {
+      "Courier-en": {
+        "chains": 13,
+        "members": 27
+      },
+      "FD-en-v2": {
+        "chains": 3,
+        "members": 6
+      }
+    },
+    "members": 33
+  }
+}

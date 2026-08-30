@@ -13,6 +13,7 @@ from . import read_json
 from . import read_jsonl
 from . import validate_results
 from . import write_json
+from .baseline_seam_mqm import validate_outputs as validate_baseline_same_seams
 from .manifest import enrich_manifest
 from .manifest import protected_snapshot
 from .manifest import repo_root
@@ -38,6 +39,11 @@ REQUIRED_RUN_FILES = (
     "project_trace/drop_cap_metrics.json",
     "project_trace/repair_metrics.json",
     "automated_judge/item_results.jsonl",
+    "baseline_same_seams/mapping.jsonl",
+    "baseline_same_seams/item_results.jsonl",
+    "baseline_same_seams/paired_items.csv",
+    "baseline_same_seams/summary.json",
+    "baseline_same_seams/raw/.gitignore",
     "agent_proxy/tasks.json",
     "agent_proxy/adjudicated.jsonl",
     "agent_proxy/agreement.json",
@@ -147,6 +153,7 @@ def verify(run_dir: Path) -> list[str]:
     legal_auto = {"SCORED", "INVALID_RESPONSE", "REQUEST_FAILED", "NOT_STARTED_EXTERNAL_STOP", "SUBMISSION_AMBIGUOUS"}
     if any(value.get("terminal_status") not in legal_auto for value in automated):
         errors.append("automated MQM contains an illegal terminal status")
+    errors.extend(validate_baseline_same_seams(run_dir))
 
     for role in ("A", "B"):
         path = run_dir / f"agent_proxy/raw/reviewer_{role}.json"

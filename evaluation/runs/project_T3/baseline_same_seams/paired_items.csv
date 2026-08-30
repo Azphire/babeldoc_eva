@@ -1,0 +1,17 @@
+document_id,chain_id,boundary_kind,member_count,baseline_packet_id,t3_packet_id,baseline_adequacy,t3_adequacy,delta_adequacy,baseline_fluency,t3_fluency,delta_fluency,baseline_coherence,t3_coherence,delta_coherence,baseline_penalty,t3_penalty,delta_penalty,baseline_omission,t3_omission,delta_omission,baseline_duplication,t3_duplication,delta_duplication,baseline_boundary_break,t3_boundary_break,delta_boundary_break
+Courier-en,chain-bb259157de175710158b83efc171f4c1cc3bd849f9e5f6bb5a32da3dc02b9749,page,2,BASE-T3-MQM-397ed1668f4ee053b91f,T3-MQM-b8df74458bb0bc94d7c6,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0
+Courier-en,chain-08dfd19892f672418cfe178b1afd6904ba332acbafa924d494885dcd1a78369e,column,2,BASE-T3-MQM-3645d2d9d14a194394e8,T3-MQM-8e6a8a1519778ef46a57,4,3,-1,4,3,-1,4,2,-2,0,10,10,0,1,1,0,0,0,0,1,1
+Courier-en,chain-2094799736f4f390079e131da83f043e569d62fb85fe41ef6157afb43cdf3ebc,column,3,BASE-T3-MQM-cbff35b6b44d9db0d432,T3-MQM-95566945ebb42bc58de2,3,3,0,4,4,0,3,4,1,2,1,-1,1,1,0,0,0,0,0,0,0
+Courier-en,chain-b9d3ae9ef10504164762b0f0f795d83b8c39ae51734775e60e2ef3ad80e22637,column,2,BASE-T3-MQM-c3552207d2fb1e98b2c0,T3-MQM-52ea4d492c8fdc3ab431,4,3,-1,4,4,0,4,3,-1,0,5,5,0,1,1,0,0,0,0,1,1
+Courier-en,chain-4edcd9c0b6db258e2b89c0f08b68f783d2eb7175d8cd00527e39c85cd3d6f017,column,2,BASE-T3-MQM-93f81e7d55c4a376d846,T3-MQM-b8eb03cd5c9317c6c3ca,4,3,-1,4,4,0,4,4,0,0,1,1,0,1,1,0,0,0,0,0,0
+Courier-en,chain-2a195b6b201c13fa3be4edc23e3fa9e0bb165e4b7714ef116010f779917c1d1c,column,2,BASE-T3-MQM-d7d87d0284ed07660736,T3-MQM-a4c0caa5cd5acb3ee83e,4,2,-2,4,2,-2,4,2,-2,0,10,10,0,1,1,0,0,0,0,1,1
+Courier-en,chain-7dc6fa7387ff19729850e8bef93e1749f2f675125c1ee407b351b1be39dcb3ec,column,2,BASE-T3-MQM-49381b6518be4847782c,T3-MQM-9bb30d8bf850631b3010,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0
+Courier-en,chain-bd3b8f5e21564575d76a923e2a3ea7214473fd6637fc1e84e9f46ccd08a3d3ec,column,2,BASE-T3-MQM-5c4c20d0b339a8d987e8,T3-MQM-63817c0f3d3cbcc2acbc,3,4,1,3,4,1,3,4,1,2,0,-2,0,0,0,0,0,0,0,0,0
+Courier-en,chain-b2c73d0ead297bfaf32caf70e05f5e2d5044849984352f96268aaf11af70ab6f,column,2,BASE-T3-MQM-284b46eb76e567395b85,T3-MQM-230ba25634d7fd58babd,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0
+Courier-en,chain-d21292f34c5f76002141470ce06de542343e85cf22456f65854c1a7b5beab10b,column,2,BASE-T3-MQM-49f0fbae36fca7fa0c1b,T3-MQM-212dbeb86057648d5447,4,3,-1,4,4,0,4,4,0,0,2,2,0,1,1,0,0,0,0,0,0
+Courier-en,chain-f437e8c32f8a034f0d3b2771bc25f8c7dd4ad804435735c25d936a546c76d099,page,2,BASE-T3-MQM-9d3352b804477f4cb03b,T3-MQM-13c5c3fcbed8b7f8e17a,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0
+Courier-en,chain-04ed20197273619151b4bbaf98a6e6b9d467e331b634a1bed2355ebc01bada18,column,2,BASE-T3-MQM-bfd58eb7d9c004c7310b,T3-MQM-2d761313878977bc504a,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0
+Courier-en,chain-2e23feadc924099b9aa1920421ddf3a98f1e51996f91b9291555a23e4f4f5530,column,2,BASE-T3-MQM-3344792494fe3bedd48f,T3-MQM-73769a7dca9c44732f4c,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0
+FD-en-v2,chain-b91d9aaaac7b915d5bea39be2764dca9d5f576f8127f0f8bd8dd7cbf1593311d,column,2,BASE-T3-MQM-89345e5b6583bb637a88,T3-MQM-9b0b9ee9b26b65a45618,4,3,-1,4,4,0,4,4,0,0,1,1,0,0,0,0,0,0,0,0,0
+FD-en-v2,chain-9d60894dc6a4bee26149b84f9a068833bfa3f8238b318a733ea6d051bcb93832,column,2,BASE-T3-MQM-485a1ff5d41297897cee,T3-MQM-32215113b5e2c6ad1c22,4,4,0,4,4,0,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0
+FD-en-v2,chain-1a3e54fe322e416620c71a2d924d95aadf11bc690d0ea542d6b5ae3964fdc854,column,2,BASE-T3-MQM-6adc291ab987dba5191c,T3-MQM-73359cfdcf2c49a0ad48,4,4,0,4,3,-1,4,3,-1,0,5,5,0,0,0,0,0,0,0,1,1

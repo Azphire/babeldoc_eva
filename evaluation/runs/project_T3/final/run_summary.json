@@ -5,9 +5,76 @@
   "automated_terminal_status_counts": {
     "SCORED": 16
   },
+  "baseline_same_seam": {
+    "overall": {
+      "chains": 16,
+      "directional_metric_counts": {
+        "BASELINE": 6,
+        "TIE": 1
+      },
+      "document_id": "ALL",
+      "metrics": {
+        "adequacy": {
+          "baseline_mean": 3.875,
+          "delta_t3_minus_baseline": -0.375,
+          "higher_is_better": true,
+          "t3_mean": 3.5,
+          "winner": "BASELINE"
+        },
+        "boundary_break": {
+          "baseline_mean": 0.0,
+          "delta_t3_minus_baseline": 0.25,
+          "higher_is_better": false,
+          "t3_mean": 0.25,
+          "winner": "BASELINE"
+        },
+        "coherence": {
+          "baseline_mean": 3.875,
+          "delta_t3_minus_baseline": -0.25,
+          "higher_is_better": true,
+          "t3_mean": 3.625,
+          "winner": "BASELINE"
+        },
+        "duplication": {
+          "baseline_mean": 0.0,
+          "delta_t3_minus_baseline": 0.0,
+          "higher_is_better": false,
+          "t3_mean": 0.0,
+          "winner": "TIE"
+        },
+        "fluency": {
+          "baseline_mean": 3.9375,
+          "delta_t3_minus_baseline": -0.1875,
+          "higher_is_better": true,
+          "t3_mean": 3.75,
+          "winner": "BASELINE"
+        },
+        "omission": {
+          "baseline_mean": 0.0625,
+          "delta_t3_minus_baseline": 0.3125,
+          "higher_is_better": false,
+          "t3_mean": 0.375,
+          "winner": "BASELINE"
+        },
+        "penalty": {
+          "baseline_mean": 0.25,
+          "delta_t3_minus_baseline": 1.9375,
+          "higher_is_better": false,
+          "t3_mean": 2.1875,
+          "winner": "BASELINE"
+        }
+      },
+      "verdict": "BASELINE_BETTER"
+    },
+    "paired_rows": 16,
+    "status": "COMPLETE"
+  },
+  "baseline_same_seam_raw_api_logs": "evaluation/runs/project_T3/baseline_same_seams/raw",
   "commands": [
     "python -B -m evaluation.harness.cli prepare --profile project_t3 --input examples/ci/output_T3 --run-id project_T3 --out evaluation/runs/project_T3",
     "python -B -m evaluation.harness.cli automated-mqm --run evaluation/runs/project_T3 --model gpt-4o --rerun-incomplete",
+    "python -B -m evaluation.harness.cli baseline-seam-mqm-prepare --run evaluation/runs/project_T3 --baseline-manifest .runtime/e01/translation/run_manifest.json",
+    "python -B -m evaluation.harness.cli baseline-seam-mqm-run --run evaluation/runs/project_T3 --model gpt-4o --rerun-incomplete",
     "python -B -m evaluation.harness.cli finalize --run evaluation/runs/project_T3",
     "python -B -m evaluation.harness.cli verify --run evaluation/runs/project_T3"
   ],

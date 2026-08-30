@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T3-MQM-6adc291ab987dba5191c",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "Switzerland replaces its banknotes every 15–20 years. The"
+    },
+    {
+      "role": "member_2",
+      "text": "forthcoming series—the bank’s 10th—preserves another Swiss peculiarity, the 1,000 franc bill (about $1,250), the world’s larg- est denomination in active circulation."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "瑞士每隔15到20年更换一次纸币。"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "即将推出的系列——该银行的第十套——保留了另一个瑞士的独特之处，即1,000法郎纸币（约1,250美元），这是全球流通中面额最大的纸币。"
+    }
+  ]
+}

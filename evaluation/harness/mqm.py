@@ -72,19 +72,24 @@ def _score_from_raw(path: Path) -> dict[str, Any]:
     return validate_score(json.loads(content))
 
 
-def run(
-    run_dir: Path, model: str, *, rerun_incomplete: bool = False
+def _run_packet_set(
+    run_dir: Path,
+    model: str,
+    *,
+    packet_dir: Path,
+    output_dir: Path,
+    ledger_path: Path,
+    rerun_incomplete: bool = False,
 ) -> dict[str, Any]:
+    """Run the frozen MQM contract over an explicitly selected packet set."""
     if model != "gpt-4o":
         raise ValueError("automated MQM reuses the frozen E01 model gpt-4o")
     root = repo_root(run_dir)
-    packet_dir = run_dir / "automated_judge/packets"
     packet_files = sorted(packet_dir.glob("*.json"))
+    if not packet_files:
+        raise ValueError(f"automated MQM packet directory is empty: {packet_dir}")
     prompt_path = root / "evaluation/e01/mqm/prompt.txt"
     schema_path = root / "evaluation/e01/mqm/response_schema.json"
-    runtime_dir = root / ".runtime/evaluation" / run_dir.name
-    ledger_path = runtime_dir / "automated_mqm_run.json"
-    output_dir = run_dir / "automated_judge"
     prompt = prompt_path.read_text(encoding="utf-8")
     schema = read_json(schema_path)
     packet_hashes = {path.stem: sha256_file(path) for path in packet_files}
@@ -264,6 +269,20 @@ def run(
         "started_calls": sum(bool(value.get("started")) for value in ledger["items"]),
         "terminal_status_counts": counts,
     }
+
+
+def run(
+    run_dir: Path, model: str, *, rerun_incomplete: bool = False
+) -> dict[str, Any]:
+    root = repo_root(run_dir)
+    return _run_packet_set(
+        run_dir,
+        model,
+        packet_dir=run_dir / "automated_judge/packets",
+        output_dir=run_dir / "automated_judge",
+        ledger_path=root / ".runtime/evaluation" / run_dir.name / "automated_mqm_run.json",
+        rerun_incomplete=rerun_incomplete,
+    )
 
 
 __all__ = [

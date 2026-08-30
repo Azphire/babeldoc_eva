@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T3-MQM-284b46eb76e567395b85",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "There are even quantum sensors that can read your thoughts. A special brain scanner that can be worn like a cycle helmet is so sensitive it can detect the electrical firing of individual neurons inside a patient’s brain, enabling researchers to “see” brain processes in real time. This device is already proving useful in analyzing a range of neurological disorders such as autism, epilepsy, dementia, and schizophrenia and is far less intrusive than other established imaging techniques like functional MRI where the patient has to lie very"
+    },
+    {
+      "role": "member_2",
+      "text": "still for a lengthy period inside a noisy, claustrophobic machine."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "甚至还有能够读取你思想的量子传感器。一种可以像骑行头盔一样佩戴的特殊脑部扫描仪，其灵敏度高到可以检测到患者大脑中单个神经元的电活动，使研究人员能够实时“看到”大脑过程。该设备在分析自闭症、癫痫、痴呆症和精神分裂症等多种神经系统疾病方面已经证明了其有用性，并且比其他已建立的成像技术（如功能性MRI）对患者的侵入性要小得多，因为后者需要患者躺得非常"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "在一个嘈杂、令人感到幽闭的机器内长时间保持静止。"
+    }
+  ]
+}

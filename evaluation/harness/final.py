@@ -16,6 +16,8 @@ from . import read_json
 from . import read_jsonl
 from . import write_json
 from . import write_jsonl
+from .baseline_seam_mqm import PAIRED_METRICS
+from .baseline_seam_mqm import aggregate as aggregate_baseline_same_seams
 from .manifest import repo_root
 
 FORMAL_COMPARISON_EXCLUDED_METRICS = frozenset(
@@ -297,6 +299,78 @@ def _automated_mqm_table(aggregates: list[dict[str, Any]]) -> str:
     return "\n".join(lines)
 
 
+def _baseline_same_seam_tables(run_dir: Path) -> tuple[str, str, str, str]:
+    summary_path = run_dir / "baseline_same_seams/summary.json"
+    if not summary_path.is_file():
+        missing = "baseline same-seam MQM 尚未生成。"
+        return missing, missing, missing, missing
+    summary = read_json(summary_path)
+    groups = summary.get("paired", {}).get("groups", [])
+    coverage = summary.get("paired", {}).get("coverage", [])
+    if not groups:
+        incomplete = f"baseline same-seam MQM 状态={summary.get('status')}，尚无完整 paired 结果。"
+        return incomplete, incomplete, incomplete, incomplete
+
+    standalone_lines = [
+        "| 文档 | chains | adequacy | fluency | coherence | penalty | omission rate | duplication rate | boundary-break rate | scoring coverage |",
+        "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
+    ]
+    for group in groups:
+        metrics = group["metrics"]
+        standalone_lines.append(
+            f"| {group['document_id']} | {group['chains']} | "
+            + " | ".join(
+                _fmt(metrics[name]["baseline_mean"])
+                for name, _ in PAIRED_METRICS
+            )
+            + " | 1.000000 |"
+        )
+
+    paired_lines = [
+        "| 文档 | 指标 | baseline | T3 | Δ = T3-baseline | 越高/越低越好 | 本项较优 |",
+        "|---|---|---:|---:|---:|---|---|",
+    ]
+    for group in groups:
+        for metric, higher_is_better in PAIRED_METRICS:
+            value = group["metrics"][metric]
+            paired_lines.append(
+                f"| {group['document_id']} | {metric} | {_fmt(value['baseline_mean'])} | "
+                f"{_fmt(value['t3_mean'])} | {_fmt(value['delta_t3_minus_baseline'])} | "
+                f"{'越高' if higher_is_better else '越低'} | {value['winner']} |"
+            )
+
+    coverage_lines = [
+        "| 文档 | member mapping | baseline scoring | paired coverage |",
+        "|---|---:|---:|---:|",
+    ]
+    for row in coverage:
+        coverage_lines.append(
+            f"| {row['document_id']} | {row['mapped_members']}/{row['total_members']} | "
+            f"{row['scored_chains']}/{row['total_chains']} | "
+            f"{row['scored_chains']}/{row['total_chains']} |"
+        )
+
+    overall = next(value for value in groups if value["document_id"] == "ALL")
+    counts = overall.get("directional_metric_counts", {})
+    verdict_labels = {
+        "T3_BETTER": "T3 整体更好",
+        "BASELINE_BETTER": "baseline 整体更好",
+        "TIED": "两臂持平",
+        "MIXED": "两臂结果混合，不能判定单一胜者",
+    }
+    conclusion = (
+        f"同一 16 条 source seam 的七项宏均值按各自方向判定：T3 较优 "
+        f"{counts.get('T3', 0)} 项，baseline 较优 {counts.get('BASELINE', 0)} 项，"
+        f"持平 {counts.get('TIE', 0)} 项；结论为**{verdict_labels.get(overall.get('verdict'), overall.get('verdict'))}**。"
+    )
+    return (
+        "\n".join(standalone_lines),
+        "\n".join(paired_lines),
+        "\n".join(coverage_lines),
+        conclusion,
+    )
+
+
 def _report(
     run_dir: Path,
     manifest: dict[str, Any],
@@ -365,6 +439,12 @@ def _report(
     role = agreement.get("element_role", {})
     source_handling_table = _source_handling_table(run_dir)
     automated_mqm_table = _automated_mqm_table(aggregates)
+    (
+        baseline_same_seam_table,
+        baseline_t3_paired_table,
+        baseline_same_seam_coverage,
+        baseline_same_seam_conclusion,
+    ) = _baseline_same_seam_tables(run_dir)
     paired_table = "\n".join(paired_lines)
     trace_table = "\n".join(trace_lines)
     run_status_line = "; ".join(
@@ -419,9 +499,23 @@ paired delta 仅在 source identity 门禁通过后生成，且表中只呈现 i
 
 所有实际应用链都生成一份自动 MQM packet 和一份 A/B 代理 packet；自动结果终态：{dict(sorted(automatic_counts.items()))}。seam capture、member completeness、single-request、ordinary exclusion 和 refill conservation 分开记账，不能用“联合调用成功”替代最终语义质量判断。
 
-自动 MQM 仅评价 T3 当前 16 个实际连续链；其 packet universe 与上游 E01 不完全相同，因此只报告 standalone 结果，不生成伪 paired delta。0–4 分、penalty/发生率与下方 Agent proxy 的 0–100 分分表展示，不合成总分。
+T3 standalone 自动 MQM 仍只评价当前 16 个实际连续链。baseline same-seam 评价从历史 tracking 中映射相同 source members，复用完全相同的 E01 prompt、schema、模型与 penalty 算法，因此下方 paired delta 只改变 target members。adequacy/fluency/coherence 的 Δ>0 表示 T3 更好；penalty 与三类错误率的 Δ<0 表示 T3 更好。0–4 分、penalty/发生率与下方 Agent proxy 的 0–100 分分表展示，不合成总分。
 
 {automated_mqm_table}
+
+### 5.1 baseline 在 T3 16 条新接缝上的 standalone MQM
+
+{baseline_same_seam_table}
+
+### 5.2 baseline vs T3 same-seam paired MQM
+
+{baseline_t3_paired_table}
+
+{baseline_same_seam_conclusion}
+
+### 5.3 same-seam mapping / scoring coverage
+
+{baseline_same_seam_coverage}
 
 {_metric_table(aggregates, ['agent_proxy.seam.adequacy', 'agent_proxy.seam.fluency', 'agent_proxy.seam.coherence', 'agent_proxy.seam.omission', 'agent_proxy.seam.duplication', 'agent_proxy.seam.boundary_integrity', 'agent_proxy.seam.mqm', 'agent_proxy.seam.omission_rate', 'agent_proxy.seam.duplication_rate', 'agent_proxy.seam.boundary_break_rate'])}
 
@@ -460,6 +554,8 @@ paired delta 仅在 source identity 门禁通过后生成，且表中只呈现 i
 ```text
 {prepare_command}
 python -B -m evaluation.harness.cli automated-mqm --run {run_ref} --model gpt-4o --rerun-incomplete
+python -B -m evaluation.harness.cli baseline-seam-mqm-prepare --run {run_ref} --baseline-manifest .runtime/e01/translation/run_manifest.json
+python -B -m evaluation.harness.cli baseline-seam-mqm-run --run {run_ref} --model gpt-4o --rerun-incomplete
 # 按 agent_proxy/tasks.json 完成 A/B；仅分歧项交 C
 python -B -m evaluation.harness.cli finalize --run {run_ref}
 python -B -m evaluation.harness.cli verify --run {run_ref}
@@ -508,6 +604,9 @@ def finalize(run_dir: Path) -> dict[str, Any]:
         )
     _write_csv(run_dir / "final/coverage_and_failures.csv", coverage_rows)
     comparison = build_comparison(run_dir, common)
+    baseline_same_seam = None
+    if (run_dir / "baseline_same_seams/item_results.jsonl").is_file():
+        baseline_same_seam = aggregate_baseline_same_seams(run_dir)
     failures = [row for row in ledger if row["status"] != "SCORED"]
     report = _report(run_dir, manifest, aggregates, comparison, failures)
     (run_dir / "final/evaluation_report.md").write_text(report, encoding="utf-8")
@@ -549,6 +648,7 @@ def finalize(run_dir: Path) -> dict[str, Any]:
         "automated_packets": len(auto_rows),
         "automated_terminal_status_counts": dict(sorted(Counter(value["terminal_status"] for value in auto_rows).items())),
         "automated_started_calls": sum(value.get("request_id") is not None or value.get("terminal_status") in {"SCORED", "INVALID_RESPONSE", "REQUEST_FAILED", "SUBMISSION_AMBIGUOUS"} for value in auto_rows),
+        "baseline_same_seam": baseline_same_seam,
         "reviewer_tasks": agreement.get("task_count"),
         "reviewer_disagreements": sum(value.get("substantive_disagreements", 0) for value in agreement.get("families", {}).values()),
         "review_failed": agreement.get("review_failed"),
@@ -559,6 +659,7 @@ def finalize(run_dir: Path) -> dict[str, Any]:
         ),
         "rendered_assets": f"{run_ref}/agent_proxy/rendered",
         "raw_api_logs": f"{run_ref}/automated_judge/raw",
+        "baseline_same_seam_raw_api_logs": f"{run_ref}/baseline_same_seams/raw",
         "report": f"{run_ref}/final/evaluation_report.md",
         "commands": [
             (
@@ -568,6 +669,8 @@ def finalize(run_dir: Path) -> dict[str, Any]:
                 else f"python -B -m evaluation.harness.cli prepare --manifest <manifest.json> --out {run_ref}"
             ),
             f"python -B -m evaluation.harness.cli automated-mqm --run {run_ref} --model gpt-4o --rerun-incomplete",
+            f"python -B -m evaluation.harness.cli baseline-seam-mqm-prepare --run {run_ref} --baseline-manifest .runtime/e01/translation/run_manifest.json",
+            f"python -B -m evaluation.harness.cli baseline-seam-mqm-run --run {run_ref} --model gpt-4o --rerun-incomplete",
             f"python -B -m evaluation.harness.cli finalize --run {run_ref}",
             f"python -B -m evaluation.harness.cli verify --run {run_ref}",
         ],

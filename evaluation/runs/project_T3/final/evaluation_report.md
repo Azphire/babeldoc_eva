@@ -107,12 +107,56 @@ paired delta 仅在 source identity 门禁通过后生成，且表中只呈现 i
 
 所有实际应用链都生成一份自动 MQM packet 和一份 A/B 代理 packet；自动结果终态：{'SCORED': 16}。seam capture、member completeness、single-request、ordinary exclusion 和 refill conservation 分开记账，不能用“联合调用成功”替代最终语义质量判断。
 
-自动 MQM 仅评价 T3 当前 16 个实际连续链；其 packet universe 与上游 E01 不完全相同，因此只报告 standalone 结果，不生成伪 paired delta。0–4 分、penalty/发生率与下方 Agent proxy 的 0–100 分分表展示，不合成总分。
+T3 standalone 自动 MQM 仍只评价当前 16 个实际连续链。baseline same-seam 评价从历史 tracking 中映射相同 source members，复用完全相同的 E01 prompt、schema、模型与 penalty 算法，因此下方 paired delta 只改变 target members。adequacy/fluency/coherence 的 Δ>0 表示 T3 更好；penalty 与三类错误率的 Δ<0 表示 T3 更好。0–4 分、penalty/发生率与下方 Agent proxy 的 0–100 分分表展示，不合成总分。
 
 | 文档 | adequacy (0–4) | fluency (0–4) | coherence (0–4) | penalty | omission rate | duplication rate | boundary-break rate | coverage |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Courier-en | 3.461538 | 3.769231 | 3.615385 | 2.230769 | 0.461538 | 0.000000 | 0.230769 | 1.000000 |
 | FD-en-v2 | 3.666667 | 3.666667 | 3.666667 | 2.000000 | 0.000000 | 0.000000 | 0.333333 | 1.000000 |
+
+### 5.1 baseline 在 T3 16 条新接缝上的 standalone MQM
+
+| 文档 | chains | adequacy | fluency | coherence | penalty | omission rate | duplication rate | boundary-break rate | scoring coverage |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Courier-en | 13 | 3.846154 | 3.923077 | 3.846154 | 0.307692 | 0.076923 | 0.000000 | 0.000000 | 1.000000 |
+| FD-en-v2 | 3 | 4.000000 | 4.000000 | 4.000000 | 0.000000 | 0.000000 | 0.000000 | 0.000000 | 1.000000 |
+| ALL | 16 | 3.875000 | 3.937500 | 3.875000 | 0.250000 | 0.062500 | 0.000000 | 0.000000 | 1.000000 |
+
+### 5.2 baseline vs T3 same-seam paired MQM
+
+| 文档 | 指标 | baseline | T3 | Δ = T3-baseline | 越高/越低越好 | 本项较优 |
+|---|---|---:|---:|---:|---|---|
+| Courier-en | adequacy | 3.846154 | 3.461538 | -0.384615 | 越高 | BASELINE |
+| Courier-en | fluency | 3.923077 | 3.769231 | -0.153846 | 越高 | BASELINE |
+| Courier-en | coherence | 3.846154 | 3.615385 | -0.230769 | 越高 | BASELINE |
+| Courier-en | penalty | 0.307692 | 2.230769 | 1.923077 | 越低 | BASELINE |
+| Courier-en | omission | 0.076923 | 0.461538 | 0.384615 | 越低 | BASELINE |
+| Courier-en | duplication | 0.000000 | 0.000000 | 0.000000 | 越低 | TIE |
+| Courier-en | boundary_break | 0.000000 | 0.230769 | 0.230769 | 越低 | BASELINE |
+| FD-en-v2 | adequacy | 4.000000 | 3.666667 | -0.333333 | 越高 | BASELINE |
+| FD-en-v2 | fluency | 4.000000 | 3.666667 | -0.333333 | 越高 | BASELINE |
+| FD-en-v2 | coherence | 4.000000 | 3.666667 | -0.333333 | 越高 | BASELINE |
+| FD-en-v2 | penalty | 0.000000 | 2.000000 | 2.000000 | 越低 | BASELINE |
+| FD-en-v2 | omission | 0.000000 | 0.000000 | 0.000000 | 越低 | TIE |
+| FD-en-v2 | duplication | 0.000000 | 0.000000 | 0.000000 | 越低 | TIE |
+| FD-en-v2 | boundary_break | 0.000000 | 0.333333 | 0.333333 | 越低 | BASELINE |
+| ALL | adequacy | 3.875000 | 3.500000 | -0.375000 | 越高 | BASELINE |
+| ALL | fluency | 3.937500 | 3.750000 | -0.187500 | 越高 | BASELINE |
+| ALL | coherence | 3.875000 | 3.625000 | -0.250000 | 越高 | BASELINE |
+| ALL | penalty | 0.250000 | 2.187500 | 1.937500 | 越低 | BASELINE |
+| ALL | omission | 0.062500 | 0.375000 | 0.312500 | 越低 | BASELINE |
+| ALL | duplication | 0.000000 | 0.000000 | 0.000000 | 越低 | TIE |
+| ALL | boundary_break | 0.000000 | 0.250000 | 0.250000 | 越低 | BASELINE |
+
+同一 16 条 source seam 的七项宏均值按各自方向判定：T3 较优 0 项，baseline 较优 6 项，持平 1 项；结论为**baseline 整体更好**。
+
+### 5.3 same-seam mapping / scoring coverage
+
+| 文档 | member mapping | baseline scoring | paired coverage |
+|---|---:|---:|---:|
+| Courier-en | 27/27 | 13/13 | 13/13 |
+| FD-en-v2 | 6/6 | 3/3 | 3/3 |
+| ALL | 33/33 | 16/16 | 16/16 |
 
 | 文档 | 指标 | 值 | coverage |
 |---|---|---:|---:|
@@ -201,6 +245,8 @@ paired delta 仅在 source identity 门禁通过后生成，且表中只呈现 i
 ```text
 python -B -m evaluation.harness.cli prepare --profile project_t3 --input examples/ci/output_T3 --run-id project_T3 --out evaluation/runs/project_T3
 python -B -m evaluation.harness.cli automated-mqm --run evaluation/runs/project_T3 --model gpt-4o --rerun-incomplete
+python -B -m evaluation.harness.cli baseline-seam-mqm-prepare --run evaluation/runs/project_T3 --baseline-manifest .runtime/e01/translation/run_manifest.json
+python -B -m evaluation.harness.cli baseline-seam-mqm-run --run evaluation/runs/project_T3 --model gpt-4o --rerun-incomplete
 # 按 agent_proxy/tasks.json 完成 A/B；仅分歧项交 C
 python -B -m evaluation.harness.cli finalize --run evaluation/runs/project_T3
 python -B -m evaluation.harness.cli verify --run evaluation/runs/project_T3

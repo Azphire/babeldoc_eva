@@ -11,6 +11,8 @@ from evaluation.profiles.project_t3 import discover as discover_project_t3
 
 from . import read_json
 from . import write_json
+from .baseline_seam_mqm import prepare as prepare_baseline_seam_mqm
+from .baseline_seam_mqm import run as run_baseline_seam_mqm
 from .deterministic import prepare as prepare_run
 from .final import finalize as finalize_run
 from .manifest import load_and_enrich
@@ -36,6 +38,21 @@ def _parser() -> argparse.ArgumentParser:
     automated.add_argument("--run", type=Path, required=True)
     automated.add_argument("--model", required=True)
     automated.add_argument("--rerun-incomplete", action="store_true")
+
+    baseline_prepare = subparsers.add_parser(
+        "baseline-seam-mqm-prepare",
+        help="map historical baseline targets onto the fixed T3 seam universe",
+    )
+    baseline_prepare.add_argument("--run", type=Path, required=True)
+    baseline_prepare.add_argument("--baseline-manifest", type=Path, required=True)
+
+    baseline_run = subparsers.add_parser(
+        "baseline-seam-mqm-run",
+        help="run frozen E01 MQM over baseline targets on the T3 seam universe",
+    )
+    baseline_run.add_argument("--run", type=Path, required=True)
+    baseline_run.add_argument("--model", required=True)
+    baseline_run.add_argument("--rerun-incomplete", action="store_true")
 
     finalize = subparsers.add_parser("finalize", help="merge proxy reviews and build final outputs")
     finalize.add_argument("--run", type=Path, required=True)
@@ -69,6 +86,17 @@ def main(argv: list[str] | None = None) -> int:
         result = _prepare(args)
     elif args.command == "automated-mqm":
         result = run_mqm(
+            args.run.resolve(),
+            args.model,
+            rerun_incomplete=args.rerun_incomplete,
+        )
+    elif args.command == "baseline-seam-mqm-prepare":
+        result = prepare_baseline_seam_mqm(
+            args.run.resolve(),
+            args.baseline_manifest,
+        )
+    elif args.command == "baseline-seam-mqm-run":
+        result = run_baseline_seam_mqm(
             args.run.resolve(),
             args.model,
             rerun_incomplete=args.rerun_incomplete,
