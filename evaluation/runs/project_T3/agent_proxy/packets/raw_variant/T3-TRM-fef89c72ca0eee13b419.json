@@ -1,0 +1,13 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T3-TRM-fef89c72ca0eee13b419",
+  "prescribed_translation": "二号公报",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "2communiqué",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "二号公报"
+  ],
+  "target_language": "zh"
+}

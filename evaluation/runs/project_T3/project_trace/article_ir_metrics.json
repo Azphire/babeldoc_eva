@@ -1,0 +1,73 @@
+{
+  "arm": "project_T3",
+  "documents": [
+    {
+      "article_count": 3,
+      "article_issues": [
+        {
+          "article_ids": [
+            "article-2dc8e2d524d044dcc84c653f12fa4243ca5aa6bcd706da61285346e7e65acda7",
+            "article-f1b20122c1253c62ac2746b0b2902da03d0d06a4668c16d3496fc7910660e454"
+          ],
+          "chain_id": "chain-bb259157de175710158b83efc171f4c1cc3bd849f9e5f6bb5a32da3dc02b9749",
+          "code": "continuity_chain_spans_articles",
+          "element_refs": [
+            "p2#3",
+            "p3#1"
+          ]
+        }
+      ],
+      "document_id": "Courier-en",
+      "duplicate_ownership_count": 0,
+      "flow": {
+        "pages_rolled_back": 0,
+        "placements": 0,
+        "reason": "switch_disabled",
+        "segments_applied": 0,
+        "segments_considered": 0,
+        "status": "N_A_NO_CASE",
+        "target_conservation_holds": true
+      },
+      "owner_distribution": {
+        "joint": 27,
+        "none": 9,
+        "ordinary": 106,
+        "preserve": 5
+      },
+      "owner_total": 147,
+      "reference_integrity": false,
+      "region_count": 27,
+      "source_total": 147,
+      "status": "SCORED",
+      "unowned_count": 9
+    },
+    {
+      "article_count": 4,
+      "article_issues": [],
+      "document_id": "FD-en-v2",
+      "duplicate_ownership_count": 0,
+      "flow": {
+        "pages_rolled_back": 0,
+        "placements": 0,
+        "reason": "switch_disabled",
+        "segments_applied": 0,
+        "segments_considered": 0,
+        "status": "N_A_NO_CASE",
+        "target_conservation_holds": true
+      },
+      "owner_distribution": {
+        "joint": 6,
+        "none": 31,
+        "ordinary": 152,
+        "preserve": 12
+      },
+      "owner_total": 201,
+      "reference_integrity": false,
+      "region_count": 20,
+      "source_total": 201,
+      "status": "SCORED",
+      "unowned_count": 31
+    }
+  ],
+  "schema_version": 1
+}

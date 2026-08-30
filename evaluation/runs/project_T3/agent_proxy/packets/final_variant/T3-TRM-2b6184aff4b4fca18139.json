@@ -1,0 +1,11 @@
+{
+  "family": "final_variant",
+  "packet_id": "T3-TRM-2b6184aff4b4fca18139",
+  "prescribed_translation": "F&D",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "F&D",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "zh"
+}

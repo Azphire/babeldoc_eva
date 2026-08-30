@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T3-TRM-29e76cfa7110c07956fa",
+  "prescribed_translation": "联合国教科文组织《信使》",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "The UNESCO Courier",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "{v1}联合国教科文组织《信使》 {v2}<style id='3'>2026年1月至3月</style>",
+    "{v1}联合国教科文组织《信使》 {v2}<style id='3'>2026年1月至3月</style>",
+    "{v1}联合国教科文组织《信使》 {v2}<style id='3'>2026年1月至3月</style>",
+    "{v1}联合国教科文组织《信使》 {v2}<style id='3'>2026年1月至3月</style>"
+  ],
+  "target_language": "zh"
+}

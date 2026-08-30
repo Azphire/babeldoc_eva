@@ -1,0 +1,3 @@
+metric_id,value,documents,scored_documents,pages,scored_pages,coverage,aggregation
+layout.reference_free_overlap,0.4960175905853775,12,12,85,85,1.0,page_macro_then_document_macro
+layout.reference_free_alignment,0.002941334423548702,12,12,85,84,0.9882352941176471,page_macro_then_document_macro

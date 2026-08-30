@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "T3-MQM-a4c0caa5cd5acb3ee83e",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "LINKS aims to build dialogue among Indigenous and local knowledge holders,"
+    },
+    {
+      "role": "member_2",
+      "text": "natural and social scientists, resource managers and decision-makers to secure an active and equitable role for local communities in governance. The programme aims to strengthen knowledge transmission of elders’ knowledge, and to find a balance between community- based knowledge and global knowledge in formal science."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "LINKS旨在促进土著和地方知"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "识持有者、自然和社会科学家、资源管理者以及决策者之间的对话，以确保地方社区在治理中发挥积极和公平的作用。该项目旨在加强长者知识的传承，并在社区基础知识与正式科学中的全球知识之间找到平衡。"
+    }
+  ]
+}

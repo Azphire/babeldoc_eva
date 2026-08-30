@@ -1,0 +1,141 @@
+{
+  "arm_id": "project_T3",
+  "automated_packets": 16,
+  "automated_started_calls": 1,
+  "automated_terminal_status_counts": {
+    "NOT_STARTED_EXTERNAL_STOP": 15,
+    "SUBMISSION_AMBIGUOUS": 1
+  },
+  "commands": [
+    "python -B -m evaluation.harness.cli prepare --profile project_t3 --input examples/ci/output_T3 --run-id project_T3 --out evaluation/runs/project_T3",
+    "python -B -m evaluation.harness.cli automated-mqm --run evaluation/runs/project_T3 --model gpt-4o",
+    "python -B -m evaluation.harness.cli finalize --run evaluation/runs/project_T3",
+    "python -B -m evaluation.harness.cli verify --run evaluation/runs/project_T3"
+  ],
+  "data_failures": [
+    {
+      "detail": "NETWORK_OR_TIMEOUT",
+      "kind": "AUTOMATED_MQM",
+      "packet_id": "T3-MQM-13c5c3fcbed8b7f8e17a"
+    },
+    {
+      "detail": "NETWORK_OR_TIMEOUT",
+      "kind": "AUTOMATED_MQM",
+      "packet_id": "T3-MQM-212dbeb86057648d5447"
+    },
+    {
+      "detail": "NETWORK_OR_TIMEOUT",
+      "kind": "AUTOMATED_MQM",
+      "packet_id": "T3-MQM-230ba25634d7fd58babd"
+    },
+    {
+      "detail": "NETWORK_OR_TIMEOUT",
+      "kind": "AUTOMATED_MQM",
+      "packet_id": "T3-MQM-2d761313878977bc504a"
+    },
+    {
+      "detail": "NETWORK_OR_TIMEOUT",
+      "kind": "AUTOMATED_MQM",
+      "packet_id": "T3-MQM-32215113b5e2c6ad1c22"
+    },
+    {
+      "detail": "NETWORK_OR_TIMEOUT",
+      "kind": "AUTOMATED_MQM",
+      "packet_id": "T3-MQM-52ea4d492c8fdc3ab431"
+    },
+    {
+      "detail": "NETWORK_OR_TIMEOUT",
+      "kind": "AUTOMATED_MQM",
+      "packet_id": "T3-MQM-63817c0f3d3cbcc2acbc"
+    },
+    {
+      "detail": "NETWORK_OR_TIMEOUT",
+      "kind": "AUTOMATED_MQM",
+      "packet_id": "T3-MQM-73359cfdcf2c49a0ad48"
+    },
+    {
+      "detail": "NETWORK_OR_TIMEOUT",
+      "kind": "AUTOMATED_MQM",
+      "packet_id": "T3-MQM-73769a7dca9c44732f4c"
+    },
+    {
+      "detail": "NETWORK_OR_TIMEOUT",
+      "kind": "AUTOMATED_MQM",
+      "packet_id": "T3-MQM-8e6a8a1519778ef46a57"
+    },
+    {
+      "detail": "NETWORK_OR_TIMEOUT",
+      "kind": "AUTOMATED_MQM",
+      "packet_id": "T3-MQM-95566945ebb42bc58de2"
+    },
+    {
+      "detail": "NETWORK_OR_TIMEOUT",
+      "kind": "AUTOMATED_MQM",
+      "packet_id": "T3-MQM-9b0b9ee9b26b65a45618"
+    },
+    {
+      "detail": "NETWORK_OR_TIMEOUT",
+      "kind": "AUTOMATED_MQM",
+      "packet_id": "T3-MQM-9bb30d8bf850631b3010"
+    },
+    {
+      "detail": "NETWORK_OR_TIMEOUT",
+      "kind": "AUTOMATED_MQM",
+      "packet_id": "T3-MQM-a4c0caa5cd5acb3ee83e"
+    },
+    {
+      "detail": "NETWORK_OR_TIMEOUT",
+      "kind": "AUTOMATED_MQM",
+      "packet_id": "T3-MQM-b8df74458bb0bc94d7c6"
+    },
+    {
+      "detail": "NETWORK_OR_TIMEOUT",
+      "kind": "AUTOMATED_MQM",
+      "packet_id": "T3-MQM-b8eb03cd5c9317c6c3ca"
+    }
+  ],
+  "documents": 2,
+  "input_identities": [
+    {
+      "sample_id": "Courier-en",
+      "source_sha256": "8e3a1769f8a9adb8444db5c361228989161076800f3b2aff3367cf66ea1fb2d2",
+      "target_sha256": "76aee53c80fad544e1e8cc7566105ede237a45cf5a73dd361003ae4854608704"
+    },
+    {
+      "sample_id": "FD-en-v2",
+      "source_sha256": "97db3198c5094b5c4fce768094a8d31e95b896689909c91e672847580ce373c1",
+      "target_sha256": "52e4813b2af339115bf83b3b1d5fcd05a8ab26c39ae033197f556809137b6ae7"
+    }
+  ],
+  "input_protection": {
+    "changed_roots": [],
+    "passed": true
+  },
+  "ledger_rows": 1624,
+  "ledger_status_counts": {
+    "NOT_EVALUABLE": 361,
+    "N_A_NO_CASE": 44,
+    "RUNTIME_FAILED": 16,
+    "SCORED": 1203
+  },
+  "non_scored_rows": 421,
+  "pages": 17,
+  "raw_api_logs": "evaluation/runs/project_T3/automated_judge/raw",
+  "rendered_assets": "evaluation/runs/project_T3/agent_proxy/rendered",
+  "report": "evaluation/runs/project_T3/final/evaluation_report.md",
+  "review_failed": 0,
+  "reviewer_disagreements": 25,
+  "reviewer_tasks": 200,
+  "run_id": "project_T3",
+  "schema_version": 1,
+  "verification": {
+    "automated_packets": 16,
+    "documents": 2,
+    "errors": [],
+    "ledger_rows": 1624,
+    "pages": 17,
+    "reviewer_tasks": 200,
+    "schema_version": 1,
+    "status": "PASS"
+  }
+}

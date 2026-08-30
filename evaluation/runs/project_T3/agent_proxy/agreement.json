@@ -1,0 +1,117 @@
+{
+  "element_role": {
+    "coverage": 0.6909090909090909,
+    "items": 76,
+    "macro_f1": 0.18482905982905984,
+    "per_role": {
+      "body": {
+        "f1": 0.5833333333333334,
+        "fn": 7,
+        "fp": 23,
+        "precision": 0.4772727272727273,
+        "recall": 0.75,
+        "tp": 21
+      },
+      "byline": {
+        "f1": 0.0,
+        "fn": 7,
+        "fp": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "caption": {
+        "f1": 0.0,
+        "fn": 2,
+        "fp": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "other_display": {
+        "f1": 0.3589743589743589,
+        "fn": 19,
+        "fp": 6,
+        "precision": 0.5384615384615384,
+        "recall": 0.2692307692307692,
+        "tp": 7
+      },
+      "pull_quote": {
+        "f1": 0.16666666666666669,
+        "fn": 1,
+        "fp": 9,
+        "precision": 0.1,
+        "recall": 0.5,
+        "tp": 1
+      },
+      "title": {
+        "f1": 0.0,
+        "fn": 11,
+        "fp": 7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0
+      }
+    }
+  },
+  "families": {
+    "drop_cap": {
+      "categorical_agreement": 4,
+      "items": 4,
+      "observed_agreement": 1.0,
+      "substantive_disagreements": 0
+    },
+    "element_role": {
+      "categorical_agreement": 98,
+      "items": 110,
+      "observed_agreement": 0.8909090909090909,
+      "substantive_disagreements": 12
+    },
+    "final_variant": {
+      "categorical_agreement": 10,
+      "items": 11,
+      "observed_agreement": 0.9090909090909091,
+      "substantive_disagreements": 1
+    },
+    "page_kind": {
+      "categorical_agreement": 1,
+      "items": 1,
+      "observed_agreement": 1.0,
+      "substantive_disagreements": 0
+    },
+    "page_visual": {
+      "categorical_agreement": 14,
+      "items": 17,
+      "observed_agreement": 0.8235294117647058,
+      "substantive_disagreements": 3
+    },
+    "positive_seam_mqm": {
+      "categorical_agreement": 15,
+      "items": 16,
+      "observed_agreement": 0.9375,
+      "substantive_disagreements": 1
+    },
+    "raw_variant": {
+      "categorical_agreement": 11,
+      "items": 11,
+      "observed_agreement": 1.0,
+      "substantive_disagreements": 0
+    },
+    "repair_residual": {
+      "categorical_agreement": 13,
+      "items": 21,
+      "observed_agreement": 0.6190476190476191,
+      "substantive_disagreements": 8
+    },
+    "typography_visual": {
+      "categorical_agreement": 9,
+      "items": 9,
+      "observed_agreement": 1.0,
+      "substantive_disagreements": 0
+    }
+  },
+  "review_failed": 0,
+  "review_type": "AGENT_PROXY",
+  "schema_version": 1,
+  "task_count": 200
+}

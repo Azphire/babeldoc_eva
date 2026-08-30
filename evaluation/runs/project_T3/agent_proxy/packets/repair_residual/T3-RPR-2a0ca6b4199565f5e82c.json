@@ -1,0 +1,15 @@
+{
+  "detector_evidence": {
+    "paragraph_refs": [
+      "p5#51",
+      "p5#52",
+      "p5#53"
+    ]
+  },
+  "family": "repair_residual",
+  "issue_kind": "fragment_cluster",
+  "packet_id": "T3-RPR-2a0ca6b4199565f5e82c",
+  "schema_version": 1,
+  "severity": "low",
+  "target_language": "zh"
+}

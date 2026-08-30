@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "page",
+  "family": "positive_seam_mqm",
+  "packet_id": "T3-MQM-13c5c3fcbed8b7f8e17a",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "Not all commercial use of Indigenous knowledge linked to genetic resources constitutes biopiracy; some projects are mutually beneficial. For instance, the Indjalandji-Dhidhanu people in Australia have worked with researchers at the University of Queensland to build upon their Indigenous knowledge of spinifex, a hardy perennial tussock grass tradition- ally used for a variety of purposes. The collaborative research agreement includes provisions for benefit sharing. A spinoff company is now developing medical gels from cellulose nanofibers extracted from spinifex, and a composite material from"
+    },
+    {
+      "role": "member_2",
+      "text": "the grass has been patented. Benefits that have already been shared under the agreement include employment opportunities for First Nations youth and funding for training and educational opportunities for Indigenous Australians."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "并非所有与遗传资源相关的土著知识的商业使用都构成生物盗窃；一些项目是互利的。例如，澳大利亚的印贾兰吉-迪迪哈努人民与昆士兰大学的研究人员合作，基于他们对尖叶草的土著知识进行研究，尖叶草是一种耐旱的多年生丛生草，传统上用于多种用途。该合作研究协议包括利益分享的条款。现在，一家衍生公司正在开发从尖叶草提取的纤维素纳米纤维"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "制成的医疗凝胶，并且该草的复合材料已获得专利。根据协议，已经分享的利益包括为第一民族青年提供的就业机会以及为土著澳大利亚人提供的培训和教育机会的资金。"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "existing_evaluator_first_document_page1": {
+    "document_id": "Courier-en",
+    "metric_id": "text_layer.searchable",
+    "status": "PASS"
+  },
+  "final_accounting": {
+    "ledger_rows": 1624,
+    "status": "PASS"
+  },
+  "generic_manifest_without_profile": {
+    "documents": 2,
+    "private_sidecars_required": false,
+    "status": "PASS"
+  },
+  "input_protection": {
+    "changed_roots": [],
+    "passed": true
+  },
+  "schema_version": 1,
+  "trace_parsers": {
+    "families": 7,
+    "status": "PASS"
+  }
+}

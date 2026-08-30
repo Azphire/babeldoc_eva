@@ -1,0 +1,872 @@
+{
+  "arm": "project_T3",
+  "documents": [
+    {
+      "body_decided": 89,
+      "body_elements": 89,
+      "body_indent_application_rate": 0.47191011235955055,
+      "body_indent_applied": 42,
+      "document_id": "Courier-en",
+      "page_kind_decisions": [
+        {
+          "adopted": false,
+          "effective_kind": "article_opener",
+          "human_kind": "toc",
+          "machine_kind": "article_opener",
+          "page": 1
+        }
+      ],
+      "status": "SCORED",
+      "title_failure": 0,
+      "title_success": 4,
+      "titles": [
+        {
+          "lines": 1,
+          "maximum_lines": 1,
+          "page": 2,
+          "source_ref": "p2#3",
+          "status": "success",
+          "zero_first_line_indent_geometry": true
+        },
+        {
+          "lines": 1,
+          "maximum_lines": 1,
+          "page": 3,
+          "source_ref": "p3#1",
+          "status": "success",
+          "zero_first_line_indent_geometry": true
+        },
+        {
+          "lines": 1,
+          "maximum_lines": 1,
+          "page": 5,
+          "source_ref": "p5#6",
+          "status": "success",
+          "zero_first_line_indent_geometry": null
+        },
+        {
+          "lines": 1,
+          "maximum_lines": 1,
+          "page": 7,
+          "source_ref": "p7#11",
+          "status": "success",
+          "zero_first_line_indent_geometry": null
+        }
+      ],
+      "toc_elements": [
+        {
+          "final_holder_box": [
+            77.1852,
+            707.9238999999999,
+            230.35800000000003,
+            738.1519
+          ],
+          "final_text_box": [
+            77.1852,
+            709.5518999999999,
+            134.38519999999997,
+            738.1519
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#0",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            301.5374,
+            750.1437000000001,
+            352.56964999999997,
+            760.9737
+          ],
+          "final_text_box": [
+            301.5374,
+            750.4737,
+            333.0374,
+            760.9737
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#1",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            300.76250000000005,
+            639.4726999999999,
+            550.0025000000002,
+            735.5527
+          ],
+          "final_text_box": [
+            300.76250000000005,
+            665.5527,
+            540.7625,
+            735.5527
+          ],
+          "role": "prose_exempt",
+          "source_ref": "p1#2",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            300.7225,
+            535.9626999999999,
+            550.0419999999999,
+            632.4626999999999
+          ],
+          "final_text_box": [
+            300.7225,
+            562.4626999999999,
+            543.0825006103516,
+            632.4626999999999
+          ],
+          "role": "prose_exempt",
+          "source_ref": "p1#3",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            300.7225,
+            336.8726999999999,
+            550.1314999999998,
+            526.8726999999999
+          ],
+          "final_text_box": [
+            300.7225,
+            381.8726999999999,
+            540.7225000000001,
+            526.8726999999999
+          ],
+          "role": "prose_exempt",
+          "source_ref": "p1#4",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            300.7225,
+            233.78269999999992,
+            549.9415,
+            327.7826999999999
+          ],
+          "final_text_box": [
+            300.7225,
+            257.7826999999999,
+            540.7225000000001,
+            327.7826999999999
+          ],
+          "role": "prose_exempt",
+          "source_ref": "p1#5",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            300.4725,
+            154.69269999999992,
+            549.8763000000004,
+            224.69269999999992
+          ],
+          "final_text_box": [
+            300.4725,
+            169.69269999999992,
+            540.4725000000001,
+            224.69269999999992
+          ],
+          "role": "prose_exempt",
+          "source_ref": "p1#6",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            300.7225,
+            63.60269999999991,
+            549.9509999999997,
+            148.1026999999999
+          ],
+          "final_text_box": [
+            300.7225,
+            78.10269999999991,
+            540.7225000000001,
+            148.1026999999999
+          ],
+          "role": "prose_exempt",
+          "source_ref": "p1#7",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            486.055,
+            41.882699999999915,
+            550.4,
+            51.882699999999915
+          ],
+          "final_text_box": [
+            486.055,
+            41.882699999999915,
+            549.0949999022484,
+            51.882699999999915
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#8",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            486.055,
+            32.42269999999992,
+            550.4,
+            39.96269999999992
+          ],
+          "final_text_box": [
+            486.055,
+            32.46269999999992,
+            501.055,
+            39.96269999999992
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#9",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            373.3851625,
+            778.5369625,
+            518.0162875,
+            816.97915
+          ],
+          "final_text_box": [
+            373.3851625,
+            792.02768125,
+            512.8383481249997,
+            816.97915
+          ],
+          "role": "block",
+          "source_ref": "p1#10",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.2028,
+            649.4923,
+            256.3195,
+            659.4923
+          ],
+          "final_text_box": [
+            78.2028,
+            649.4923,
+            98.2028,
+            659.4923
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#11",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.6158,
+            585.2323999999999,
+            220.36519999999996,
+            638.2384
+          ],
+          "final_text_box": [
+            78.6158,
+            595.7384,
+            214.61579999999998,
+            638.2384
+          ],
+          "role": "block",
+          "source_ref": "p1#12",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.16279999999999,
+            564.951,
+            256.3155,
+            576.201
+          ],
+          "final_text_box": [
+            78.16279999999999,
+            566.201,
+            148.1628,
+            576.201
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#13",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.16279999999999,
+            552.1002,
+            256.3155,
+            564.701
+          ],
+          "final_text_box": [
+            78.16279999999999,
+            554.701,
+            105.5228,
+            564.701
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#14",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.4778,
+            536.8975,
+            256.3195,
+            551.8502
+          ],
+          "final_text_box": [
+            78.4778,
+            544.8502,
+            158.9778,
+            551.8502
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#15",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.3588,
+            524.0466,
+            256.1955,
+            536.6475
+          ],
+          "final_text_box": [
+            78.3588,
+            526.6475,
+            191.23479997615814,
+            536.6475
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#16",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.3588,
+            508.8438,
+            256.1955,
+            523.7966
+          ],
+          "final_text_box": [
+            78.3588,
+            516.7966,
+            146.6088,
+            523.7966
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#17",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.1028,
+            495.993,
+            256.3195,
+            508.5938
+          ],
+          "final_text_box": [
+            78.1028,
+            498.5938,
+            171.4027999523163,
+            508.5938
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#18",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.1028,
+            480.2903,
+            256.3195,
+            495.743
+          ],
+          "final_text_box": [
+            78.1028,
+            488.743,
+            169.2427998664856,
+            495.743
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#19",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.0367,
+            468.7903,
+            256.3125,
+            480.0403
+          ],
+          "final_text_box": [
+            78.0367,
+            470.0403,
+            208.0367,
+            480.0403
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#20",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.0367,
+            455.9395,
+            256.3125,
+            468.5403
+          ],
+          "final_text_box": [
+            78.0367,
+            458.5403,
+            151.33669995231628,
+            468.5403
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#21",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.0367,
+            440.7368,
+            256.3125,
+            455.6895
+          ],
+          "final_text_box": [
+            78.0367,
+            448.6895,
+            120.0367,
+            455.6895
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#22",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.03269999999999,
+            427.886,
+            256.0765,
+            440.4868
+          ],
+          "final_text_box": [
+            78.03269999999999,
+            430.4868,
+            222.14499995231628,
+            440.4868
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#23",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.03269999999999,
+            412.1832,
+            256.0765,
+            427.636
+          ],
+          "final_text_box": [
+            78.03269999999999,
+            420.636,
+            121.78269999999999,
+            427.636
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#24",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.03269999999999,
+            400.6832,
+            256.1975,
+            411.9332
+          ],
+          "final_text_box": [
+            78.03269999999999,
+            401.9332,
+            168.03269999999998,
+            411.9332
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#25",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.03269999999999,
+            387.8324,
+            256.1975,
+            400.4332
+          ],
+          "final_text_box": [
+            78.03269999999999,
+            390.4332,
+            206.94059995231626,
+            400.4332
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#26",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.03269999999999,
+            372.1297,
+            256.1975,
+            387.5824
+          ],
+          "final_text_box": [
+            78.03269999999999,
+            380.5824,
+            114.78269999999999,
+            387.5824
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#27",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.25269999999999,
+            360.6297,
+            256.3195,
+            371.8797
+          ],
+          "final_text_box": [
+            78.25269999999999,
+            361.8797,
+            163.14269992609024,
+            371.8797
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#28",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.25269999999999,
+            347.7789,
+            256.3195,
+            360.3797
+          ],
+          "final_text_box": [
+            78.25269999999999,
+            350.3797,
+            155.86269992609027,
+            360.3797
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#29",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.12769999999999,
+            314.6417,
+            256.3195,
+            347.5289
+          ],
+          "final_text_box": [
+            78.12769999999999,
+            340.5289,
+            173.0477000166893,
+            347.5289
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#30",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.33269999999999,
+            297.899,
+            256.3195,
+            314.3917
+          ],
+          "final_text_box": [
+            78.33269999999999,
+            304.3917,
+            98.33269999999999,
+            314.3917
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#31",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.48469999999999,
+            285.0482,
+            256.2315,
+            297.649
+          ],
+          "final_text_box": [
+            78.48469999999999,
+            287.649,
+            231.95479995231628,
+            297.649
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#32",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.48469999999999,
+            251.911,
+            256.2315,
+            284.7982
+          ],
+          "final_text_box": [
+            78.48469999999999,
+            277.7982,
+            173.68470016689298,
+            284.7982
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#33",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.66269999999999,
+            234.67100000000002,
+            256.3195,
+            251.661
+          ],
+          "final_text_box": [
+            78.66269999999999,
+            241.661,
+            98.66269999999999,
+            251.661
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#34",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.1027,
+            223.1682,
+            256.2395,
+            234.42100000000002
+          ],
+          "final_text_box": [
+            78.1027,
+            224.42100000000002,
+            168.1027,
+            234.42100000000002
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#35",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.1027,
+            210.3175,
+            256.2395,
+            222.9182
+          ],
+          "final_text_box": [
+            78.1027,
+            212.9182,
+            110.82270000000003,
+            222.9182
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#36",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            77.9807,
+            203.0675,
+            256.3195,
+            210.0675
+          ],
+          "final_text_box": [
+            77.9807,
+            203.0675,
+            130.9007000166893,
+            210.0675
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#37",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.53269999999999,
+            167.6403,
+            136.11569999999998,
+            177.6403
+          ],
+          "final_text_box": [
+            78.53269999999999,
+            167.6403,
+            128.53269999999998,
+            177.6403
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#38",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.0927,
+            148.4376,
+            256.19149999999996,
+            159.6903
+          ],
+          "final_text_box": [
+            78.0927,
+            149.6903,
+            182.98269992609022,
+            159.6903
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#39",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.0927,
+            135.5867,
+            256.19149999999996,
+            148.1876
+          ],
+          "final_text_box": [
+            78.0927,
+            138.1876,
+            215.7578998784065,
+            148.1876
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#40",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.0927,
+            103.1596,
+            256.19149999999996,
+            135.3367
+          ],
+          "final_text_box": [
+            78.0927,
+            128.3367,
+            179.59269999999998,
+            135.3367
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#41",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.66269999999999,
+            85.2096,
+            256.3195,
+            102.9096
+          ],
+          "final_text_box": [
+            78.66269999999999,
+            92.9096,
+            118.66269999999999,
+            102.9096
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#42",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.16269999999999,
+            73.7068,
+            256.3195,
+            84.9596
+          ],
+          "final_text_box": [
+            78.16269999999999,
+            74.9596,
+            158.16269999999997,
+            84.9596
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#43",
+          "status": "success"
+        },
+        {
+          "final_holder_box": [
+            78.16269999999999,
+            0.25,
+            256.3195,
+            73.4568
+          ],
+          "final_text_box": [
+            78.16269999999999,
+            63.4568,
+            170.88269999999997,
+            73.4568
+          ],
+          "role": "single_visual_line",
+          "source_ref": "p1#44",
+          "status": "success"
+        }
+      ]
+    },
+    {
+      "body_decided": 78,
+      "body_elements": 78,
+      "body_indent_application_rate": 0.28205128205128205,
+      "body_indent_applied": 22,
+      "document_id": "FD-en-v2",
+      "page_kind_decisions": [],
+      "status": "SCORED",
+      "title_failure": 0,
+      "title_success": 4,
+      "titles": [
+        {
+          "lines": 1,
+          "maximum_lines": 1,
+          "page": 2,
+          "source_ref": "p2#0",
+          "status": "success",
+          "zero_first_line_indent_geometry": null
+        },
+        {
+          "lines": 1,
+          "maximum_lines": 1,
+          "page": 6,
+          "source_ref": "p6#2",
+          "status": "success",
+          "zero_first_line_indent_geometry": null
+        },
+        {
+          "lines": 1,
+          "maximum_lines": 1,
+          "page": 8,
+          "source_ref": "p8#2",
+          "status": "success",
+          "zero_first_line_indent_geometry": null
+        },
+        {
+          "lines": 1,
+          "maximum_lines": 1,
+          "page": 9,
+          "source_ref": "p9#12",
+          "status": "success",
+          "zero_first_line_indent_geometry": null
+        }
+      ],
+      "toc_elements": []
+    }
+  ],
+  "schema_version": 1
+}

@@ -1,0 +1,447 @@
+"""Final ledger, aggregation, paired comparison, and report generation."""
+
+from __future__ import annotations
+
+import csv
+from collections import Counter, defaultdict
+from pathlib import Path
+from typing import Any, Iterable
+
+from evaluation.e01.aggregate import aggregate_results
+
+from . import atomic_result
+from . import read_json
+from . import read_jsonl
+from . import write_json
+from . import write_jsonl
+from .manifest import repo_root
+
+
+def _write_csv(path: Path, rows: list[dict[str, Any]], fields: Iterable[str] | None = None) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fieldnames = list(fields or (list(rows[0]) if rows else ["metric_id", "value"]))
+    with path.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=fieldnames, extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def _automated_atomic(run_dir: Path, arm: str) -> list[dict[str, Any]]:
+    path = run_dir / "automated_judge/item_results.jsonl"
+    if not path.is_file():
+        return []
+    blind = read_json(run_dir / "agent_proxy/blind_map.json")["items"]
+    rows: list[dict[str, Any]] = []
+    for item in read_jsonl(path):
+        packet_id = str(item["packet_id"])
+        private = blind[packet_id]
+        document_id = str(private["document_id"])
+        item_id = str(private["item_id"])
+        evidence = {
+            "source_type": "AUTOMATED_MQM",
+            "packet_id": packet_id,
+            "terminal_status": item["terminal_status"],
+        }
+        if item["terminal_status"] != "SCORED":
+            rows.append(
+                atomic_result(
+                    "automated_mqm.runtime",
+                    arm,
+                    document_id,
+                    item_id,
+                    "RUNTIME_FAILED",
+                    reason=str(item.get("failure_type", item["terminal_status"])),
+                    evidence=evidence,
+                )
+            )
+            continue
+        for key in ("adequacy", "fluency", "coherence", "penalty"):
+            rows.append(
+                atomic_result(
+                    f"automated_mqm.{key}", arm, document_id, item_id, "SCORED", item[key], evidence=evidence
+                )
+            )
+        for key in ("omission", "duplication", "boundary_break"):
+            value = int(bool(item[key]))
+            rows.append(
+                atomic_result(
+                    f"automated_mqm.{key}_rate",
+                    arm,
+                    document_id,
+                    item_id,
+                    "SCORED",
+                    value,
+                    evidence={**evidence, "numerator": value, "denominator": 1},
+                )
+            )
+    return rows
+
+
+def _document_means(records: list[dict[str, Any]]) -> dict[tuple[str, str], float]:
+    return {
+        (str(row["document_id"]), str(row["metric_id"])): float(row["value"])
+        for row in aggregate_results(records)
+        if row["level"] == "document"
+        and row.get("document_id") is not None
+        and row.get("value") is not None
+    }
+
+
+def build_comparison(run_dir: Path, common: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    root = repo_root(run_dir)
+    comparability = {
+        str(value["sample_id"]): value
+        for value in read_json(run_dir / "source_comparability.json")["documents"]
+    }
+    baseline_layout = read_jsonl(run_dir / "baseline_refresh/layout_reference_free_items.jsonl")
+    t3_means = _document_means(common)
+    baseline_means = _document_means(baseline_layout)
+    rows: list[dict[str, Any]] = []
+    for document_id, gate in comparability.items():
+        comparable = str(gate.get("status", "")).startswith("COMPARABLE")
+        for metric_id in ("layout.reference_free_overlap", "layout.reference_free_alignment"):
+            baseline_value = baseline_means.get((document_id, metric_id))
+            t3_value = t3_means.get((document_id, metric_id))
+            rows.append(
+                {
+                    "document_id": document_id,
+                    "metric_id": metric_id,
+                    "comparison_type": "STRICT_TARGET_ONLY_REFERENCE_FREE",
+                    "source_identity_status": gate.get("status"),
+                    "status": "PAIRED" if comparable and baseline_value is not None and t3_value is not None else "NOT_COMPARABLE_SOURCE_IDENTITY",
+                    "baseline_value": baseline_value,
+                    "project_T3_value": t3_value,
+                    "delta_T3_minus_baseline": t3_value - baseline_value if comparable and baseline_value is not None and t3_value is not None else None,
+                    "lower_is_better": True,
+                }
+            )
+    legacy_path = root / "evaluation/e01/results/deterministic/item_results.jsonl"
+    if legacy_path.is_file():
+        legacy = read_jsonl(legacy_path)
+        legacy_means = _document_means(legacy)
+        excluded = {"layout.overlap", "layout.alignment", "layout.reference_free_overlap", "layout.reference_free_alignment"}
+        for document_id, gate in comparability.items():
+            if not str(gate.get("status", "")).startswith("COMPARABLE"):
+                continue
+            metric_ids = sorted(
+                metric_id
+                for doc, metric_id in set(legacy_means) & set(t3_means)
+                if doc == document_id and metric_id not in excluded
+            )
+            for metric_id in metric_ids:
+                baseline_value = legacy_means[(document_id, metric_id)]
+                t3_value = t3_means[(document_id, metric_id)]
+                rows.append(
+                    {
+                        "document_id": document_id,
+                        "metric_id": metric_id,
+                        "comparison_type": "DESCRIPTIVE_REUSED_E01_METRIC",
+                        "source_identity_status": gate.get("status"),
+                        "status": "PAIRED",
+                        "baseline_value": baseline_value,
+                        "project_T3_value": t3_value,
+                        "delta_T3_minus_baseline": t3_value - baseline_value,
+                        "lower_is_better": metric_id.startswith("defects."),
+                    }
+                )
+    comparison_dir = run_dir / "comparison"
+    write_json(comparison_dir / "paired_rows.json", {"schema_version": 1, "rows": rows})
+    _write_csv(
+        comparison_dir / "paired_descriptive.csv",
+        rows,
+        (
+            "document_id", "metric_id", "comparison_type", "source_identity_status", "status",
+            "baseline_value", "project_T3_value", "delta_T3_minus_baseline", "lower_is_better",
+        ),
+    )
+    return rows
+
+
+def _fmt(value: Any) -> str:
+    if value is None:
+        return "N/A"
+    if isinstance(value, float):
+        return f"{value:.6f}"
+    return str(value)
+
+
+def _metric_table(aggregates: list[dict[str, Any]], metric_ids: list[str]) -> str:
+    rows = [
+        value
+        for value in aggregates
+        if value["level"] == "document" and value["metric_id"] in metric_ids
+    ]
+    lines = ["| 文档 | 指标 | 值 | coverage |", "|---|---|---:|---:|"]
+    for row in sorted(rows, key=lambda value: (value["document_id"], value["metric_id"])):
+        lines.append(
+            f"| {row['document_id']} | {row['metric_id']} | {_fmt(row['value'])} | {_fmt(row['coverage'])} |"
+        )
+    return "\n".join(lines)
+
+
+def _trace_docs(run_dir: Path, name: str) -> list[dict[str, Any]]:
+    return read_json(run_dir / "project_trace" / name).get("documents", [])
+
+
+def _report(
+    run_dir: Path,
+    manifest: dict[str, Any],
+    aggregates: list[dict[str, Any]],
+    comparison: list[dict[str, Any]],
+    failures: list[dict[str, Any]],
+) -> str:
+    root = repo_root(run_dir)
+    run_ref = run_dir.resolve().relative_to(root).as_posix()
+    if manifest.get("profile") == "project_t3":
+        prepare_command = (
+            f"python -B -m evaluation.harness.cli prepare --profile project_t3 "
+            f"--input {manifest['protected_input_root']} --run-id {manifest['run_id']} "
+            f"--out {run_ref}"
+        )
+    else:
+        prepare_command = (
+            f"python -B -m evaluation.harness.cli prepare --manifest <manifest.json> "
+            f"--out {run_ref}"
+        )
+    baseline_manifest = read_json(run_dir / "baseline_layout_manifest.json")
+    comparability = read_json(run_dir / "source_comparability.json")["documents"]
+    automated = read_jsonl(run_dir / "automated_judge/item_results.jsonl") if (run_dir / "automated_judge/item_results.jsonl").is_file() else []
+    automatic_counts = Counter(str(value["terminal_status"]) for value in automated)
+    agreement = read_json(run_dir / "agent_proxy/agreement.json")
+    articles = _trace_docs(run_dir, "article_ir_metrics.json")
+    classifications = _trace_docs(run_dir, "classification_metrics.json")
+    chains = _trace_docs(run_dir, "chain_metrics.json")
+    decisions = _trace_docs(run_dir, "decision_compliance.json")
+    typography = _trace_docs(run_dir, "typography_metrics.json")
+    dropcaps = _trace_docs(run_dir, "drop_cap_metrics.json")
+    repairs = _trace_docs(run_dir, "repair_metrics.json")
+    identity_rows = "\n".join(
+        f"| {value['sample_id']} | {value['source_pages']} | `{value['source_sha256']}` | `{value['target_sha256']}` | {value.get('artifact_identity_status')} |"
+        for value in manifest["documents"]
+    )
+    comparable_rows = "\n".join(
+        f"- {value['sample_id']}: {value['status']}（{value.get('reason')}）"
+        for value in comparability
+    )
+    trace_lines = []
+    for group, docs in (
+        ("ArticleIR", articles), ("分类", classifications), ("连续链", chains),
+        ("术语决定", decisions), ("排版", typography), ("Drop-cap", dropcaps), ("Repair", repairs),
+    ):
+        trace_lines.append(f"- {group}: " + "; ".join(f"{value.get('document_id')}={value.get('status')}" for value in docs))
+    repair_lines = "\n".join(
+        f"- {value['document_id']}: before={value.get('before', {}).get('total')}，after={value.get('after', {}).get('total')}，accepted={value.get('actions', {}).get('accepted')}，termination={value.get('termination_reason')}；{value.get('conclusion')}。"
+        for value in repairs
+    )
+    chain_lines = "\n".join(
+        f"- {value['document_id']}: chains={value.get('chains')}，members={value.get('members')}，completeness={_fmt(value.get('rates', {}).get('completeness'))}，single-request={_fmt(value.get('rates', {}).get('single_request'))}。"
+        for value in chains
+    )
+    decision_lines = "\n".join(
+        f"- {value['document_id']}: decisions={value.get('term_decisions')}，eligible={value.get('eligible_occurrence_decisions')}，delivery={_fmt(value.get('rates', {}).get('decision_delivery'))}，raw strict={_fmt(value.get('rates', {}).get('raw_strict'))}，final strict={_fmt(value.get('rates', {}).get('final_strict'))}，SHA={value.get('decision_match_status')}。"
+        for value in decisions
+    )
+    paired = [value for value in comparison if value["status"] == "PAIRED"]
+    paired_lines = ["| 文档 | 指标 | baseline | T3 | Δ |", "|---|---|---:|---:|---:|"]
+    for row in paired:
+        paired_lines.append(
+            f"| {row['document_id']} | {row['metric_id']} | {_fmt(row['baseline_value'])} | {_fmt(row['project_T3_value'])} | {_fmt(row['delta_T3_minus_baseline'])} |"
+        )
+    failure_counts = Counter(str(value.get("status")) for value in failures)
+    role = agreement.get("element_role", {})
+    run_status_line = "; ".join(
+        f"{value['sample_id']} status={value.get('run_status', {}).get('status')}, translation_performed={value.get('run_status', {}).get('translation_performed')}"
+        for value in manifest["documents"]
+    )
+    return f"""# {manifest['run_id']} 翻译结果测评报告
+
+## 1. 运行与输入身份
+
+本次 standalone 主评价覆盖 2 个文档、{sum(int(value['target_pages']) for value in manifest['documents'])} 个目标页；没有重新翻译。仅每个 sample 根目录的 `*.no_watermark.zh.mono.pdf` 被认作最终译文，临时 subset PDF 未进入结果。
+
+| sample | 页数 | source SHA-256 | target SHA-256 | 本地身份 |
+|---|---:|---|---|---|
+{identity_rows}
+
+minimal-run 数据状态：{run_status_line}。
+
+## 2. 与 E01 的复用关系
+
+PDF 守恒、文本层、固定资产、缺陷、术语 occurrence/strict/LTCR、seam capture/completeness 和不提前舍入的聚合均直接调用 `evaluation/e01` 实现；自动 MQM 原样读取 E01 prompt、response schema、模型 `gpt-4o`、temperature=0、max_tokens=1200。Agent 代理复用 E01 A/B/C 类别合并规则和既有 rubric，T3 独有 family 仅增加相同结构的专项 rubric。所有代理结果均标记 `AGENT_PROXY`，不称为真人评价。
+
+## 3. 严格 reference-free 版面、legacy 差异与 PDF 守恒
+
+正式新指标为 `layout.reference_free_overlap` 与 `layout.reference_free_alignment`。Overlap 对每个元素累加其相对自身面积的所有有向侵占，再只除以 N；旧 `directed_overlap_mean` 除以 N(N-1)。Alignment 对每个元素分别找六个同类轴的最近成本，再取六者最小值后除以 N；旧实现把六轴全部平均。新实现同时纳入非空文本框和去重后的可见图像 occurrence；旧调用只传 target text blocks。旧 `layout.overlap/layout.alignment` 标为 `LEGACY_IMPLEMENTATION`，不进入正式比较。
+
+{_metric_table(aggregates, ['layout.reference_free_overlap', 'layout.reference_free_alignment', 'conservation.page_count', 'conservation.page_dimensions', 'text_layer.searchable', 'text_layer.selectable', 'layout.fixed_image_iou', 'layout.fixed_asset_position', 'defects.final_deterministic_census'])}
+
+reference-free 指标只评价目标页面自身的设计几何；source→target IoU/position 只评价不应移动的像素一致资产；reflowed text 不做 source 几何 IoU。上游严格补算覆盖 {baseline_manifest.get('ready_documents')} 个成功文档，缺失 PDF={baseline_manifest.get('missing_documents')}。
+
+## 4. Source 可比性与描述性 paired comparison
+
+{comparable_rows}
+
+{"\n".join(paired_lines)}
+
+paired delta 仅在 source identity 门禁通过后生成；standalone T3 主结论不依赖 paired comparison。
+
+## 5. 接缝、连续链与翻译质量
+
+{chain_lines}
+
+所有实际应用链都生成一份自动 MQM packet 和一份 A/B 代理 packet；自动结果终态：{dict(sorted(automatic_counts.items()))}。seam capture、member completeness、single-request、ordinary exclusion 和 refill conservation 分开记账，不能用“联合调用成功”替代最终语义质量判断。
+
+{_metric_table(aggregates, ['agent_proxy.seam.adequacy', 'agent_proxy.seam.fluency', 'agent_proxy.seam.coherence', 'agent_proxy.seam.omission', 'agent_proxy.seam.duplication', 'agent_proxy.seam.boundary_integrity', 'agent_proxy.seam.mqm', 'agent_proxy.seam.omission_rate', 'agent_proxy.seam.duplication_rate', 'agent_proxy.seam.boundary_break_rate'])}
+
+## 6. LTCR 与人工术语逐层遵从
+
+{decision_lines}
+
+逐项 ledger 区分 decision 存在、source occurrence、HITL 接受/跳过、glossary freeze、prompt 送达、raw strict/variant 与 final strict/variant。source 不存在的决定保留为 `ABSENT_FROM_SOURCE`，但不进入 occurrence compliance 分母。若 decision SHA 漂移，实际遵从以 `hitl_apply.report.applied` 为准。
+
+## 7. T3 trace：ArticleIR、分类、TOC/缩进与 drop-cap
+
+{"\n".join(trace_lines)}
+
+元素 role 代理评审覆盖={_fmt(role.get('coverage'))}，macro-F1={_fmt(role.get('macro_f1'))}；per-role precision/recall/F1 见 `agent_proxy/agreement.json`。人工 page-kind 决定与无人工决定时的机器诊断分开处理。keep drop-cap 均按 human→candidate→apply→intent→render→final-visible 六层记录，最终可见层来自 A/B/C 代理。
+
+{_metric_table(aggregates, ['agent_proxy.element_role.accuracy', 'agent_proxy.page_visual.layout_quality', 'agent_proxy.page_visual.abnormal_whitespace_rate', 'agent_proxy.page_visual.fragments_rate', 'agent_proxy.page_visual.overflow_rate', 'agent_proxy.page_visual.overlap_rate', 'agent_proxy.page_kind.compliance', 'agent_proxy.drop_cap.compliance', 'agent_proxy.typography_visual.compliance'])}
+
+## 8. Detector / Repair 闭环
+
+{repair_lines}
+
+{_metric_table(aggregates, ['agent_proxy.repair_residual.visible_rate'])}
+
+没有 accepted action 时，accepted-action effectiveness 合法记为 `N_A_NO_CASE`，不把正常终止写成修复成功；before/after 镜像且无 accepted action 时结论明确为“本轮没有产生修复改善”。
+
+## 9. 自动评分、Agent 代理与一致性
+
+自动 MQM packets={len(automated)}，终态={dict(sorted(automatic_counts.items()))}。Agent tasks={agreement.get('task_count')}，family agreement 见 `agent_proxy/agreement.json`，substantive disagreement 全部交 Reviewer C。代理与自动分数互不提前暴露。
+
+## 10. N/A、数据失败、coverage 与限制
+
+最终 ledger 失败/N/A 状态计数={dict(sorted(failure_counts.items()))}；明细见 `coverage_and_failures.csv`。主要限制：严格版面指标不评价翻译语义；Agent 结果是代理而非真人；缺少唯一证据时保持 typed N/A，不用 0 填充；自动模型不可用时保留失败原子项而不删除任务。
+
+## 11. 实际命令
+
+```text
+{prepare_command}
+python -B -m evaluation.harness.cli automated-mqm --run {run_ref} --model gpt-4o
+# 按 agent_proxy/tasks.json 完成 A/B；仅分歧项交 C
+python -B -m evaluation.harness.cli finalize --run {run_ref}
+python -B -m evaluation.harness.cli verify --run {run_ref}
+```
+"""
+
+
+def finalize(run_dir: Path) -> dict[str, Any]:
+    manifest = read_json(run_dir / "input_manifest.json")
+    root = repo_root(run_dir)
+    run_ref = run_dir.resolve().relative_to(root).as_posix()
+    arm = str(manifest["arm_id"])
+    common = read_jsonl(run_dir / "common/item_results.jsonl")
+    automated = _automated_atomic(run_dir, arm)
+    proxy_payload = read_json(run_dir / "agent_proxy/metric_rows.json")
+    proxy = proxy_payload.get("atomic_results", [])
+    ledger = common + automated + proxy
+    write_jsonl(run_dir / "final/metric_ledger.jsonl", ledger)
+    aggregates = aggregate_results(ledger)
+    document_rows = [value for value in aggregates if value["level"] == "document"]
+    overall_rows = [value for value in aggregates if value["level"] == "overall"]
+    _write_csv(run_dir / "final/metrics_by_document.csv", document_rows)
+    _write_csv(run_dir / "final/metrics_overall.csv", overall_rows)
+    coverage_rows: list[dict[str, Any]] = []
+    grouped: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
+    for row in ledger:
+        grouped[(str(row["document_id"]), str(row["metric_id"]))].append(row)
+    for (document_id, metric_id), values in sorted(grouped.items()):
+        counts = Counter(str(value["status"]) for value in values)
+        eligible = sum(value["status"] != "N_A_NO_CASE" for value in values)
+        scored = counts.get("SCORED", 0)
+        coverage_rows.append(
+            {
+                "document_id": document_id,
+                "metric_id": metric_id,
+                "items": len(values),
+                "eligible": eligible,
+                "scored": scored,
+                "coverage": scored / eligible if eligible else None,
+                "SCORED": counts.get("SCORED", 0),
+                "N_A_UNSUPPORTED": counts.get("N_A_UNSUPPORTED", 0),
+                "N_A_NO_CASE": counts.get("N_A_NO_CASE", 0),
+                "NOT_EVALUABLE": counts.get("NOT_EVALUABLE", 0),
+                "RUNTIME_FAILED": counts.get("RUNTIME_FAILED", 0),
+            }
+        )
+    _write_csv(run_dir / "final/coverage_and_failures.csv", coverage_rows)
+    comparison = build_comparison(run_dir, common)
+    failures = [row for row in ledger if row["status"] != "SCORED"]
+    report = _report(run_dir, manifest, aggregates, comparison, failures)
+    (run_dir / "final/evaluation_report.md").write_text(report, encoding="utf-8")
+    auto_rows = read_jsonl(run_dir / "automated_judge/item_results.jsonl") if (run_dir / "automated_judge/item_results.jsonl").is_file() else []
+    agreement = read_json(run_dir / "agent_proxy/agreement.json")
+    data_failures = [
+        {
+            "sample_id": value["sample_id"],
+            "kind": "RUN_STATUS",
+            "detail": value.get("run_status"),
+        }
+        for value in manifest["documents"]
+        if value.get("run_status", {}).get("status") != "complete" or value.get("run_status", {}).get("translation_performed") is not True
+    ]
+    data_failures.extend(
+        {
+            "kind": "AUTOMATED_MQM",
+            "packet_id": value["packet_id"],
+            "detail": value.get("failure_type", value["terminal_status"]),
+        }
+        for value in auto_rows
+        if value["terminal_status"] != "SCORED"
+    )
+    summary = {
+        "schema_version": 1,
+        "run_id": manifest["run_id"],
+        "arm_id": arm,
+        "documents": len(manifest["documents"]),
+        "pages": sum(int(value["target_pages"]) for value in manifest["documents"]),
+        "input_identities": [
+            {
+                "sample_id": value["sample_id"],
+                "source_sha256": value["source_sha256"],
+                "target_sha256": value["target_sha256"],
+            }
+            for value in manifest["documents"]
+        ],
+        "ledger_rows": len(ledger),
+        "automated_packets": len(auto_rows),
+        "automated_terminal_status_counts": dict(sorted(Counter(value["terminal_status"] for value in auto_rows).items())),
+        "automated_started_calls": sum(value.get("request_id") is not None or value.get("terminal_status") in {"SCORED", "INVALID_RESPONSE", "REQUEST_FAILED", "SUBMISSION_AMBIGUOUS"} for value in auto_rows),
+        "reviewer_tasks": agreement.get("task_count"),
+        "reviewer_disagreements": sum(value.get("substantive_disagreements", 0) for value in agreement.get("families", {}).values()),
+        "review_failed": agreement.get("review_failed"),
+        "data_failures": data_failures,
+        "non_scored_rows": len(failures),
+        "ledger_status_counts": dict(
+            sorted(Counter(str(value["status"]) for value in ledger).items())
+        ),
+        "rendered_assets": f"{run_ref}/agent_proxy/rendered",
+        "raw_api_logs": f"{run_ref}/automated_judge/raw",
+        "report": f"{run_ref}/final/evaluation_report.md",
+        "commands": [
+            (
+                f"python -B -m evaluation.harness.cli prepare --profile project_t3 "
+                f"--input {manifest['protected_input_root']} --run-id {manifest['run_id']} --out {run_ref}"
+                if manifest.get("profile") == "project_t3"
+                else f"python -B -m evaluation.harness.cli prepare --manifest <manifest.json> --out {run_ref}"
+            ),
+            f"python -B -m evaluation.harness.cli automated-mqm --run {run_ref} --model gpt-4o",
+            f"python -B -m evaluation.harness.cli finalize --run {run_ref}",
+            f"python -B -m evaluation.harness.cli verify --run {run_ref}",
+        ],
+    }
+    write_json(run_dir / "final/run_summary.json", summary)
+    return summary
+
+
+__all__ = ["build_comparison", "finalize"]

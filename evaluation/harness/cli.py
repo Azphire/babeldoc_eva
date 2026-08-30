@@ -1,0 +1,86 @@
+"""Command line entry point for reusable evaluation runs."""
+
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+from typing import Any
+
+from evaluation.profiles.project_t3 import discover as discover_project_t3
+
+from . import read_json
+from . import write_json
+from .deterministic import prepare as prepare_run
+from .final import finalize as finalize_run
+from .manifest import load_and_enrich
+from .manifest import repo_root
+from .mqm import run as run_mqm
+from .review import aggregate as aggregate_reviews
+from .verify import verify as verify_run
+
+
+def _parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(description="Manifest-driven translation evaluation harness")
+    subparsers = parser.add_subparsers(dest="command", required=True)
+
+    prepare = subparsers.add_parser("prepare", help="inventory inputs and run deterministic evaluation")
+    source = prepare.add_mutually_exclusive_group(required=True)
+    source.add_argument("--profile", choices=("project_t3",))
+    source.add_argument("--manifest", type=Path)
+    prepare.add_argument("--input", type=Path)
+    prepare.add_argument("--run-id")
+    prepare.add_argument("--out", type=Path, required=True)
+
+    automated = subparsers.add_parser("automated-mqm", help="run frozen E01 automated MQM over dynamic packets")
+    automated.add_argument("--run", type=Path, required=True)
+    automated.add_argument("--model", required=True)
+
+    finalize = subparsers.add_parser("finalize", help="merge proxy reviews and build final outputs")
+    finalize.add_argument("--run", type=Path, required=True)
+
+    verify = subparsers.add_parser("verify", help="verify manifest-derived accounting")
+    verify.add_argument("--run", type=Path, required=True)
+    return parser
+
+
+def _prepare(args: argparse.Namespace) -> dict[str, Any]:
+    root = repo_root()
+    out = args.out.resolve() if args.out.is_absolute() else (root / args.out).resolve()
+    if args.profile == "project_t3":
+        if args.input is None:
+            raise ValueError("--profile project_t3 requires --input")
+        input_dir = args.input.resolve() if args.input.is_absolute() else (root / args.input).resolve()
+        manifest = discover_project_t3(input_dir, root, args.run_id or "project_T3")
+    else:
+        if args.input is not None or args.run_id is not None:
+            raise ValueError("--manifest takes run_id and paths from the manifest; omit --input/--run-id")
+        manifest_path = args.manifest.resolve() if args.manifest.is_absolute() else (root / args.manifest).resolve()
+        manifest = load_and_enrich(manifest_path, root=root)
+    out.mkdir(parents=True, exist_ok=True)
+    write_json(out / "input_manifest.json", manifest)
+    return prepare_run(manifest, out)
+
+
+def main(argv: list[str] | None = None) -> int:
+    args = _parser().parse_args(argv)
+    if args.command == "prepare":
+        result = _prepare(args)
+    elif args.command == "automated-mqm":
+        result = run_mqm(args.run.resolve(), args.model)
+    elif args.command == "finalize":
+        run_dir = args.run.resolve()
+        manifest = read_json(run_dir / "input_manifest.json")
+        proxy = aggregate_reviews(run_dir, str(manifest["arm_id"]))
+        result = {"proxy": {"adjudicated": proxy["adjudicated"]}, "final": finalize_run(run_dir)}
+    elif args.command == "verify":
+        errors = verify_run(args.run.resolve())
+        result = {"status": "PASS" if not errors else "FAIL", "errors": errors}
+    else:
+        raise AssertionError(args.command)
+    print(json.dumps(result, ensure_ascii=False, indent=2, sort_keys=True))
+    return 0 if result.get("status", result.get("final", {}).get("verification", {}).get("status", "PASS")) != "FAIL" else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

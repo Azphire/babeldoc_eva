@@ -1,0 +1,14 @@
+{
+  "case_kind": "title",
+  "checks": [
+    "readability",
+    "line_wrapping",
+    "first_line_indent",
+    "entry_integrity"
+  ],
+  "family": "typography_visual",
+  "packet_id": "T3-TYP-7b95967c0ba8c6d2da66",
+  "schema_version": 1,
+  "source_language": "en",
+  "target_language": "zh"
+}

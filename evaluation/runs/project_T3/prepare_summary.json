@@ -1,0 +1,24 @@
+{
+  "arm": "project_T3",
+  "automated_packets": 16,
+  "baseline_documents": 12,
+  "baseline_layout_atomic_results": 170,
+  "common_atomic_results": 1196,
+  "documents": 2,
+  "family_counts": {
+    "drop_cap": 4,
+    "element_role": 110,
+    "final_variant": 11,
+    "page_kind": 1,
+    "page_visual": 17,
+    "positive_seam_mqm": 16,
+    "raw_variant": 11,
+    "repair_residual": 21,
+    "typography_visual": 9
+  },
+  "run_id": "project_T3",
+  "schema_version": 1,
+  "strict_layout_pages": 17,
+  "target_pages": 17,
+  "task_count": 200
+}

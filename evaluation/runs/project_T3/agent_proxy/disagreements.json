@@ -1,0 +1,1068 @@
+{
+  "answer_schema": {
+    "answer": "complete answer when new_resolution",
+    "packet_id": "string",
+    "rationale": "short string",
+    "resolution": "adopt_A|adopt_B|new_resolution|unresolved"
+  },
+  "instruction": "Resolve only the listed substantive A/B disagreements from the original anonymous packet and locked answers.",
+  "items": [
+    {
+      "answer_A": {
+        "categories": {
+          "boundary_break": false,
+          "duplication": false,
+          "omission": false
+        },
+        "mqm_errors": [],
+        "packet_id": "T3-MQM-52ea4d492c8fdc3ab431",
+        "rationale": "complete joined meaning",
+        "scores": {
+          "adequacy": 96,
+          "boundary_integrity": 100,
+          "coherence": 95,
+          "duplication": 100,
+          "fluency": 94,
+          "mqm": 95,
+          "omission": 100
+        },
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "categories": {
+          "boundary_break": false,
+          "duplication": false,
+          "omission": true
+        },
+        "mqm_errors": [
+          {
+            "category": "omission",
+            "description": "漏译会议地点。",
+            "severity": "minor"
+          }
+        ],
+        "packet_id": "T3-MQM-52ea4d492c8fdc3ab431",
+        "rationale": "边界完整，漏一地点。",
+        "scores": {
+          "adequacy": 94,
+          "boundary_integrity": 98,
+          "coherence": 98,
+          "duplication": 100,
+          "fluency": 97,
+          "mqm": 94,
+          "omission": 88
+        },
+        "status": "SCORED"
+      },
+      "family": "positive_seam_mqm",
+      "packet": {
+        "boundary_kind": "column",
+        "family": "positive_seam_mqm",
+        "packet_id": "T3-MQM-52ea4d492c8fdc3ab431",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "These practices represent entire knowledge systems. They encode, preserve, and transmit understanding across generations. Today, Indigenous"
+          },
+          {
+            "role": "member_2",
+            "text": "communities worldwide are defending their rights to protect such cultural heritage while actively making the case of traditional knowledge systems as parallel scientific frameworks. As Fijian researcher Salanieta Kitolelei noted at the 2025 Second Pacific Island Ocean Conference in Honiara, Solomon Islands: “It is the same thing — we just use a different language to talk about the same thing.”"
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "candidates": [],
+            "role": "member_1",
+            "text": "这些实践代表了完整的知识体系。它们编码、保存并传递跨代的理解。"
+          },
+          {
+            "candidates": [],
+            "role": "member_2",
+            "text": "如今，全球的土著社区正在捍卫他们保护这种文化遗产的权利，同时积极主张传统知识体系作为平行的科学框架。正如斐济研究员萨拉尼塔·基托雷雷在2025年第二届太平洋岛国海洋会议上所指出的那样：“这都是一样的事情——我们只是用不同的语言来谈论同样的事情。”"
+          }
+        ]
+      },
+      "packet_id": "T3-MQM-52ea4d492c8fdc3ab431",
+      "png_paths": []
+    },
+    {
+      "answer_A": {
+        "defects": {
+          "abnormal_whitespace": false,
+          "fragments": true,
+          "overflow": false,
+          "overlap": false
+        },
+        "layout_quality": 3,
+        "packet_id": "T3-PGE-1ef9a51d40578bf499f5",
+        "rationale": "visible layout rated",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "defects": {
+          "abnormal_whitespace": false,
+          "fragments": false,
+          "overflow": false,
+          "overlap": false
+        },
+        "layout_quality": 4,
+        "packet_id": "T3-PGE-1ef9a51d40578bf499f5",
+        "rationale": "清晰，比例略变。",
+        "status": "SCORED"
+      },
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "T3-PGE-1ef9a51d40578bf499f5",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "T3-PGE-1ef9a51d40578bf499f5",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-c0bfd10562ec8a5b403d.png",
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-c3c65178d075a9c64cb6.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "defects": {
+          "abnormal_whitespace": false,
+          "fragments": true,
+          "overflow": false,
+          "overlap": false
+        },
+        "layout_quality": 4,
+        "packet_id": "T3-PGE-4b075f8d7685513a5e28",
+        "rationale": "visible layout rated",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "defects": {
+          "abnormal_whitespace": false,
+          "fragments": false,
+          "overflow": false,
+          "overlap": false
+        },
+        "layout_quality": 4,
+        "packet_id": "T3-PGE-4b075f8d7685513a5e28",
+        "rationale": "清晰，比例略变。",
+        "status": "SCORED"
+      },
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "T3-PGE-4b075f8d7685513a5e28",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "T3-PGE-4b075f8d7685513a5e28",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-0d0d8b3547a63ea4b3b7.png",
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-1a4916f5820898920b5a.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "defects": {
+          "abnormal_whitespace": false,
+          "fragments": false,
+          "overflow": false,
+          "overlap": false
+        },
+        "layout_quality": 5,
+        "packet_id": "T3-PGE-59a8b7a7e235ec4a820a",
+        "rationale": "visible layout rated",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "defects": {
+          "abnormal_whitespace": false,
+          "fragments": false,
+          "overflow": true,
+          "overlap": false
+        },
+        "layout_quality": 1,
+        "packet_id": "T3-PGE-59a8b7a7e235ec4a820a",
+        "rationale": "页面严重裁切。",
+        "status": "SCORED"
+      },
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "T3-PGE-59a8b7a7e235ec4a820a",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "T3-PGE-59a8b7a7e235ec4a820a",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-ef93665ef49af47f928a.png",
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-10730ad9bee916327b9a.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "pull_quote",
+        "packet_id": "T3-ROL-106930b591ea30ea1c10",
+        "rationale": "quoted display",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "body",
+        "packet_id": "T3-ROL-106930b591ea30ea1c10",
+        "rationale": "连续正文段落。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          232.3231,
+          481.28510000000006,
+          358.59010000000006,
+          572.3051
+        ],
+        "family": "element_role",
+        "packet_id": "T3-ROL-106930b591ea30ea1c10",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T3-ROL-106930b591ea30ea1c10",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-e7cbc07649190b91e645.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "body",
+        "packet_id": "T3-ROL-13be1c2cde4d4045e047",
+        "rationale": "paragraph text",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "other_display",
+        "packet_id": "T3-ROL-13be1c2cde4d4045e047",
+        "rationale": "独立展示信息。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          386.12539999999996,
+          255.62724999999995,
+          530.0924,
+          313.38425
+        ],
+        "family": "element_role",
+        "packet_id": "T3-ROL-13be1c2cde4d4045e047",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T3-ROL-13be1c2cde4d4045e047",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-1cd6895060e11d67b30c.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "other_display",
+        "packet_id": "T3-ROL-191cd0c7e538b4c8cff3",
+        "rationale": "display text",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "title",
+        "packet_id": "T3-ROL-191cd0c7e538b4c8cff3",
+        "rationale": "高层级标题。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          56.85553999999999,
+          495.34449999999987,
+          208.69491599999992,
+          626.4353
+        ],
+        "family": "element_role",
+        "packet_id": "T3-ROL-191cd0c7e538b4c8cff3",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T3-ROL-191cd0c7e538b4c8cff3",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-365984c918f5359d1723.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "T3-ROL-33e7bd7dd0b90113fe1d",
+        "rationale": "no text evidence",
+        "status": "NOT_SCORABLE"
+      },
+      "answer_B": {
+        "decision": "caption",
+        "packet_id": "T3-ROL-33e7bd7dd0b90113fe1d",
+        "rationale": "图注或图片署名。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          60.7399,
+          662.6743,
+          483.61150000000026,
+          792.1783
+        ],
+        "family": "element_role",
+        "packet_id": "T3-ROL-33e7bd7dd0b90113fe1d",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T3-ROL-33e7bd7dd0b90113fe1d",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-54708ca73592f047f968.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "other_display",
+        "packet_id": "T3-ROL-5afb050a041d2695470a",
+        "rationale": "display text",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "title",
+        "packet_id": "T3-ROL-5afb050a041d2695470a",
+        "rationale": "高层级标题。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          56.86128000000001,
+          423.2980999999999,
+          206.938212,
+          494.40489999999994
+        ],
+        "family": "element_role",
+        "packet_id": "T3-ROL-5afb050a041d2695470a",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T3-ROL-5afb050a041d2695470a",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-d372abca790a215e5ed4.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "body",
+        "packet_id": "T3-ROL-8d07038a08d7570eca64",
+        "rationale": "paragraph text",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "title",
+        "packet_id": "T3-ROL-8d07038a08d7570eca64",
+        "rationale": "高层级标题。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          56.82448000000001,
+          63.292499999999734,
+          207.474388,
+          158.49409999999978
+        ],
+        "family": "element_role",
+        "packet_id": "T3-ROL-8d07038a08d7570eca64",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T3-ROL-8d07038a08d7570eca64",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-235d21e4aa1d65220a74.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "T3-ROL-93cb1217723fa4225c1d",
+        "rationale": "no text evidence",
+        "status": "NOT_SCORABLE"
+      },
+      "answer_B": {
+        "decision": "other_display",
+        "packet_id": "T3-ROL-93cb1217723fa4225c1d",
+        "rationale": "独立展示信息。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          36.6664,
+          201.712,
+          140.53840000000002,
+          294.672
+        ],
+        "family": "element_role",
+        "packet_id": "T3-ROL-93cb1217723fa4225c1d",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T3-ROL-93cb1217723fa4225c1d",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-da907d84f11d02e42bc5.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "other_display",
+        "packet_id": "T3-ROL-c06dfe00f5a9c8b9d614",
+        "rationale": "display text",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "T3-ROL-c06dfe00f5a9c8b9d614",
+        "rationale": "框内无可判文字。",
+        "status": "NOT_SCORABLE"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          388.19739999999996,
+          423.75225,
+          484.759075,
+          433.16875
+        ],
+        "family": "element_role",
+        "packet_id": "T3-ROL-c06dfe00f5a9c8b9d614",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T3-ROL-c06dfe00f5a9c8b9d614",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-3d03470bdd7217425737.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "other_display",
+        "packet_id": "T3-ROL-c9324c560ec52cb7efc2",
+        "rationale": "display text",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "caption",
+        "packet_id": "T3-ROL-c9324c560ec52cb7efc2",
+        "rationale": "图注或图片署名。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          78.16279999999999,
+          554.201,
+          256.3155,
+          576.201
+        ],
+        "family": "element_role",
+        "packet_id": "T3-ROL-c9324c560ec52cb7efc2",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T3-ROL-c9324c560ec52cb7efc2",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-0663be97801fa512bf09.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "body",
+        "packet_id": "T3-ROL-d65f128c3cd361776871",
+        "rationale": "paragraph text",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "title",
+        "packet_id": "T3-ROL-d65f128c3cd361776871",
+        "rationale": "高层级标题。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          227.996015,
+          119.3026000000001,
+          362.84825500000005,
+          263.0081
+        ],
+        "family": "element_role",
+        "packet_id": "T3-ROL-d65f128c3cd361776871",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T3-ROL-d65f128c3cd361776871",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-f2b54eb85eda09bc8ed5.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "T3-ROL-dbedf500e56c5263e92a",
+        "rationale": "no text evidence",
+        "status": "NOT_SCORABLE"
+      },
+      "answer_B": {
+        "decision": "other_display",
+        "packet_id": "T3-ROL-dbedf500e56c5263e92a",
+        "rationale": "独立展示信息。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          215.36255,
+          231.78,
+          377.8161729,
+          291.25
+        ],
+        "family": "element_role",
+        "packet_id": "T3-ROL-dbedf500e56c5263e92a",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T3-ROL-dbedf500e56c5263e92a",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-7f7ced2baff44f2f7697.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "body",
+        "packet_id": "T3-ROL-e64b1233873f96482ea1",
+        "rationale": "paragraph text",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "pull_quote",
+        "packet_id": "T3-ROL-e64b1233873f96482ea1",
+        "rationale": "醒目引语块。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          57.5929,
+          701.3075,
+          329.5621000000001,
+          775.3235
+        ],
+        "family": "element_role",
+        "packet_id": "T3-ROL-e64b1233873f96482ea1",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T3-ROL-e64b1233873f96482ea1",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-d9472792dab6fef89736.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "NOT_VISIBLE",
+        "packet_id": "T3-RPR-2277a6cbd43a6a5f9ff6",
+        "rationale": "issue not visible",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "VISIBLE",
+        "packet_id": "T3-RPR-2277a6cbd43a6a5f9ff6",
+        "rationale": "报告残留清晰可见。",
+        "status": "SCORED"
+      },
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {
+          "paragraph_refs": [
+            "p1#33"
+          ]
+        },
+        "family": "repair_residual",
+        "issue_kind": "untranslated_residue",
+        "packet_id": "T3-RPR-2277a6cbd43a6a5f9ff6",
+        "schema_version": 1,
+        "severity": "high",
+        "target_language": "zh"
+      },
+      "packet_id": "T3-RPR-2277a6cbd43a6a5f9ff6",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-eafde0b2a43f571c13b0.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "NOT_VISIBLE",
+        "packet_id": "T3-RPR-22e5a64289e373c65b3b",
+        "rationale": "issue not visible",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "VISIBLE",
+        "packet_id": "T3-RPR-22e5a64289e373c65b3b",
+        "rationale": "报告残留清晰可见。",
+        "status": "SCORED"
+      },
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {
+          "paragraph_refs": [
+            "p8#15"
+          ]
+        },
+        "family": "repair_residual",
+        "issue_kind": "untranslated_residue",
+        "packet_id": "T3-RPR-22e5a64289e373c65b3b",
+        "schema_version": 1,
+        "severity": "high",
+        "target_language": "zh"
+      },
+      "packet_id": "T3-RPR-22e5a64289e373c65b3b",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-c88b672fcdf141a65b51.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "VISIBLE",
+        "packet_id": "T3-RPR-2a0ca6b4199565f5e82c",
+        "rationale": "residual is visible",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "NOT_VISIBLE",
+        "packet_id": "T3-RPR-2a0ca6b4199565f5e82c",
+        "rationale": "排版连续无碎片。",
+        "status": "SCORED"
+      },
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {
+          "paragraph_refs": [
+            "p5#51",
+            "p5#52",
+            "p5#53"
+          ]
+        },
+        "family": "repair_residual",
+        "issue_kind": "fragment_cluster",
+        "packet_id": "T3-RPR-2a0ca6b4199565f5e82c",
+        "schema_version": 1,
+        "severity": "low",
+        "target_language": "zh"
+      },
+      "packet_id": "T3-RPR-2a0ca6b4199565f5e82c",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-c3c65178d075a9c64cb6.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "VISIBLE",
+        "packet_id": "T3-RPR-3197b818ca679b5835d3",
+        "rationale": "residual is visible",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "NOT_VISIBLE",
+        "packet_id": "T3-RPR-3197b818ca679b5835d3",
+        "rationale": "排版连续无碎片。",
+        "status": "SCORED"
+      },
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {
+          "paragraph_refs": [
+            "p5#47",
+            "p5#48",
+            "p5#49"
+          ]
+        },
+        "family": "repair_residual",
+        "issue_kind": "fragment_cluster",
+        "packet_id": "T3-RPR-3197b818ca679b5835d3",
+        "schema_version": 1,
+        "severity": "low",
+        "target_language": "zh"
+      },
+      "packet_id": "T3-RPR-3197b818ca679b5835d3",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-c3c65178d075a9c64cb6.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "VISIBLE",
+        "packet_id": "T3-RPR-adc3ec706f86561ca87d",
+        "rationale": "residual is visible",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "NOT_VISIBLE",
+        "packet_id": "T3-RPR-adc3ec706f86561ca87d",
+        "rationale": "排版连续无碎片。",
+        "status": "SCORED"
+      },
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {
+          "paragraph_refs": [
+            "p5#8",
+            "p5#9",
+            "p5#10"
+          ]
+        },
+        "family": "repair_residual",
+        "issue_kind": "fragment_cluster",
+        "packet_id": "T3-RPR-adc3ec706f86561ca87d",
+        "schema_version": 1,
+        "severity": "low",
+        "target_language": "zh"
+      },
+      "packet_id": "T3-RPR-adc3ec706f86561ca87d",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-c3c65178d075a9c64cb6.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "VISIBLE",
+        "packet_id": "T3-RPR-bb25669dbb264872df55",
+        "rationale": "residual is visible",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "NOT_VISIBLE",
+        "packet_id": "T3-RPR-bb25669dbb264872df55",
+        "rationale": "排版连续无碎片。",
+        "status": "SCORED"
+      },
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {
+          "paragraph_refs": [
+            "p5#24",
+            "p5#25",
+            "p5#26",
+            "p5#27",
+            "p5#28",
+            "p5#29",
+            "p5#30",
+            "p5#31",
+            "p5#32",
+            "p5#33"
+          ]
+        },
+        "family": "repair_residual",
+        "issue_kind": "fragment_cluster",
+        "packet_id": "T3-RPR-bb25669dbb264872df55",
+        "schema_version": 1,
+        "severity": "low",
+        "target_language": "zh"
+      },
+      "packet_id": "T3-RPR-bb25669dbb264872df55",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-c3c65178d075a9c64cb6.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "NOT_VISIBLE",
+        "packet_id": "T3-RPR-d3e03a880837e2ffcd98",
+        "rationale": "issue not visible",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "VISIBLE",
+        "packet_id": "T3-RPR-d3e03a880837e2ffcd98",
+        "rationale": "页面明显越界裁切。",
+        "status": "SCORED"
+      },
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {
+          "paragraph_refs": [
+            "p4#3"
+          ]
+        },
+        "family": "repair_residual",
+        "issue_kind": "out_of_page",
+        "packet_id": "T3-RPR-d3e03a880837e2ffcd98",
+        "schema_version": 1,
+        "severity": "high",
+        "target_language": "zh"
+      },
+      "packet_id": "T3-RPR-d3e03a880837e2ffcd98",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-10730ad9bee916327b9a.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "VISIBLE",
+        "packet_id": "T3-RPR-d550a4404225e0029aa1",
+        "rationale": "residual is visible",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "NOT_VISIBLE",
+        "packet_id": "T3-RPR-d550a4404225e0029aa1",
+        "rationale": "排版连续无碎片。",
+        "status": "SCORED"
+      },
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {
+          "paragraph_refs": [
+            "p5#14",
+            "p5#15",
+            "p5#16"
+          ]
+        },
+        "family": "repair_residual",
+        "issue_kind": "fragment_cluster",
+        "packet_id": "T3-RPR-d550a4404225e0029aa1",
+        "schema_version": 1,
+        "severity": "low",
+        "target_language": "zh"
+      },
+      "packet_id": "T3-RPR-d550a4404225e0029aa1",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-c3c65178d075a9c64cb6.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "COMPLIANT",
+        "packet_id": "T3-TRM-529492e0e7e795a30239",
+        "rationale": "meaning is present",
+        "status": "SCORED",
+        "target_span": "二号公报"
+      },
+      "answer_B": {
+        "decision": "NON_COMPLIANT",
+        "packet_id": "T3-TRM-529492e0e7e795a30239",
+        "rationale": "仍显示未译原文。",
+        "status": "SCORED",
+        "target_span": "2communiqué"
+      },
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "T3-TRM-529492e0e7e795a30239",
+        "prescribed_translation": "二号公报",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "2communiqué",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "T3-TRM-529492e0e7e795a30239",
+      "png_paths": [
+        "evaluation/runs/project_T3/agent_proxy/rendered/T3-PNG-c3c65178d075a9c64cb6.png"
+      ]
+    }
+  ],
+  "review_type": "AGENT_PROXY",
+  "rubrics": {
+    "element_role": {
+      "answer_schema": {
+        "decision": "one allowed role or NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the highlighted element in the anonymous source page. Decide its semantic layout role using the supplied allowed_roles, judging title/body/byline/caption/display context from visible evidence."
+    },
+    "final_variant": {
+      "answer_schema": {
+        "decision": "COMPLIANT|NON_COMPLIANT|OMITTED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE",
+        "target_span": "string|null"
+      },
+      "instruction": "Judge the final PDF independently from the raw output. Use only the supplied anonymous rendered pages/text and decide COMPLIANT, NON_COMPLIANT, OMITTED, or NOT_SCORABLE for the prescribed meaning."
+    },
+    "page_visual": {
+      "answer_schema": {
+        "defects": {
+          "abnormal_whitespace": "boolean",
+          "fragments": "boolean",
+          "overflow": "boolean",
+          "overlap": "boolean"
+        },
+        "layout_quality": "integer 1..5|null",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the anonymous source and final-page PNGs. Rate final layout quality 1 (broken) to 5 (excellent) and mark only clearly visible defects."
+    },
+    "positive_seam_mqm": {
+      "answer_schema": {
+        "categories": {
+          "boundary_break": "boolean",
+          "duplication": "boolean",
+          "omission": "boolean"
+        },
+        "mqm_errors": "array of {category,severity,description}",
+        "rationale": "short string",
+        "scores": {
+          "adequacy": "integer 0..100",
+          "boundary_integrity": "integer 0..100",
+          "coherence": "integer 0..100",
+          "duplication": "integer 0..100; 100 means no duplication",
+          "fluency": "integer 0..100",
+          "mqm": "integer 0..100",
+          "omission": "integer 0..100; 100 means no omission"
+        },
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Judge the joined meaning of the two source members against all visible target members. Score adequacy, fluency, coherence, omission, duplication, boundary integrity, and overall MQM quality from 0 (unusable) to 100 (excellent). Also make the three categorical defect decisions."
+    },
+    "repair_residual": {
+      "answer_schema": {
+        "decision": "VISIBLE|NOT_VISIBLE|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the anonymous final page and detector evidence. Decide whether the reported residual issue is visibly real. Do not infer internal state."
+    }
+  },
+  "schema_version": 1
+}

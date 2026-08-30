@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "T3-MQM-9b0b9ee9b26b65a45618",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "Speaking ahead of the IMF’s spring meetings in April, Georgieva said the con- flict had cut global oil and gas flows, driv- ing up energy prices and disrupting sup-"
+    },
+    {
+      "role": "member_2",
+      "text": "ply chains. “A resilient world economy is being tested again by the war in the Mid- dle East,” she said. She warned that there would be “no neat and clean return” to the prewar situation."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "在国际货币基金组织四月春季会议之前，乔治娃表示，冲突切断了全球的石油和天然气流动，导致能源价格上涨"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "并扰乱了供应链。她说：“中东战争再次对世界经济的韧性进行了考验。”她警告说，战前的局势将“不会有整洁和干净的回归”。"
+    }
+  ]
+}

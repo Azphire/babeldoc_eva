@@ -1,0 +1,532 @@
+{
+  "arm": "project_T3",
+  "documents": [
+    {
+      "decision_match_status": "MATCH",
+      "decision_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "document_id": "Courier-en",
+      "eligible_occurrence_decisions": 12,
+      "hitl_decisions_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "rates": {
+        "decision_delivery": 0.9285714285714286,
+        "final_strict": 0.3333333333333333,
+        "raw_strict": 0.9166666666666666
+      },
+      "rows": [
+        {
+          "actual_applied_target": "马塞洛·席尔瓦·德·索萨",
+          "authority": "root_decisions",
+          "current_expected_target": "马塞洛·席尔瓦·德·索萨",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 2,
+          "raw_candidates": [
+            "马塞洛·席尔瓦·德·索萨",
+            "马塞洛·席尔瓦·德·索萨"
+          ],
+          "raw_match_count": 2,
+          "raw_strict": 1,
+          "source": "Marcelo Silva de Sousa",
+          "source_occurrences": 2,
+          "source_pages": [
+            1,
+            5
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:001",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "拉吉波伊瓦·谢雷尔·杰克逊",
+          "authority": "root_decisions",
+          "current_expected_target": "拉吉波伊瓦·谢雷尔·杰克逊",
+          "decision_present": true,
+          "final_match_count": 2,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 2,
+          "raw_candidates": [
+            "拉吉波伊瓦·谢雷尔·杰克逊",
+            "拉吉波伊瓦·谢雷尔·杰克逊"
+          ],
+          "raw_match_count": 2,
+          "raw_strict": 1,
+          "source": "Lagipoiva Cherelle Jackson",
+          "source_occurrences": 2,
+          "source_pages": [
+            1,
+            2
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:002",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "丹尼尔·罗宾逊",
+          "authority": "root_decisions",
+          "current_expected_target": "丹尼尔·罗宾逊",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 2,
+          "raw_candidates": [
+            "丹尼尔·罗宾逊 和 大卫·杰斐逊",
+            "丹尼尔·罗宾逊"
+          ],
+          "raw_match_count": 2,
+          "raw_strict": 1,
+          "source": "Daniel Robinson",
+          "source_occurrences": 2,
+          "source_pages": [
+            1,
+            7
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:003",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "大卫·杰斐逊",
+          "authority": "root_decisions",
+          "current_expected_target": "大卫·杰斐逊",
+          "decision_present": true,
+          "final_match_count": 2,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 2,
+          "raw_candidates": [
+            "丹尼尔·罗宾逊 和 大卫·杰斐逊",
+            "大卫·杰斐逊"
+          ],
+          "raw_match_count": 2,
+          "raw_strict": 1,
+          "source": "David Jefferson",
+          "source_occurrences": 2,
+          "source_pages": [
+            1,
+            7
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:004",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "联合国教科文组织《信使》",
+          "authority": "root_decisions",
+          "current_expected_target": "联合国教科文组织《信使》",
+          "decision_present": true,
+          "final_match_count": 4,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 4,
+          "raw_candidates": [
+            "{v1}联合国教科文组织《信使》 {v2}<style id='3'>2026年1月至3月</style>",
+            "{v1}联合国教科文组织《信使》 {v2}<style id='3'>2026年1月至3月</style>",
+            "{v1}联合国教科文组织《信使》 {v2}<style id='3'>2026年1月至3月</style>",
+            "{v1}联合国教科文组织《信使》 {v2}<style id='3'>2026年1月至3月</style>"
+          ],
+          "raw_match_count": 4,
+          "raw_strict": 0,
+          "source": "The UNESCO Courier",
+          "source_occurrences": 5,
+          "source_pages": [
+            2,
+            4,
+            6,
+            7
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:005",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "联合国教科文组织《信使》",
+          "authority": "root_decisions",
+          "current_expected_target": "联合国教科文组织《信使》",
+          "decision_present": true,
+          "final_match_count": 4,
+          "final_strict": null,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 0,
+          "raw_candidates": [],
+          "raw_match_count": 0,
+          "raw_strict": null,
+          "source": "CourierT H E UNESCO",
+          "source_occurrences": 0,
+          "source_pages": [],
+          "source_status": "ABSENT_FROM_SOURCE",
+          "term_id": "term:006",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "杨沙",
+          "authority": "root_decisions",
+          "current_expected_target": "杨沙",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "杨沙和杜俊志"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Yang Sha",
+          "source_occurrences": 1,
+          "source_pages": [
+            1
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:007",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "杜俊志",
+          "authority": "root_decisions",
+          "current_expected_target": "杜俊志",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "杨沙和杜俊志"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Du Junzhi",
+          "source_occurrences": 1,
+          "source_pages": [
+            1
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:008",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "西斯科·阿瓦拉",
+          "authority": "root_decisions",
+          "current_expected_target": "西斯科·阿瓦拉",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "西斯科·阿瓦拉"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Sisco Auala",
+          "source_occurrences": 1,
+          "source_pages": [
+            1
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:009",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "安娜·罗霍宁",
+          "authority": "root_decisions",
+          "current_expected_target": "安娜·罗霍宁",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "安娜·罗霍宁"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Anna Ruohonen",
+          "source_occurrences": 1,
+          "source_pages": [
+            1
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:010",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "吉姆·艾尔-哈利利",
+          "authority": "root_decisions",
+          "current_expected_target": "吉姆·艾尔-哈利利",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "吉姆·艾尔-哈利利"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Jim Al-Khalili",
+          "source_occurrences": 1,
+          "source_pages": [
+            1
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:011",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "奇玛曼达·恩戈兹·阿迪契",
+          "authority": "root_decisions",
+          "current_expected_target": "奇玛曼达·恩戈兹·阿迪契",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "与奇玛曼达·恩戈兹·阿迪契的访谈"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Chimamanda Ngozi Adichie",
+          "source_occurrences": 1,
+          "source_pages": [
+            1
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:012",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "奥拉·马雷克-马丁内斯",
+          "authority": "root_decisions",
+          "current_expected_target": "奥拉·马雷克-马丁内斯",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "与奥拉·马雷克-马丁内斯的访谈"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Ora Marek-Martinez",
+          "source_occurrences": 1,
+          "source_pages": [
+            1
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:013",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": null,
+          "authority": "root_decisions",
+          "current_expected_target": "卡特琳娜·马尔可洛娃",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": null,
+          "glossary_freeze_contains": false,
+          "hitl_skip_reason": "absent_from_source",
+          "hitl_status": "SKIPPED",
+          "prompt_delivery_hits": 0,
+          "raw_candidates": [],
+          "raw_match_count": 0,
+          "raw_strict": null,
+          "source": "Katerina Markelova",
+          "source_occurrences": 0,
+          "source_pages": [],
+          "source_status": "ABSENT_FROM_SOURCE",
+          "term_id": "term:014",
+          "variant_review_required": false
+        }
+      ],
+      "status": "SCORED",
+      "term_decisions": 14
+    },
+    {
+      "decision_match_status": "MATCH",
+      "decision_sha256": "12d36bcdda18664671da7073b8ad6d8658ec1d374af25b7bf942ff6a33a53163",
+      "document_id": "FD-en-v2",
+      "eligible_occurrence_decisions": 5,
+      "hitl_decisions_sha256": "12d36bcdda18664671da7073b8ad6d8658ec1d374af25b7bf942ff6a33a53163",
+      "rates": {
+        "decision_delivery": 1.0,
+        "final_strict": 0.6,
+        "raw_strict": 0.8
+      },
+      "rows": [
+        {
+          "actual_applied_target": "二号公报",
+          "authority": "root_decisions",
+          "current_expected_target": "二号公报",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "二号公报"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "2communiqué",
+          "source_occurrences": 1,
+          "source_pages": [
+            5
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:001",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "F&D",
+          "authority": "root_decisions",
+          "current_expected_target": "F&D",
+          "decision_present": true,
+          "final_match_count": 10,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 9,
+          "raw_candidates": [
+            "F&D",
+            "F&D",
+            "F&D",
+            "F&D",
+            "F&D",
+            "<style id='1'>F&D </style>标题",
+            "新钞票将在2030年之后才会流通，届时将进行更多的开发和安全特性的整合。中央银行对F&D表示：“安全元素和制造过程变得越来越复杂。”开发新系列“提供了更多改善钞票的机会，无论是在安全性、功能性还是图形设计方面。”",
+            "<style id='1'>大多数国家已经停止发行大额钞票，因为这些钞票主要被视为促进洗钱和逃税的工具。欧洲中央银行在2019年停止发行新的500欧元钞票。但是，根据瑞士国家银行的支付方式调查，约四分之一的受访者在过去两年中报告拥有1,000法郎的钞票，主要用于支付，而不是储存价值。瑞士国家银行表示：“当前的面额已经证明是可靠的，因此从今天的角度来看，应该保留。”</style> F&D",
+            "© 2026 年国际货币基金组织版权所有。保留所有权利。要复制任何 F&D 内容，请通过在线表单（imf.org/external/terms.htm）提交请求，或通过电子邮件发送至 copyright@ IMF.org。商业用途的许可也可通过版权清除中心（copyright.com）以名义费用获得。"
+          ],
+          "raw_match_count": 9,
+          "raw_strict": 0,
+          "source": "F&D",
+          "source_occurrences": 10,
+          "source_pages": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:002",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "香（凡妮莎）·黎",
+          "authority": "root_decisions",
+          "current_expected_target": "香（凡妮莎）·黎",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "香（凡妮莎）·黎"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Huong (Vanessa) Le",
+          "source_occurrences": 1,
+          "source_pages": [
+            5
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:003",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "报头",
+          "authority": "root_decisions",
+          "current_expected_target": "报头",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "报头"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Masthead",
+          "source_occurrences": 1,
+          "source_pages": [
+            5
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:004",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "S·M·阿里·阿巴斯",
+          "authority": "root_decisions",
+          "current_expected_target": "S·M·阿里·阿巴斯",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "S·M·阿里·阿巴斯"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "S M Ali Abbas",
+          "source_occurrences": 1,
+          "source_pages": [
+            5
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:005",
+          "variant_review_required": false
+        }
+      ],
+      "status": "SCORED",
+      "term_decisions": 5
+    }
+  ],
+  "schema_version": 1
+}

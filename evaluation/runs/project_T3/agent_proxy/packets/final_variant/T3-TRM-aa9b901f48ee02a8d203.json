@@ -1,0 +1,11 @@
+{
+  "family": "final_variant",
+  "packet_id": "T3-TRM-aa9b901f48ee02a8d203",
+  "prescribed_translation": "杨沙",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "Yang Sha",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "zh"
+}
