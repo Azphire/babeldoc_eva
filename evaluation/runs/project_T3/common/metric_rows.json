@@ -153,32 +153,32 @@
     {
       "arm": "project_T3",
       "coverage": 1.0,
-      "denominator": 131.0,
+      "denominator": 147.0,
       "direction": "en-zh",
       "document_id": "Courier-en",
-      "eligible": 131,
+      "eligible": 147,
       "key": "Courier-en",
       "level": "document",
-      "metric_id": "conservation.source_to_translation",
-      "numerator": 6.0,
-      "scored": 131,
+      "metric_id": "conservation.source_handling_coverage",
+      "numerator": 138.0,
+      "scored": 147,
       "unknown": 0,
-      "value": 0.04580152671755725
+      "value": 0.9387755102040817
     },
     {
       "arm": "project_T3",
       "coverage": 1.0,
-      "denominator": 159.0,
+      "denominator": 201.0,
       "direction": "en-zh",
       "document_id": "FD-en-v2",
-      "eligible": 159,
+      "eligible": 201,
       "key": "FD-en-v2",
       "level": "document",
-      "metric_id": "conservation.source_to_translation",
-      "numerator": 4.0,
-      "scored": 159,
+      "metric_id": "conservation.source_handling_coverage",
+      "numerator": 170.0,
+      "scored": 201,
       "unknown": 0,
-      "value": 0.025157232704402517
+      "value": 0.845771144278607
     },
     {
       "arm": "project_T3",
@@ -490,10 +490,10 @@
       "key": "Courier-en",
       "level": "document",
       "metric_id": "layout.reference_free_alignment",
-      "numerator": 0.040460467973416535,
+      "numerator": 0.04837564392757884,
       "scored": 8,
       "unknown": 0,
-      "value": 0.005057558496677067
+      "value": 0.006046955490947355
     },
     {
       "arm": "project_T3",
@@ -505,10 +505,10 @@
       "key": "FD-en-v2",
       "level": "document",
       "metric_id": "layout.reference_free_alignment",
-      "numerator": 0.0215106058462231,
+      "numerator": 0.033860805261843055,
       "scored": 9,
       "unknown": 0,
-      "value": 0.0023900673162470113
+      "value": 0.0037623116957603395
     },
     {
       "arm": "project_T3",
@@ -520,10 +520,10 @@
       "key": "Courier-en",
       "level": "document",
       "metric_id": "layout.reference_free_overlap",
-      "numerator": 1.8001885434448532,
+      "numerator": 0.5923495241996115,
       "scored": 8,
       "unknown": 0,
-      "value": 0.22502356793060665
+      "value": 0.07404369052495144
     },
     {
       "arm": "project_T3",
@@ -535,10 +535,10 @@
       "key": "FD-en-v2",
       "level": "document",
       "metric_id": "layout.reference_free_overlap",
-      "numerator": 3.772721790659633,
+      "numerator": 3.398698377829141,
       "scored": 9,
       "unknown": 0,
-      "value": 0.4191913100732926
+      "value": 0.37763315309212675
     },
     {
       "arm": "project_T3",
@@ -1416,14 +1416,14 @@
       "denominator": 2.0,
       "direction": "en-zh",
       "document_id": null,
-      "eligible": 290,
+      "eligible": 348,
       "key": "en-zh",
       "level": "direction",
-      "metric_id": "conservation.source_to_translation",
-      "numerator": 0.07095875942195977,
-      "scored": 290,
+      "metric_id": "conservation.source_handling_coverage",
+      "numerator": 1.7845466544826887,
+      "scored": 348,
       "unknown": 0,
-      "value": 0.035479379710979884
+      "value": 0.8922733272413443
     },
     {
       "arm": "project_T3",
@@ -1585,10 +1585,10 @@
       "key": "en-zh",
       "level": "direction",
       "metric_id": "layout.reference_free_alignment",
-      "numerator": 0.007447625812924078,
+      "numerator": 0.009809267186707694,
       "scored": 17,
       "unknown": 0,
-      "value": 0.003723812906462039
+      "value": 0.004904633593353847
     },
     {
       "arm": "project_T3",
@@ -1600,10 +1600,10 @@
       "key": "en-zh",
       "level": "direction",
       "metric_id": "layout.reference_free_overlap",
-      "numerator": 0.6442148780038992,
+      "numerator": 0.45167684361707816,
       "scored": 17,
       "unknown": 0,
-      "value": 0.3221074390019496
+      "value": 0.22583842180853908
     },
     {
       "arm": "project_T3",
@@ -2091,14 +2091,14 @@
       "denominator": 2.0,
       "direction": null,
       "document_id": null,
-      "eligible": 290,
+      "eligible": 348,
       "key": "project_T3",
       "level": "arm",
-      "metric_id": "conservation.source_to_translation",
-      "numerator": 0.07095875942195977,
-      "scored": 290,
+      "metric_id": "conservation.source_handling_coverage",
+      "numerator": 1.7845466544826887,
+      "scored": 348,
       "unknown": 0,
-      "value": 0.035479379710979884
+      "value": 0.8922733272413443
     },
     {
       "arm": "project_T3",
@@ -2260,10 +2260,10 @@
       "key": "project_T3",
       "level": "arm",
       "metric_id": "layout.reference_free_alignment",
-      "numerator": 0.007447625812924078,
+      "numerator": 0.009809267186707694,
       "scored": 17,
       "unknown": 0,
-      "value": 0.003723812906462039
+      "value": 0.004904633593353847
     },
     {
       "arm": "project_T3",
@@ -2275,10 +2275,10 @@
       "key": "project_T3",
       "level": "arm",
       "metric_id": "layout.reference_free_overlap",
-      "numerator": 0.6442148780038992,
+      "numerator": 0.45167684361707816,
       "scored": 17,
       "unknown": 0,
-      "value": 0.3221074390019496
+      "value": 0.22583842180853908
     },
     {
       "arm": "project_T3",
@@ -2766,14 +2766,14 @@
       "denominator": 2.0,
       "direction": null,
       "document_id": null,
-      "eligible": 290,
+      "eligible": 348,
       "key": "overall",
       "level": "overall",
-      "metric_id": "conservation.source_to_translation",
-      "numerator": 0.07095875942195977,
-      "scored": 290,
+      "metric_id": "conservation.source_handling_coverage",
+      "numerator": 1.7845466544826887,
+      "scored": 348,
       "unknown": 0,
-      "value": 0.035479379710979884
+      "value": 0.8922733272413443
     },
     {
       "arm": "project_T3",
@@ -2935,10 +2935,10 @@
       "key": "overall",
       "level": "overall",
       "metric_id": "layout.reference_free_alignment",
-      "numerator": 0.007447625812924078,
+      "numerator": 0.009809267186707694,
       "scored": 17,
       "unknown": 0,
-      "value": 0.003723812906462039
+      "value": 0.004904633593353847
     },
     {
       "arm": "project_T3",
@@ -2950,10 +2950,10 @@
       "key": "overall",
       "level": "overall",
       "metric_id": "layout.reference_free_overlap",
-      "numerator": 0.6442148780038992,
+      "numerator": 0.45167684361707816,
       "scored": 17,
       "unknown": 0,
-      "value": 0.3221074390019496
+      "value": 0.22583842180853908
     },
     {
       "arm": "project_T3",

@@ -3,9 +3,11 @@
 from __future__ import annotations
 
 import csv
-from collections import Counter, defaultdict
+from collections import Counter
+from collections import defaultdict
+from collections.abc import Iterable
 from pathlib import Path
-from typing import Any, Iterable
+from typing import Any
 
 from evaluation.e01.aggregate import aggregate_results
 
@@ -15,6 +17,36 @@ from . import read_jsonl
 from . import write_json
 from . import write_jsonl
 from .manifest import repo_root
+
+FORMAL_COMPARISON_EXCLUDED_METRICS = frozenset(
+    {
+        "conservation.source_to_translation",
+        "conservation.source_handling_coverage",
+        "defects.final_deterministic_census",
+        "layout.overlap",
+        "layout.alignment",
+    }
+)
+
+# These E01 metrics retain the same item universe and formula in both arms.
+# An explicit allowlist prevents a newly coincident metric name from silently
+# entering the formal paired table.
+DESCRIPTIVE_E01_COMPARISON_METRICS = (
+    "conservation.fixed_asset_presence",
+    "conservation.page_count",
+    "conservation.page_dimensions",
+    "glossary.final_pdf_strict_compliance",
+    "glossary.loader_delivery",
+    "glossary.prompt_delivery",
+    "glossary.raw_strict_compliance",
+    "layout.fixed_asset_position",
+    "layout.fixed_image_iou",
+    "ltcr.cross_page",
+    "ltcr.document",
+    "seam.output_completeness",
+    "text_layer.searchable",
+    "text_layer.selectable",
+)
 
 
 def _write_csv(path: Path, rows: list[dict[str, Any]], fields: Iterable[str] | None = None) -> None:
@@ -119,15 +151,16 @@ def build_comparison(run_dir: Path, common: list[dict[str, Any]]) -> list[dict[s
     if legacy_path.is_file():
         legacy = read_jsonl(legacy_path)
         legacy_means = _document_means(legacy)
-        excluded = {"layout.overlap", "layout.alignment", "layout.reference_free_overlap", "layout.reference_free_alignment"}
         for document_id, gate in comparability.items():
             if not str(gate.get("status", "")).startswith("COMPARABLE"):
                 continue
-            metric_ids = sorted(
+            metric_ids = [
                 metric_id
-                for doc, metric_id in set(legacy_means) & set(t3_means)
-                if doc == document_id and metric_id not in excluded
-            )
+                for metric_id in DESCRIPTIVE_E01_COMPARISON_METRICS
+                if metric_id not in FORMAL_COMPARISON_EXCLUDED_METRICS
+                and (document_id, metric_id) in legacy_means
+                and (document_id, metric_id) in t3_means
+            ]
             for metric_id in metric_ids:
                 baseline_value = legacy_means[(document_id, metric_id)]
                 t3_value = t3_means[(document_id, metric_id)]
@@ -181,6 +214,38 @@ def _metric_table(aggregates: list[dict[str, Any]], metric_ids: list[str]) -> st
 
 def _trace_docs(run_dir: Path, name: str) -> list[dict[str, Any]]:
     return read_json(run_dir / "project_trace" / name).get("documents", [])
+
+
+def _source_handling_table(run_dir: Path) -> str:
+    rows = [
+        value
+        for value in read_jsonl(run_dir / "common/item_results.jsonl")
+        if value["metric_id"] == "conservation.source_handling_coverage"
+    ]
+    grouped: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for row in rows:
+        grouped[str(row["document_id"])].append(row)
+    lines = [
+        "| 文档 | ordinary | joint | preserve | 未处理 | 已处理/总数 |",
+        "|---|---:|---:|---:|---:|---:|",
+    ]
+    for document_id, values in sorted(grouped.items()):
+        statuses = Counter(
+            str(value.get("evidence", {}).get("final_status")) for value in values
+        )
+        handled = sum(
+            int(value["value"])
+            for value in values
+            if value["status"] == "SCORED" and value["value"] is not None
+        )
+        total = len(values)
+        fraction = handled / total if total else None
+        lines.append(
+            f"| {document_id} | {statuses.get('translated', 0)} | "
+            f"{statuses.get('joint_success', 0)} | {statuses.get('preserved', 0)} | "
+            f"{statuses.get('untranslated', 0)} | {handled}/{total} ({_fmt(fraction)}) |"
+        )
+    return "\n".join(lines)
 
 
 def _report(
@@ -249,6 +314,9 @@ def _report(
         )
     failure_counts = Counter(str(value.get("status")) for value in failures)
     role = agreement.get("element_role", {})
+    source_handling_table = _source_handling_table(run_dir)
+    paired_table = "\n".join(paired_lines)
+    trace_table = "\n".join(trace_lines)
     run_status_line = "; ".join(
         f"{value['sample_id']} status={value.get('run_status', {}).get('status')}, translation_performed={value.get('run_status', {}).get('translation_performed')}"
         for value in manifest["documents"]
@@ -271,19 +339,29 @@ PDF 守恒、文本层、固定资产、缺陷、术语 occurrence/strict/LTCR�
 
 ## 3. 严格 reference-free 版面、legacy 差异与 PDF 守恒
 
-正式新指标为 `layout.reference_free_overlap` 与 `layout.reference_free_alignment`。Overlap 对每个元素累加其相对自身面积的所有有向侵占，再只除以 N；旧 `directed_overlap_mean` 除以 N(N-1)。Alignment 对每个元素分别找六个同类轴的最近成本，再取六者最小值后除以 N；旧实现把六轴全部平均。新实现同时纳入非空文本框和去重后的可见图像 occurrence；旧调用只传 target text blocks。旧 `layout.overlap/layout.alignment` 标为 `LEGACY_IMPLEMENTATION`，不进入正式比较。
+正式新指标为 `layout.reference_free_overlap` 与 `layout.reference_free_alignment`。Overlap 对每个元素累加其相对自身面积的所有有向侵占，再只除以 N；旧 `directed_overlap_mean` 除以 N(N-1)。Alignment 对每个元素分别找六个同类轴的最近成本，再取六者最小值后除以 N；旧实现把六轴全部平均。公式没有改变；文本元素改由 PyMuPDF words 重建视觉行和 canonical 文本块，并与按既有规则去重的可见图像 occurrence 一同计分。旧 `layout.overlap/layout.alignment` 标为 `LEGACY_IMPLEMENTATION`，不进入正式比较。
 
-{_metric_table(aggregates, ['layout.reference_free_overlap', 'layout.reference_free_alignment', 'conservation.page_count', 'conservation.page_dimensions', 'text_layer.searchable', 'text_layer.selectable', 'layout.fixed_image_iou', 'layout.fixed_asset_position', 'defects.final_deterministic_census'])}
+{_metric_table(aggregates, ['layout.reference_free_overlap', 'layout.reference_free_alignment', 'conservation.source_handling_coverage', 'conservation.page_count', 'conservation.page_dimensions', 'text_layer.searchable', 'text_layer.selectable', 'layout.fixed_image_iou', 'layout.fixed_asset_position'])}
+
+`conservation.source_handling_coverage` 使用 T3 coverage sidecar 的元素/连续链 universe，不与 E01 段落级 `source_to_translation` 做 paired delta。四类计数如下：
+
+{source_handling_table}
 
 reference-free 指标只评价目标页面自身的设计几何；source→target IoU/position 只评价不应移动的像素一致资产；reflowed text 不做 source 几何 IoU。上游严格补算覆盖 {baseline_manifest.get('ready_documents')} 个成功文档，缺失 PDF={baseline_manifest.get('missing_documents')}。
+
+### 3.1 PDF 对象级诊断信号
+
+{_metric_table(aggregates, ['defects.final_deterministic_census'])}
+
+`defects.final_deterministic_census` 是 PDF 对象级诊断器，会累计文本对象交叠、抽取顺序变化和文字覆盖图片。它只用于定位可疑页面，`diagnostic_only=true`，不进入正式 paired comparison 或可见缺陷排名；最终可见缺陷以已有 `agent_proxy.page_visual.*` 结果为准。
 
 ## 4. Source 可比性与描述性 paired comparison
 
 {comparable_rows}
 
-{"\n".join(paired_lines)}
+{paired_table}
 
-paired delta 仅在 source identity 门禁通过后生成；standalone T3 主结论不依赖 paired comparison。
+paired delta 仅在 source identity 门禁通过后生成，且表中只呈现 item universe 与计算含义在两臂一致的显式允许指标；standalone T3 主结论不依赖 paired comparison。
 
 ## 5. 接缝、连续链与翻译质量
 
@@ -301,7 +379,7 @@ paired delta 仅在 source identity 门禁通过后生成；standalone T3 主结
 
 ## 7. T3 trace：ArticleIR、分类、TOC/缩进与 drop-cap
 
-{"\n".join(trace_lines)}
+{trace_table}
 
 元素 role 代理评审覆盖={_fmt(role.get('coverage'))}，macro-F1={_fmt(role.get('macro_f1'))}；per-role precision/recall/F1 见 `agent_proxy/agreement.json`。人工 page-kind 决定与无人工决定时的机器诊断分开处理。keep drop-cap 均按 human→candidate→apply→intent→render→final-visible 六层记录，最终可见层来自 A/B/C 代理。
 

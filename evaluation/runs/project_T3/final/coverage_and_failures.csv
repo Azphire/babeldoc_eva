@@ -27,7 +27,7 @@ Courier-en,conservation.formula_placeholder,1,0,0,,0,0,1,0,0
 Courier-en,conservation.page_count,1,1,1,1.0,1,0,0,0,0
 Courier-en,conservation.page_dimensions,8,8,8,1.0,8,0,0,0,0
 Courier-en,conservation.reading_order,123,123,0,0.0,0,0,0,123,0
-Courier-en,conservation.source_to_translation,131,131,131,1.0,131,0,0,0,0
+Courier-en,conservation.source_handling_coverage,147,147,147,1.0,147,0,0,0,0
 Courier-en,defects.final_deterministic_census,8,8,8,1.0,8,0,0,0,0
 Courier-en,glossary.final_pdf_strict_compliance,20,20,20,1.0,20,0,0,0,0
 Courier-en,glossary.loader_delivery,14,14,14,1.0,14,0,0,0,0
@@ -94,7 +94,7 @@ FD-en-v2,conservation.formula_placeholder,1,0,0,,0,0,1,0,0
 FD-en-v2,conservation.page_count,1,1,1,1.0,1,0,0,0,0
 FD-en-v2,conservation.page_dimensions,9,9,9,1.0,9,0,0,0,0
 FD-en-v2,conservation.reading_order,150,150,0,0.0,0,0,0,150,0
-FD-en-v2,conservation.source_to_translation,159,159,159,1.0,159,0,0,0,0
+FD-en-v2,conservation.source_handling_coverage,201,201,201,1.0,201,0,0,0,0
 FD-en-v2,defects.final_deterministic_census,9,9,9,1.0,9,0,0,0,0
 FD-en-v2,glossary.final_pdf_strict_compliance,14,14,14,1.0,14,0,0,0,0
 FD-en-v2,glossary.loader_delivery,5,5,5,1.0,5,0,0,0,0

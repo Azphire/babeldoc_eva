@@ -54,8 +54,8 @@ document,Courier-en,conservation.page_dimensions,project_T3,en-zh,Courier-en,1.0
 document,FD-en-v2,conservation.page_dimensions,project_T3,en-zh,FD-en-v2,1.0,9.0,9.0,9,9,0,1.0
 document,Courier-en,conservation.reading_order,project_T3,en-zh,Courier-en,,,,123,0,123,0.0
 document,FD-en-v2,conservation.reading_order,project_T3,en-zh,FD-en-v2,,,,150,0,150,0.0
-document,Courier-en,conservation.source_to_translation,project_T3,en-zh,Courier-en,0.04580152671755725,6.0,131.0,131,131,0,1.0
-document,FD-en-v2,conservation.source_to_translation,project_T3,en-zh,FD-en-v2,0.025157232704402517,4.0,159.0,159,159,0,1.0
+document,Courier-en,conservation.source_handling_coverage,project_T3,en-zh,Courier-en,0.9387755102040817,138.0,147.0,147,147,0,1.0
+document,FD-en-v2,conservation.source_handling_coverage,project_T3,en-zh,FD-en-v2,0.845771144278607,170.0,201.0,201,201,0,1.0
 document,Courier-en,defects.final_deterministic_census,project_T3,en-zh,Courier-en,45.625,365.0,8.0,8,8,0,1.0
 document,FD-en-v2,defects.final_deterministic_census,project_T3,en-zh,FD-en-v2,24.0,216.0,9.0,9,9,0,1.0
 document,Courier-en,glossary.final_pdf_strict_compliance,project_T3,en->zh,Courier-en,0.55,11.0,20.0,20,20,0,1.0
@@ -76,10 +76,10 @@ document,Courier-en,layout.overlap,project_T3,en-zh,Courier-en,0.001717301261959
 document,FD-en-v2,layout.overlap,project_T3,en-zh,FD-en-v2,0.005395376258949291,0.04855838633054362,9.0,9,9,0,1.0
 document,Courier-en,layout.primary_grid_preservation,project_T3,en-zh,Courier-en,,,,8,0,8,0.0
 document,FD-en-v2,layout.primary_grid_preservation,project_T3,en-zh,FD-en-v2,,,,9,0,9,0.0
-document,Courier-en,layout.reference_free_alignment,project_T3,en-zh,Courier-en,0.005057558496677067,0.040460467973416535,8.0,8,8,0,1.0
-document,FD-en-v2,layout.reference_free_alignment,project_T3,en-zh,FD-en-v2,0.0023900673162470113,0.0215106058462231,9.0,9,9,0,1.0
-document,Courier-en,layout.reference_free_overlap,project_T3,en-zh,Courier-en,0.22502356793060665,1.8001885434448532,8.0,8,8,0,1.0
-document,FD-en-v2,layout.reference_free_overlap,project_T3,en-zh,FD-en-v2,0.4191913100732926,3.772721790659633,9.0,9,9,0,1.0
+document,Courier-en,layout.reference_free_alignment,project_T3,en-zh,Courier-en,0.006046955490947355,0.04837564392757884,8.0,8,8,0,1.0
+document,FD-en-v2,layout.reference_free_alignment,project_T3,en-zh,FD-en-v2,0.0037623116957603395,0.033860805261843055,9.0,9,9,0,1.0
+document,Courier-en,layout.reference_free_overlap,project_T3,en-zh,Courier-en,0.07404369052495144,0.5923495241996115,8.0,8,8,0,1.0
+document,FD-en-v2,layout.reference_free_overlap,project_T3,en-zh,FD-en-v2,0.37763315309212675,3.398698377829141,9.0,9,9,0,1.0
 document,Courier-en,ltcr.cross_page,project_T3,en->zh,Courier-en,1.0,13.0,13.0,7,5,2,0.7142857142857143
 document,FD-en-v2,ltcr.cross_page,project_T3,en->zh,FD-en-v2,1.0,38.0,38.0,1,1,0,1.0
 document,Courier-en,ltcr.document,project_T3,en->zh,Courier-en,1.0,14.0,14.0,7,5,2,0.7142857142857143

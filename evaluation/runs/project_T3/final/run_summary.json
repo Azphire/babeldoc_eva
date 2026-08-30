@@ -111,12 +111,12 @@
     "changed_roots": [],
     "passed": true
   },
-  "ledger_rows": 1624,
+  "ledger_rows": 1682,
   "ledger_status_counts": {
     "NOT_EVALUABLE": 361,
     "N_A_NO_CASE": 44,
     "RUNTIME_FAILED": 16,
-    "SCORED": 1203
+    "SCORED": 1261
   },
   "non_scored_rows": 421,
   "pages": 17,
@@ -132,7 +132,7 @@
     "automated_packets": 16,
     "documents": 2,
     "errors": [],
-    "ledger_rows": 1624,
+    "ledger_rows": 1682,
     "pages": 17,
     "reviewer_tasks": 200,
     "schema_version": 1,

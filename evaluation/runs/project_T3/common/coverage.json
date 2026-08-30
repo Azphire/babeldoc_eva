@@ -53,12 +53,12 @@
     },
     {
       "coverage": 1.0,
-      "eligible": 290,
-      "items": 290,
-      "metric_id": "conservation.source_to_translation",
-      "scored": 290,
+      "eligible": 348,
+      "items": 348,
+      "metric_id": "conservation.source_handling_coverage",
+      "scored": 348,
       "status_counts": {
-        "SCORED": 290
+        "SCORED": 348
       }
     },
     {

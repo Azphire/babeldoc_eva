@@ -3,8 +3,8 @@
 from __future__ import annotations
 
 import hashlib
-import json
 import unicodedata
+from collections import Counter
 from pathlib import Path
 from typing import Any
 
@@ -20,6 +20,7 @@ from evaluation.e01.terminology import evaluate_terms
 from evaluation.e01.terminology import leftmost_longest_occurrences
 from evaluation.e01.terminology import normalize_term_text
 
+from . import atomic_result
 from . import read_json
 from . import write_json
 from .manifest import canonical_sha256
@@ -299,6 +300,139 @@ def _chain_material(document: dict[str, Any], root: Path) -> tuple[list[dict[str
     return seams, {"member_to_unit": member_to_unit, "member_outputs": outputs}
 
 
+def _source_handling_coverage(
+    document: dict[str, Any], root: Path, arm: str, direction: str
+) -> list[dict[str, Any]]:
+    """Adapt the T3 element/continuity-chain coverage sidecar to atomic rows."""
+    document_id = str(document["sample_id"])
+    sidecar = document.get("sidecars", {}).get("demo_coverage", {})
+    path_value = sidecar.get("path") if isinstance(sidecar, dict) else sidecar
+    coverage_source = "demo_coverage.report.json"
+    if not path_value:
+        return [
+            atomic_result(
+                "conservation.source_handling_coverage",
+                arm,
+                document_id,
+                "coverage-sidecar:missing",
+                "NOT_EVALUABLE",
+                reason="demo coverage sidecar path is missing",
+                evidence={
+                    "source_ref": None,
+                    "runtime_source_ref": None,
+                    "translation_owner": None,
+                    "final_status": None,
+                    "coverage_source": coverage_source,
+                    "direction": direction,
+                },
+            )
+        ]
+    path = _root_path(str(path_value), root)
+    if not path.is_file():
+        return [
+            atomic_result(
+                "conservation.source_handling_coverage",
+                arm,
+                document_id,
+                "coverage-sidecar:unreadable",
+                "NOT_EVALUABLE",
+                reason=f"demo coverage sidecar is not readable: {path}",
+                evidence={
+                    "source_ref": None,
+                    "runtime_source_ref": None,
+                    "translation_owner": None,
+                    "final_status": None,
+                    "coverage_source": coverage_source,
+                    "direction": direction,
+                },
+            )
+        ]
+    payload = read_json(path)
+    items = payload.get("items") if isinstance(payload, dict) else None
+    if not isinstance(items, list):
+        return [
+            atomic_result(
+                "conservation.source_handling_coverage",
+                arm,
+                document_id,
+                "coverage-sidecar:invalid-items",
+                "NOT_EVALUABLE",
+                reason="demo coverage sidecar items must be a list",
+                evidence={
+                    "source_ref": None,
+                    "runtime_source_ref": None,
+                    "translation_owner": None,
+                    "final_status": None,
+                    "coverage_source": coverage_source,
+                    "direction": direction,
+                },
+            )
+        ]
+
+    source_refs = [
+        str(item.get("source_ref", "")).strip() if isinstance(item, dict) else ""
+        for item in items
+    ]
+    duplicate_refs = {
+        source_ref
+        for source_ref, count in Counter(source_refs).items()
+        if source_ref and count > 1
+    }
+    valid_values = {
+        "translated": 1,
+        "joint_success": 1,
+        "preserved": 1,
+        "untranslated": 0,
+    }
+    rows: list[dict[str, Any]] = []
+    for index, raw_item in enumerate(items, 1):
+        item = raw_item if isinstance(raw_item, dict) else {}
+        source_ref = source_refs[index - 1] or None
+        final_status = item.get("final_status")
+        evidence = {
+            "source_ref": source_ref,
+            "runtime_source_ref": item.get("runtime_source_ref"),
+            "translation_owner": item.get("translation_owner"),
+            "final_status": final_status,
+            "coverage_source": coverage_source,
+            "direction": direction,
+        }
+        item_id = source_ref or f"coverage-item:missing-source-ref:{index}"
+        reason = None
+        if source_ref is None:
+            reason = "demo coverage item is missing source_ref"
+        elif source_ref in duplicate_refs:
+            item_id = f"{source_ref}:duplicate:{index}"
+            reason = f"duplicate source_ref in demo coverage sidecar: {source_ref}"
+        elif final_status not in valid_values:
+            reason = f"unknown demo coverage final_status: {final_status!r}"
+        if reason is not None:
+            rows.append(
+                atomic_result(
+                    "conservation.source_handling_coverage",
+                    arm,
+                    document_id,
+                    item_id,
+                    "NOT_EVALUABLE",
+                    reason=reason,
+                    evidence=evidence,
+                )
+            )
+        else:
+            rows.append(
+                atomic_result(
+                    "conservation.source_handling_coverage",
+                    arm,
+                    document_id,
+                    item_id,
+                    "SCORED",
+                    valid_values[str(final_status)],
+                    evidence=evidence,
+                )
+            )
+    return rows
+
+
 def evaluate_common(
     manifest: dict[str, Any], comparability: dict[str, Any], runtime_dir: Path
 ) -> list[dict[str, Any]]:
@@ -318,6 +452,7 @@ def evaluate_common(
     source_documents: list[dict[str, Any]] = []
     arm_documents: list[dict[str, Any]] = []
     results: list[dict[str, Any]] = []
+    project_t3 = manifest.get("profile") == "project_t3"
     for document in manifest["documents"]:
         document_id = str(document["sample_id"])
         direction = str(document.get("direction", "en-zh"))
@@ -356,13 +491,24 @@ def evaluate_common(
             arm_document,
             root,
         )
+        filtered_document_results: list[dict[str, Any]] = []
         for row in document_results:
             row["arm"] = arm
             row["evidence"].setdefault("direction", direction)
+            if project_t3 and row["metric_id"] == "conservation.source_to_translation":
+                continue
             if row["metric_id"] in {"layout.overlap", "layout.alignment"}:
                 row["evidence"]["implementation_status"] = "LEGACY_IMPLEMENTATION"
                 row["evidence"]["included_in_formal_comparison"] = False
-        results.extend(document_results)
+            if row["metric_id"] == "defects.final_deterministic_census":
+                row["evidence"]["diagnostic_only"] = True
+                row["evidence"]["included_in_formal_comparison"] = False
+            filtered_document_results.append(row)
+        results.extend(filtered_document_results)
+        if project_t3:
+            results.extend(
+                _source_handling_coverage(document, root, arm, direction)
+            )
 
         terms, term_arm = _term_material(document, root, source_lang, target_lang)
         source_document["terms"] = terms

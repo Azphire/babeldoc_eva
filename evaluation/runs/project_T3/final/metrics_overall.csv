@@ -27,7 +27,7 @@ overall,overall,conservation.formula_placeholder,project_T3,,,,,,0,0,0,
 overall,overall,conservation.page_count,project_T3,,,1.0,2.0,2.0,2,2,0,1.0
 overall,overall,conservation.page_dimensions,project_T3,,,1.0,2.0,2.0,17,17,0,1.0
 overall,overall,conservation.reading_order,project_T3,,,,,,273,0,273,0.0
-overall,overall,conservation.source_to_translation,project_T3,,,0.035479379710979884,0.07095875942195977,2.0,290,290,0,1.0
+overall,overall,conservation.source_handling_coverage,project_T3,,,0.8922733272413443,1.7845466544826887,2.0,348,348,0,1.0
 overall,overall,defects.final_deterministic_census,project_T3,,,34.8125,69.625,2.0,17,17,0,1.0
 overall,overall,glossary.final_pdf_strict_compliance,project_T3,,,0.6764705882352942,23.0,34.0,34,34,0,1.0
 overall,overall,glossary.loader_delivery,project_T3,,,0.9473684210526315,18.0,19.0,19,19,0,1.0
@@ -38,8 +38,8 @@ overall,overall,layout.fixed_asset_position,project_T3,,,1.0,2.0,2.0,32,32,0,1.0
 overall,overall,layout.fixed_image_iou,project_T3,,,0.9999999946965141,1.9999999893930283,2.0,32,32,0,1.0
 overall,overall,layout.overlap,project_T3,,,0.0035563387604543198,0.0071126775209086395,2.0,17,17,0,1.0
 overall,overall,layout.primary_grid_preservation,project_T3,,,,,,17,0,17,0.0
-overall,overall,layout.reference_free_alignment,project_T3,,,0.003723812906462039,0.007447625812924078,2.0,17,17,0,1.0
-overall,overall,layout.reference_free_overlap,project_T3,,,0.3221074390019496,0.6442148780038992,2.0,17,17,0,1.0
+overall,overall,layout.reference_free_alignment,project_T3,,,0.004904633593353847,0.009809267186707694,2.0,17,17,0,1.0
+overall,overall,layout.reference_free_overlap,project_T3,,,0.22583842180853908,0.45167684361707816,2.0,17,17,0,1.0
 overall,overall,ltcr.cross_page,project_T3,,,1.0,51.0,51.0,8,6,2,0.75
 overall,overall,ltcr.document,project_T3,,,1.0,59.0,59.0,8,6,2,0.75
 overall,overall,mid_unit_column_break_rate,project_T3,,,,,,14,0,14,0.0

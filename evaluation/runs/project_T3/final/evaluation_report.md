@@ -17,30 +17,46 @@ PDF 守恒、文本层、固定资产、缺陷、术语 occurrence/strict/LTCR�
 
 ## 3. 严格 reference-free 版面、legacy 差异与 PDF 守恒
 
-正式新指标为 `layout.reference_free_overlap` 与 `layout.reference_free_alignment`。Overlap 对每个元素累加其相对自身面积的所有有向侵占，再只除以 N；旧 `directed_overlap_mean` 除以 N(N-1)。Alignment 对每个元素分别找六个同类轴的最近成本，再取六者最小值后除以 N；旧实现把六轴全部平均。新实现同时纳入非空文本框和去重后的可见图像 occurrence；旧调用只传 target text blocks。旧 `layout.overlap/layout.alignment` 标为 `LEGACY_IMPLEMENTATION`，不进入正式比较。
+正式新指标为 `layout.reference_free_overlap` 与 `layout.reference_free_alignment`。Overlap 对每个元素累加其相对自身面积的所有有向侵占，再只除以 N；旧 `directed_overlap_mean` 除以 N(N-1)。Alignment 对每个元素分别找六个同类轴的最近成本，再取六者最小值后除以 N；旧实现把六轴全部平均。公式没有改变；文本元素改由 PyMuPDF words 重建视觉行和 canonical 文本块，并与按既有规则去重的可见图像 occurrence 一同计分。旧 `layout.overlap/layout.alignment` 标为 `LEGACY_IMPLEMENTATION`，不进入正式比较。
 
 | 文档 | 指标 | 值 | coverage |
 |---|---|---:|---:|
 | Courier-en | conservation.page_count | 1.000000 | 1.000000 |
 | Courier-en | conservation.page_dimensions | 1.000000 | 1.000000 |
-| Courier-en | defects.final_deterministic_census | 45.625000 | 1.000000 |
+| Courier-en | conservation.source_handling_coverage | 0.938776 | 1.000000 |
 | Courier-en | layout.fixed_asset_position | 1.000000 | 1.000000 |
 | Courier-en | layout.fixed_image_iou | 1.000000 | 1.000000 |
-| Courier-en | layout.reference_free_alignment | 0.005058 | 1.000000 |
-| Courier-en | layout.reference_free_overlap | 0.225024 | 1.000000 |
+| Courier-en | layout.reference_free_alignment | 0.006047 | 1.000000 |
+| Courier-en | layout.reference_free_overlap | 0.074044 | 1.000000 |
 | Courier-en | text_layer.searchable | 1.000000 | 1.000000 |
 | Courier-en | text_layer.selectable | 1.000000 | 1.000000 |
 | FD-en-v2 | conservation.page_count | 1.000000 | 1.000000 |
 | FD-en-v2 | conservation.page_dimensions | 1.000000 | 1.000000 |
-| FD-en-v2 | defects.final_deterministic_census | 24.000000 | 1.000000 |
+| FD-en-v2 | conservation.source_handling_coverage | 0.845771 | 1.000000 |
 | FD-en-v2 | layout.fixed_asset_position | 1.000000 | 1.000000 |
 | FD-en-v2 | layout.fixed_image_iou | 1.000000 | 1.000000 |
-| FD-en-v2 | layout.reference_free_alignment | 0.002390 | 1.000000 |
-| FD-en-v2 | layout.reference_free_overlap | 0.419191 | 1.000000 |
+| FD-en-v2 | layout.reference_free_alignment | 0.003762 | 1.000000 |
+| FD-en-v2 | layout.reference_free_overlap | 0.377633 | 1.000000 |
 | FD-en-v2 | text_layer.searchable | 1.000000 | 1.000000 |
 | FD-en-v2 | text_layer.selectable | 1.000000 | 1.000000 |
 
+`conservation.source_handling_coverage` 使用 T3 coverage sidecar 的元素/连续链 universe，不与 E01 段落级 `source_to_translation` 做 paired delta。四类计数如下：
+
+| 文档 | ordinary | joint | preserve | 未处理 | 已处理/总数 |
+|---|---:|---:|---:|---:|---:|
+| Courier-en | 106 | 27 | 5 | 9 | 138/147 (0.938776) |
+| FD-en-v2 | 152 | 6 | 12 | 31 | 170/201 (0.845771) |
+
 reference-free 指标只评价目标页面自身的设计几何；source→target IoU/position 只评价不应移动的像素一致资产；reflowed text 不做 source 几何 IoU。上游严格补算覆盖 12 个成功文档，缺失 PDF=0。
+
+### 3.1 PDF 对象级诊断信号
+
+| 文档 | 指标 | 值 | coverage |
+|---|---|---:|---:|
+| Courier-en | defects.final_deterministic_census | 45.625000 | 1.000000 |
+| FD-en-v2 | defects.final_deterministic_census | 24.000000 | 1.000000 |
+
+`defects.final_deterministic_census` 是 PDF 对象级诊断器，会累计文本对象交叠、抽取顺序变化和文字覆盖图片。它只用于定位可疑页面，`diagnostic_only=true`，不进入正式 paired comparison 或可见缺陷排名；最终可见缺陷以已有 `agent_proxy.page_visual.*` 结果为准。
 
 ## 4. Source 可比性与描述性 paired comparison
 
@@ -49,15 +65,13 @@ reference-free 指标只评价目标页面自身的设计几何；source→targe
 
 | 文档 | 指标 | baseline | T3 | Δ |
 |---|---|---:|---:|---:|
-| Courier-en | layout.reference_free_overlap | 0.003976 | 0.225024 | 0.221047 |
-| Courier-en | layout.reference_free_alignment | 0.005603 | 0.005058 | -0.000545 |
-| FD-en-v2 | layout.reference_free_overlap | 0.315367 | 0.419191 | 0.103824 |
-| FD-en-v2 | layout.reference_free_alignment | 0.003518 | 0.002390 | -0.001128 |
+| Courier-en | layout.reference_free_overlap | 0.093008 | 0.074044 | -0.018964 |
+| Courier-en | layout.reference_free_alignment | 0.007096 | 0.006047 | -0.001049 |
+| FD-en-v2 | layout.reference_free_overlap | 0.358355 | 0.377633 | 0.019278 |
+| FD-en-v2 | layout.reference_free_alignment | 0.005291 | 0.003762 | -0.001529 |
 | Courier-en | conservation.fixed_asset_presence | 1.000000 | 1.000000 | 0.000000 |
 | Courier-en | conservation.page_count | 1.000000 | 1.000000 | 0.000000 |
 | Courier-en | conservation.page_dimensions | 1.000000 | 1.000000 | 0.000000 |
-| Courier-en | conservation.source_to_translation | 0.534351 | 0.045802 | -0.488550 |
-| Courier-en | defects.final_deterministic_census | 6.125000 | 45.625000 | 39.500000 |
 | Courier-en | glossary.final_pdf_strict_compliance | 0.769231 | 0.550000 | -0.219231 |
 | Courier-en | glossary.loader_delivery | 1.000000 | 0.928571 | -0.071429 |
 | Courier-en | glossary.prompt_delivery | 1.000000 | 1.000000 | 0.000000 |
@@ -72,8 +86,6 @@ reference-free 指标只评价目标页面自身的设计几何；source→targe
 | FD-en-v2 | conservation.fixed_asset_presence | 1.000000 | 1.000000 | 0.000000 |
 | FD-en-v2 | conservation.page_count | 1.000000 | 1.000000 | 0.000000 |
 | FD-en-v2 | conservation.page_dimensions | 1.000000 | 1.000000 | 0.000000 |
-| FD-en-v2 | conservation.source_to_translation | 0.553459 | 0.025157 | -0.528302 |
-| FD-en-v2 | defects.final_deterministic_census | 13.444444 | 24.000000 | 10.555556 |
 | FD-en-v2 | glossary.final_pdf_strict_compliance | 0.857143 | 0.857143 | 0.000000 |
 | FD-en-v2 | glossary.loader_delivery | 1.000000 | 1.000000 | 0.000000 |
 | FD-en-v2 | glossary.prompt_delivery | 1.000000 | 1.000000 | 0.000000 |
@@ -86,7 +98,7 @@ reference-free 指标只评价目标页面自身的设计几何；source→targe
 | FD-en-v2 | text_layer.searchable | 1.000000 | 1.000000 | 0.000000 |
 | FD-en-v2 | text_layer.selectable | 1.000000 | 1.000000 | 0.000000 |
 
-paired delta 仅在 source identity 门禁通过后生成；standalone T3 主结论不依赖 paired comparison。
+paired delta 仅在 source identity 门禁通过后生成，且表中只呈现 item universe 与计算含义在两臂一致的显式允许指标；standalone T3 主结论不依赖 paired comparison。
 
 ## 5. 接缝、连续链与翻译质量
 
