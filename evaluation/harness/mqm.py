@@ -25,6 +25,12 @@ TERMINAL_STATUSES = {
     "NOT_STARTED_EXTERNAL_STOP",
     "SUBMISSION_AMBIGUOUS",
 }
+RERUN_INCOMPLETE_STATUSES = {
+    "SUBMISSION_AMBIGUOUS",
+    "NOT_STARTED_EXTERNAL_STOP",
+    "REQUEST_FAILED",
+    "INVALID_RESPONSE",
+}
 
 
 def _usage(completion: Any) -> dict[str, Any] | None:
@@ -37,7 +43,38 @@ def _request_id(value: Any) -> str | None:
     return str(result) if result else None
 
 
-def run(run_dir: Path, model: str) -> dict[str, Any]:
+def _reset_incomplete_items(ledger: dict[str, Any]) -> int:
+    """Reset only explicitly rerunnable terminal items, preserving SCORED rows."""
+    reset_count = 0
+    for item in ledger.get("items", []):
+        if item.get("terminal_status") not in RERUN_INCOMPLETE_STATUSES:
+            continue
+        item["started"] = False
+        item["terminal_status"] = None
+        item["request_id"] = None
+        item["response_path"] = None
+        item["usage"] = None
+        item.pop("failure_type", None)
+        reset_count += 1
+    return reset_count
+
+
+def _score_from_raw(path: Path) -> dict[str, Any]:
+    raw = read_json(path)
+    response = raw.get("response") if isinstance(raw, dict) else None
+    choices = response.get("choices") if isinstance(response, dict) else None
+    if not isinstance(choices, list) or len(choices) != 1:
+        raise ValueError(f"raw response must contain exactly one choice: {path}")
+    message = choices[0].get("message") if isinstance(choices[0], dict) else None
+    content = message.get("content") if isinstance(message, dict) else None
+    if not isinstance(content, str):
+        raise ValueError(f"raw response choice must contain textual content: {path}")
+    return validate_score(json.loads(content))
+
+
+def run(
+    run_dir: Path, model: str, *, rerun_incomplete: bool = False
+) -> dict[str, Any]:
     if model != "gpt-4o":
         raise ValueError("automated MQM reuses the frozen E01 model gpt-4o")
     root = repo_root(run_dir)
@@ -57,7 +94,27 @@ def run(run_dir: Path, model: str) -> dict[str, Any]:
         actual = {str(value["packet_id"]): str(value["packet_sha256"]) for value in ledger.get("items", [])}
         if actual != packet_hashes or ledger.get("model") != model:
             raise ValueError("existing automated MQM ledger does not match packet set/model")
-        if ledger.get("response_lock", {}).get("locked") is True:
+        locked = ledger.get("response_lock", {}).get("locked") is True
+        if rerun_incomplete:
+            previous_counts = dict(
+                ledger.get("response_lock", {}).get("terminal_status_counts", {})
+            )
+            reset_count = _reset_incomplete_items(ledger)
+            if reset_count:
+                ledger["response_lock"] = {
+                    "locked": False,
+                    "reopened_from": "RERUN_INCOMPLETE",
+                    "previous_terminal_status_counts": previous_counts,
+                    "reset_items": reset_count,
+                }
+                write_json(ledger_path, ledger)
+            elif locked:
+                return {
+                    "status": "ALREADY_LOCKED",
+                    "terminal_status_counts": ledger["response_lock"]["terminal_status_counts"],
+                    "started_calls": sum(bool(value.get("started")) for value in ledger["items"]),
+                }
+        elif locked:
             missing_key_stop = bool(api_key) and all(
                 not value.get("started")
                 and value.get("terminal_status") == "NOT_STARTED_EXTERNAL_STOP"
@@ -106,6 +163,13 @@ def run(run_dir: Path, model: str) -> dict[str, Any]:
 
         client = OpenAI(api_key=api_key, max_retries=0)
     scores: dict[str, dict[str, Any]] = {}
+    for item in ledger["items"]:
+        if item.get("terminal_status") != "SCORED":
+            continue
+        response_path = item.get("response_path")
+        if not response_path:
+            raise ValueError(f"SCORED item has no raw response path: {item['packet_id']}")
+        scores[item["packet_id"]] = _score_from_raw(root / str(response_path))
     stop_reason = None if client is not None else "MISSING_API_KEY"
     paths = {path.stem: path for path in packet_files}
     for item in ledger["items"]:
@@ -143,7 +207,7 @@ def run(run_dir: Path, model: str) -> dict[str, Any]:
             item["terminal_status"] = "SUBMISSION_AMBIGUOUS" if failure_type == "NETWORK_OR_TIMEOUT" else "REQUEST_FAILED"
             request_id = getattr(error, "request_id", None)
             item["request_id"] = str(request_id) if request_id else None
-            if shared_stop:
+            if shared_stop and failure_type != "NETWORK_OR_TIMEOUT":
                 stop_reason = failure_type
             write_json(ledger_path, ledger)
             continue
@@ -202,4 +266,8 @@ def run(run_dir: Path, model: str) -> dict[str, Any]:
     }
 
 
-__all__ = ["TERMINAL_STATUSES", "run"]
+__all__ = [
+    "RERUN_INCOMPLETE_STATUSES",
+    "TERMINAL_STATUSES",
+    "run",
+]

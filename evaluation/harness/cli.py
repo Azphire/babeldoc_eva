@@ -35,6 +35,7 @@ def _parser() -> argparse.ArgumentParser:
     automated = subparsers.add_parser("automated-mqm", help="run frozen E01 automated MQM over dynamic packets")
     automated.add_argument("--run", type=Path, required=True)
     automated.add_argument("--model", required=True)
+    automated.add_argument("--rerun-incomplete", action="store_true")
 
     finalize = subparsers.add_parser("finalize", help="merge proxy reviews and build final outputs")
     finalize.add_argument("--run", type=Path, required=True)
@@ -67,7 +68,11 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "prepare":
         result = _prepare(args)
     elif args.command == "automated-mqm":
-        result = run_mqm(args.run.resolve(), args.model)
+        result = run_mqm(
+            args.run.resolve(),
+            args.model,
+            rerun_incomplete=args.rerun_incomplete,
+        )
     elif args.command == "finalize":
         run_dir = args.run.resolve()
         manifest = read_json(run_dir / "input_manifest.json")

@@ -48,6 +48,16 @@ DESCRIPTIVE_E01_COMPARISON_METRICS = (
     "text_layer.selectable",
 )
 
+AUTOMATED_MQM_REPORT_METRICS = (
+    ("automated_mqm.adequacy", "adequacy (0–4)"),
+    ("automated_mqm.fluency", "fluency (0–4)"),
+    ("automated_mqm.coherence", "coherence (0–4)"),
+    ("automated_mqm.penalty", "penalty"),
+    ("automated_mqm.omission_rate", "omission rate"),
+    ("automated_mqm.duplication_rate", "duplication rate"),
+    ("automated_mqm.boundary_break_rate", "boundary-break rate"),
+)
+
 
 def _write_csv(path: Path, rows: list[dict[str, Any]], fields: Iterable[str] | None = None) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -248,6 +258,45 @@ def _source_handling_table(run_dir: Path) -> str:
     return "\n".join(lines)
 
 
+def _automated_mqm_table(aggregates: list[dict[str, Any]]) -> str:
+    metric_ids = {metric_id for metric_id, _ in AUTOMATED_MQM_REPORT_METRICS}
+    rows = [
+        value
+        for value in aggregates
+        if value["level"] == "document" and value["metric_id"] in metric_ids
+    ]
+    index = {
+        (str(value["document_id"]), str(value["metric_id"])): value
+        for value in rows
+    }
+    document_ids = sorted({str(value["document_id"]) for value in rows})
+    lines = [
+        "| 文档 | "
+        + " | ".join(label for _, label in AUTOMATED_MQM_REPORT_METRICS)
+        + " | coverage |",
+        "|---|" + "---:|" * (len(AUTOMATED_MQM_REPORT_METRICS) + 1),
+    ]
+    for document_id in document_ids:
+        metric_rows = [
+            index.get((document_id, metric_id))
+            for metric_id, _ in AUTOMATED_MQM_REPORT_METRICS
+        ]
+        coverages = [
+            float(value["coverage"])
+            for value in metric_rows
+            if value is not None and value.get("coverage") is not None
+        ]
+        lines.append(
+            f"| {document_id} | "
+            + " | ".join(
+                _fmt(value.get("value") if value is not None else None)
+                for value in metric_rows
+            )
+            + f" | {_fmt(min(coverages) if coverages else None)} |"
+        )
+    return "\n".join(lines)
+
+
 def _report(
     run_dir: Path,
     manifest: dict[str, Any],
@@ -315,6 +364,7 @@ def _report(
     failure_counts = Counter(str(value.get("status")) for value in failures)
     role = agreement.get("element_role", {})
     source_handling_table = _source_handling_table(run_dir)
+    automated_mqm_table = _automated_mqm_table(aggregates)
     paired_table = "\n".join(paired_lines)
     trace_table = "\n".join(trace_lines)
     run_status_line = "; ".join(
@@ -369,6 +419,10 @@ paired delta 仅在 source identity 门禁通过后生成，且表中只呈现 i
 
 所有实际应用链都生成一份自动 MQM packet 和一份 A/B 代理 packet；自动结果终态：{dict(sorted(automatic_counts.items()))}。seam capture、member completeness、single-request、ordinary exclusion 和 refill conservation 分开记账，不能用“联合调用成功”替代最终语义质量判断。
 
+自动 MQM 仅评价 T3 当前 16 个实际连续链；其 packet universe 与上游 E01 不完全相同，因此只报告 standalone 结果，不生成伪 paired delta。0–4 分、penalty/发生率与下方 Agent proxy 的 0–100 分分表展示，不合成总分。
+
+{automated_mqm_table}
+
 {_metric_table(aggregates, ['agent_proxy.seam.adequacy', 'agent_proxy.seam.fluency', 'agent_proxy.seam.coherence', 'agent_proxy.seam.omission', 'agent_proxy.seam.duplication', 'agent_proxy.seam.boundary_integrity', 'agent_proxy.seam.mqm', 'agent_proxy.seam.omission_rate', 'agent_proxy.seam.duplication_rate', 'agent_proxy.seam.boundary_break_rate'])}
 
 ## 6. LTCR 与人工术语逐层遵从
@@ -405,7 +459,7 @@ paired delta 仅在 source identity 门禁通过后生成，且表中只呈现 i
 
 ```text
 {prepare_command}
-python -B -m evaluation.harness.cli automated-mqm --run {run_ref} --model gpt-4o
+python -B -m evaluation.harness.cli automated-mqm --run {run_ref} --model gpt-4o --rerun-incomplete
 # 按 agent_proxy/tasks.json 完成 A/B；仅分歧项交 C
 python -B -m evaluation.harness.cli finalize --run {run_ref}
 python -B -m evaluation.harness.cli verify --run {run_ref}
@@ -513,7 +567,7 @@ def finalize(run_dir: Path) -> dict[str, Any]:
                 if manifest.get("profile") == "project_t3"
                 else f"python -B -m evaluation.harness.cli prepare --manifest <manifest.json> --out {run_ref}"
             ),
-            f"python -B -m evaluation.harness.cli automated-mqm --run {run_ref} --model gpt-4o",
+            f"python -B -m evaluation.harness.cli automated-mqm --run {run_ref} --model gpt-4o --rerun-incomplete",
             f"python -B -m evaluation.harness.cli finalize --run {run_ref}",
             f"python -B -m evaluation.harness.cli verify --run {run_ref}",
         ],

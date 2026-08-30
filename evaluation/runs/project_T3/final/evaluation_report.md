@@ -105,7 +105,14 @@ paired delta 仅在 source identity 门禁通过后生成，且表中只呈现 i
 - Courier-en: chains=13，members=27，completeness=1.000000，single-request=1.000000。
 - FD-en-v2: chains=3，members=6，completeness=1.000000，single-request=1.000000。
 
-所有实际应用链都生成一份自动 MQM packet 和一份 A/B 代理 packet；自动结果终态：{'NOT_STARTED_EXTERNAL_STOP': 15, 'SUBMISSION_AMBIGUOUS': 1}。seam capture、member completeness、single-request、ordinary exclusion 和 refill conservation 分开记账，不能用“联合调用成功”替代最终语义质量判断。
+所有实际应用链都生成一份自动 MQM packet 和一份 A/B 代理 packet；自动结果终态：{'SCORED': 16}。seam capture、member completeness、single-request、ordinary exclusion 和 refill conservation 分开记账，不能用“联合调用成功”替代最终语义质量判断。
+
+自动 MQM 仅评价 T3 当前 16 个实际连续链；其 packet universe 与上游 E01 不完全相同，因此只报告 standalone 结果，不生成伪 paired delta。0–4 分、penalty/发生率与下方 Agent proxy 的 0–100 分分表展示，不合成总分。
+
+| 文档 | adequacy (0–4) | fluency (0–4) | coherence (0–4) | penalty | omission rate | duplication rate | boundary-break rate | coverage |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Courier-en | 3.461538 | 3.769231 | 3.615385 | 2.230769 | 0.461538 | 0.000000 | 0.230769 | 1.000000 |
+| FD-en-v2 | 3.666667 | 3.666667 | 3.666667 | 2.000000 | 0.000000 | 0.000000 | 0.333333 | 1.000000 |
 
 | 文档 | 指标 | 值 | coverage |
 |---|---|---:|---:|
@@ -183,17 +190,17 @@ paired delta 仅在 source identity 门禁通过后生成，且表中只呈现 i
 
 ## 9. 自动评分、Agent 代理与一致性
 
-自动 MQM packets=16，终态={'NOT_STARTED_EXTERNAL_STOP': 15, 'SUBMISSION_AMBIGUOUS': 1}。Agent tasks=200，family agreement 见 `agent_proxy/agreement.json`，substantive disagreement 全部交 Reviewer C。代理与自动分数互不提前暴露。
+自动 MQM packets=16，终态={'SCORED': 16}。Agent tasks=200，family agreement 见 `agent_proxy/agreement.json`，substantive disagreement 全部交 Reviewer C。代理与自动分数互不提前暴露。
 
 ## 10. N/A、数据失败、coverage 与限制
 
-最终 ledger 失败/N/A 状态计数={'NOT_EVALUABLE': 361, 'N_A_NO_CASE': 44, 'RUNTIME_FAILED': 16}；明细见 `coverage_and_failures.csv`。主要限制：严格版面指标不评价翻译语义；Agent 结果是代理而非真人；缺少唯一证据时保持 typed N/A，不用 0 填充；自动模型不可用时保留失败原子项而不删除任务。
+最终 ledger 失败/N/A 状态计数={'NOT_EVALUABLE': 361, 'N_A_NO_CASE': 44}；明细见 `coverage_and_failures.csv`。主要限制：严格版面指标不评价翻译语义；Agent 结果是代理而非真人；缺少唯一证据时保持 typed N/A，不用 0 填充；自动模型不可用时保留失败原子项而不删除任务。
 
 ## 11. 实际命令
 
 ```text
 python -B -m evaluation.harness.cli prepare --profile project_t3 --input examples/ci/output_T3 --run-id project_T3 --out evaluation/runs/project_T3
-python -B -m evaluation.harness.cli automated-mqm --run evaluation/runs/project_T3 --model gpt-4o
+python -B -m evaluation.harness.cli automated-mqm --run evaluation/runs/project_T3 --model gpt-4o --rerun-incomplete
 # 按 agent_proxy/tasks.json 完成 A/B；仅分歧项交 C
 python -B -m evaluation.harness.cli finalize --run evaluation/runs/project_T3
 python -B -m evaluation.harness.cli verify --run evaluation/runs/project_T3
