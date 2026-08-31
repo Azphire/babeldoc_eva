@@ -18,6 +18,7 @@ from .final import finalize as finalize_run
 from .manifest import load_and_enrich
 from .manifest import repo_root
 from .mqm import run as run_mqm
+from .mqm_calibration import run as run_mqm_calibration
 from .review import aggregate as aggregate_reviews
 from .verify import verify as verify_run
 
@@ -37,7 +38,15 @@ def _parser() -> argparse.ArgumentParser:
     automated = subparsers.add_parser("automated-mqm", help="run frozen E01 automated MQM over dynamic packets")
     automated.add_argument("--run", type=Path, required=True)
     automated.add_argument("--model", required=True)
+    automated.add_argument("--prompt-version", choices=("v1", "v2"), default="v1")
     automated.add_argument("--rerun-incomplete", action="store_true")
+
+    calibrate = subparsers.add_parser(
+        "mqm-calibrate", help="calibrate the joined-text MQM v2 rubric"
+    )
+    calibrate.add_argument("--prompt-version", choices=("v2",), required=True)
+    calibrate.add_argument("--models", nargs="+", required=True)
+    calibrate.add_argument("--out", type=Path, required=True)
 
     baseline_prepare = subparsers.add_parser(
         "baseline-seam-mqm-prepare",
@@ -52,6 +61,7 @@ def _parser() -> argparse.ArgumentParser:
     )
     baseline_run.add_argument("--run", type=Path, required=True)
     baseline_run.add_argument("--model", required=True)
+    baseline_run.add_argument("--prompt-version", choices=("v1", "v2"), default="v1")
     baseline_run.add_argument("--rerun-incomplete", action="store_true")
 
     finalize = subparsers.add_parser("finalize", help="merge proxy reviews and build final outputs")
@@ -89,7 +99,12 @@ def main(argv: list[str] | None = None) -> int:
             args.run.resolve(),
             args.model,
             rerun_incomplete=args.rerun_incomplete,
+            prompt_version=args.prompt_version,
         )
+    elif args.command == "mqm-calibrate":
+        root = repo_root()
+        output = args.out.resolve() if args.out.is_absolute() else (root / args.out).resolve()
+        result = run_mqm_calibration(output, args.prompt_version, args.models)
     elif args.command == "baseline-seam-mqm-prepare":
         result = prepare_baseline_seam_mqm(
             args.run.resolve(),
@@ -100,6 +115,7 @@ def main(argv: list[str] | None = None) -> int:
             args.run.resolve(),
             args.model,
             rerun_incomplete=args.rerun_incomplete,
+            prompt_version=args.prompt_version,
         )
     elif args.command == "finalize":
         run_dir = args.run.resolve()

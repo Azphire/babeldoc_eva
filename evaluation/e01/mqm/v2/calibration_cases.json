@@ -1,0 +1,114 @@
+{
+  "cases": [
+    {
+      "case_id": "synthetic_good_join",
+      "kind": "good",
+      "packet": {
+        "boundary_kind": "page",
+        "source_language": "en",
+        "source_members": [
+          {"role": "member_1", "text": "The laboratory developed a gel from the plant,"},
+          {"role": "member_2", "text": "and the gel was later patented."}
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {"role": "member_1", "text": "实验室从这种植物中开发出一种凝胶，"},
+          {"role": "member_2", "text": "该凝胶随后获得了专利。"}
+        ]
+      }
+    },
+    {
+      "case_id": "synthetic_minor_awkwardness",
+      "kind": "minor",
+      "packet": {
+        "boundary_kind": "column",
+        "source_language": "en",
+        "source_members": [
+          {"role": "member_1", "text": "The agreement provides training opportunities"},
+          {"role": "member_2", "text": "for local students."}
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {"role": "member_1", "text": "该协议给本地学生提供了"},
+          {"role": "member_2", "text": "培训的机会。"}
+        ]
+      }
+    },
+    {
+      "case_id": "synthetic_major_omission",
+      "kind": "omission",
+      "packet": {
+        "boundary_kind": "column",
+        "source_language": "en",
+        "source_members": [
+          {"role": "member_1", "text": "The programme provides employment opportunities"},
+          {"role": "member_2", "text": "and funding for education."}
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {"role": "member_1", "text": "该项目提供"},
+          {"role": "member_2", "text": "就业机会。"}
+        ]
+      }
+    },
+    {
+      "case_id": "courier_broken_holdout",
+      "kind": "courier_broken",
+      "packet": {
+        "boundary_kind": "page",
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "Not all commercial use of Indigenous knowledge linked to genetic resources constitutes biopiracy; some projects are mutually beneficial. For instance, the Indjalandji-Dhidhanu people in Australia have worked with researchers at the University of Queensland to build upon their Indigenous knowledge of spinifex, a hardy perennial tussock grass tradition- ally used for a variety of purposes. The collaborative research agreement includes provisions for benefit sharing. A spinoff company is now developing medical gels from cellulose nanofibers extracted from spinifex, and a composite material from"
+          },
+          {
+            "role": "member_2",
+            "text": "the grass has been patented. Benefits that have already been shared under the agreement include employment opportunities for First Nations youth and funding for training and educational opportunities for Indigenous Australians."
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "role": "member_1",
+            "text": "并非所有与遗传资源相关的土著知识的商业使用都构成生物剽窃；有些项目是互利的。例如，澳大利亚的Indjalandji-Dhidhanu人就与昆士兰大学的研究人员合作，基于他们对spinifex（一种传统上用于多种用途的耐旱多年生草丛）的土著知识进行研究。该合作研究协议包括利益分享的条款。一家衍生公司目前正在开发从spinifex中提取的纤维素纳米纤维制成的医用凝胶，以及一种复合材料。"
+          },
+          {
+            "role": "member_2",
+            "text": "草地已经被申请了专利。根据协议，已经共享的利益包括为第一民族青年提供的就业机会，以及为澳大利亚原住民提供的培训和教育机会的资金。"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "courier_corrected_holdout",
+      "kind": "courier_corrected",
+      "packet": {
+        "boundary_kind": "page",
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "Not all commercial use of Indigenous knowledge linked to genetic resources constitutes biopiracy; some projects are mutually beneficial. For instance, the Indjalandji-Dhidhanu people in Australia have worked with researchers at the University of Queensland to build upon their Indigenous knowledge of spinifex, a hardy perennial tussock grass tradition- ally used for a variety of purposes. The collaborative research agreement includes provisions for benefit sharing. A spinoff company is now developing medical gels from cellulose nanofibers extracted from spinifex, and a composite material from"
+          },
+          {
+            "role": "member_2",
+            "text": "the grass has been patented. Benefits that have already been shared under the agreement include employment opportunities for First Nations youth and funding for training and educational opportunities for Indigenous Australians."
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "role": "member_1",
+            "text": "并非所有与遗传资源相关的土著知识的商业使用都构成生物盗窃；一些项目是互利的。例如，澳大利亚的印贾兰吉-迪迪哈努人民与昆士兰大学的研究人员合作，基于他们对尖叶草的土著知识进行研究，尖叶草是一种耐旱的多年生丛生草，传统上用于多种用途。该合作研究协议包括利益分享的条款。现在，一家衍生公司正在开发从尖叶草提取的纤维素纳米纤维"
+          },
+          {
+            "role": "member_2",
+            "text": "制成的医疗凝胶，并且该草的复合材料已获得专利。根据协议，已经分享的利益包括为第一民族青年提供的就业机会以及为土著澳大利亚人提供的培训和教育机会的资金。"
+          }
+        ]
+      }
+    }
+  ],
+  "schema_version": 1
+}

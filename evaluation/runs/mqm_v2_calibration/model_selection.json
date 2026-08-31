@@ -1,0 +1,38 @@
+{
+  "calibration_cases_path": "evaluation/e01/mqm/v2/calibration_cases.json",
+  "calibration_cases_sha256": "cee1b437a063cd795c60a34a8e2bc9b54e73b00e263a8697d88c2e39f2fa0f26",
+  "models": [
+    {
+      "expectation_failures": {
+        "courier_broken_holdout": [
+          "adequacy must be <=2"
+        ]
+      },
+      "model": "gpt-4o",
+      "parameters": {
+        "max_retries": 0,
+        "max_tokens": 1200,
+        "temperature": 0
+      },
+      "status": "REJECTED"
+    },
+    {
+      "expectation_failures": {},
+      "model": "gpt-5.6-luna",
+      "parameters": {
+        "max_completion_tokens": 1200,
+        "max_retries": 0,
+        "reasoning_effort": "medium"
+      },
+      "status": "SELECTED"
+    }
+  ],
+  "prompt_path": "evaluation/e01/mqm/v2/prompt.txt",
+  "prompt_sha256": "a2fa7326ed8632a5c96389e9323a7d373a8505aff05ff3d70beb53a08a71433f",
+  "prompt_version": "v2",
+  "response_schema_path": "evaluation/e01/mqm/response_schema.json",
+  "response_schema_sha256": "b3ad4e837a60ee377c89194d922cf7b019261b0f500faecd097374a987c0e426",
+  "schema_version": 1,
+  "selected_model": "gpt-5.6-luna",
+  "status": "PASS"
+}

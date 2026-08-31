@@ -1,10 +1,12 @@
-"""Dynamic single-call automated MQM using the frozen E01 prompt and schema."""
+"""Dynamic single-call automated MQM with versioned prompts and model configs."""
 
 from __future__ import annotations
 
 import json
 import os
 from collections import Counter
+from collections.abc import Callable
+from copy import deepcopy
 from pathlib import Path
 from typing import Any
 
@@ -17,6 +19,16 @@ from . import write_json
 from . import write_jsonl
 from .manifest import repo_root
 from .manifest import sha256_file
+from .mqm_input import build_judge_input
+
+MODEL_PARAMETERS = {
+    "gpt-4o": {"temperature": 0, "max_tokens": 1200, "max_retries": 0},
+    "gpt-5.6-luna": {
+        "reasoning_effort": "medium",
+        "max_completion_tokens": 1200,
+        "max_retries": 0,
+    },
+}
 
 TERMINAL_STATUSES = {
     "SCORED",
@@ -59,7 +71,72 @@ def _reset_incomplete_items(ledger: dict[str, Any]) -> int:
     return reset_count
 
 
-def _score_from_raw(path: Path) -> dict[str, Any]:
+def model_parameters(model: str) -> dict[str, Any]:
+    """Return the frozen API configuration for a supported judge model."""
+    if model not in MODEL_PARAMETERS:
+        raise ValueError(f"unsupported MQM model: {model}")
+    return deepcopy(MODEL_PARAMETERS[model])
+
+
+def completion_parameters(model: str) -> dict[str, Any]:
+    """Return request parameters; client-only retry configuration is omitted."""
+    parameters = model_parameters(model)
+    parameters.pop("max_retries")
+    return parameters
+
+
+def validate_score_v2(value: Any) -> dict[str, Any]:
+    """Validate the v1 schema plus MQM v2 response consistency rules."""
+    score = validate_score(value)
+    errors = score["errors"]
+    flags = (score["omission"], score["duplication"], score["boundary_break"])
+    perfect = all(score[name] == 4 for name in ("adequacy", "fluency", "coherence"))
+    if not errors and not perfect:
+        raise ValueError("a score below 4 requires at least one error")
+    if not errors and any(flags):
+        raise ValueError("a true flag requires at least one error")
+    error_types = [str(error["type"]).lower() for error in errors]
+    if score["boundary_break"] and not any(
+        value.startswith("seam/") or "boundary" in value for value in error_types
+    ):
+        raise ValueError("boundary_break requires a seam/ or boundary error type")
+    if score["omission"] and not any("omission" in value for value in error_types):
+        raise ValueError("omission requires an omission error type")
+    return score
+
+
+def create_completion(
+    client: Any,
+    model: str,
+    prompt: str,
+    schema: dict[str, Any],
+    judge_input: dict[str, Any],
+) -> Any:
+    """Make one strict Structured Outputs Chat Completions request."""
+    return client.chat.completions.create(
+        model=model,
+        messages=[
+            {"role": "system", "content": prompt},
+            {
+                "role": "user",
+                "content": json.dumps(judge_input, ensure_ascii=False, sort_keys=True),
+            },
+        ],
+        response_format={
+            "type": "json_schema",
+            "json_schema": {
+                "name": "seam_mqm_evaluation",
+                "strict": True,
+                "schema": schema,
+            },
+        },
+        **completion_parameters(model),
+    )
+
+
+def _score_from_raw(
+    path: Path, validator: Callable[[Any], dict[str, Any]]
+) -> dict[str, Any]:
     raw = read_json(path)
     response = raw.get("response") if isinstance(raw, dict) else None
     choices = response.get("choices") if isinstance(response, dict) else None
@@ -69,7 +146,7 @@ def _score_from_raw(path: Path) -> dict[str, Any]:
     content = message.get("content") if isinstance(message, dict) else None
     if not isinstance(content, str):
         raise ValueError(f"raw response choice must contain textual content: {path}")
-    return validate_score(json.loads(content))
+    return validator(json.loads(content))
 
 
 def _run_packet_set(
@@ -80,15 +157,22 @@ def _run_packet_set(
     output_dir: Path,
     ledger_path: Path,
     rerun_incomplete: bool = False,
+    prompt_version: str = "v1",
 ) -> dict[str, Any]:
-    """Run the frozen MQM contract over an explicitly selected packet set."""
-    if model != "gpt-4o":
-        raise ValueError("automated MQM reuses the frozen E01 model gpt-4o")
+    """Run one MQM contract over an explicitly selected packet set."""
     root = repo_root(run_dir)
+    parameters = model_parameters(model)
+    if prompt_version == "v1":
+        prompt_path = root / "evaluation/e01/mqm/prompt.txt"
+        validator = validate_score
+    elif prompt_version == "v2":
+        prompt_path = root / "evaluation/e01/mqm/v2/prompt.txt"
+        validator = validate_score_v2
+    else:
+        raise ValueError(f"unsupported MQM prompt version: {prompt_version}")
     packet_files = sorted(packet_dir.glob("*.json"))
     if not packet_files:
         raise ValueError(f"automated MQM packet directory is empty: {packet_dir}")
-    prompt_path = root / "evaluation/e01/mqm/prompt.txt"
     schema_path = root / "evaluation/e01/mqm/response_schema.json"
     prompt = prompt_path.read_text(encoding="utf-8")
     schema = read_json(schema_path)
@@ -97,8 +181,20 @@ def _run_packet_set(
     if ledger_path.exists():
         ledger = read_json(ledger_path)
         actual = {str(value["packet_id"]): str(value["packet_sha256"]) for value in ledger.get("items", [])}
-        if actual != packet_hashes or ledger.get("model") != model:
-            raise ValueError("existing automated MQM ledger does not match packet set/model")
+        expected_metadata = {
+            "model": model,
+            "prompt_path": prompt_path.relative_to(root).as_posix(),
+            "prompt_sha256": sha256_file(prompt_path),
+            "response_schema_path": schema_path.relative_to(root).as_posix(),
+            "response_schema_sha256": sha256_file(schema_path),
+            "parameters": parameters,
+        }
+        if actual != packet_hashes or any(
+            ledger.get(name) != value for name, value in expected_metadata.items()
+        ):
+            raise ValueError(
+                "existing automated MQM ledger does not match packet set, prompt, schema, model, or parameters"
+            )
         locked = ledger.get("response_lock", {}).get("locked") is True
         if rerun_incomplete:
             previous_counts = dict(
@@ -142,11 +238,11 @@ def _run_packet_set(
             "schema_version": 1,
             "run_id": run_dir.name,
             "model": model,
-            "prompt_path": "evaluation/e01/mqm/prompt.txt",
+            "prompt_path": prompt_path.relative_to(root).as_posix(),
             "prompt_sha256": sha256_file(prompt_path),
-            "response_schema_path": "evaluation/e01/mqm/response_schema.json",
+            "response_schema_path": schema_path.relative_to(root).as_posix(),
             "response_schema_sha256": sha256_file(schema_path),
-            "parameters": {"temperature": 0, "max_tokens": 1200, "max_retries": 0},
+            "parameters": parameters,
             "response_lock": {"locked": False},
             "items": [
                 {
@@ -166,7 +262,7 @@ def _run_packet_set(
     if api_key:
         from openai import OpenAI
 
-        client = OpenAI(api_key=api_key, max_retries=0)
+        client = OpenAI(api_key=api_key, max_retries=parameters["max_retries"])
     scores: dict[str, dict[str, Any]] = {}
     for item in ledger["items"]:
         if item.get("terminal_status") != "SCORED":
@@ -174,7 +270,9 @@ def _run_packet_set(
         response_path = item.get("response_path")
         if not response_path:
             raise ValueError(f"SCORED item has no raw response path: {item['packet_id']}")
-        scores[item["packet_id"]] = _score_from_raw(root / str(response_path))
+        scores[item["packet_id"]] = _score_from_raw(
+            root / str(response_path), validator
+        )
     stop_reason = None if client is not None else "MISSING_API_KEY"
     paths = {path.stem: path for path in packet_files}
     for item in ledger["items"]:
@@ -189,23 +287,10 @@ def _run_packet_set(
         item["started"] = True
         write_json(ledger_path, ledger)
         try:
-            completion = client.chat.completions.create(
-                model=model,
-                messages=[
-                    {"role": "system", "content": prompt},
-                    {"role": "user", "content": json.dumps(packet, ensure_ascii=False, sort_keys=True)},
-                ],
-                response_format={
-                    "type": "json_schema",
-                    "json_schema": {
-                        "name": "seam_mqm_evaluation",
-                        "strict": True,
-                        "schema": schema,
-                    },
-                },
-                temperature=0,
-                max_tokens=1200,
+            judge_input = (
+                build_judge_input(packet) if prompt_version == "v2" else packet
             )
+            completion = create_completion(client, model, prompt, schema, judge_input)
         except Exception as error:
             failure_type, shared_stop = _failure_kind(error)
             item["failure_type"] = failure_type
@@ -229,7 +314,7 @@ def _run_packet_set(
             choices = completion.choices
             if len(choices) != 1 or not isinstance(choices[0].message.content, str):
                 raise ValueError("response must contain exactly one textual choice")
-            score = validate_score(json.loads(choices[0].message.content))
+            score = validator(json.loads(choices[0].message.content))
         except (ValueError, TypeError, json.JSONDecodeError):
             item["terminal_status"] = "INVALID_RESPONSE"
             item["failure_type"] = "INVALID_RESPONSE"
@@ -272,7 +357,11 @@ def _run_packet_set(
 
 
 def run(
-    run_dir: Path, model: str, *, rerun_incomplete: bool = False
+    run_dir: Path,
+    model: str,
+    *,
+    rerun_incomplete: bool = False,
+    prompt_version: str = "v1",
 ) -> dict[str, Any]:
     root = repo_root(run_dir)
     return _run_packet_set(
@@ -282,11 +371,17 @@ def run(
         output_dir=run_dir / "automated_judge",
         ledger_path=root / ".runtime/evaluation" / run_dir.name / "automated_mqm_run.json",
         rerun_incomplete=rerun_incomplete,
+        prompt_version=prompt_version,
     )
 
 
 __all__ = [
+    "MODEL_PARAMETERS",
     "RERUN_INCOMPLETE_STATUSES",
     "TERMINAL_STATUSES",
+    "completion_parameters",
+    "create_completion",
+    "model_parameters",
     "run",
+    "validate_score_v2",
 ]

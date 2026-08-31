@@ -853,7 +853,13 @@ def aggregate(run_dir: Path) -> dict[str, Any]:
     }
 
 
-def run(run_dir: Path, model: str, *, rerun_incomplete: bool = False) -> dict[str, Any]:
+def run(
+    run_dir: Path,
+    model: str,
+    *,
+    rerun_incomplete: bool = False,
+    prompt_version: str = "v1",
+) -> dict[str, Any]:
     run_dir = run_dir.resolve()
     root = repo_root(run_dir)
     output_dir = run_dir / "baseline_same_seams"
@@ -867,6 +873,7 @@ def run(run_dir: Path, model: str, *, rerun_incomplete: bool = False) -> dict[st
         / run_dir.name
         / "baseline_same_seams_mqm_run.json",
         rerun_incomplete=rerun_incomplete,
+        prompt_version=prompt_version,
     )
     if result["status"] in {"COMPLETE", "ALREADY_LOCKED"}:
         paired = aggregate(run_dir)
