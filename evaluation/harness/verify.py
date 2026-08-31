@@ -95,6 +95,23 @@ def verify(run_dir: Path) -> list[str]:
             errors.append("page-kind decision accounting must total 1")
         if sum(int(value.get("decision_counts", {}).get("drop_caps", 0)) for value in documents) != 4:
             errors.append("drop-cap decision accounting must total 4")
+    if manifest.get("profile") == "project_t4":
+        if manifest.get("discovered_documents") != 5:
+            errors.append("project_t4 must inventory exactly five local sample directories")
+        if len(documents) != 3:
+            errors.append("project_t4 evaluated manifest must contain three documents")
+        excluded = manifest.get("excluded_documents", [])
+        if len(excluded) != 2 or any(value.get("status") != "NO_CHAIN" for value in excluded):
+            errors.append("project_t4 must record exactly two NO_CHAIN exclusions")
+        for relative in (
+            "automated_judge/provenance.json",
+            "baseline_same_seams/provenance.json",
+            "final/mqm_T4_detailed.md",
+            "baseline_same_seams/mqm_baseline_detailed.md",
+            "baseline_same_seams/mqm_paired_comparison.md",
+        ):
+            if not (run_dir / relative).is_file():
+                errors.append(f"missing project_t4 output: {relative}")
 
     common = read_jsonl(run_dir / "common/item_results.jsonl")
     errors.extend(validate_results(common, arm))
@@ -141,6 +158,10 @@ def verify(run_dir: Path) -> list[str]:
 
     chain_docs = read_json(run_dir / "project_trace/chain_metrics.json")["documents"]
     applied_chains = sum(int(value.get("chains", 0)) for value in chain_docs)
+    if manifest.get("profile") == "project_t4" and any(
+        int(value.get("chains", 0)) < 1 for value in chain_docs
+    ):
+        errors.append("every evaluated project_t4 document must have at least one chain")
     tasks = read_json(run_dir / "agent_proxy/tasks.json")
     task_rows = tasks.get("tasks", [])
     positive_ids = {str(value["packet_id"]) for value in task_rows if value.get("family") == "positive_seam_mqm"}
@@ -153,6 +174,22 @@ def verify(run_dir: Path) -> list[str]:
     legal_auto = {"SCORED", "INVALID_RESPONSE", "REQUEST_FAILED", "NOT_STARTED_EXTERNAL_STOP", "SUBMISSION_AMBIGUOUS"}
     if any(value.get("terminal_status") not in legal_auto for value in automated):
         errors.append("automated MQM contains an illegal terminal status")
+    if manifest.get("profile") == "project_t4":
+        if len(automated) != applied_chains or any(
+            value.get("terminal_status") != "SCORED" for value in automated
+        ):
+            errors.append(
+                f"project_t4 automated MQM must contain {applied_chains}/{applied_chains} SCORED rows"
+            )
+        arm_provenance = read_json(run_dir / "automated_judge/provenance.json")
+        baseline_provenance = read_json(run_dir / "baseline_same_seams/provenance.json")
+        if arm_provenance != baseline_provenance:
+            errors.append("project_t4 and baseline MQM provenance differ")
+        if arm_provenance.get("prompt_version") != "v2":
+            errors.append("project_t4 MQM must use prompt v2")
+        selection = arm_provenance.get("model_selection") or {}
+        if not selection.get("sha256") or selection.get("selected_model") != arm_provenance.get("model"):
+            errors.append("project_t4 MQM provenance does not match frozen model selection")
     errors.extend(validate_baseline_same_seams(run_dir))
 
     for role in ("A", "B"):
@@ -218,7 +255,7 @@ def verify(run_dir: Path) -> list[str]:
         errors.append("generic two-PDF manifest smoke failed: " + "; ".join(smoke_errors))
 
     protection: dict[str, Any] | None = None
-    if manifest.get("profile") == "project_t3":
+    if manifest.get("profile") in {"project_t3", "project_t4"}:
         before = read_json(run_dir / "input_protection_before.json")
         protected_roots = tuple(str(value) for value in before.get("roots", {}))
         after = protected_snapshot(root, protected_roots)
@@ -231,6 +268,39 @@ def verify(run_dir: Path) -> list[str]:
         protection = {"changed_roots": changed, "passed": not changed}
         if changed:
             errors.append(f"protected inputs/evidence changed: {changed}")
+
+    if manifest.get("profile") == "project_t4":
+        forbidden: list[str] = []
+        for path in (
+            run_dir / "comparison/paired_rows.json",
+            run_dir / "comparison/paired_descriptive.csv",
+            run_dir / "final/evaluation_report.md",
+            run_dir / "final/run_summary.json",
+        ):
+            if path.is_file() and "project_T3_value" in path.read_text(encoding="utf-8"):
+                forbidden.append(path.relative_to(run_dir).as_posix())
+        if forbidden:
+            errors.append(f"project_t4 outputs contain project_T3_value: {forbidden}")
+        baseline_summary = read_json(run_dir / "baseline_same_seams/summary.json")
+        expected_members = sum(int(value.get("members", 0)) for value in chain_docs)
+        if baseline_summary.get("mapping", {}).get("mapped_members") != expected_members:
+            errors.append("project_t4 baseline mapping coverage is incomplete")
+        for relative in (
+            "final/mqm_T4_detailed.md",
+            "baseline_same_seams/mqm_baseline_detailed.md",
+            "baseline_same_seams/mqm_paired_comparison.md",
+        ):
+            text = (run_dir / relative).read_text(encoding="utf-8")
+            if text.count("\n### ") != applied_chains:
+                errors.append(
+                    f"{relative} seam sections={text.count(chr(10) + '### ')}, expected={applied_chains}"
+                )
+        detail = (run_dir / "final/mqm_T4_detailed.md").read_text(encoding="utf-8")
+        baseline_detail = (run_dir / "baseline_same_seams/mqm_baseline_detailed.md").read_text(encoding="utf-8")
+        for name, text in (("T4", detail), ("baseline", baseline_detail)):
+            for marker in ("原文：", "拼接译文：", "adequacy=", "penalty=", "Flags：", "errors"):
+                if marker not in text and not (marker == "errors" and "错误：" in text):
+                    errors.append(f"{name} MQM detail is missing {marker}")
 
     smokes = {
         "schema_version": 1,

@@ -1,0 +1,869 @@
+{
+  "arm": "project_T4",
+  "documents": [
+    {
+      "decision_match_status": "MATCH",
+      "decision_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "document_id": "Courier-en",
+      "eligible_occurrence_decisions": 12,
+      "hitl_decisions_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "rates": {
+        "decision_delivery": 0.9285714285714286,
+        "final_strict": 0.3333333333333333,
+        "raw_strict": 0.8333333333333334
+      },
+      "rows": [
+        {
+          "actual_applied_target": "马塞洛·席尔瓦·德·索萨",
+          "authority": "root_decisions",
+          "current_expected_target": "马塞洛·席尔瓦·德·索萨",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 2,
+          "raw_candidates": [
+            "马塞洛·席尔瓦·德·索萨",
+            "马塞洛·席尔瓦·德·索萨"
+          ],
+          "raw_match_count": 2,
+          "raw_strict": 1,
+          "source": "Marcelo Silva de Sousa",
+          "source_occurrences": 2,
+          "source_pages": [
+            1,
+            5
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:001",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "拉吉波伊瓦·谢雷尔·杰克逊",
+          "authority": "root_decisions",
+          "current_expected_target": "拉吉波伊瓦·谢雷尔·杰克逊",
+          "decision_present": true,
+          "final_match_count": 2,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "拉吉波伊瓦·谢雷尔·杰克逊"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 0,
+          "source": "Lagipoiva Cherelle Jackson",
+          "source_occurrences": 2,
+          "source_pages": [
+            1,
+            2
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:002",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "丹尼尔·罗宾逊",
+          "authority": "root_decisions",
+          "current_expected_target": "丹尼尔·罗宾逊",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 2,
+          "raw_candidates": [
+            "丹尼尔·罗宾逊 和 大卫·杰斐逊",
+            "丹尼尔·罗宾逊"
+          ],
+          "raw_match_count": 2,
+          "raw_strict": 1,
+          "source": "Daniel Robinson",
+          "source_occurrences": 2,
+          "source_pages": [
+            1,
+            7
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:003",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "大卫·杰斐逊",
+          "authority": "root_decisions",
+          "current_expected_target": "大卫·杰斐逊",
+          "decision_present": true,
+          "final_match_count": 2,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 2,
+          "raw_candidates": [
+            "丹尼尔·罗宾逊 和 大卫·杰斐逊",
+            "大卫·杰斐逊"
+          ],
+          "raw_match_count": 2,
+          "raw_strict": 1,
+          "source": "David Jefferson",
+          "source_occurrences": 2,
+          "source_pages": [
+            1,
+            7
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:004",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "联合国教科文组织《信使》",
+          "authority": "root_decisions",
+          "current_expected_target": "联合国教科文组织《信使》",
+          "decision_present": true,
+          "final_match_count": 4,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "{v1}联合国教科文组织《信使》 {v2}<style id='3'>2026年1月至3月</style>"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 0,
+          "source": "The UNESCO Courier",
+          "source_occurrences": 5,
+          "source_pages": [
+            2,
+            4,
+            6,
+            7
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:005",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "联合国教科文组织《信使》",
+          "authority": "root_decisions",
+          "current_expected_target": "联合国教科文组织《信使》",
+          "decision_present": true,
+          "final_match_count": 4,
+          "final_strict": null,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 0,
+          "raw_candidates": [],
+          "raw_match_count": 0,
+          "raw_strict": null,
+          "source": "CourierT H E UNESCO",
+          "source_occurrences": 0,
+          "source_pages": [],
+          "source_status": "ABSENT_FROM_SOURCE",
+          "term_id": "term:006",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "杨沙",
+          "authority": "root_decisions",
+          "current_expected_target": "杨沙",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "杨沙和杜俊志"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Yang Sha",
+          "source_occurrences": 1,
+          "source_pages": [
+            1
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:007",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "杜俊志",
+          "authority": "root_decisions",
+          "current_expected_target": "杜俊志",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "杨沙和杜俊志"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Du Junzhi",
+          "source_occurrences": 1,
+          "source_pages": [
+            1
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:008",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "西斯科·阿瓦拉",
+          "authority": "root_decisions",
+          "current_expected_target": "西斯科·阿瓦拉",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "西斯科·阿瓦拉"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Sisco Auala",
+          "source_occurrences": 1,
+          "source_pages": [
+            1
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:009",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "安娜·罗霍宁",
+          "authority": "root_decisions",
+          "current_expected_target": "安娜·罗霍宁",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "安娜·罗霍宁"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Anna Ruohonen",
+          "source_occurrences": 1,
+          "source_pages": [
+            1
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:010",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "吉姆·艾尔-哈利利",
+          "authority": "root_decisions",
+          "current_expected_target": "吉姆·艾尔-哈利利",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "吉姆·艾尔-哈利利"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Jim Al-Khalili",
+          "source_occurrences": 1,
+          "source_pages": [
+            1
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:011",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "奇玛曼达·恩戈兹·阿迪契",
+          "authority": "root_decisions",
+          "current_expected_target": "奇玛曼达·恩戈兹·阿迪契",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "与奇玛曼达·恩戈兹·阿迪契的访谈"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Chimamanda Ngozi Adichie",
+          "source_occurrences": 1,
+          "source_pages": [
+            1
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:012",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "奥拉·马雷克-马丁内斯",
+          "authority": "root_decisions",
+          "current_expected_target": "奥拉·马雷克-马丁内斯",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "与奥拉·马雷克-马丁内斯的访谈"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Ora Marek-Martinez",
+          "source_occurrences": 1,
+          "source_pages": [
+            1
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:013",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": null,
+          "authority": "root_decisions",
+          "current_expected_target": "卡特琳娜·马尔可洛娃",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": null,
+          "glossary_freeze_contains": false,
+          "hitl_skip_reason": "absent_from_source",
+          "hitl_status": "SKIPPED",
+          "prompt_delivery_hits": 0,
+          "raw_candidates": [],
+          "raw_match_count": 0,
+          "raw_strict": null,
+          "source": "Katerina Markelova",
+          "source_occurrences": 0,
+          "source_pages": [],
+          "source_status": "ABSENT_FROM_SOURCE",
+          "term_id": "term:014",
+          "variant_review_required": false
+        }
+      ],
+      "status": "SCORED",
+      "term_decisions": 14
+    },
+    {
+      "decision_match_status": "MATCH",
+      "decision_sha256": "c15c46cd23455a0facff1912451bb1cc1263b1d9b390d96a32d402e2f638e17a",
+      "document_id": "FD-en-v2",
+      "eligible_occurrence_decisions": 5,
+      "hitl_decisions_sha256": "c15c46cd23455a0facff1912451bb1cc1263b1d9b390d96a32d402e2f638e17a",
+      "rates": {
+        "decision_delivery": 1.0,
+        "final_strict": 0.6,
+        "raw_strict": 0.8
+      },
+      "rows": [
+        {
+          "actual_applied_target": "二号公报",
+          "authority": "root_decisions",
+          "current_expected_target": "二号公报",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "二号公报"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "2communiqué",
+          "source_occurrences": 1,
+          "source_pages": [
+            5
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:001",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "F&D",
+          "authority": "root_decisions",
+          "current_expected_target": "F&D",
+          "decision_present": true,
+          "final_match_count": 10,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 9,
+          "raw_candidates": [
+            "F&D",
+            "F&D",
+            "F&D",
+            "F&D",
+            "F&D",
+            "<style id='1'>F&D </style>标题",
+            "新钞票将在2030年之后才会流通，届时将进行更多的开发和安全特性的整合。中央银行对F&D表示：“安全元素和制造过程变得越来越复杂。”开发新系列“提供了更多改善钞票的机会，无论是在安全性、功能性还是图形设计方面。”",
+            "<style id='1'>大多数国家已经停止发行大额钞票，因为这些钞票主要被视为促进洗钱和逃税的工具。欧洲中央银行在2019年停止发行新的500欧元钞票。但是，根据瑞士国家银行的支付方式调查，约四分之一的受访者在过去两年中报告拥有1,000法郎的钞票，主要用于支付，而不是储存价值。瑞士国家银行表示：“当前的面额已经证明是可靠的，从今天的角度来看，因此应该保留。”</style> F&D",
+            "© 2026 年国际货币基金组织。保留所有权利。要复制任何 F&D 内容，请通过在线表单（imf.org/external/terms.htm）提交请求，或通过电子邮件发送至 copyright@ IMF.org。商业用途的许可也可以通过版权清除中心（copyright.com）以名义费用获得。"
+          ],
+          "raw_match_count": 9,
+          "raw_strict": 0,
+          "source": "F&D",
+          "source_occurrences": 10,
+          "source_pages": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:002",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "香（凡妮莎）·黎",
+          "authority": "root_decisions",
+          "current_expected_target": "香（凡妮莎）·黎",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "香（凡妮莎）·黎"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Huong (Vanessa) Le",
+          "source_occurrences": 1,
+          "source_pages": [
+            5
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:003",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "报头",
+          "authority": "root_decisions",
+          "current_expected_target": "报头",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "报头"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Masthead",
+          "source_occurrences": 1,
+          "source_pages": [
+            5
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:004",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "S·M·阿里·阿巴斯",
+          "authority": "root_decisions",
+          "current_expected_target": "S·M·阿里·阿巴斯",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "S·M·阿里·阿巴斯"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "S M Ali Abbas",
+          "source_occurrences": 1,
+          "source_pages": [
+            5
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:005",
+          "variant_review_required": false
+        }
+      ],
+      "status": "SCORED",
+      "term_decisions": 5
+    },
+    {
+      "decision_match_status": "MATCH",
+      "decision_sha256": "d23fcaada0b4b80cf50af8bb74d1d93a5eb810cdaaff040fd18fad841b3254b6",
+      "document_id": "ITU-zh",
+      "eligible_occurrence_decisions": 10,
+      "hitl_decisions_sha256": "d23fcaada0b4b80cf50af8bb74d1d93a5eb810cdaaff040fd18fad841b3254b6",
+      "rates": {
+        "decision_delivery": 0.8181818181818182,
+        "final_strict": 0.7,
+        "raw_strict": 0.8
+      },
+      "rows": [
+        {
+          "actual_applied_target": null,
+          "authority": "root_decisions",
+          "current_expected_target": "ITU News Magazine",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": false,
+          "hitl_skip_reason": "absent_from_source",
+          "hitl_status": "SKIPPED",
+          "prompt_delivery_hits": 0,
+          "raw_candidates": [],
+          "raw_match_count": 0,
+          "raw_strict": 0,
+          "source": "国际电联新闻杂志",
+          "source_occurrences": 7,
+          "source_pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:001",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "the ITU Radiocommunication Bureau",
+          "authority": "root_decisions",
+          "current_expected_target": "the ITU Radiocommunication Bureau",
+          "decision_present": true,
+          "final_match_count": 5,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 4,
+          "raw_candidates": [
+            "Director of the ITU Radiocommunication Bureau",
+            "Director of the ITU Radiocommunication Bureau",
+            "Director Mario {v1} Maniewicz of the ITU Radiocommunication Bureau (speech delivered at the opening ceremony of WRC-19)",
+            "Director Mario {v1} Maniewicz of the ITU Radiocommunication Bureau"
+          ],
+          "raw_match_count": 4,
+          "raw_strict": 1,
+          "source": "国际电联无线电通信局",
+          "source_occurrences": 4,
+          "source_pages": [
+            2,
+            3,
+            6
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:002",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "ITU",
+          "authority": "root_decisions",
+          "current_expected_target": "ITU",
+          "decision_present": true,
+          "final_match_count": 27,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 24,
+          "raw_candidates": [
+            "Also, you can pay attention to: News 150 Years 1869-2019",
+            "Director of the ITU Radiocommunication Bureau",
+            "We express our gratitude for the hard work of the WRC-19 representatives from around the world. They uphold the tradition of the ITU over the past 154 years, reaching consensus on practical solutions to ensure that people everywhere can benefit from the latest communication technologies available.",
+            "The ITU is at the heart of this effort.",
+            "Director of the ITU Radiocommunication Bureau",
+            "4 WRC-19 Welcomes ITU Member States",
+            "The opinions expressed in this publication are those of the authors and do not reflect the views of the ITU. The names and materials used in this publication (including maps) do not imply any opinion by the ITU regarding the legal status of any country, territory, city, or area, or concerning the delimitation of its borders or boundaries. Mention of any specific company or certain products, as opposed to other similar companies or products, does not imply the ITU's endorsement or recommendation of those companies or products, as opposed to other unnamed companies or products.",
+            "ITU news 150 years",
+            "Secretary-General Houlin Zhao of the ITU (speech delivered at the opening ceremony of WRC-19)",
+            "Director Mario {v1} Maniewicz of the ITU Radiocommunication Bureau (speech delivered at the opening ceremony of WRC-19)",
+            "Director Mario {v1} Maniewicz of the ITU Radiocommunication Bureau",
+            "ITU Secretary-General Zhao Houlin, in his opening remarks to the participants on October 28, pointed out that the 2019 World Radiocommunication Conference (WRC-19) will discuss some cutting-edge technological innovations that are bound to play a key role in the future development of tomorrow's digital economy, as well as various services, systems, and technologies. He noted that digital inclusion presents opportunities to improve the lives of hundreds of millions of people worldwide.",
+            "“Today, despite billions of people and devices being connected to the Internet, enhancing the efficiency of various industries and businesses, half of the world's population remains unconnected,” said Mr. Mario {v1} Maniewicz, Director of the ITU Radiocommunication Bureau.",
+            "The Secretary-General of the ITU thanked the Egyptian government for hosting one of the ITU's milestone conferences in Sharm El Sheikh.",
+            "Since 1876, Egypt has been a member state of the ITU.",
+            "<style id='1'>At the first plenary session, the conference chair – Dr. Amr Badawi of Egypt –</style><style id='3'> </style><style id='5'> urged the member states of the ITU to be guided by the principles of mutual understanding, collaboration, humility, flexibility, and tolerance, so that consensus could be reached on the various agenda items at WRC-19.</style>",
+            "October 24 coincides with #United Nations Day, and the ITU hopes that representatives attending the WRC – including UN diplomats, business professionals, scientists, policymakers, and regulatory personnel – will consider why global cooperation is so important.",
+            "The ITU interviewed several participants at the WRC-19 conference to gather their different perspectives and opinions on the various topics being discussed.",
+            "Unless otherwise noted, all images are sourced from the ITU.",
+            "President Abdel Fattah el-Sisi of Egypt (left); Secretary-General Houlin Zhao of the ITU (right); Minister Amr Talaat of Egypt's Ministry of Communications and Information Technology (center)",
+            "Secretary-General Houlin Zhao of the ITU",
+            "“Today, despite billions of people and devices being connected to the Internet, enhancing the efficiency of various industries and businesses, half of the world's population remains unconnected,” said Mr. Mario {v1} Maniewicz, Director of the ITU Radiocommunication Bureau.",
+            "ISSN 1020–4148 itunews.itu.int 6 issues per year Copyright: © ITU 2019",
+            "More than 3,400 participants from 163 countries among the 193 member states of the ITU attended the 2019 World Radiocommunication Conference (WRC-19), along with over 260 representatives from 900 private sector members and international organizations of the ITU attending as observers."
+          ],
+          "raw_match_count": 27,
+          "raw_strict": 1,
+          "source": "国际电联",
+          "source_occurrences": 24,
+          "source_pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:003",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "World Radiocommunication Conference",
+          "authority": "root_decisions",
+          "current_expected_target": "World Radiocommunication Conference",
+          "decision_present": true,
+          "final_match_count": 8,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 5,
+          "raw_candidates": [
+            "Main Achievements of the 2019 World Radiocommunication Conference",
+            "<style id='1'>The agreements reached at </style>{v3}<style id='4'> during the World Radiocommunication Conference (</style><style id='6'>WRC-19</style><style id='8'>) will have a positive impact on the lives of billions of people worldwide, creating a favorable digital environment for sustainable growth and development.</style>",
+            "2019 World Radiocommunication Conference",
+            "Main achievements of the 2019 World Radiocommunication Conference",
+            "The complexity of the \"World Radiocommunication Conference\" is "
+          ],
+          "raw_match_count": 5,
+          "raw_strict": 1,
+          "source": "世界无线电通信大会",
+          "source_occurrences": 5,
+          "source_pages": [
+            1,
+            2,
+            3,
+            7
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:004",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "Radio Regulations",
+          "authority": "root_decisions",
+          "current_expected_target": "Radio Regulations",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "After four years of preparation and research, the climax has finally been reached in Sharm El Sheikh, Egypt. For the past four weeks, the review and revision of the international treaty on the Radio Regulations, which governs the management of radio frequency spectrum and satellite orbit usage, has been accompanied by intense negotiations."
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "无线电规则",
+          "source_occurrences": 1,
+          "source_pages": [
+            7
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:005",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": null,
+          "authority": "root_decisions",
+          "current_expected_target": "the Egyptian Ministry of Communications and Information Technology",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": null,
+          "glossary_freeze_contains": false,
+          "hitl_skip_reason": "absent_from_source",
+          "hitl_status": "SKIPPED",
+          "prompt_delivery_hits": 0,
+          "raw_candidates": [],
+          "raw_match_count": 0,
+          "raw_strict": null,
+          "source": "埃及通信和信息技术部",
+          "source_occurrences": 0,
+          "source_pages": [],
+          "source_status": "ABSENT_FROM_SOURCE",
+          "term_id": "term:006",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "Mario Maniewicz",
+          "authority": "root_decisions",
+          "current_expected_target": "Mario Maniewicz",
+          "decision_present": true,
+          "final_match_count": 2,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 3,
+          "raw_candidates": [
+            "Mario Maniewicz",
+            "Mario Maniewicz",
+            "Mario Maniewicz"
+          ],
+          "raw_match_count": 3,
+          "raw_strict": 1,
+          "source": "马里奥·马尼维奇",
+          "source_occurrences": 3,
+          "source_pages": [
+            2,
+            3
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:007",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "Mario Maniewicz",
+          "authority": "root_decisions",
+          "current_expected_target": "Mario Maniewicz",
+          "decision_present": true,
+          "final_match_count": 2,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 0,
+          "raw_candidates": [],
+          "raw_match_count": 0,
+          "raw_strict": 0,
+          "source": "马里奥•马尼维奇",
+          "source_occurrences": 4,
+          "source_pages": [
+            6,
+            7
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:008",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "Maniewicz",
+          "authority": "root_decisions",
+          "current_expected_target": "Maniewicz",
+          "decision_present": true,
+          "final_match_count": 7,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 8,
+          "raw_candidates": [
+            "Mario Maniewicz",
+            "Mario Maniewicz",
+            "Director Mario {v1} Maniewicz of the ITU Radiocommunication Bureau (speech delivered at the opening ceremony of WRC-19)",
+            "Director Mario {v1} Maniewicz of the ITU Radiocommunication Bureau",
+            "“Today, despite billions of people and devices being connected to the Internet, enhancing the efficiency of various industries and businesses, half of the world's population remains unconnected,” said Mr. Mario {v1} Maniewicz, Director of the ITU Radiocommunication Bureau.",
+            "Mario Maniewicz",
+            "“Today, despite billions of people and devices being connected to the Internet, enhancing the efficiency of various industries and businesses, half of the world's population remains unconnected,” said Mr. Mario {v1} Maniewicz, Director of the ITU Radiocommunication Bureau.",
+            "Mr. Maniewicz continued, “As we enter an era of digital and environmental transformation, we must ensure that the decisions made at WRC-19 not only facilitate the deployment of new technologies and services without interfering with existing technologies and services, but also allow the benefits of technological advancements to reach citizens around the world, bringing significant welfare to our societies, the global economy, and the environment.”"
+          ],
+          "raw_match_count": 8,
+          "raw_strict": 1,
+          "source": "马尼维奇",
+          "source_occurrences": 1,
+          "source_pages": [
+            8
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:009",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "António Guterres",
+          "authority": "root_decisions",
+          "current_expected_target": "António Guterres",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "United Nations Secretary-General António Guterres sent a video address to the opening ceremony of WRC-19."
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "安东尼奥·古特雷斯",
+          "source_occurrences": 1,
+          "source_pages": [
+            4
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:010",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "Abdel Fattah el-Sisi",
+          "authority": "root_decisions",
+          "current_expected_target": "Abdel Fattah el-Sisi",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "President Abdel Fattah el-Sisi of Egypt (left); Secretary-General Houlin Zhao of the ITU (right); Minister Amr Talaat of Egypt's Ministry of Communications and Information Technology (center)"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "阿卜杜勒·法塔赫·塞西",
+          "source_occurrences": 1,
+          "source_pages": [
+            4
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:011",
+          "variant_review_required": false
+        }
+      ],
+      "status": "SCORED",
+      "term_decisions": 11
+    }
+  ],
+  "schema_version": 1
+}

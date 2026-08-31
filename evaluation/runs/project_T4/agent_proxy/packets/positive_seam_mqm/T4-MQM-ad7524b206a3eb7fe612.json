@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "T4-MQM-ad7524b206a3eb7fe612",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "This quantum entanglement is far from being a novel phenomenon that only happens rarely in nature, nor is it restricted to a “spooky” telepathic connection between two separated particles. Rather, it is one of the most, if not <style id='1'>the</style> most, prevalent process in the entire Universe. Everything everywhere"
+    },
+    {
+      "role": "member_2",
+      "text": "down in the quantum realm is constantly getting entangled and unentangled with everything else, all the time. The new quantum revolution, which involves technologies that make direct use of quantum superposition and entanglement, is already well underway and will without doubt transform our world."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "这种量子纠缠远非自然界中偶尔发生的新现象，也不仅限于两个分离粒子之间的“神秘”心灵感应连接。相反，它是整个宇宙中最普遍的过程之"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "一，如果不是<style id='1'>最</style>普遍的话。量子领域中的一切事物始终在与其他一切事物不断纠缠和解缠。涉及直接利用量子叠加和纠缠的技术的新量子革命已经在进行中，毫无疑问将改变我们的世界。"
+    }
+  ]
+}

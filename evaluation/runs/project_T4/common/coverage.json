@@ -1,0 +1,466 @@
+{
+  "metrics": [
+    {
+      "coverage": 1.0,
+      "eligible": 49,
+      "items": 52,
+      "metric_id": "conservation.fixed_asset_presence",
+      "scored": 49,
+      "status_counts": {
+        "N_A_NO_CASE": 3,
+        "SCORED": 49
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 3,
+      "metric_id": "conservation.formula_placeholder",
+      "scored": 0,
+      "status_counts": {
+        "N_A_NO_CASE": 3
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 3,
+      "items": 3,
+      "metric_id": "conservation.page_count",
+      "scored": 3,
+      "status_counts": {
+        "SCORED": 3
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 25,
+      "items": 25,
+      "metric_id": "conservation.page_dimensions",
+      "scored": 25,
+      "status_counts": {
+        "SCORED": 25
+      }
+    },
+    {
+      "coverage": 0.0,
+      "eligible": 431,
+      "items": 431,
+      "metric_id": "conservation.reading_order",
+      "scored": 0,
+      "status_counts": {
+        "NOT_EVALUABLE": 431
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 447,
+      "items": 447,
+      "metric_id": "conservation.source_handling_coverage",
+      "scored": 447,
+      "status_counts": {
+        "SCORED": 447
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 25,
+      "items": 25,
+      "metric_id": "defects.final_deterministic_census",
+      "scored": 25,
+      "status_counts": {
+        "SCORED": 25
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 85,
+      "items": 85,
+      "metric_id": "glossary.final_pdf_strict_compliance",
+      "scored": 85,
+      "status_counts": {
+        "SCORED": 85
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 30,
+      "items": 30,
+      "metric_id": "glossary.loader_delivery",
+      "scored": 30,
+      "status_counts": {
+        "SCORED": 30
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 85,
+      "items": 85,
+      "metric_id": "glossary.prompt_delivery",
+      "scored": 85,
+      "status_counts": {
+        "SCORED": 85
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 85,
+      "items": 85,
+      "metric_id": "glossary.raw_strict_compliance",
+      "scored": 85,
+      "status_counts": {
+        "SCORED": 85
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 25,
+      "items": 25,
+      "metric_id": "layout.alignment",
+      "scored": 25,
+      "status_counts": {
+        "SCORED": 25
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 49,
+      "items": 52,
+      "metric_id": "layout.fixed_asset_position",
+      "scored": 49,
+      "status_counts": {
+        "N_A_NO_CASE": 3,
+        "SCORED": 49
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 49,
+      "items": 52,
+      "metric_id": "layout.fixed_image_iou",
+      "scored": 49,
+      "status_counts": {
+        "N_A_NO_CASE": 3,
+        "SCORED": 49
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 25,
+      "items": 25,
+      "metric_id": "layout.overlap",
+      "scored": 25,
+      "status_counts": {
+        "SCORED": 25
+      }
+    },
+    {
+      "coverage": 0.0,
+      "eligible": 25,
+      "items": 25,
+      "metric_id": "layout.primary_grid_preservation",
+      "scored": 0,
+      "status_counts": {
+        "NOT_EVALUABLE": 25
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 25,
+      "items": 25,
+      "metric_id": "layout.reference_free_alignment",
+      "scored": 25,
+      "status_counts": {
+        "SCORED": 25
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 25,
+      "items": 25,
+      "metric_id": "layout.reference_free_overlap",
+      "scored": 25,
+      "status_counts": {
+        "SCORED": 25
+      }
+    },
+    {
+      "coverage": 0.6666666666666666,
+      "eligible": 15,
+      "items": 30,
+      "metric_id": "ltcr.cross_page",
+      "scored": 10,
+      "status_counts": {
+        "NOT_EVALUABLE": 5,
+        "N_A_NO_CASE": 15,
+        "SCORED": 10
+      }
+    },
+    {
+      "coverage": 0.6666666666666666,
+      "eligible": 15,
+      "items": 30,
+      "metric_id": "ltcr.document",
+      "scored": 10,
+      "status_counts": {
+        "NOT_EVALUABLE": 5,
+        "N_A_NO_CASE": 15,
+        "SCORED": 10
+      }
+    },
+    {
+      "coverage": 0.0,
+      "eligible": 15,
+      "items": 15,
+      "metric_id": "mid_unit_column_break_rate",
+      "scored": 0,
+      "status_counts": {
+        "NOT_EVALUABLE": 15
+      }
+    },
+    {
+      "coverage": 0.0,
+      "eligible": 2,
+      "items": 2,
+      "metric_id": "mid_unit_page_break_rate",
+      "scored": 0,
+      "status_counts": {
+        "NOT_EVALUABLE": 2
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 3,
+      "metric_id": "project_trace.article_flow.placement_success",
+      "scored": 0,
+      "status_counts": {
+        "N_A_NO_CASE": 3
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 3,
+      "items": 3,
+      "metric_id": "project_trace.article_ir.owner_coverage",
+      "scored": 3,
+      "status_counts": {
+        "SCORED": 3
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 3,
+      "items": 3,
+      "metric_id": "project_trace.article_ir.reference_integrity",
+      "scored": 3,
+      "status_counts": {
+        "SCORED": 3
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 17,
+      "items": 17,
+      "metric_id": "project_trace.chain.completeness",
+      "scored": 17,
+      "status_counts": {
+        "SCORED": 17
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 17,
+      "items": 17,
+      "metric_id": "project_trace.chain.ordinary_exclusion",
+      "scored": 17,
+      "status_counts": {
+        "SCORED": 17
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 17,
+      "items": 17,
+      "metric_id": "project_trace.chain.refill_coverage",
+      "scored": 17,
+      "status_counts": {
+        "SCORED": 17
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 17,
+      "items": 17,
+      "metric_id": "project_trace.chain.single_request",
+      "scored": 17,
+      "status_counts": {
+        "SCORED": 17
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 3,
+      "items": 3,
+      "metric_id": "project_trace.classification.element_coverage",
+      "scored": 3,
+      "status_counts": {
+        "SCORED": 3
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 3,
+      "items": 3,
+      "metric_id": "project_trace.classification.page_kind_decision_agreement",
+      "scored": 3,
+      "status_counts": {
+        "SCORED": 3
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 4,
+      "items": 4,
+      "metric_id": "project_trace.drop_cap.structural_compliance",
+      "scored": 4,
+      "status_counts": {
+        "SCORED": 4
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 3,
+      "metric_id": "project_trace.repair.accepted_action_effectiveness",
+      "scored": 0,
+      "status_counts": {
+        "N_A_NO_CASE": 3
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 3,
+      "items": 3,
+      "metric_id": "project_trace.repair.issue_reduction",
+      "scored": 3,
+      "status_counts": {
+        "SCORED": 3
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 3,
+      "items": 3,
+      "metric_id": "project_trace.repair.reference_integrity",
+      "scored": 3,
+      "status_counts": {
+        "SCORED": 3
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 30,
+      "items": 30,
+      "metric_id": "project_trace.terms.decision_delivery",
+      "scored": 30,
+      "status_counts": {
+        "SCORED": 30
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 27,
+      "items": 30,
+      "metric_id": "project_trace.terms.final_strict",
+      "scored": 27,
+      "status_counts": {
+        "N_A_NO_CASE": 3,
+        "SCORED": 27
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 27,
+      "items": 30,
+      "metric_id": "project_trace.terms.occurrence_prompt_delivery",
+      "scored": 27,
+      "status_counts": {
+        "N_A_NO_CASE": 3,
+        "SCORED": 27
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 27,
+      "items": 30,
+      "metric_id": "project_trace.terms.raw_strict",
+      "scored": 27,
+      "status_counts": {
+        "N_A_NO_CASE": 3,
+        "SCORED": 27
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 2,
+      "items": 3,
+      "metric_id": "project_trace.typography.body_indent_application",
+      "scored": 2,
+      "status_counts": {
+        "N_A_NO_CASE": 1,
+        "SCORED": 2
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 3,
+      "items": 3,
+      "metric_id": "project_trace.typography.title_typeset_success",
+      "scored": 3,
+      "status_counts": {
+        "SCORED": 3
+      }
+    },
+    {
+      "coverage": 0.0,
+      "eligible": 17,
+      "items": 17,
+      "metric_id": "seam.capture",
+      "scored": 0,
+      "status_counts": {
+        "NOT_EVALUABLE": 17
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 17,
+      "items": 17,
+      "metric_id": "seam.output_completeness",
+      "scored": 17,
+      "status_counts": {
+        "SCORED": 17
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 25,
+      "items": 25,
+      "metric_id": "text_layer.searchable",
+      "scored": 25,
+      "status_counts": {
+        "SCORED": 25
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 25,
+      "items": 25,
+      "metric_id": "text_layer.selectable",
+      "scored": 25,
+      "status_counts": {
+        "SCORED": 25
+      }
+    }
+  ],
+  "schema_version": 1
+}

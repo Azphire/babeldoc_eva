@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
-import json
-from collections import Counter, defaultdict
+from collections import Counter
+from collections import defaultdict
 from pathlib import Path
 from typing import Any
 
@@ -228,7 +228,7 @@ def evaluate_classification(
     by_ref = {str(value.get("source_ref")): value for value in element_rows}
     for value in actual_labels:
         by_role[str(value["final_role"])].append(str(value.get("source_ref")))
-    for role, refs in by_role.items():
+    for _role, refs in by_role.items():
         selected.update(sorted(set(refs))[:10])
     review_set = [
         {
@@ -316,6 +316,10 @@ def evaluate_chains(
     chain_rows: list[dict[str, Any]] = []
     atomic: list[dict[str, Any]] = []
     for index, chain in enumerate(translation.get("chains", []), 1):
+        if document.get("joint_success_only") and chain.get(
+            "outcome", chain.get("result_state")
+        ) != "joint_success":
+            continue
         refs = [str(value) for value in chain.get("ordered_source_refs", [])]
         fragments = [str(value) for value in chain.get("ordered_fragments", [])]
         allocation = chain.get("allocation", {}).get("fragments", [])

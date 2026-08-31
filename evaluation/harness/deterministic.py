@@ -2,7 +2,8 @@
 
 from __future__ import annotations
 
-from collections import Counter, defaultdict
+from collections import Counter
+from collections import defaultdict
 from pathlib import Path
 from typing import Any
 
@@ -61,7 +62,7 @@ def prepare(manifest: dict[str, Any], run_dir: Path) -> dict[str, Any]:
     arm = str(manifest["arm_id"])
     runtime_dir = root / ".runtime/evaluation" / str(manifest["run_id"])
     runtime_dir.mkdir(parents=True, exist_ok=True)
-    if manifest.get("profile") == "project_t3":
+    if manifest.get("profile") in {"project_t3", "project_t4"}:
         protected_roots = (
             str(manifest["protected_input_root"]),
             *PROTECTED_ROOTS,
@@ -71,7 +72,7 @@ def prepare(manifest: dict[str, Any], run_dir: Path) -> dict[str, Any]:
             protected_snapshot(root, protected_roots),
         )
 
-    if manifest.get("profile") == "project_t3":
+    if manifest.get("profile") in {"project_t3", "project_t4"}:
         comparability = build_source_comparability(manifest, root)
         baseline_manifest = discover_e01_baselines(root)
     else:

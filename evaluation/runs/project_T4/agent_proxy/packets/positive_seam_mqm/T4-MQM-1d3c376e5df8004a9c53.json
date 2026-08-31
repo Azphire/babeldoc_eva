@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "T4-MQM-1d3c376e5df8004a9c53",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "As well as war-hit countries in the Per- sian Gulf, Georgieva said that sub-Saharan Africa and small island states were among the most exposed, citing heavy reliance on fuel imports and rising food and fertilizer"
+    },
+    {
+      "role": "member_2",
+      "text": "costs that are worsening poverty and food insecurity. Island econo- mies at the end of global shipping routes also face heightened risks of fuel shortages, she said."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "乔治娃表示，除了受到战争影响的波斯湾国家，撒哈拉以南非洲和小岛屿国家也是最脆弱的地区之一，原因在于对燃料进口的高度依赖以及不断上涨的"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "食品和化肥成本，这些因素正在加剧贫困和食品不安全。她指出，位于全球航运路线末端的岛屿经济体也面临着燃料短缺的更大风险。"
+    }
+  ]
+}

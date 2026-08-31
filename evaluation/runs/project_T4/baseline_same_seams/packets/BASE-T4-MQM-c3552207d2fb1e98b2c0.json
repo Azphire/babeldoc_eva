@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T4-MQM-c3552207d2fb1e98b2c0",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "These practices represent entire knowledge systems. They encode, preserve, and transmit understanding across generations. Today, Indigenous"
+    },
+    {
+      "role": "member_2",
+      "text": "communities worldwide are defending their rights to protect such cultural heritage while actively making the case of traditional knowledge systems as parallel scientific frameworks. As Fijian researcher Salanieta Kitolelei noted at the 2025 Second Pacific Island Ocean Conference in Honiara, Solomon Islands: “It is the same thing — we just use a different language to talk about the same thing.”"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "这些实践代表了完整的知识体系。它们编码、保存并传递跨代的理解。如今，原住民"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "社区在全球范围内捍卫他们保护这种文化遗产的权利，同时积极主张传统知识体系作为平行的科学框架。正如斐济研究员Salanieta Kitolelei在2025年所罗门群岛霍尼亚拉举行的第二届太平洋岛屿海洋会议上所指出的：“这是同一件事——我们只是用不同的语言来谈论同一件事。”"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "detector_evidence": {},
+  "family": "repair_residual",
+  "issue_kind": "instruction_compliance",
+  "packet_id": "T4-RPR-181e6e9b5fabb1623020",
+  "schema_version": 1,
+  "severity": "high",
+  "target_language": "en"
+}

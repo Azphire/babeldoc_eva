@@ -1,0 +1,1822 @@
+{
+  "items": {
+    "T4-DCP-38977ca951a60a750eec": {
+      "document_id": "Courier-en",
+      "family": "drop_cap",
+      "item_id": "p5#5",
+      "page": 5,
+      "source_ref": "p5#5"
+    },
+    "T4-DCP-908c8a54cf7efcb0f44d": {
+      "document_id": "Courier-en",
+      "family": "drop_cap",
+      "item_id": "p7#8",
+      "page": 7,
+      "source_ref": "p7#8"
+    },
+    "T4-DCP-c48f8b64c9974b1a2d86": {
+      "document_id": "Courier-en",
+      "family": "drop_cap",
+      "item_id": "p4#3",
+      "page": 4,
+      "source_ref": "p4#3"
+    },
+    "T4-DCP-ccf9f13b0c50d4df3145": {
+      "document_id": "FD-en-v2",
+      "family": "drop_cap",
+      "item_id": "p8#9",
+      "page": 8,
+      "source_ref": "p8#9"
+    },
+    "T4-MQM-1628e7278176198734fe": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-f437e8c32f8a034f0d3b2771bc25f8c7dd4ad804435735c25d936a546c76d099",
+      "page": null
+    },
+    "T4-MQM-1d3c376e5df8004a9c53": {
+      "document_id": "FD-en-v2",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-9d60894dc6a4bee26149b84f9a068833bfa3f8238b318a733ea6d051bcb93832",
+      "page": null
+    },
+    "T4-MQM-35404c663a8c2f945c41": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-2e23feadc924099b9aa1920421ddf3a98f1e51996f91b9291555a23e4f4f5530",
+      "page": null
+    },
+    "T4-MQM-5685cd593279e5fb7662": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-b2c73d0ead297bfaf32caf70e05f5e2d5044849984352f96268aaf11af70ab6f",
+      "page": null
+    },
+    "T4-MQM-5f79cea3a95307f1e551": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-2a195b6b201c13fa3be4edc23e3fa9e0bb165e4b7714ef116010f779917c1d1c",
+      "page": null
+    },
+    "T4-MQM-692b7b51e0249e7f6c47": {
+      "document_id": "ITU-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-197c96fd45bfa933e3ebfef82333ae807e5d9e3306fc9cd719de18e20048d152",
+      "page": null
+    },
+    "T4-MQM-788c0ae739582b4d382e": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-bb259157de175710158b83efc171f4c1cc3bd849f9e5f6bb5a32da3dc02b9749",
+      "page": null
+    },
+    "T4-MQM-87f59718bd9202f9d547": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-7dc6fa7387ff19729850e8bef93e1749f2f675125c1ee407b351b1be39dcb3ec",
+      "page": null
+    },
+    "T4-MQM-8bb67c8ad3127514028a": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-bd3b8f5e21564575d76a923e2a3ea7214473fd6637fc1e84e9f46ccd08a3d3ec",
+      "page": null
+    },
+    "T4-MQM-a1ffc4d34b975ddfc7c9": {
+      "document_id": "FD-en-v2",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-b91d9aaaac7b915d5bea39be2764dca9d5f576f8127f0f8bd8dd7cbf1593311d",
+      "page": null
+    },
+    "T4-MQM-a71ad46f1a00270ec445": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-04ed20197273619151b4bbaf98a6e6b9d467e331b634a1bed2355ebc01bada18",
+      "page": null
+    },
+    "T4-MQM-ad7524b206a3eb7fe612": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-d21292f34c5f76002141470ce06de542343e85cf22456f65854c1a7b5beab10b",
+      "page": null
+    },
+    "T4-MQM-c640cc03c93f8a5f9a1f": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-4edcd9c0b6db258e2b89c0f08b68f783d2eb7175d8cd00527e39c85cd3d6f017",
+      "page": null
+    },
+    "T4-MQM-ddedafd72ae7ee0f6ba7": {
+      "document_id": "FD-en-v2",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-1a3e54fe322e416620c71a2d924d95aadf11bc690d0ea542d6b5ae3964fdc854",
+      "page": null
+    },
+    "T4-MQM-e622186a9b386b3555bb": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-08dfd19892f672418cfe178b1afd6904ba332acbafa924d494885dcd1a78369e",
+      "page": null
+    },
+    "T4-MQM-e64acc546c6ce7525e18": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-2094799736f4f390079e131da83f043e569d62fb85fe41ef6157afb43cdf3ebc",
+      "page": null
+    },
+    "T4-MQM-fa6dc6000857ea1c2bf6": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-b9d3ae9ef10504164762b0f0f795d83b8c39ae51734775e60e2ef3ad80e22637",
+      "page": null
+    },
+    "T4-PGE-05856bfbd46bd2f201ce": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "T4-PGE-0abad12d3919911453da": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "T4-PGE-0df786eb41fe2d4820a9": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "T4-PGE-2780a736b48cec68317e": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "T4-PGE-2ef4fc29cea9735b8015": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "T4-PGE-2fcfdef28257b1bf7055": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "T4-PGE-33875bba92c281489f7a": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:7",
+      "page": 7
+    },
+    "T4-PGE-4aeba34c0b1ee925d482": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "T4-PGE-4b8050c4b74163d3b7ad": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:8",
+      "page": 8
+    },
+    "T4-PGE-4f202c30e4c80fe27be1": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:8",
+      "page": 8
+    },
+    "T4-PGE-4fd551e7d02e530f71e6": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "T4-PGE-6bd242f6bad767c1d7bf": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:9",
+      "page": 9
+    },
+    "T4-PGE-7981a73adb53b8701e76": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "T4-PGE-86308044e8231b07aaa1": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "T4-PGE-868cf068dc2211dc6a5d": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "T4-PGE-89d43c3d5e8cd4ab67ce": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "T4-PGE-8f7a3b36166918f519a1": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "T4-PGE-99ec6942d7f21b52b0a5": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "T4-PGE-c3ac7938ebfed0af0e08": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "T4-PGE-c3d3be3d8fd5e7837431": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:7",
+      "page": 7
+    },
+    "T4-PGE-c79ae140695b6ac7f140": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "T4-PGE-d068cfd8c889e05ea307": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "T4-PGE-e6bd2cd0a1bba1b18159": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:7",
+      "page": 7
+    },
+    "T4-PGE-f39925d8b31f666ffa62": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "T4-PGE-f6329afc741563ab6325": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:8",
+      "page": 8
+    },
+    "T4-PGK-19a9d3041f9d2958ad85": {
+      "document_id": "Courier-en",
+      "family": "page_kind",
+      "item_id": "page-kind:1",
+      "page": 1
+    },
+    "T4-PGK-20b72ffe1494565e9eb6": {
+      "document_id": "ITU-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:4",
+      "page": 4
+    },
+    "T4-PGK-38ab4dae5a39a20e5183": {
+      "document_id": "FD-en-v2",
+      "family": "page_kind",
+      "item_id": "page-kind:2",
+      "page": 2
+    },
+    "T4-PGK-4d58244cf7bbf8d49f33": {
+      "document_id": "ITU-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:2",
+      "page": 2
+    },
+    "T4-PGK-571d4ba7f7bcb6b11f44": {
+      "document_id": "ITU-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:1",
+      "page": 1
+    },
+    "T4-PGK-7e78a6bc8972f724a955": {
+      "document_id": "ITU-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:7",
+      "page": 7
+    },
+    "T4-PGK-8c0cba34cbced6924e20": {
+      "document_id": "ITU-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:6",
+      "page": 6
+    },
+    "T4-PGK-ab2064049e5a7d9c5a6b": {
+      "document_id": "ITU-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:3",
+      "page": 3
+    },
+    "T4-PGK-c598f7e34154a5aa352a": {
+      "document_id": "ITU-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:8",
+      "page": 8
+    },
+    "T4-PGK-edfcf79bd4e69e97d707": {
+      "document_id": "ITU-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:5",
+      "page": 5
+    },
+    "T4-ROL-02f5df5881fe0a70f107": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p8#7",
+      "page": 8,
+      "predicted_role": "pull_quote"
+    },
+    "T4-ROL-0326d1b304938ed8fadc": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p2#1",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-04c0f327d85151477536": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p8#9",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T4-ROL-061a44bfc310abdce3f7": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p5#5",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T4-ROL-06468f7d32312f505b64": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#10",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-0a415db54410c76c5c84": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p6#12",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T4-ROL-0bf5fc0e396b3d1b940b": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#21",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T4-ROL-0ca32e0e4dc249b1b264": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#12",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T4-ROL-0e233b0181235d1f452d": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#19",
+      "page": 3,
+      "predicted_role": "pull_quote"
+    },
+    "T4-ROL-0ed7623f5b7c64efbbbe": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#8",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T4-ROL-0fd7dbad0873169c6547": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p6#0",
+      "page": 6,
+      "predicted_role": "caption"
+    },
+    "T4-ROL-1351c21c9b0487c19521": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p8#4",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T4-ROL-1699f580aa4056de393d": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#11",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T4-ROL-1926812bbecc1877c11a": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p5#11",
+      "page": 5,
+      "predicted_role": "caption"
+    },
+    "T4-ROL-198e602f497a6992652b": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#7",
+      "page": 3,
+      "predicted_role": "pull_quote"
+    },
+    "T4-ROL-1b55a5f38b60864340e5": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#10",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "T4-ROL-1eff17e8ab6726ea2ee1": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#13",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T4-ROL-1f14f24f1660dcb33625": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p8#10",
+      "page": 8,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-2041cccfb955451f931e": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p1#5",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-23a6b98959628896a72d": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p6#6",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T4-ROL-2b4ba362dd50b59c1152": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p5#33",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T4-ROL-2d78e56d82dc9647d68a": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p3#19",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-2da02fabdf280a274b65": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#6",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T4-ROL-2f0f9fb0b88bcbc878c6": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#9",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T4-ROL-2fc976f45854f47b476b": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p6#7",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T4-ROL-304f710bda1d7749dfbb": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p7#26",
+      "page": 7,
+      "predicted_role": "caption"
+    },
+    "T4-ROL-306265d648d996a55c75": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#7",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T4-ROL-32016ad8827f6b5e9ae8": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#2",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T4-ROL-3269abffdc9691d44ffb": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p7#15",
+      "page": 7,
+      "predicted_role": "byline"
+    },
+    "T4-ROL-3546961c7d1f330aa225": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p5#3",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T4-ROL-35829485a41ba92f28b0": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p6#9",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T4-ROL-359918d74c3ca85369c0": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#12",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T4-ROL-3764ef6a82259be913c1": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p3#7",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-38809ad3651b592f684a": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p9#10",
+      "page": 9,
+      "predicted_role": "pull_quote"
+    },
+    "T4-ROL-412271c820602ce3e5a6": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p3#1",
+      "page": 3,
+      "predicted_role": "title"
+    },
+    "T4-ROL-42597d79819ab3601437": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p8#1",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T4-ROL-42769a32f436461dc6b8": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#17",
+      "page": 4,
+      "predicted_role": "pull_quote"
+    },
+    "T4-ROL-46be9c7701ef62c3c42a": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p5#25",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T4-ROL-471626b0034479c70a0b": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#2",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T4-ROL-473f5876f8cd7e9ce633": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#14",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T4-ROL-479d5d3cf9b8c0cc1e8e": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p3#3",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-47b209f33d08cd5ea946": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p9#20",
+      "page": 9,
+      "predicted_role": "body"
+    },
+    "T4-ROL-47d6e423dc8324dc8baa": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p1#1",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T4-ROL-4b013f8eeddf40dd6b88": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#4",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T4-ROL-4bf50e0f53c47f997de9": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p4#0",
+      "page": 4,
+      "predicted_role": "title"
+    },
+    "T4-ROL-4cea426dccf49d03709b": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#0",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-4f836aaf88d1badabd91": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p7#4",
+      "page": 7,
+      "predicted_role": "body"
+    },
+    "T4-ROL-54623f90ca9d1e8af42e": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p5#1",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T4-ROL-5729db77cb8557f25ef2": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p6#10",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T4-ROL-58b498fd3c4f24c6e5d2": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p2#5",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T4-ROL-5a166bc7b89861d58320": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p1#2",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T4-ROL-654d02ed409f3cc24dac": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#19",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T4-ROL-662593dd29f8e499020d": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#33",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-667a5b5f3f3fb1a0b71b": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#26",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-66f3860132e07f708bd4": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p8#7",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T4-ROL-68a06ead9942c7cc441a": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#13",
+      "page": 4,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-6a4e74b90f9c701525e4": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#30",
+      "page": 3,
+      "predicted_role": "pull_quote"
+    },
+    "T4-ROL-7060b4b831887b94dfb4": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#3",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T4-ROL-71c59f18906b005707eb": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#4",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T4-ROL-720b71b5d815261f53c0": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p1#0",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T4-ROL-76c8bbe3de826882451c": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p7#4",
+      "page": 7,
+      "predicted_role": "body"
+    },
+    "T4-ROL-76d54c27c9ad147de3bd": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#16",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T4-ROL-796d3089410e6900bd90": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p3#2",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-798173f119d23577adad": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p5#34",
+      "page": 5,
+      "predicted_role": "pull_quote"
+    },
+    "T4-ROL-7d694341f09f75eb466f": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#20",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T4-ROL-80d76d3999b9956bc5b6": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p6#3",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T4-ROL-81c33f0428f3a23cc04d": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p5#43",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T4-ROL-82dacf62db3b14e17e1d": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p6#8",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T4-ROL-83d79bd94596ba86905a": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#16",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-86eb5a20575eeea85c36": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#8",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T4-ROL-8ce5addd55ee22d65d25": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#10",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-96134701f82dfbd43bed": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p2#4",
+      "page": 2,
+      "predicted_role": "caption"
+    },
+    "T4-ROL-97dd0766d70ec87bb9e5": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#23",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-99fad2e281afb7a2da72": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#5",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T4-ROL-9ca6e6adbb5cd88b0211": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p7#2",
+      "page": 7,
+      "predicted_role": "body"
+    },
+    "T4-ROL-9eb1cc9d76bd34695216": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#28",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-9f344d3a7acf65fd382d": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p2#4",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-9fd6649b5119da2082c7": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p7#17",
+      "page": 7,
+      "predicted_role": "pull_quote"
+    },
+    "T4-ROL-a601c87edbcce688f1a6": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p5#29",
+      "page": 5,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-a7ca902961490cee08ef": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p1#6",
+      "page": 1,
+      "predicted_role": "pull_quote"
+    },
+    "T4-ROL-ac49cfcc2a0faa45f8e2": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#22",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T4-ROL-adfd45ddd5d276dd8ed0": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#11",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-ae0d7bd66dd1b453efb9": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p6#11",
+      "page": 6,
+      "predicted_role": "caption"
+    },
+    "T4-ROL-aeb06c8dc3cd53213015": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#11",
+      "page": 1,
+      "predicted_role": "pull_quote"
+    },
+    "T4-ROL-b12d27db91ef11ea24a6": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p6#3",
+      "page": 6,
+      "predicted_role": "byline"
+    },
+    "T4-ROL-b409ab4b01eac032054a": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p3#0",
+      "page": 3,
+      "predicted_role": "caption"
+    },
+    "T4-ROL-b59f73a0138e6d237770": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#13",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T4-ROL-b6bc5b8ccccedd8d89f9": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p2#6",
+      "page": 2,
+      "predicted_role": "byline"
+    },
+    "T4-ROL-b6d42061787759bad0ae": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#17",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T4-ROL-b7f7da05a20605d1f40b": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p2#3",
+      "page": 2,
+      "predicted_role": "title"
+    },
+    "T4-ROL-b949a4e7556efae1b395": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#23",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T4-ROL-baea095447316055d90d": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p1#4",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-bb8c7261ab1d8c1f6463": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p2#2",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T4-ROL-bbeb076b37ae78fef1a0": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p3#10",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T4-ROL-bdbf25e6e6c227c5e520": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p2#0",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-c1600cedc44b732a8635": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p8#2",
+      "page": 8,
+      "predicted_role": "title"
+    },
+    "T4-ROL-c6a0dbbe3d0fca9a4eeb": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#15",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T4-ROL-c799076ea0798f97edb7": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p9#18",
+      "page": 9,
+      "predicted_role": "body"
+    },
+    "T4-ROL-c93ccc64ab0fc91ff75b": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#20",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T4-ROL-cca06d55bcc2d181b6ab": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p1#1",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-cd63173f420c3f83069c": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p6#10",
+      "page": 6,
+      "predicted_role": "pull_quote"
+    },
+    "T4-ROL-cdbfc8e9adf87c18d612": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p7#8",
+      "page": 7,
+      "predicted_role": "body"
+    },
+    "T4-ROL-cdf62a526114bb2d0bac": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#1",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-cee965bd20f4bc4a74f9": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p5#4",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T4-ROL-cf2071eadcf4878546e7": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#12",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "T4-ROL-d15faad80d05c7b24871": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p2#3",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T4-ROL-d2418746f1bb933589ac": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#0",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T4-ROL-d48952e169d2c8f0a3c4": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#21",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-d655001bb394d51665fc": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#12",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T4-ROL-d72af426d15bc07d1a9b": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p7#11",
+      "page": 7,
+      "predicted_role": "title"
+    },
+    "T4-ROL-d778b3fd9314d7fd1af9": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p7#1",
+      "page": 7,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-d819d97ec066114dcb10": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p5#27",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T4-ROL-da5034b93dff00d64d14": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p5#32",
+      "page": 5,
+      "predicted_role": "caption"
+    },
+    "T4-ROL-da6ae6b16cd67cdfa8bd": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#1",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-dcb7ad82f79e9a522d4e": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p8#3",
+      "page": 8,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-dd980862e1557fb180af": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#10",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T4-ROL-e4993d555abcce48e922": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p9#12",
+      "page": 9,
+      "predicted_role": "title"
+    },
+    "T4-ROL-e54876bcc1ba21af4a8b": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p5#28",
+      "page": 5,
+      "predicted_role": "pull_quote"
+    },
+    "T4-ROL-e64ffdc1d82743e9d59e": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#13",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-e835d868aa1c759f2887": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#11",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "T4-ROL-ec77aba5c336c40d9c8f": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p8#12",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T4-ROL-ed449f4e62b54840781d": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p7#5",
+      "page": 7,
+      "predicted_role": "body"
+    },
+    "T4-ROL-eeace749aa0f036b1c04": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p5#8",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T4-ROL-ef8ad038e5aa9a6bfc2d": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p5#6",
+      "page": 5,
+      "predicted_role": "title"
+    },
+    "T4-ROL-f19f775eab77b0148354": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#17",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-f3793197cf06c117ad38": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#9",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-f5fc266df4ce102eb8e1": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#0",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T4-ROL-f9251bdcca7128b834f7": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#3",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T4-ROL-f95de5d083d079c0ed1a": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p6#2",
+      "page": 6,
+      "predicted_role": "title"
+    },
+    "T4-ROL-f9fec87acb1ecc961765": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#18",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T4-ROL-fa6b45448a21423c57f4": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p8#14",
+      "page": 8,
+      "predicted_role": "caption"
+    },
+    "T4-ROL-fa99bc4a3e63e1ded81b": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#6",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T4-ROL-fb94adcfd4c8376467df": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p8#8",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T4-ROL-fbd51f1bc9be09ebed32": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p6#5",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T4-ROL-fca274a13e3a90648317": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#9",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T4-ROL-fe05ac9b703bff8994a5": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#33",
+      "page": 3,
+      "predicted_role": "pull_quote"
+    },
+    "T4-ROL-fe0f561a5018aba385fd": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#15",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T4-ROL-feb935052e8013180c67": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#18",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T4-RPR-010fb94ebef9a8746097": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p6:马里奥•马尼维奇->Mario Maniewicz:p6:term_adoption:马里奥•马尼维奇->Mario Maniewicz:p6",
+      "item_id": "instruction_compliance:p6:马里奥•马尼维奇->Mario Maniewicz:p6:term_adoption:马里奥•马尼维奇->Mario Maniewicz:p6",
+      "page": 6
+    },
+    "T4-RPR-04b80fab3648524a3b86": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p5:p5#51+p5#52+p5#53",
+      "item_id": "fragment_cluster:p5:p5#51+p5#52+p5#53",
+      "page": 5
+    },
+    "T4-RPR-084b2f6f7aca4e7536c7": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p5:p5#24+p5#25+p5#26+p5#27+p5#28+p5#29+p5#30+p5#31+p5#32+p5#33",
+      "item_id": "fragment_cluster:p5:p5#24+p5#25+p5#26+p5#27+p5#28+p5#29+p5#30+p5#31+p5#32+p5#33",
+      "page": 5
+    },
+    "T4-RPR-181e6e9b5fabb1623020": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p1:国际电联->ITU:p1:term_adoption:国际电联->ITU:p1",
+      "item_id": "instruction_compliance:p1:国际电联->ITU:p1:term_adoption:国际电联->ITU:p1",
+      "page": 1
+    },
+    "T4-RPR-20bca273b3420ab33b13": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p3:p3#5",
+      "item_id": "untranslated_residue:p3:p3#5",
+      "page": 3
+    },
+    "T4-RPR-2154b2258aeabd8e5838": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "text_figure_overlap:p1:p1#1",
+      "item_id": "text_figure_overlap:p1:p1#1",
+      "page": 1
+    },
+    "T4-RPR-27ff650a79acda76a751": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "out_of_page:p2:p2#8",
+      "item_id": "out_of_page:p2:p2#8",
+      "page": 2
+    },
+    "T4-RPR-2f6dd03beba516fe2d21": {
+      "document_id": "Courier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p1:p1#33",
+      "item_id": "untranslated_residue:p1:p1#33",
+      "page": 1
+    },
+    "T4-RPR-33db948514c033accf51": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p7:p7#8",
+      "item_id": "untranslated_residue:p7:p7#8",
+      "page": 7
+    },
+    "T4-RPR-3a2f48ac9d3251b3613d": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p5:p5#14+p5#15+p5#16",
+      "item_id": "fragment_cluster:p5:p5#14+p5#15+p5#16",
+      "page": 5
+    },
+    "T4-RPR-45e0a20d116e166c55b4": {
+      "document_id": "Courier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p6:p6#15",
+      "item_id": "untranslated_residue:p6:p6#15",
+      "page": 6
+    },
+    "T4-RPR-467e2d96d81614dc8d10": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p8:p8#5",
+      "item_id": "untranslated_residue:p8:p8#5",
+      "page": 8
+    },
+    "T4-RPR-4ad4a9addb5106058066": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p8:p8#12",
+      "item_id": "untranslated_residue:p8:p8#12",
+      "page": 8
+    },
+    "T4-RPR-4bddf45113db5cc3ebe2": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p5:p5#53",
+      "item_id": "untranslated_residue:p5:p5#53",
+      "page": 5
+    },
+    "T4-RPR-563cc66ea25d0c93dd38": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "out_of_page:p4:p4#3",
+      "item_id": "out_of_page:p4:p4#3",
+      "page": 4
+    },
+    "T4-RPR-6b884197b8c328d78d39": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p9:p9#9",
+      "item_id": "untranslated_residue:p9:p9#9",
+      "page": 9
+    },
+    "T4-RPR-6e922d8deedc8c9bf350": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#3",
+      "item_id": "untranslated_residue:p4:p4#3",
+      "page": 4
+    },
+    "T4-RPR-7b21579d2188dbba2c4a": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p5:p5#47+p5#48+p5#49",
+      "item_id": "fragment_cluster:p5:p5#47+p5#48+p5#49",
+      "page": 5
+    },
+    "T4-RPR-7de7a7bebbd1b08b4ae8": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p2:p2#14",
+      "item_id": "untranslated_residue:p2:p2#14",
+      "page": 2
+    },
+    "T4-RPR-7ee8bdbcdb3502ab7e9e": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p7:马里奥•马尼维奇->Mario Maniewicz:p7:term_adoption:马里奥•马尼维奇->Mario Maniewicz:p7",
+      "item_id": "instruction_compliance:p7:马里奥•马尼维奇->Mario Maniewicz:p7:term_adoption:马里奥•马尼维奇->Mario Maniewicz:p7",
+      "page": 7
+    },
+    "T4-RPR-88144eca2c4a543478e6": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#4",
+      "item_id": "untranslated_residue:p4:p4#4",
+      "page": 4
+    },
+    "T4-RPR-961fc6101a9cab0b52ec": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "text_text_collision:p2:p2#10+p2#11",
+      "item_id": "text_text_collision:p2:p2#10+p2#11",
+      "page": 2
+    },
+    "T4-RPR-a71409b39c9f39d71471": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p6:p6#4",
+      "item_id": "untranslated_residue:p6:p6#4",
+      "page": 6
+    },
+    "T4-RPR-a887792d29701b038f4f": {
+      "document_id": "Courier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p8:p8#15",
+      "item_id": "untranslated_residue:p8:p8#15",
+      "page": 8
+    },
+    "T4-RPR-b179072118683c494124": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p3:p3#26+p3#27+p3#28",
+      "item_id": "fragment_cluster:p3:p3#26+p3#27+p3#28",
+      "page": 3
+    },
+    "T4-RPR-b8074b8357f36113286e": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "text_figure_overlap:p3:p3#24",
+      "item_id": "text_figure_overlap:p3:p3#24",
+      "page": 3
+    },
+    "T4-RPR-b9b8d1c39d19010b4af7": {
+      "document_id": "Courier-en",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p1:CourierT H E UNESCO->联合国教科文组织《信使》:p1:term_adoption:CourierT H E UNESCO->联合国教科文组织《信使》:p1",
+      "item_id": "instruction_compliance:p1:CourierT H E UNESCO->联合国教科文组织《信使》:p1:term_adoption:CourierT H E UNESCO->联合国教科文组织《信使》:p1",
+      "page": 1
+    },
+    "T4-RPR-c82f5905d021a3610f92": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p2:p2#8",
+      "item_id": "untranslated_residue:p2:p2#8",
+      "page": 2
+    },
+    "T4-RPR-cadced5924006b8087da": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p5:p5#3",
+      "item_id": "untranslated_residue:p5:p5#3",
+      "page": 5
+    },
+    "T4-RPR-d5c7a8ac286f8135f260": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p5:p5#43",
+      "item_id": "untranslated_residue:p5:p5#43",
+      "page": 5
+    },
+    "T4-RPR-d6251b62f2ed65eff896": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p5:p5#8+p5#9+p5#10",
+      "item_id": "fragment_cluster:p5:p5#8+p5#9+p5#10",
+      "page": 5
+    },
+    "T4-RPR-e17661ab84b9c03316e8": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p3:p3#31",
+      "item_id": "untranslated_residue:p3:p3#31",
+      "page": 3
+    },
+    "T4-RPR-e223bd7e23f86ea0fdd1": {
+      "document_id": "Courier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p5:p5#10",
+      "item_id": "untranslated_residue:p5:p5#10",
+      "page": 5
+    },
+    "T4-RPR-e43a098b73e75efeec2c": {
+      "document_id": "Courier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p3:p3#2",
+      "item_id": "untranslated_residue:p3:p3#2",
+      "page": 3
+    },
+    "T4-TRM-00f6c789640c738f293a": {
+      "document_id": "Courier-en",
+      "family": "raw_variant",
+      "item_id": "term:010",
+      "page": 1,
+      "term_id": "term:010"
+    },
+    "T4-TRM-07d796ce9da01a2bb9eb": {
+      "document_id": "Courier-en",
+      "family": "final_variant",
+      "item_id": "term:002",
+      "page": 1,
+      "term_id": "term:002"
+    },
+    "T4-TRM-218855044079ba017f81": {
+      "document_id": "Courier-en",
+      "family": "final_variant",
+      "item_id": "term:005",
+      "page": 2,
+      "term_id": "term:005"
+    },
+    "T4-TRM-22ae2376204ecb1ab5a1": {
+      "document_id": "FD-en-v2",
+      "family": "final_variant",
+      "item_id": "term:001",
+      "page": 5,
+      "term_id": "term:001"
+    },
+    "T4-TRM-28931d8a09ae39ebfcdd": {
+      "document_id": "ITU-zh",
+      "family": "raw_variant",
+      "item_id": "term:007",
+      "page": 2,
+      "term_id": "term:007"
+    },
+    "T4-TRM-29a63ef4b6c066a85983": {
+      "document_id": "Courier-en",
+      "family": "raw_variant",
+      "item_id": "term:001",
+      "page": 1,
+      "term_id": "term:001"
+    },
+    "T4-TRM-3ba9ef26e31301641656": {
+      "document_id": "ITU-zh",
+      "family": "final_variant",
+      "item_id": "term:008",
+      "page": 6,
+      "term_id": "term:008"
+    },
+    "T4-TRM-3e0e16b882004984c9dd": {
+      "document_id": "ITU-zh",
+      "family": "final_variant",
+      "item_id": "term:007",
+      "page": 2,
+      "term_id": "term:007"
+    },
+    "T4-TRM-42ba7693a644038ee52d": {
+      "document_id": "Courier-en",
+      "family": "final_variant",
+      "item_id": "term:009",
+      "page": 1,
+      "term_id": "term:009"
+    },
+    "T4-TRM-4c654b7fd946cbd957d8": {
+      "document_id": "Courier-en",
+      "family": "raw_variant",
+      "item_id": "term:003",
+      "page": 1,
+      "term_id": "term:003"
+    },
+    "T4-TRM-4fae1e4fe7b4e6bead0c": {
+      "document_id": "FD-en-v2",
+      "family": "raw_variant",
+      "item_id": "term:002",
+      "page": 3,
+      "term_id": "term:002"
+    },
+    "T4-TRM-502c73f0d3ed0ad5a74a": {
+      "document_id": "Courier-en",
+      "family": "raw_variant",
+      "item_id": "term:009",
+      "page": 1,
+      "term_id": "term:009"
+    },
+    "T4-TRM-59cfad6634fd44a87abf": {
+      "document_id": "ITU-zh",
+      "family": "raw_variant",
+      "item_id": "term:001",
+      "page": 2,
+      "term_id": "term:001"
+    },
+    "T4-TRM-5b545280930f0fdaf8d9": {
+      "document_id": "ITU-zh",
+      "family": "final_variant",
+      "item_id": "term:001",
+      "page": 2,
+      "term_id": "term:001"
+    },
+    "T4-TRM-5d979e1fcdf043dd6e94": {
+      "document_id": "Courier-en",
+      "family": "final_variant",
+      "item_id": "term:001",
+      "page": 1,
+      "term_id": "term:001"
+    },
+    "T4-TRM-6bc43a7a32c53409948a": {
+      "document_id": "Courier-en",
+      "family": "raw_variant",
+      "item_id": "term:002",
+      "page": 1,
+      "term_id": "term:002"
+    },
+    "T4-TRM-7c4fbd3242e16f0acd2f": {
+      "document_id": "FD-en-v2",
+      "family": "raw_variant",
+      "item_id": "term:001",
+      "page": 5,
+      "term_id": "term:001"
+    },
+    "T4-TRM-864012a3a4ff5768049c": {
+      "document_id": "Courier-en",
+      "family": "raw_variant",
+      "item_id": "term:012",
+      "page": 1,
+      "term_id": "term:012"
+    },
+    "T4-TRM-906644d7f9dd97cecf36": {
+      "document_id": "Courier-en",
+      "family": "final_variant",
+      "item_id": "term:012",
+      "page": 1,
+      "term_id": "term:012"
+    },
+    "T4-TRM-9de5ca0cffbe01b5751e": {
+      "document_id": "Courier-en",
+      "family": "raw_variant",
+      "item_id": "term:007",
+      "page": 1,
+      "term_id": "term:007"
+    },
+    "T4-TRM-9de8b8bad8a66399f438": {
+      "document_id": "FD-en-v2",
+      "family": "final_variant",
+      "item_id": "term:003",
+      "page": 5,
+      "term_id": "term:003"
+    },
+    "T4-TRM-9ebcb7ddf547f4a7967f": {
+      "document_id": "Courier-en",
+      "family": "final_variant",
+      "item_id": "term:003",
+      "page": 1,
+      "term_id": "term:003"
+    },
+    "T4-TRM-b15a960dd10c083b5814": {
+      "document_id": "Courier-en",
+      "family": "final_variant",
+      "item_id": "term:007",
+      "page": 1,
+      "term_id": "term:007"
+    },
+    "T4-TRM-b39389a1ddc04c96cff5": {
+      "document_id": "ITU-zh",
+      "family": "raw_variant",
+      "item_id": "term:008",
+      "page": 6,
+      "term_id": "term:008"
+    },
+    "T4-TRM-b84f81f0d2f6181f3bff": {
+      "document_id": "Courier-en",
+      "family": "raw_variant",
+      "item_id": "term:008",
+      "page": 1,
+      "term_id": "term:008"
+    },
+    "T4-TRM-ca7a15c0e03853587bed": {
+      "document_id": "Courier-en",
+      "family": "raw_variant",
+      "item_id": "term:005",
+      "page": 2,
+      "term_id": "term:005"
+    },
+    "T4-TRM-dbb00a84aaed2e4ed3ee": {
+      "document_id": "Courier-en",
+      "family": "final_variant",
+      "item_id": "term:008",
+      "page": 1,
+      "term_id": "term:008"
+    },
+    "T4-TRM-e3486ed8ff02fb1e9027": {
+      "document_id": "Courier-en",
+      "family": "final_variant",
+      "item_id": "term:010",
+      "page": 1,
+      "term_id": "term:010"
+    },
+    "T4-TRM-e3eb9fa60272225b6484": {
+      "document_id": "FD-en-v2",
+      "family": "raw_variant",
+      "item_id": "term:003",
+      "page": 5,
+      "term_id": "term:003"
+    },
+    "T4-TRM-fc3980af009e923b0215": {
+      "document_id": "FD-en-v2",
+      "family": "final_variant",
+      "item_id": "term:002",
+      "page": 3,
+      "term_id": "term:002"
+    },
+    "T4-TYP-05ea56ca6cbccaf42248": {
+      "case_kind": "title",
+      "document_id": "FD-en-v2",
+      "family": "typography_visual",
+      "item_id": "p6#2",
+      "page": 6
+    },
+    "T4-TYP-0e50e46515114b6ad4d4": {
+      "case_kind": "title",
+      "document_id": "Courier-en",
+      "family": "typography_visual",
+      "item_id": "p3#1",
+      "page": 3
+    },
+    "T4-TYP-29dc447206ccb830534b": {
+      "case_kind": "title",
+      "document_id": "ITU-zh",
+      "family": "typography_visual",
+      "item_id": "p4#0",
+      "page": 4
+    },
+    "T4-TYP-2ce8689b3f65235e0088": {
+      "case_kind": "title",
+      "document_id": "FD-en-v2",
+      "family": "typography_visual",
+      "item_id": "p8#2",
+      "page": 8
+    },
+    "T4-TYP-3ab69ab450e6a1cd63ff": {
+      "case_kind": "title",
+      "document_id": "Courier-en",
+      "family": "typography_visual",
+      "item_id": "p5#6",
+      "page": 5
+    },
+    "T4-TYP-7d0cd151b42172045313": {
+      "case_kind": "title",
+      "document_id": "FD-en-v2",
+      "family": "typography_visual",
+      "item_id": "p9#12",
+      "page": 9
+    },
+    "T4-TYP-d2a453830cf5bf54e7b9": {
+      "case_kind": "title",
+      "document_id": "Courier-en",
+      "family": "typography_visual",
+      "item_id": "p2#3",
+      "page": 2
+    },
+    "T4-TYP-e9a290c87622421d1690": {
+      "case_kind": "title",
+      "document_id": "Courier-en",
+      "family": "typography_visual",
+      "item_id": "p7#11",
+      "page": 7
+    },
+    "T4-TYP-eeabfa0d4e25be3dc148": {
+      "case_kind": "toc",
+      "document_id": "Courier-en",
+      "family": "typography_visual",
+      "item_id": "toc-page",
+      "page": 1
+    }
+  },
+  "schema_version": 1
+}

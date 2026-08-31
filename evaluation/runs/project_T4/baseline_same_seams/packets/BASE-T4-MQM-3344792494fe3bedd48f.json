@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T4-MQM-3344792494fe3bedd48f",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "The reinforced international framework of rules and agreements, built over the past 30 years, has brought about some positive change. Today, many countries"
+    },
+    {
+      "role": "member_2",
+      "text": "require prospective users of Indigenous knowledge to first secure clear consent from the knowledge holders and sign agreements detailing how benefits will be shared."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "过去30年间建立的强化国际规则和协议框架，已经带来了一些积极的变化。如今，许多国家"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "要求潜在的原住民知识使用者首先获得知识持有者的明确同意，并签署详细说明利益如何分享的协议。"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "arm_id": "project_T4",
+  "automated_packets": 17,
+  "automated_started_calls": 17,
+  "automated_terminal_status_counts": {
+    "SCORED": 17
+  },
+  "baseline_same_seam": {
+    "overall": {
+      "chains": 17,
+      "directional_metric_counts": {
+        "T4": 6,
+        "TIE": 1
+      },
+      "document_id": "ALL",
+      "metrics": {
+        "adequacy": {
+          "baseline_mean": 3.1176470588235294,
+          "delta_t4_minus_baseline": 0.4117647058823528,
+          "higher_is_better": true,
+          "t4_mean": 3.5294117647058822,
+          "winner": "T4"
+        },
+        "boundary_break": {
+          "baseline_mean": 0.29411764705882354,
+          "delta_t4_minus_baseline": -0.29411764705882354,
+          "higher_is_better": false,
+          "t4_mean": 0.0,
+          "winner": "T4"
+        },
+        "coherence": {
+          "baseline_mean": 3.4705882352941178,
+          "delta_t4_minus_baseline": 0.5294117647058822,
+          "higher_is_better": true,
+          "t4_mean": 4.0,
+          "winner": "T4"
+        },
+        "duplication": {
+          "baseline_mean": 0.0,
+          "delta_t4_minus_baseline": 0.0,
+          "higher_is_better": false,
+          "t4_mean": 0.0,
+          "winner": "TIE"
+        },
+        "fluency": {
+          "baseline_mean": 3.0,
+          "delta_t4_minus_baseline": 0.4117647058823528,
+          "higher_is_better": true,
+          "t4_mean": 3.411764705882353,
+          "winner": "T4"
+        },
+        "omission": {
+          "baseline_mean": 0.11764705882352941,
+          "delta_t4_minus_baseline": -0.058823529411764705,
+          "higher_is_better": false,
+          "t4_mean": 0.058823529411764705,
+          "winner": "T4"
+        },
+        "penalty": {
+          "baseline_mean": 2.5294117647058822,
+          "delta_t4_minus_baseline": -1.6470588235294117,
+          "higher_is_better": false,
+          "t4_mean": 0.8823529411764706,
+          "winner": "T4"
+        }
+      },
+      "verdict": "T4_BETTER"
+    },
+    "paired_rows": 17,
+    "status": "COMPLETE"
+  },
+  "baseline_same_seam_raw_api_logs": "evaluation/runs/project_T4/baseline_same_seams/raw",
+  "commands": [
+    "python -B -m evaluation.harness.cli prepare --profile project_t4 --input examples/ci/output_T4 --run-id project_T4 --out evaluation/runs/project_T4",
+    "python -B -m evaluation.harness.cli automated-mqm --run evaluation/runs/project_T4 --prompt-version v2 --model-selection evaluation/runs/mqm_v2_calibration/model_selection.json",
+    "python -B -m evaluation.harness.cli baseline-seam-mqm-prepare --run evaluation/runs/project_T4 --baseline-manifest .runtime/e01/translation/run_manifest.json",
+    "python -B -m evaluation.harness.cli baseline-seam-mqm-run --run evaluation/runs/project_T4 --prompt-version v2 --model-selection evaluation/runs/mqm_v2_calibration/model_selection.json",
+    "python -B -m evaluation.harness.cli finalize --run evaluation/runs/project_T4",
+    "python -B -m evaluation.harness.cli verify --run evaluation/runs/project_T4"
+  ],
+  "data_failures": [],
+  "documents": 3,
+  "input_identities": [
+    {
+      "sample_id": "Courier-en",
+      "source_sha256": "1cd33913d4212a46bf904096167d4b9829ea786718ca41e78916e94d53386e32",
+      "target_sha256": "c4bb4e35f1159bc76a338353c1bc67ed1f98aec1b954c074fca4f3b784e61e24"
+    },
+    {
+      "sample_id": "FD-en-v2",
+      "source_sha256": "eea87f15178c2018756884b32b9750f0a1cdde285255619de1bf20bb2bd86a5e",
+      "target_sha256": "d43de4056488b64d266b464c5725cd132487abc42e13f60204924d99cf6476a7"
+    },
+    {
+      "sample_id": "ITU-zh",
+      "source_sha256": "f446faca48e76ced1a367b4c92a73b1435c0967064b579359cadcdb4c20c438d",
+      "target_sha256": "67fec7bbb24ca73edfff02429d82e611fd6a31628b696b1e234c237808ab8c66"
+    }
+  ],
+  "input_protection": {
+    "changed_roots": [],
+    "passed": true
+  },
+  "ledger_rows": 2522,
+  "ledger_status_counts": {
+    "NOT_EVALUABLE": 566,
+    "N_A_NO_CASE": 58,
+    "SCORED": 1898
+  },
+  "mqm_reports": {
+    "arm_report": "evaluation/runs/project_T4/final/mqm_T4_detailed.md",
+    "baseline_report": "evaluation/runs/project_T4/baseline_same_seams/mqm_baseline_detailed.md",
+    "chains": 17,
+    "members": 35,
+    "paired_report": "evaluation/runs/project_T4/baseline_same_seams/mqm_paired_comparison.md"
+  },
+  "non_scored_rows": 624,
+  "pages": 25,
+  "raw_api_logs": "evaluation/runs/project_T4/automated_judge/raw",
+  "rendered_assets": "evaluation/runs/project_T4/agent_proxy/rendered",
+  "report": "evaluation/runs/project_T4/final/evaluation_report.md",
+  "review_failed": 0,
+  "reviewer_disagreements": 12,
+  "reviewer_tasks": 267,
+  "run_id": "project_T4",
+  "schema_version": 1,
+  "verification": {
+    "automated_packets": 17,
+    "documents": 3,
+    "errors": [],
+    "ledger_rows": 2522,
+    "pages": 25,
+    "reviewer_tasks": 267,
+    "schema_version": 1,
+    "status": "PASS"
+  }
+}

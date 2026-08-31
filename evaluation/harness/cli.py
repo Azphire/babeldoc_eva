@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any
 
 from evaluation.profiles.project_t3 import discover as discover_project_t3
+from evaluation.profiles.project_t4 import discover as discover_project_t4
 
 from . import read_json
 from . import write_json
@@ -29,7 +30,7 @@ def _parser() -> argparse.ArgumentParser:
 
     prepare = subparsers.add_parser("prepare", help="inventory inputs and run deterministic evaluation")
     source = prepare.add_mutually_exclusive_group(required=True)
-    source.add_argument("--profile", choices=("project_t3",))
+    source.add_argument("--profile", choices=("project_t3", "project_t4"))
     source.add_argument("--manifest", type=Path)
     prepare.add_argument("--input", type=Path)
     prepare.add_argument("--run-id")
@@ -37,7 +38,9 @@ def _parser() -> argparse.ArgumentParser:
 
     automated = subparsers.add_parser("automated-mqm", help="run frozen E01 automated MQM over dynamic packets")
     automated.add_argument("--run", type=Path, required=True)
-    automated.add_argument("--model", required=True)
+    automated_model = automated.add_mutually_exclusive_group(required=True)
+    automated_model.add_argument("--model")
+    automated_model.add_argument("--model-selection", type=Path)
     automated.add_argument("--prompt-version", choices=("v1", "v2"), default="v1")
     automated.add_argument("--rerun-incomplete", action="store_true")
 
@@ -60,7 +63,9 @@ def _parser() -> argparse.ArgumentParser:
         help="run frozen E01 MQM over baseline targets on the T3 seam universe",
     )
     baseline_run.add_argument("--run", type=Path, required=True)
-    baseline_run.add_argument("--model", required=True)
+    baseline_model = baseline_run.add_mutually_exclusive_group(required=True)
+    baseline_model.add_argument("--model")
+    baseline_model.add_argument("--model-selection", type=Path)
     baseline_run.add_argument("--prompt-version", choices=("v1", "v2"), default="v1")
     baseline_run.add_argument("--rerun-incomplete", action="store_true")
 
@@ -80,6 +85,11 @@ def _prepare(args: argparse.Namespace) -> dict[str, Any]:
             raise ValueError("--profile project_t3 requires --input")
         input_dir = args.input.resolve() if args.input.is_absolute() else (root / args.input).resolve()
         manifest = discover_project_t3(input_dir, root, args.run_id or "project_T3")
+    elif args.profile == "project_t4":
+        if args.input is None:
+            raise ValueError("--profile project_t4 requires --input")
+        input_dir = args.input.resolve() if args.input.is_absolute() else (root / args.input).resolve()
+        manifest = discover_project_t4(input_dir, root, args.run_id or "project_T4")
     else:
         if args.input is not None or args.run_id is not None:
             raise ValueError("--manifest takes run_id and paths from the manifest; omit --input/--run-id")
@@ -98,6 +108,7 @@ def main(argv: list[str] | None = None) -> int:
         result = run_mqm(
             args.run.resolve(),
             args.model,
+            model_selection_path=args.model_selection,
             rerun_incomplete=args.rerun_incomplete,
             prompt_version=args.prompt_version,
         )
@@ -114,6 +125,7 @@ def main(argv: list[str] | None = None) -> int:
         result = run_baseline_seam_mqm(
             args.run.resolve(),
             args.model,
+            model_selection_path=args.model_selection,
             rerun_incomplete=args.rerun_incomplete,
             prompt_version=args.prompt_version,
         )

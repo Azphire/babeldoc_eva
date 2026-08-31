@@ -1,0 +1,13 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T4-TRM-e3eb9fa60272225b6484",
+  "prescribed_translation": "香（凡妮莎）·黎",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "Huong (Vanessa) Le",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "香（凡妮莎）·黎"
+  ],
+  "target_language": "zh"
+}

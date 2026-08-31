@@ -1,0 +1,1022 @@
+{
+  "arm": "project_T4",
+  "documents": [
+    {
+      "accepted_action_effectiveness": null,
+      "accepted_action_effectiveness_status": "N_A_NO_APPLIED_ACTION",
+      "actions": {
+        "accepted": 0,
+        "affected_elements": 0,
+        "proposed": 2,
+        "refused": 4,
+        "rolled_back": false,
+        "translator_requests": 0
+      },
+      "after": {
+        "by_kind": {
+          "abnormal_blank": 0,
+          "chain_conservation": 0,
+          "fixed_asset_drift": 0,
+          "fragment_cluster": 0,
+          "instruction_compliance": 1,
+          "out_of_page": 0,
+          "text_figure_overlap": 0,
+          "text_text_collision": 0,
+          "untranslated_residue": 5
+        },
+        "total": 6
+      },
+      "before": {
+        "by_kind": {
+          "abnormal_blank": 0,
+          "chain_conservation": 0,
+          "fixed_asset_drift": 0,
+          "fragment_cluster": 0,
+          "instruction_compliance": 1,
+          "out_of_page": 0,
+          "text_figure_overlap": 0,
+          "text_text_collision": 0,
+          "untranslated_residue": 5
+        },
+        "total": 6
+      },
+      "conclusion": "本轮没有产生修复改善",
+      "decision_reference_integrity": true,
+      "document_id": "Courier-en",
+      "issue_reduction": 0.0,
+      "minimal_run": {
+        "acceptances": [],
+        "accepted_actions": [],
+        "affected_elements": 0,
+        "decisions": [
+          {
+            "action": "translate_orphan_text",
+            "attempts": 1,
+            "issue_ids": [
+              "untranslated_residue:p3:p3#2",
+              "untranslated_residue:p5:p5#10",
+              "untranslated_residue:p6:p6#15",
+              "untranslated_residue:p8:p8#15"
+            ],
+            "iteration": 1,
+            "kind": "untranslated_residue",
+            "outcome": "decided",
+            "parameters": {},
+            "reason": "These findings have a layout label of 'fallback_line', are unclaimed by any article, and report a residue ratio of 1.0 with at least 12 source characters.",
+            "violations": []
+          },
+          {
+            "action": "no_op",
+            "attempts": 1,
+            "issue_ids": [],
+            "iteration": 1,
+            "kind": "instruction_compliance",
+            "outcome": "decided",
+            "parameters": {},
+            "reason": "No action can be applied as there are no conditions that match the findings.",
+            "violations": []
+          }
+        ],
+        "detection_passes_added": 0,
+        "iterations": 1,
+        "refusals": [
+          {
+            "action": "translate_orphan_text",
+            "issue_id": "untranslated_residue:p3:p3#2",
+            "iteration": 1,
+            "kind": "untranslated_residue",
+            "reason": "orphan_is_canonical_article_text"
+          },
+          {
+            "action": "translate_orphan_text",
+            "issue_id": "untranslated_residue:p5:p5#10",
+            "iteration": 1,
+            "kind": "untranslated_residue",
+            "reason": "orphan_is_canonical_article_text"
+          },
+          {
+            "action": "translate_orphan_text",
+            "issue_id": "untranslated_residue:p6:p6#15",
+            "iteration": 1,
+            "kind": "untranslated_residue",
+            "reason": "orphan_is_canonical_article_text"
+          },
+          {
+            "action": "translate_orphan_text",
+            "issue_id": "untranslated_residue:p8:p8#15",
+            "iteration": 1,
+            "kind": "untranslated_residue",
+            "reason": "orphan_is_canonical_article_text"
+          }
+        ],
+        "residual_issues": [
+          {
+            "id": "instruction_compliance:p1:CourierT H E UNESCO->联合国教科文组织《信使》:p1:term_adoption:CourierT H E UNESCO->联合国教科文组织《信使》:p1",
+            "kind": "instruction_compliance",
+            "page": 1,
+            "paragraph_refs": [],
+            "severity": "high"
+          },
+          {
+            "id": "untranslated_residue:p1:p1#33",
+            "kind": "untranslated_residue",
+            "page": 1,
+            "paragraph_refs": [
+              "p1#33"
+            ],
+            "severity": "high"
+          },
+          {
+            "id": "untranslated_residue:p3:p3#2",
+            "kind": "untranslated_residue",
+            "page": 3,
+            "paragraph_refs": [
+              "p3#2"
+            ],
+            "severity": "high"
+          },
+          {
+            "id": "untranslated_residue:p5:p5#10",
+            "kind": "untranslated_residue",
+            "page": 5,
+            "paragraph_refs": [
+              "p5#10"
+            ],
+            "severity": "high"
+          },
+          {
+            "id": "untranslated_residue:p6:p6#15",
+            "kind": "untranslated_residue",
+            "page": 6,
+            "paragraph_refs": [
+              "p6#15"
+            ],
+            "severity": "high"
+          },
+          {
+            "id": "untranslated_residue:p8:p8#15",
+            "kind": "untranslated_residue",
+            "page": 8,
+            "paragraph_refs": [
+              "p8#15"
+            ],
+            "severity": "high"
+          }
+        ],
+        "rolled_back": false,
+        "schema_version": "mapek-loop.v1",
+        "termination": "all_candidates_refused",
+        "translator_requests": 0
+      },
+      "residual_high": 6,
+      "residual_low": 0,
+      "review_set": [
+        {
+          "id": "instruction_compliance:p1:CourierT H E UNESCO->联合国教科文组织《信使》:p1:term_adoption:CourierT H E UNESCO->联合国教科文组织《信使》:p1",
+          "kind": "instruction_compliance",
+          "page": 1,
+          "paragraph_refs": [],
+          "severity": "high"
+        },
+        {
+          "id": "untranslated_residue:p1:p1#33",
+          "kind": "untranslated_residue",
+          "page": 1,
+          "paragraph_refs": [
+            "p1#33"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "untranslated_residue:p3:p3#2",
+          "kind": "untranslated_residue",
+          "page": 3,
+          "paragraph_refs": [
+            "p3#2"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "untranslated_residue:p5:p5#10",
+          "kind": "untranslated_residue",
+          "page": 5,
+          "paragraph_refs": [
+            "p5#10"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "untranslated_residue:p6:p6#15",
+          "kind": "untranslated_residue",
+          "page": 6,
+          "paragraph_refs": [
+            "p6#15"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "untranslated_residue:p8:p8#15",
+          "kind": "untranslated_residue",
+          "page": 8,
+          "paragraph_refs": [
+            "p8#15"
+          ],
+          "severity": "high"
+        }
+      ],
+      "status": "SCORED",
+      "termination_reason": "all_candidates_refused"
+    },
+    {
+      "accepted_action_effectiveness": null,
+      "accepted_action_effectiveness_status": "N_A_NO_APPLIED_ACTION",
+      "actions": {
+        "accepted": 0,
+        "affected_elements": 0,
+        "proposed": 3,
+        "refused": 2,
+        "rolled_back": false,
+        "translator_requests": 0
+      },
+      "after": {
+        "by_kind": {
+          "abnormal_blank": 0,
+          "chain_conservation": 0,
+          "fixed_asset_drift": 0,
+          "fragment_cluster": 5,
+          "instruction_compliance": 0,
+          "out_of_page": 2,
+          "text_figure_overlap": 0,
+          "text_text_collision": 0,
+          "untranslated_residue": 7
+        },
+        "total": 14
+      },
+      "before": {
+        "by_kind": {
+          "abnormal_blank": 0,
+          "chain_conservation": 0,
+          "fixed_asset_drift": 0,
+          "fragment_cluster": 5,
+          "instruction_compliance": 0,
+          "out_of_page": 2,
+          "text_figure_overlap": 0,
+          "text_text_collision": 0,
+          "untranslated_residue": 7
+        },
+        "total": 14
+      },
+      "conclusion": "本轮没有产生修复改善",
+      "decision_reference_integrity": true,
+      "document_id": "FD-en-v2",
+      "issue_reduction": 0.0,
+      "minimal_run": {
+        "acceptances": [],
+        "accepted_actions": [],
+        "affected_elements": 0,
+        "decisions": [
+          {
+            "action": "no_op",
+            "attempts": 1,
+            "issue_ids": [],
+            "iteration": 1,
+            "kind": "out_of_page",
+            "outcome": "decided",
+            "parameters": {},
+            "reason": "No findings meet the conditions for any action; both findings are out_of_page and do not qualify for refit_or_reflow_owned_paragraph.",
+            "violations": []
+          },
+          {
+            "action": "no_op",
+            "attempts": 1,
+            "issue_ids": [],
+            "iteration": 1,
+            "kind": "fragment_cluster",
+            "outcome": "decided",
+            "parameters": {},
+            "reason": "All findings have low severity and do not clearly meet the conditions for retypesetting.",
+            "violations": []
+          },
+          {
+            "action": "translate_orphan_text",
+            "attempts": 1,
+            "issue_ids": [
+              "untranslated_residue:p2:p2#8",
+              "untranslated_residue:p4:p4#3"
+            ],
+            "iteration": 1,
+            "kind": "untranslated_residue",
+            "outcome": "decided",
+            "parameters": {},
+            "reason": "The findings on pages 2 and 4 meet the conditions for 'translate_orphan_text' with layout label 'fallback_line', residue ratio of 1.0, and at least 12 source characters.",
+            "violations": []
+          }
+        ],
+        "detection_passes_added": 0,
+        "iterations": 1,
+        "refusals": [
+          {
+            "action": "translate_orphan_text",
+            "issue_id": "untranslated_residue:p2:p2#8",
+            "iteration": 1,
+            "kind": "untranslated_residue",
+            "reason": "vertical_paragraph"
+          },
+          {
+            "action": "translate_orphan_text",
+            "issue_id": "untranslated_residue:p4:p4#3",
+            "iteration": 1,
+            "kind": "untranslated_residue",
+            "reason": "vertical_paragraph"
+          }
+        ],
+        "residual_issues": [
+          {
+            "id": "fragment_cluster:p5:p5#14+p5#15+p5#16",
+            "kind": "fragment_cluster",
+            "page": 5,
+            "paragraph_refs": [
+              "p5#14",
+              "p5#15",
+              "p5#16"
+            ],
+            "severity": "low"
+          },
+          {
+            "id": "fragment_cluster:p5:p5#24+p5#25+p5#26+p5#27+p5#28+p5#29+p5#30+p5#31+p5#32+p5#33",
+            "kind": "fragment_cluster",
+            "page": 5,
+            "paragraph_refs": [
+              "p5#24",
+              "p5#25",
+              "p5#26",
+              "p5#27",
+              "p5#28",
+              "p5#29",
+              "p5#30",
+              "p5#31",
+              "p5#32",
+              "p5#33"
+            ],
+            "severity": "low"
+          },
+          {
+            "id": "fragment_cluster:p5:p5#47+p5#48+p5#49",
+            "kind": "fragment_cluster",
+            "page": 5,
+            "paragraph_refs": [
+              "p5#47",
+              "p5#48",
+              "p5#49"
+            ],
+            "severity": "low"
+          },
+          {
+            "id": "fragment_cluster:p5:p5#51+p5#52+p5#53",
+            "kind": "fragment_cluster",
+            "page": 5,
+            "paragraph_refs": [
+              "p5#51",
+              "p5#52",
+              "p5#53"
+            ],
+            "severity": "low"
+          },
+          {
+            "id": "fragment_cluster:p5:p5#8+p5#9+p5#10",
+            "kind": "fragment_cluster",
+            "page": 5,
+            "paragraph_refs": [
+              "p5#8",
+              "p5#9",
+              "p5#10"
+            ],
+            "severity": "low"
+          },
+          {
+            "id": "out_of_page:p2:p2#8",
+            "kind": "out_of_page",
+            "page": 2,
+            "paragraph_refs": [
+              "p2#8"
+            ],
+            "severity": "high"
+          },
+          {
+            "id": "out_of_page:p4:p4#3",
+            "kind": "out_of_page",
+            "page": 4,
+            "paragraph_refs": [
+              "p4#3"
+            ],
+            "severity": "high"
+          },
+          {
+            "id": "untranslated_residue:p2:p2#8",
+            "kind": "untranslated_residue",
+            "page": 2,
+            "paragraph_refs": [
+              "p2#8"
+            ],
+            "severity": "high"
+          },
+          {
+            "id": "untranslated_residue:p3:p3#5",
+            "kind": "untranslated_residue",
+            "page": 3,
+            "paragraph_refs": [
+              "p3#5"
+            ],
+            "severity": "high"
+          },
+          {
+            "id": "untranslated_residue:p4:p4#3",
+            "kind": "untranslated_residue",
+            "page": 4,
+            "paragraph_refs": [
+              "p4#3"
+            ],
+            "severity": "high"
+          },
+          {
+            "id": "untranslated_residue:p5:p5#43",
+            "kind": "untranslated_residue",
+            "page": 5,
+            "paragraph_refs": [
+              "p5#43"
+            ],
+            "severity": "high"
+          },
+          {
+            "id": "untranslated_residue:p5:p5#53",
+            "kind": "untranslated_residue",
+            "page": 5,
+            "paragraph_refs": [
+              "p5#53"
+            ],
+            "severity": "high"
+          },
+          {
+            "id": "untranslated_residue:p8:p8#5",
+            "kind": "untranslated_residue",
+            "page": 8,
+            "paragraph_refs": [
+              "p8#5"
+            ],
+            "severity": "high"
+          },
+          {
+            "id": "untranslated_residue:p9:p9#9",
+            "kind": "untranslated_residue",
+            "page": 9,
+            "paragraph_refs": [
+              "p9#9"
+            ],
+            "severity": "high"
+          }
+        ],
+        "rolled_back": false,
+        "schema_version": "mapek-loop.v1",
+        "termination": "all_candidates_refused",
+        "translator_requests": 0
+      },
+      "residual_high": 9,
+      "residual_low": 5,
+      "review_set": [
+        {
+          "id": "out_of_page:p2:p2#8",
+          "kind": "out_of_page",
+          "page": 2,
+          "paragraph_refs": [
+            "p2#8"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "out_of_page:p4:p4#3",
+          "kind": "out_of_page",
+          "page": 4,
+          "paragraph_refs": [
+            "p4#3"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "untranslated_residue:p2:p2#8",
+          "kind": "untranslated_residue",
+          "page": 2,
+          "paragraph_refs": [
+            "p2#8"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "untranslated_residue:p3:p3#5",
+          "kind": "untranslated_residue",
+          "page": 3,
+          "paragraph_refs": [
+            "p3#5"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "untranslated_residue:p4:p4#3",
+          "kind": "untranslated_residue",
+          "page": 4,
+          "paragraph_refs": [
+            "p4#3"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "untranslated_residue:p5:p5#43",
+          "kind": "untranslated_residue",
+          "page": 5,
+          "paragraph_refs": [
+            "p5#43"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "untranslated_residue:p5:p5#53",
+          "kind": "untranslated_residue",
+          "page": 5,
+          "paragraph_refs": [
+            "p5#53"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "untranslated_residue:p8:p8#5",
+          "kind": "untranslated_residue",
+          "page": 8,
+          "paragraph_refs": [
+            "p8#5"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "untranslated_residue:p9:p9#9",
+          "kind": "untranslated_residue",
+          "page": 9,
+          "paragraph_refs": [
+            "p9#9"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "fragment_cluster:p5:p5#14+p5#15+p5#16",
+          "kind": "fragment_cluster",
+          "page": 5,
+          "paragraph_refs": [
+            "p5#14",
+            "p5#15",
+            "p5#16"
+          ],
+          "severity": "low"
+        },
+        {
+          "id": "fragment_cluster:p5:p5#24+p5#25+p5#26+p5#27+p5#28+p5#29+p5#30+p5#31+p5#32+p5#33",
+          "kind": "fragment_cluster",
+          "page": 5,
+          "paragraph_refs": [
+            "p5#24",
+            "p5#25",
+            "p5#26",
+            "p5#27",
+            "p5#28",
+            "p5#29",
+            "p5#30",
+            "p5#31",
+            "p5#32",
+            "p5#33"
+          ],
+          "severity": "low"
+        },
+        {
+          "id": "fragment_cluster:p5:p5#47+p5#48+p5#49",
+          "kind": "fragment_cluster",
+          "page": 5,
+          "paragraph_refs": [
+            "p5#47",
+            "p5#48",
+            "p5#49"
+          ],
+          "severity": "low"
+        },
+        {
+          "id": "fragment_cluster:p5:p5#51+p5#52+p5#53",
+          "kind": "fragment_cluster",
+          "page": 5,
+          "paragraph_refs": [
+            "p5#51",
+            "p5#52",
+            "p5#53"
+          ],
+          "severity": "low"
+        },
+        {
+          "id": "fragment_cluster:p5:p5#8+p5#9+p5#10",
+          "kind": "fragment_cluster",
+          "page": 5,
+          "paragraph_refs": [
+            "p5#8",
+            "p5#9",
+            "p5#10"
+          ],
+          "severity": "low"
+        }
+      ],
+      "status": "SCORED",
+      "termination_reason": "all_candidates_refused"
+    },
+    {
+      "accepted_action_effectiveness": null,
+      "accepted_action_effectiveness_status": "N_A_NO_APPLIED_ACTION",
+      "actions": {
+        "accepted": 0,
+        "affected_elements": 0,
+        "proposed": 5,
+        "refused": 2,
+        "rolled_back": false,
+        "translator_requests": 0
+      },
+      "after": {
+        "by_kind": {
+          "abnormal_blank": 0,
+          "chain_conservation": 0,
+          "fixed_asset_drift": 0,
+          "fragment_cluster": 1,
+          "instruction_compliance": 3,
+          "out_of_page": 0,
+          "text_figure_overlap": 2,
+          "text_text_collision": 1,
+          "untranslated_residue": 7
+        },
+        "total": 14
+      },
+      "before": {
+        "by_kind": {
+          "abnormal_blank": 0,
+          "chain_conservation": 0,
+          "fixed_asset_drift": 0,
+          "fragment_cluster": 1,
+          "instruction_compliance": 3,
+          "out_of_page": 0,
+          "text_figure_overlap": 2,
+          "text_text_collision": 1,
+          "untranslated_residue": 7
+        },
+        "total": 14
+      },
+      "conclusion": "本轮没有产生修复改善",
+      "decision_reference_integrity": true,
+      "document_id": "ITU-zh",
+      "issue_reduction": 0.0,
+      "minimal_run": {
+        "acceptances": [],
+        "accepted_actions": [],
+        "affected_elements": 0,
+        "decisions": [
+          {
+            "action": "no_op",
+            "attempts": 1,
+            "issue_ids": [],
+            "iteration": 1,
+            "kind": "text_text_collision",
+            "outcome": "decided",
+            "parameters": {},
+            "reason": "The finding does not meet the conditions for the 'refit_or_reflow_owned_paragraph' action as the coverage is above 0.5.",
+            "violations": []
+          },
+          {
+            "action": "retypeset_article_region",
+            "attempts": 1,
+            "issue_ids": [
+              "text_figure_overlap:p1:p1#1",
+              "text_figure_overlap:p3:p3#24"
+            ],
+            "iteration": 1,
+            "kind": "text_figure_overlap",
+            "outcome": "decided",
+            "parameters": {
+              "region_min_scale": 0.7
+            },
+            "reason": "Both findings have an iou above the minimum threshold of 0.2, indicating text and figure overlap that needs addressing.",
+            "violations": []
+          },
+          {
+            "action": "no_op",
+            "attempts": 1,
+            "issue_ids": [],
+            "iteration": 1,
+            "kind": "fragment_cluster",
+            "outcome": "decided",
+            "parameters": {},
+            "reason": "The severity of the fragment_cluster finding is low, and there is no clear condition that mandates action.",
+            "violations": []
+          },
+          {
+            "action": "no_op",
+            "attempts": 1,
+            "issue_ids": [],
+            "iteration": 1,
+            "kind": "untranslated_residue",
+            "outcome": "decided",
+            "parameters": {},
+            "reason": "No findings meet the conditions for 'translate_orphan_text' as none have a residue ratio of at least 0.9 over at least 12 source characters.",
+            "violations": []
+          },
+          {
+            "action": "no_op",
+            "attempts": 1,
+            "issue_ids": [],
+            "iteration": 1,
+            "kind": "instruction_compliance",
+            "outcome": "decided",
+            "parameters": {},
+            "reason": "No action can be applied as there are no conditions that allow for any findings to be addressed.",
+            "violations": []
+          }
+        ],
+        "detection_passes_added": 0,
+        "iterations": 1,
+        "refusals": [
+          {
+            "action": "retypeset_article_region",
+            "issue_id": "text_figure_overlap:p1:p1#1",
+            "iteration": 1,
+            "kind": "text_figure_overlap",
+            "reason": "region_target_has_no_canonical_owner"
+          },
+          {
+            "action": "retypeset_article_region",
+            "issue_id": "text_figure_overlap:p3:p3#24",
+            "iteration": 1,
+            "kind": "text_figure_overlap",
+            "reason": "region_target_has_no_canonical_owner"
+          }
+        ],
+        "residual_issues": [
+          {
+            "id": "fragment_cluster:p3:p3#26+p3#27+p3#28",
+            "kind": "fragment_cluster",
+            "page": 3,
+            "paragraph_refs": [
+              "p3#26",
+              "p3#27",
+              "p3#28"
+            ],
+            "severity": "low"
+          },
+          {
+            "id": "instruction_compliance:p1:国际电联->ITU:p1:term_adoption:国际电联->ITU:p1",
+            "kind": "instruction_compliance",
+            "page": 1,
+            "paragraph_refs": [],
+            "severity": "high"
+          },
+          {
+            "id": "instruction_compliance:p6:马里奥•马尼维奇->Mario Maniewicz:p6:term_adoption:马里奥•马尼维奇->Mario Maniewicz:p6",
+            "kind": "instruction_compliance",
+            "page": 6,
+            "paragraph_refs": [],
+            "severity": "high"
+          },
+          {
+            "id": "instruction_compliance:p7:马里奥•马尼维奇->Mario Maniewicz:p7:term_adoption:马里奥•马尼维奇->Mario Maniewicz:p7",
+            "kind": "instruction_compliance",
+            "page": 7,
+            "paragraph_refs": [],
+            "severity": "high"
+          },
+          {
+            "id": "text_figure_overlap:p1:p1#1",
+            "kind": "text_figure_overlap",
+            "page": 1,
+            "paragraph_refs": [
+              "p1#1"
+            ],
+            "severity": "medium"
+          },
+          {
+            "id": "text_figure_overlap:p3:p3#24",
+            "kind": "text_figure_overlap",
+            "page": 3,
+            "paragraph_refs": [
+              "p3#24"
+            ],
+            "severity": "medium"
+          },
+          {
+            "id": "text_text_collision:p2:p2#10+p2#11",
+            "kind": "text_text_collision",
+            "page": 2,
+            "paragraph_refs": [
+              "p2#10",
+              "p2#11"
+            ],
+            "severity": "medium"
+          },
+          {
+            "id": "untranslated_residue:p2:p2#14",
+            "kind": "untranslated_residue",
+            "page": 2,
+            "paragraph_refs": [
+              "p2#14"
+            ],
+            "severity": "high"
+          },
+          {
+            "id": "untranslated_residue:p3:p3#31",
+            "kind": "untranslated_residue",
+            "page": 3,
+            "paragraph_refs": [
+              "p3#31"
+            ],
+            "severity": "high"
+          },
+          {
+            "id": "untranslated_residue:p4:p4#4",
+            "kind": "untranslated_residue",
+            "page": 4,
+            "paragraph_refs": [
+              "p4#4"
+            ],
+            "severity": "high"
+          },
+          {
+            "id": "untranslated_residue:p5:p5#3",
+            "kind": "untranslated_residue",
+            "page": 5,
+            "paragraph_refs": [
+              "p5#3"
+            ],
+            "severity": "high"
+          },
+          {
+            "id": "untranslated_residue:p6:p6#4",
+            "kind": "untranslated_residue",
+            "page": 6,
+            "paragraph_refs": [
+              "p6#4"
+            ],
+            "severity": "high"
+          },
+          {
+            "id": "untranslated_residue:p7:p7#8",
+            "kind": "untranslated_residue",
+            "page": 7,
+            "paragraph_refs": [
+              "p7#8"
+            ],
+            "severity": "high"
+          },
+          {
+            "id": "untranslated_residue:p8:p8#12",
+            "kind": "untranslated_residue",
+            "page": 8,
+            "paragraph_refs": [
+              "p8#12"
+            ],
+            "severity": "high"
+          }
+        ],
+        "rolled_back": false,
+        "schema_version": "mapek-loop.v1",
+        "termination": "all_candidates_refused",
+        "translator_requests": 0
+      },
+      "residual_high": 10,
+      "residual_low": 4,
+      "review_set": [
+        {
+          "id": "instruction_compliance:p1:国际电联->ITU:p1:term_adoption:国际电联->ITU:p1",
+          "kind": "instruction_compliance",
+          "page": 1,
+          "paragraph_refs": [],
+          "severity": "high"
+        },
+        {
+          "id": "instruction_compliance:p6:马里奥•马尼维奇->Mario Maniewicz:p6:term_adoption:马里奥•马尼维奇->Mario Maniewicz:p6",
+          "kind": "instruction_compliance",
+          "page": 6,
+          "paragraph_refs": [],
+          "severity": "high"
+        },
+        {
+          "id": "instruction_compliance:p7:马里奥•马尼维奇->Mario Maniewicz:p7:term_adoption:马里奥•马尼维奇->Mario Maniewicz:p7",
+          "kind": "instruction_compliance",
+          "page": 7,
+          "paragraph_refs": [],
+          "severity": "high"
+        },
+        {
+          "id": "untranslated_residue:p2:p2#14",
+          "kind": "untranslated_residue",
+          "page": 2,
+          "paragraph_refs": [
+            "p2#14"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "untranslated_residue:p3:p3#31",
+          "kind": "untranslated_residue",
+          "page": 3,
+          "paragraph_refs": [
+            "p3#31"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "untranslated_residue:p4:p4#4",
+          "kind": "untranslated_residue",
+          "page": 4,
+          "paragraph_refs": [
+            "p4#4"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "untranslated_residue:p5:p5#3",
+          "kind": "untranslated_residue",
+          "page": 5,
+          "paragraph_refs": [
+            "p5#3"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "untranslated_residue:p6:p6#4",
+          "kind": "untranslated_residue",
+          "page": 6,
+          "paragraph_refs": [
+            "p6#4"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "untranslated_residue:p7:p7#8",
+          "kind": "untranslated_residue",
+          "page": 7,
+          "paragraph_refs": [
+            "p7#8"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "untranslated_residue:p8:p8#12",
+          "kind": "untranslated_residue",
+          "page": 8,
+          "paragraph_refs": [
+            "p8#12"
+          ],
+          "severity": "high"
+        },
+        {
+          "id": "fragment_cluster:p3:p3#26+p3#27+p3#28",
+          "kind": "fragment_cluster",
+          "page": 3,
+          "paragraph_refs": [
+            "p3#26",
+            "p3#27",
+            "p3#28"
+          ],
+          "severity": "low"
+        },
+        {
+          "id": "text_figure_overlap:p1:p1#1",
+          "kind": "text_figure_overlap",
+          "page": 1,
+          "paragraph_refs": [
+            "p1#1"
+          ],
+          "severity": "medium"
+        },
+        {
+          "id": "text_figure_overlap:p3:p3#24",
+          "kind": "text_figure_overlap",
+          "page": 3,
+          "paragraph_refs": [
+            "p3#24"
+          ],
+          "severity": "medium"
+        },
+        {
+          "id": "text_text_collision:p2:p2#10+p2#11",
+          "kind": "text_text_collision",
+          "page": 2,
+          "paragraph_refs": [
+            "p2#10",
+            "p2#11"
+          ],
+          "severity": "medium"
+        }
+      ],
+      "status": "SCORED",
+      "termination_reason": "all_candidates_refused"
+    }
+  ],
+  "schema_version": 1
+}

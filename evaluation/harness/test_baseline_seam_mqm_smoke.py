@@ -9,7 +9,12 @@ from evaluation.harness.baseline_seam_mqm import _flatten_tracking
 from evaluation.harness.baseline_seam_mqm import _make_baseline_packet
 from evaluation.harness.baseline_seam_mqm import _match_member
 from evaluation.harness.baseline_seam_mqm import _paired_rows
+from evaluation.harness.baseline_seam_mqm import _runtime_expectations
 from evaluation.harness.baseline_seam_mqm import _summarize_paired
+from evaluation.harness.mqm_input import build_judge_input
+from evaluation.harness.mqm_report import _section
+from evaluation.harness.packets import build_packets
+from evaluation.profiles.project_t4 import discover as discover_project_t4
 
 
 class BaselineSeamMqmSmokeTests(unittest.TestCase):
@@ -162,6 +167,183 @@ class BaselineSeamMqmSmokeTests(unittest.TestCase):
         self.assertEqual(overall["metrics"]["adequacy"]["baseline_mean"], 2.5)
         self.assertEqual(overall["metrics"]["adequacy"]["t3_mean"], 3.5)
         self.assertEqual(overall["verdict"], "T3_BETTER")
+
+    def test_project_t4_discovery_languages_dynamic_universe_and_report(self) -> None:
+        import pymupdf
+
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root / ".git").mkdir()
+            input_dir = root / "examples/ci/output_T4"
+            specifications = (
+                ("alpha-en", "zh", 1),
+                ("beta-en", "zh", 1),
+                ("gamma-zh", "en", 1),
+                ("skip-one-en", "zh", 0),
+                ("skip-two-en", "zh", 0),
+            )
+            for sample_id, target_language, chain_count in specifications:
+                sample_root = input_dir / sample_id
+                work = sample_root / "work" / sample_id
+                work.mkdir(parents=True)
+                for path in (
+                    work / "input.pdf",
+                    sample_root
+                    / f"{sample_id}.no_watermark.{target_language}.mono.pdf",
+                ):
+                    document = pymupdf.open()
+                    page = document.new_page()
+                    page.insert_text((72, 72), f"fixture {sample_id}")
+                    document.save(path)
+                    document.close()
+                (input_dir / f"{sample_id}.decisions.json").write_text(
+                    json.dumps({"terms": {}, "page_kinds": {}, "drop_caps": {}}),
+                    encoding="utf-8",
+                )
+                (work / "translate_tracking.json").write_text(
+                    json.dumps({"page": [], "cross_page": [], "cross_column": []}),
+                    encoding="utf-8",
+                )
+                chains = [
+                    {
+                        "chain_id": f"chain-{sample_id}",
+                        "canonical_chain_id": f"chain-{sample_id}",
+                        "outcome": "joint_success",
+                        "ordered_source_refs": ["p1#1", "p1#2"],
+                        "ordered_fragments": ["甲", "乙"]
+                        if target_language == "zh"
+                        else ["one", "two"],
+                    }
+                    for _ in range(chain_count)
+                ]
+                (work / "chain_translation.report.json").write_text(
+                    json.dumps({"language": target_language, "chains": chains}),
+                    encoding="utf-8",
+                )
+                final_name = f"{sample_id}.no_watermark.{target_language}.mono.pdf"
+                (work / "minimal_run.report.json").write_text(
+                    json.dumps(
+                        {
+                            "status": "complete",
+                            "completed": True,
+                            "translation_performed": True,
+                            "output": {"no_watermark_mono": str(sample_root / final_name)},
+                        }
+                    ),
+                    encoding="utf-8",
+                )
+
+            manifest = discover_project_t4(input_dir, root, "project_T4")
+            self.assertEqual(manifest["discovered_documents"], 5)
+            self.assertEqual(len(manifest["documents"]), 3)
+            self.assertEqual(len(manifest["excluded_documents"]), 2)
+            self.assertTrue(
+                all(value.get("source_sha256") for value in manifest["documents"])
+            )
+            self.assertTrue(
+                all(value.get("decisions_sha256") for value in manifest["documents"])
+            )
+
+            chain_documents = []
+            for document in manifest["documents"]:
+                source_language, target_language = document["direction"].split("-", 1)
+                item = {
+                    "chain_id": f"chain-{document['sample_id']}",
+                    "boundary_kinds": ["page"],
+                    "outcome": "joint_success",
+                    "source_members": [
+                        {"role": "member_1", "source_ref": "p1#1", "text": "left"},
+                        {"role": "member_2", "source_ref": "p1#2", "text": "right"},
+                    ],
+                    "target_members": [
+                        {"role": "member_1", "text": "甲" if target_language == "zh" else "one", "candidates": []},
+                        {"role": "member_2", "text": "乙" if target_language == "zh" else "two", "candidates": []},
+                    ],
+                }
+                chain_documents.append(
+                    {"document_id": document["sample_id"], "items": [item]}
+                )
+            chain_payload = {"documents": chain_documents}
+            expectations, chains = _runtime_expectations(manifest, chain_payload)
+            self.assertEqual(len(expectations), 3)
+            self.assertEqual(len(chains), 3)
+            self.assertEqual(sum(value["members"] for value in expectations.values()), 6)
+
+            empty_documents = [
+                {"document_id": value["sample_id"]} for value in manifest["documents"]
+            ]
+            trace_outputs = {
+                "chain_metrics.json": chain_documents,
+                "classification_metrics.json": [
+                    {**value, "review_set": []} for value in empty_documents
+                ],
+                "decision_compliance.json": [
+                    {**value, "rows": []} for value in empty_documents
+                ],
+                "typography_metrics.json": [
+                    {**value, "page_kind_decisions": [], "titles": [], "toc_elements": []}
+                    for value in empty_documents
+                ],
+                "drop_cap_metrics.json": [
+                    {**value, "items": []} for value in empty_documents
+                ],
+                "repair_metrics.json": [
+                    {**value, "review_set": []} for value in empty_documents
+                ],
+            }
+            run_dir = root / "evaluation/runs/project_T4"
+            run_dir.mkdir(parents=True)
+            summary = build_packets(manifest, trace_outputs, run_dir)
+            self.assertEqual(summary["automated_packets"], 3)
+            packets = [
+                json.loads(value.read_text(encoding="utf-8"))
+                for value in (run_dir / "automated_judge/packets").glob("*.json")
+            ]
+            self.assertEqual(
+                {(value["source_language"], value["target_language"]) for value in packets},
+                {("en", "zh"), ("zh", "en")},
+            )
+            self.assertTrue(all(value["packet_id"].startswith("T4-MQM-") for value in packets))
+
+            arm_packet = next(value for value in packets if value["target_language"] == "en")
+            baseline_packet = _make_baseline_packet(
+                arm_packet, {"member_1": "first", "member_2": "second"}, "project_T4"
+            )
+            self.assertTrue(baseline_packet["packet_id"].startswith("BASE-T4-MQM-"))
+            self.assertEqual(
+                build_judge_input(arm_packet)["source_text"],
+                build_judge_input(baseline_packet)["source_text"],
+            )
+            result = {
+                "adequacy": 4,
+                "fluency": 4,
+                "coherence": 4,
+                "penalty": 0,
+                "omission": False,
+                "duplication": False,
+                "boundary_break": False,
+                "errors": [],
+            }
+            rendered = _section(
+                "gamma-zh",
+                "chain-gamma-zh",
+                "page",
+                ["p1#1", "p1#2"],
+                build_judge_input(arm_packet),
+                result,
+            )
+            for marker in (
+                "原文：",
+                "拼接译文：",
+                "adequacy=4",
+                "penalty=0",
+                "omission=false",
+                "duplication=false",
+                "boundary_break=false",
+                "错误：",
+                "none",
+            ):
+                self.assertIn(marker, rendered)
 
 
 if __name__ == "__main__":

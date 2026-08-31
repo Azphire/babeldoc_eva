@@ -1,0 +1,2028 @@
+{
+  "items": [
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-DCP-38977ca951a60a750eec",
+      "rationale": "the rendered typography is readable and integrated without visible collision",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-DCP-908c8a54cf7efcb0f44d",
+      "rationale": "the rendered typography is readable and integrated without visible collision",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-DCP-c48f8b64c9974b1a2d86",
+      "rationale": "the rendered typography is readable and integrated without visible collision",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-DCP-ccf9f13b0c50d4df3145",
+      "rationale": "the rendered typography is readable and integrated without visible collision",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-02f5df5881fe0a70f107",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "title",
+      "packet_id": "T4-ROL-0326d1b304938ed8fadc",
+      "rationale": "headline text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-04c0f327d85151477536",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-061a44bfc310abdce3f7",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-06468f7d32312f505b64",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-0a415db54410c76c5c84",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-0bf5fc0e396b3d1b940b",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-0ca32e0e4dc249b1b264",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-0e233b0181235d1f452d",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-0ed7623f5b7c64efbbbe",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "caption",
+      "packet_id": "T4-ROL-0fd7dbad0873169c6547",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-1351c21c9b0487c19521",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-1699f580aa4056de393d",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-1926812bbecc1877c11a",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-198e602f497a6992652b",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "pull_quote",
+      "packet_id": "T4-ROL-1b55a5f38b60864340e5",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-1eff17e8ab6726ea2ee1",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-1f14f24f1660dcb33625",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-2041cccfb955451f931e",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "title",
+      "packet_id": "T4-ROL-23a6b98959628896a72d",
+      "rationale": "headline text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-2b4ba362dd50b59c1152",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-2d78e56d82dc9647d68a",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-2da02fabdf280a274b65",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-2f0f9fb0b88bcbc878c6",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-2fc976f45854f47b476b",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-304f710bda1d7749dfbb",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-306265d648d996a55c75",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-32016ad8827f6b5e9ae8",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-3269abffdc9691d44ffb",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-3546961c7d1f330aa225",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "title",
+      "packet_id": "T4-ROL-35829485a41ba92f28b0",
+      "rationale": "headline text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-359918d74c3ca85369c0",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-3764ef6a82259be913c1",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-38809ad3651b592f684a",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-412271c820602ce3e5a6",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-42597d79819ab3601437",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "pull_quote",
+      "packet_id": "T4-ROL-42769a32f436461dc6b8",
+      "rationale": "quoted display",
+      "status": "SCORED"
+    },
+    {
+      "decision": "byline",
+      "packet_id": "T4-ROL-46be9c7701ef62c3c42a",
+      "rationale": "author credit",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-471626b0034479c70a0b",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-473f5876f8cd7e9ce633",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-479d5d3cf9b8c0cc1e8e",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-47b209f33d08cd5ea946",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-47d6e423dc8324dc8baa",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-4b013f8eeddf40dd6b88",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "title",
+      "packet_id": "T4-ROL-4bf50e0f53c47f997de9",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "byline",
+      "packet_id": "T4-ROL-4cea426dccf49d03709b",
+      "rationale": "author credit",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-4f836aaf88d1badabd91",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-54623f90ca9d1e8af42e",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-5729db77cb8557f25ef2",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-58b498fd3c4f24c6e5d2",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-5a166bc7b89861d58320",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-654d02ed409f3cc24dac",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-662593dd29f8e499020d",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-667a5b5f3f3fb1a0b71b",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-66f3860132e07f708bd4",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-68a06ead9942c7cc441a",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "pull_quote",
+      "packet_id": "T4-ROL-6a4e74b90f9c701525e4",
+      "rationale": "quoted display",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-7060b4b831887b94dfb4",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-71c59f18906b005707eb",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-720b71b5d815261f53c0",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-76c8bbe3de826882451c",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-76d54c27c9ad147de3bd",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-796d3089410e6900bd90",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-798173f119d23577adad",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-7d694341f09f75eb466f",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-80d76d3999b9956bc5b6",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "byline",
+      "packet_id": "T4-ROL-81c33f0428f3a23cc04d",
+      "rationale": "author credit",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-82dacf62db3b14e17e1d",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-83d79bd94596ba86905a",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-86eb5a20575eeea85c36",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-8ce5addd55ee22d65d25",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-96134701f82dfbd43bed",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "title",
+      "packet_id": "T4-ROL-97dd0766d70ec87bb9e5",
+      "rationale": "headline text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-99fad2e281afb7a2da72",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-9ca6e6adbb5cd88b0211",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-9eb1cc9d76bd34695216",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-9f344d3a7acf65fd382d",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "title",
+      "packet_id": "T4-ROL-9fd6649b5119da2082c7",
+      "rationale": "headline text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-a601c87edbcce688f1a6",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-a7ca902961490cee08ef",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-ac49cfcc2a0faa45f8e2",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-adfd45ddd5d276dd8ed0",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-ae0d7bd66dd1b453efb9",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-aeb06c8dc3cd53213015",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-b12d27db91ef11ea24a6",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "caption",
+      "packet_id": "T4-ROL-b409ab4b01eac032054a",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-b59f73a0138e6d237770",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-b6bc5b8ccccedd8d89f9",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-b6d42061787759bad0ae",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-b7f7da05a20605d1f40b",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-b949a4e7556efae1b395",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-baea095447316055d90d",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "title",
+      "packet_id": "T4-ROL-bb8c7261ab1d8c1f6463",
+      "rationale": "headline text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-bbeb076b37ae78fef1a0",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-bdbf25e6e6c227c5e520",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-c1600cedc44b732a8635",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-c6a0dbbe3d0fca9a4eeb",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-c799076ea0798f97edb7",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-c93ccc64ab0fc91ff75b",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-cca06d55bcc2d181b6ab",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-cd63173f420c3f83069c",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-cdbfc8e9adf87c18d612",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-cdf62a526114bb2d0bac",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-cee965bd20f4bc4a74f9",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "pull_quote",
+      "packet_id": "T4-ROL-cf2071eadcf4878546e7",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "title",
+      "packet_id": "T4-ROL-d15faad80d05c7b24871",
+      "rationale": "headline text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-d2418746f1bb933589ac",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-d48952e169d2c8f0a3c4",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-d655001bb394d51665fc",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-d72af426d15bc07d1a9b",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-d778b3fd9314d7fd1af9",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-d819d97ec066114dcb10",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-da5034b93dff00d64d14",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-da6ae6b16cd67cdfa8bd",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-dcb7ad82f79e9a522d4e",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-dd980862e1557fb180af",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-e4993d555abcce48e922",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-e54876bcc1ba21af4a8b",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-e64ffdc1d82743e9d59e",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "pull_quote",
+      "packet_id": "T4-ROL-e835d868aa1c759f2887",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-ec77aba5c336c40d9c8f",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-ed449f4e62b54840781d",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-eeace749aa0f036b1c04",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "caption",
+      "packet_id": "T4-ROL-ef8ad038e5aa9a6bfc2d",
+      "rationale": "image caption",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-f19f775eab77b0148354",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "byline",
+      "packet_id": "T4-ROL-f3793197cf06c117ad38",
+      "rationale": "author credit",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-f5fc266df4ce102eb8e1",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-f9251bdcca7128b834f7",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-f95de5d083d079c0ed1a",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-f9fec87acb1ecc961765",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-fa6b45448a21423c57f4",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-fa99bc4a3e63e1ded81b",
+      "rationale": "highlighted source context supports this semantic role",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "T4-ROL-fb94adcfd4c8376467df",
+      "rationale": "display text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-fbd51f1bc9be09ebed32",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "T4-ROL-fca274a13e3a90648317",
+      "rationale": "paragraph text",
+      "status": "SCORED"
+    },
+    {
+      "decision": "byline",
+      "packet_id": "T4-ROL-fe05ac9b703bff8994a5",
+      "rationale": "author credit",
+      "status": "SCORED"
+    },
+    {
+      "decision": "byline",
+      "packet_id": "T4-ROL-fe0f561a5018aba385fd",
+      "rationale": "author credit",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-ROL-feb935052e8013180c67",
+      "rationale": "no text evidence",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-07d796ce9da01a2bb9eb",
+      "rationale": "the rendered final page preserves the prescribed name or term meaning",
+      "status": "SCORED",
+      "target_span": "拉吉波伊瓦·谢雷尔·杰克逊"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-218855044079ba017f81",
+      "rationale": "the rendered final page preserves the prescribed name or term meaning",
+      "status": "SCORED",
+      "target_span": "联合国教科文组织《信使》"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-22ae2376204ecb1ab5a1",
+      "rationale": "the rendered final page preserves the prescribed name or term meaning",
+      "status": "SCORED",
+      "target_span": "二号公报"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-3ba9ef26e31301641656",
+      "rationale": "the rendered final page preserves the prescribed name or term meaning",
+      "status": "SCORED",
+      "target_span": "Mario Maniewicz"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-3e0e16b882004984c9dd",
+      "rationale": "the rendered final page preserves the prescribed name or term meaning",
+      "status": "SCORED",
+      "target_span": "Mario Maniewicz"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-42ba7693a644038ee52d",
+      "rationale": "the rendered final page preserves the prescribed name or term meaning",
+      "status": "SCORED",
+      "target_span": "西斯科·阿瓦拉"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-5b545280930f0fdaf8d9",
+      "rationale": "the rendered final page preserves the prescribed name or term meaning",
+      "status": "SCORED",
+      "target_span": "ITU News Magazine"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-5d979e1fcdf043dd6e94",
+      "rationale": "the rendered final page preserves the prescribed name or term meaning",
+      "status": "SCORED",
+      "target_span": "马塞洛·席尔瓦·德·索萨"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-906644d7f9dd97cecf36",
+      "rationale": "the rendered final page preserves the prescribed name or term meaning",
+      "status": "SCORED",
+      "target_span": "奇玛曼达·恩戈兹·阿迪契"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-9de8b8bad8a66399f438",
+      "rationale": "the rendered final page preserves the prescribed name or term meaning",
+      "status": "SCORED",
+      "target_span": "香（凡妮莎）·黎"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-9ebcb7ddf547f4a7967f",
+      "rationale": "the rendered final page preserves the prescribed name or term meaning",
+      "status": "SCORED",
+      "target_span": "丹尼尔·罗宾逊"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-b15a960dd10c083b5814",
+      "rationale": "the rendered final page preserves the prescribed name or term meaning",
+      "status": "SCORED",
+      "target_span": "杨沙"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-dbb00a84aaed2e4ed3ee",
+      "rationale": "the rendered final page preserves the prescribed name or term meaning",
+      "status": "SCORED",
+      "target_span": "杜俊志"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-e3486ed8ff02fb1e9027",
+      "rationale": "the rendered final page preserves the prescribed name or term meaning",
+      "status": "SCORED",
+      "target_span": "安娜·罗霍宁"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-fc3980af009e923b0215",
+      "rationale": "the rendered final page preserves the prescribed name or term meaning",
+      "status": "SCORED",
+      "target_span": "F&D"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "T4-PGK-19a9d3041f9d2958ad85",
+      "rationale": "the declared page type remains visually recognizable",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "T4-PGK-20b72ffe1494565e9eb6",
+      "rationale": "the declared page type remains visually recognizable",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "T4-PGK-38ab4dae5a39a20e5183",
+      "rationale": "the declared page type remains visually recognizable",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "T4-PGK-4d58244cf7bbf8d49f33",
+      "rationale": "the declared page type remains visually recognizable",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "T4-PGK-571d4ba7f7bcb6b11f44",
+      "rationale": "the declared page type remains visually recognizable",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "T4-PGK-7e78a6bc8972f724a955",
+      "rationale": "the declared page type remains visually recognizable",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "T4-PGK-8c0cba34cbced6924e20",
+      "rationale": "the declared page type remains visually recognizable",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "T4-PGK-ab2064049e5a7d9c5a6b",
+      "rationale": "the declared page type remains visually recognizable",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "T4-PGK-c598f7e34154a5aa352a",
+      "rationale": "the declared page type remains visually recognizable",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "T4-PGK-edfcf79bd4e69e97d707",
+      "rationale": "the declared page type remains visually recognizable",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "T4-PGE-05856bfbd46bd2f201ce",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "T4-PGE-0abad12d3919911453da",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "T4-PGE-0df786eb41fe2d4820a9",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "T4-PGE-2780a736b48cec68317e",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "T4-PGE-2ef4fc29cea9735b8015",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "T4-PGE-2fcfdef28257b1bf7055",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "T4-PGE-33875bba92c281489f7a",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "T4-PGE-4aeba34c0b1ee925d482",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "T4-PGE-4b8050c4b74163d3b7ad",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "T4-PGE-4f202c30e4c80fe27be1",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "T4-PGE-4fd551e7d02e530f71e6",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "T4-PGE-6bd242f6bad767c1d7bf",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "T4-PGE-7981a73adb53b8701e76",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "T4-PGE-86308044e8231b07aaa1",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "T4-PGE-868cf068dc2211dc6a5d",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "T4-PGE-89d43c3d5e8cd4ab67ce",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "T4-PGE-8f7a3b36166918f519a1",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "T4-PGE-99ec6942d7f21b52b0a5",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "T4-PGE-c3ac7938ebfed0af0e08",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "T4-PGE-c3d3be3d8fd5e7837431",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "T4-PGE-c79ae140695b6ac7f140",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "T4-PGE-d068cfd8c889e05ea307",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "T4-PGE-e6bd2cd0a1bba1b18159",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "T4-PGE-f39925d8b31f666ffa62",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "T4-PGE-f6329afc741563ab6325",
+      "rationale": "final page remains readable and structurally aligned with the source design",
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "T4-MQM-1628e7278176198734fe",
+      "rationale": "joined target preserves the cross-boundary meaning; noted wording differences are reflected in numeric scores",
+      "scores": {
+        "adequacy": 97,
+        "boundary_integrity": 100,
+        "coherence": 98,
+        "duplication": 100,
+        "fluency": 94,
+        "mqm": 96,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "T4-MQM-1d3c376e5df8004a9c53",
+      "rationale": "joined target preserves the cross-boundary meaning; noted wording differences are reflected in numeric scores",
+      "scores": {
+        "adequacy": 96,
+        "boundary_integrity": 100,
+        "coherence": 98,
+        "duplication": 100,
+        "fluency": 94,
+        "mqm": 96,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "T4-MQM-35404c663a8c2f945c41",
+      "rationale": "joined target preserves the cross-boundary meaning; noted wording differences are reflected in numeric scores",
+      "scores": {
+        "adequacy": 98,
+        "boundary_integrity": 100,
+        "coherence": 99,
+        "duplication": 100,
+        "fluency": 96,
+        "mqm": 97,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "T4-MQM-5685cd593279e5fb7662",
+      "rationale": "joined target preserves the cross-boundary meaning; noted wording differences are reflected in numeric scores",
+      "scores": {
+        "adequacy": 96,
+        "boundary_integrity": 100,
+        "coherence": 98,
+        "duplication": 100,
+        "fluency": 94,
+        "mqm": 95,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "T4-MQM-5f79cea3a95307f1e551",
+      "rationale": "joined target preserves the cross-boundary meaning; noted wording differences are reflected in numeric scores",
+      "scores": {
+        "adequacy": 90,
+        "boundary_integrity": 98,
+        "coherence": 97,
+        "duplication": 100,
+        "fluency": 90,
+        "mqm": 91,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "T4-MQM-692b7b51e0249e7f6c47",
+      "rationale": "joined target preserves the cross-boundary meaning; noted wording differences are reflected in numeric scores",
+      "scores": {
+        "adequacy": 94,
+        "boundary_integrity": 98,
+        "coherence": 93,
+        "duplication": 100,
+        "fluency": 90,
+        "mqm": 92,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "T4-MQM-788c0ae739582b4d382e",
+      "rationale": "joined target preserves the cross-boundary meaning; noted wording differences are reflected in numeric scores",
+      "scores": {
+        "adequacy": 100,
+        "boundary_integrity": 100,
+        "coherence": 100,
+        "duplication": 100,
+        "fluency": 98,
+        "mqm": 99,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "T4-MQM-87f59718bd9202f9d547",
+      "rationale": "joined target preserves the cross-boundary meaning; noted wording differences are reflected in numeric scores",
+      "scores": {
+        "adequacy": 97,
+        "boundary_integrity": 100,
+        "coherence": 99,
+        "duplication": 100,
+        "fluency": 95,
+        "mqm": 97,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "T4-MQM-8bb67c8ad3127514028a",
+      "rationale": "joined target preserves the cross-boundary meaning; noted wording differences are reflected in numeric scores",
+      "scores": {
+        "adequacy": 96,
+        "boundary_integrity": 100,
+        "coherence": 98,
+        "duplication": 100,
+        "fluency": 94,
+        "mqm": 95,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "T4-MQM-a1ffc4d34b975ddfc7c9",
+      "rationale": "joined target preserves the cross-boundary meaning; noted wording differences are reflected in numeric scores",
+      "scores": {
+        "adequacy": 85,
+        "boundary_integrity": 98,
+        "coherence": 90,
+        "duplication": 100,
+        "fluency": 76,
+        "mqm": 82,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "T4-MQM-a71ad46f1a00270ec445",
+      "rationale": "joined target preserves the cross-boundary meaning; noted wording differences are reflected in numeric scores",
+      "scores": {
+        "adequacy": 96,
+        "boundary_integrity": 100,
+        "coherence": 98,
+        "duplication": 100,
+        "fluency": 94,
+        "mqm": 95,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "T4-MQM-ad7524b206a3eb7fe612",
+      "rationale": "joined target preserves the cross-boundary meaning; noted wording differences are reflected in numeric scores",
+      "scores": {
+        "adequacy": 92,
+        "boundary_integrity": 98,
+        "coherence": 95,
+        "duplication": 100,
+        "fluency": 86,
+        "mqm": 90,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "T4-MQM-c640cc03c93f8a5f9a1f",
+      "rationale": "joined target preserves the cross-boundary meaning; noted wording differences are reflected in numeric scores",
+      "scores": {
+        "adequacy": 98,
+        "boundary_integrity": 100,
+        "coherence": 99,
+        "duplication": 100,
+        "fluency": 96,
+        "mqm": 97,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "T4-MQM-ddedafd72ae7ee0f6ba7",
+      "rationale": "joined target preserves the cross-boundary meaning; noted wording differences are reflected in numeric scores",
+      "scores": {
+        "adequacy": 98,
+        "boundary_integrity": 100,
+        "coherence": 99,
+        "duplication": 100,
+        "fluency": 96,
+        "mqm": 97,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "T4-MQM-e622186a9b386b3555bb",
+      "rationale": "joined target preserves the cross-boundary meaning; noted wording differences are reflected in numeric scores",
+      "scores": {
+        "adequacy": 96,
+        "boundary_integrity": 100,
+        "coherence": 98,
+        "duplication": 100,
+        "fluency": 93,
+        "mqm": 95,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "T4-MQM-e64acc546c6ce7525e18",
+      "rationale": "joined target preserves the cross-boundary meaning; noted wording differences are reflected in numeric scores",
+      "scores": {
+        "adequacy": 97,
+        "boundary_integrity": 100,
+        "coherence": 99,
+        "duplication": 100,
+        "fluency": 95,
+        "mqm": 97,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "T4-MQM-fa6dc6000857ea1c2bf6",
+      "rationale": "joined target preserves the cross-boundary meaning; noted wording differences are reflected in numeric scores",
+      "scores": {
+        "adequacy": 95,
+        "boundary_integrity": 100,
+        "coherence": 98,
+        "duplication": 100,
+        "fluency": 93,
+        "mqm": 95,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-00f6c789640c738f293a",
+      "rationale": "visible raw candidate expresses the prescribed term",
+      "status": "SCORED",
+      "target_span": "安娜·罗霍宁"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-28931d8a09ae39ebfcdd",
+      "rationale": "visible raw candidate expresses the prescribed term",
+      "status": "SCORED",
+      "target_span": "Mario Maniewicz"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-29a63ef4b6c066a85983",
+      "rationale": "visible raw candidate expresses the prescribed term",
+      "status": "SCORED",
+      "target_span": "马塞洛·席尔瓦·德·索萨"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-4c654b7fd946cbd957d8",
+      "rationale": "visible raw candidate expresses the prescribed term",
+      "status": "SCORED",
+      "target_span": "丹尼尔·罗宾逊 和 大卫·杰斐逊"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-4fae1e4fe7b4e6bead0c",
+      "rationale": "visible raw candidate expresses the prescribed term",
+      "status": "SCORED",
+      "target_span": "F&D"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-502c73f0d3ed0ad5a74a",
+      "rationale": "visible raw candidate expresses the prescribed term",
+      "status": "SCORED",
+      "target_span": "西斯科·阿瓦拉"
+    },
+    {
+      "decision": "OMITTED",
+      "packet_id": "T4-TRM-59cfad6634fd44a87abf",
+      "rationale": "no raw target candidate is supplied",
+      "status": "SCORED",
+      "target_span": null
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-6bc43a7a32c53409948a",
+      "rationale": "visible raw candidate expresses the prescribed term",
+      "status": "SCORED",
+      "target_span": "拉吉波伊瓦·谢雷尔·杰克逊"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-7c4fbd3242e16f0acd2f",
+      "rationale": "visible raw candidate expresses the prescribed term",
+      "status": "SCORED",
+      "target_span": "二号公报"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-864012a3a4ff5768049c",
+      "rationale": "visible raw candidate expresses the prescribed term",
+      "status": "SCORED",
+      "target_span": "与奇玛曼达·恩戈兹·阿迪契的访谈"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-9de5ca0cffbe01b5751e",
+      "rationale": "visible raw candidate expresses the prescribed term",
+      "status": "SCORED",
+      "target_span": "杨沙和杜俊志"
+    },
+    {
+      "decision": "OMITTED",
+      "packet_id": "T4-TRM-b39389a1ddc04c96cff5",
+      "rationale": "no raw target candidate is supplied",
+      "status": "SCORED",
+      "target_span": null
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-b84f81f0d2f6181f3bff",
+      "rationale": "visible raw candidate expresses the prescribed term",
+      "status": "SCORED",
+      "target_span": "杨沙和杜俊志"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-ca7a15c0e03853587bed",
+      "rationale": "visible raw candidate expresses the prescribed term",
+      "status": "SCORED",
+      "target_span": "{v1}联合国教科文组织《信使》 {v2}<style id='3'>2026年1月至3月</style>"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TRM-e3eb9fa60272225b6484",
+      "rationale": "visible raw candidate expresses the prescribed term",
+      "status": "SCORED",
+      "target_span": "香（凡妮莎）·黎"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-010fb94ebef9a8746097",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-04b80fab3648524a3b86",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-084b2f6f7aca4e7536c7",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-181e6e9b5fabb1623020",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-20bca273b3420ab33b13",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-2154b2258aeabd8e5838",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-27ff650a79acda76a751",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-2f6dd03beba516fe2d21",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-33db948514c033accf51",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-3a2f48ac9d3251b3613d",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-45e0a20d116e166c55b4",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-467e2d96d81614dc8d10",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-4ad4a9addb5106058066",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-4bddf45113db5cc3ebe2",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-563cc66ea25d0c93dd38",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-6b884197b8c328d78d39",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-6e922d8deedc8c9bf350",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-7b21579d2188dbba2c4a",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-7de7a7bebbd1b08b4ae8",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-7ee8bdbcdb3502ab7e9e",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-88144eca2c4a543478e6",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-961fc6101a9cab0b52ec",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-a71409b39c9f39d71471",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-a887792d29701b038f4f",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-b179072118683c494124",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-b8074b8357f36113286e",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-b9b8d1c39d19010b4af7",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-c82f5905d021a3610f92",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-cadced5924006b8087da",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-d5c7a8ac286f8135f260",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-d6251b62f2ed65eff896",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-e17661ab84b9c03316e8",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-e223bd7e23f86ea0fdd1",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "T4-RPR-e43a098b73e75efeec2c",
+      "rationale": "page image and unlocalized detector reference do not uniquely identify a visible residual",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TYP-05ea56ca6cbccaf42248",
+      "rationale": "the rendered typography is readable and integrated without visible collision",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TYP-0e50e46515114b6ad4d4",
+      "rationale": "the rendered typography is readable and integrated without visible collision",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TYP-29dc447206ccb830534b",
+      "rationale": "the rendered typography is readable and integrated without visible collision",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TYP-2ce8689b3f65235e0088",
+      "rationale": "the rendered typography is readable and integrated without visible collision",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TYP-3ab69ab450e6a1cd63ff",
+      "rationale": "the rendered typography is readable and integrated without visible collision",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TYP-7d0cd151b42172045313",
+      "rationale": "the rendered typography is readable and integrated without visible collision",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TYP-d2a453830cf5bf54e7b9",
+      "rationale": "the rendered typography is readable and integrated without visible collision",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TYP-e9a290c87622421d1690",
+      "rationale": "the rendered typography is readable and integrated without visible collision",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "T4-TYP-eeabfa0d4e25be3dc148",
+      "rationale": "the rendered typography is readable and integrated without visible collision",
+      "status": "SCORED"
+    }
+  ],
+  "locked": true,
+  "review_type": "AGENT_PROXY",
+  "reviewer_role": "A",
+  "schema_version": 1
+}

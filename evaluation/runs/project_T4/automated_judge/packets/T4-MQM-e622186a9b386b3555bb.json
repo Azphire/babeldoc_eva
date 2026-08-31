@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "T4-MQM-e622186a9b386b3555bb",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "Among other roles, the LINKS programme currently hosts the Indigenous and"
+    },
+    {
+      "role": "member_2",
+      "text": "Local Knowledge Technical Support Unit of IPBES (the Intergovernmental Science- Policy Platform on Biodiversity and Ecosystems Services). In this role, it provides support and expert advice to help IPBES better include Indigenous and local knowledge in its assessments."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "在其他角色中，LINKS计划"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "目前承办国际政府间生物多样性和生态系统服务科学政策平台（IPBES）的土著和地方知识技术支持单位。在这个角色中，它提供支持和专家建议，以帮助IPBES更好地将土著和地方知识纳入其评估中。"
+    }
+  ]
+}

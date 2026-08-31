@@ -1,0 +1,21 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T4-TRM-4fae1e4fe7b4e6bead0c",
+  "prescribed_translation": "F&D",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "F&D",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "F&D",
+    "F&D",
+    "F&D",
+    "F&D",
+    "F&D",
+    "<style id='1'>F&D </style>标题",
+    "新钞票将在2030年之后才会流通，届时将进行更多的开发和安全特性的整合。中央银行对F&D表示：“安全元素和制造过程变得越来越复杂。”开发新系列“提供了更多改善钞票的机会，无论是在安全性、功能性还是图形设计方面。”",
+    "<style id='1'>大多数国家已经停止发行大额钞票，因为这些钞票主要被视为促进洗钱和逃税的工具。欧洲中央银行在2019年停止发行新的500欧元钞票。但是，根据瑞士国家银行的支付方式调查，约四分之一的受访者在过去两年中报告拥有1,000法郎的钞票，主要用于支付，而不是储存价值。瑞士国家银行表示：“当前的面额已经证明是可靠的，从今天的角度来看，因此应该保留。”</style> F&D",
+    "© 2026 年国际货币基金组织。保留所有权利。要复制任何 F&D 内容，请通过在线表单（imf.org/external/terms.htm）提交请求，或通过电子邮件发送至 copyright@ IMF.org。商业用途的许可也可以通过版权清除中心（copyright.com）以名义费用获得。"
+  ],
+  "target_language": "zh"
+}

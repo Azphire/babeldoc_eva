@@ -1,0 +1,581 @@
+{
+  "arm_item_results_sha256": "debfa62f8cb389ca6ec1e6e87273a528edda946e00c1e3115a6a1cc2ec55b638",
+  "arm_key": "t4",
+  "baseline_identities": {
+    "Courier-en": {
+      "output_pdf": "examples/ci/output_gpt4o_terms_once_v1/Courier-en/Courier-en.zh.mono.pdf",
+      "output_pdf_sha256": "73510874607285233db0fc58b9a4025507dde8fee64fcfa7a6d82df7286e2e74",
+      "tracking_sidecar": ".runtime/e01/translation/working/Courier-en/Courier-en/translate_tracking.json",
+      "tracking_sidecar_sha256": "b0ab2a50392d196bf331b31f1fa440e62399f4025fbed9a4fe79fc7d746dc5d4"
+    },
+    "FD-en-v2": {
+      "output_pdf": "examples/ci/output_gpt4o_terms_once_v1/FD-en-v2/FD-en-v2.zh.mono.pdf",
+      "output_pdf_sha256": "8d1e792e4ad19900478ad983db4f3ea0d877b8ec3a5d3e83f48996ad5ad70558",
+      "tracking_sidecar": ".runtime/e01/translation/working/FD-en-v2/FD-en-v2/translate_tracking.json",
+      "tracking_sidecar_sha256": "30f720d023b0af83dd4aaef76fd9b9c9177e806fd7f29b4191a64fcdbce297b4"
+    },
+    "ITU-zh": {
+      "output_pdf": "examples/ci/output_gpt4o_terms_once_v1/ITU-zh/ITU-zh.en.mono.pdf",
+      "output_pdf_sha256": "f5da95bd9b9e091d452062bce7d17f0992d9aeb306329ac9536695270e4c21f2",
+      "tracking_sidecar": ".runtime/e01/translation/working/ITU-zh/ITU-zh/translate_tracking.json",
+      "tracking_sidecar_sha256": "662cfbedbaee0a830c73dfbf4725cff82b61afc57f5c24bbf54b62d8fbe2f314"
+    }
+  },
+  "baseline_manifest": ".runtime/e01/translation/run_manifest.json",
+  "chain_bindings": [
+    {
+      "baseline_packet_id": "BASE-T4-MQM-397ed1668f4ee053b91f",
+      "baseline_packet_sha256": "573b2fbe19201187aa538be32820a18d87a0f32312d6cc54973d8a7c30bcc623",
+      "boundary_kind": "page",
+      "chain_id": "chain-bb259157de175710158b83efc171f4c1cc3bd849f9e5f6bb5a32da3dc02b9749",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t4_packet_id": "T4-MQM-788c0ae739582b4d382e",
+      "t4_packet_sha256": "a879912798862855706dc5c4d575f47f00ee2121484a7b956a9245b3e277d091"
+    },
+    {
+      "baseline_packet_id": "BASE-T4-MQM-c3552207d2fb1e98b2c0",
+      "baseline_packet_sha256": "f45497b2a8da5caf5e927f622cf47d840df65af7b028a443bc21e1d677edde5a",
+      "boundary_kind": "column",
+      "chain_id": "chain-b9d3ae9ef10504164762b0f0f795d83b8c39ae51734775e60e2ef3ad80e22637",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t4_packet_id": "T4-MQM-fa6dc6000857ea1c2bf6",
+      "t4_packet_sha256": "841fc6c892942349cd6c8e7c90ce7dc17acb980d9400499d4507b4bbabd9a089"
+    },
+    {
+      "baseline_packet_id": "BASE-T4-MQM-d7d87d0284ed07660736",
+      "baseline_packet_sha256": "5146da718e05d69f0467dc07f0ff7fc2323fbc64d5325653bb1456e3446e2380",
+      "boundary_kind": "column",
+      "chain_id": "chain-2a195b6b201c13fa3be4edc23e3fa9e0bb165e4b7714ef116010f779917c1d1c",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t4_packet_id": "T4-MQM-5f79cea3a95307f1e551",
+      "t4_packet_sha256": "09075710976e2b7d9d4541dfd6b2e074a7bda65ca8b545d01148bad2c503a3bf"
+    },
+    {
+      "baseline_packet_id": "BASE-T4-MQM-cbff35b6b44d9db0d432",
+      "baseline_packet_sha256": "b02420a83e71ab6f4d5fefbf4730fe599ced9e989a67e18adde62dc4691d5394",
+      "boundary_kind": "column",
+      "chain_id": "chain-2094799736f4f390079e131da83f043e569d62fb85fe41ef6157afb43cdf3ebc",
+      "document_id": "Courier-en",
+      "member_count": 3,
+      "roles": [
+        "member_1",
+        "member_2",
+        "member_3"
+      ],
+      "t4_packet_id": "T4-MQM-e64acc546c6ce7525e18",
+      "t4_packet_sha256": "f73cb2f65df6bfd9c22c0b401a4f686ec95187985df49adcda0c7628274500dc"
+    },
+    {
+      "baseline_packet_id": "BASE-T4-MQM-93f81e7d55c4a376d846",
+      "baseline_packet_sha256": "bb03b4689b667f5a912231a33215e7da9481f9b751a0d61d173ff83df73502ab",
+      "boundary_kind": "column",
+      "chain_id": "chain-4edcd9c0b6db258e2b89c0f08b68f783d2eb7175d8cd00527e39c85cd3d6f017",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t4_packet_id": "T4-MQM-c640cc03c93f8a5f9a1f",
+      "t4_packet_sha256": "8c8fa4fb1e303e22d4fba27d099e7228f486c5fa2109a51b186ebe8fe5e3b2cf"
+    },
+    {
+      "baseline_packet_id": "BASE-T4-MQM-3645d2d9d14a194394e8",
+      "baseline_packet_sha256": "d316d463ad72c44d210ab93d0c34b61e836383977f9cd535db8f61c82923d3f5",
+      "boundary_kind": "column",
+      "chain_id": "chain-08dfd19892f672418cfe178b1afd6904ba332acbafa924d494885dcd1a78369e",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t4_packet_id": "T4-MQM-e622186a9b386b3555bb",
+      "t4_packet_sha256": "8160f3509d0456d5c10060293fbf5b7951da9d384c6c0ea8dd848b101a482085"
+    },
+    {
+      "baseline_packet_id": "BASE-T4-MQM-49381b6518be4847782c",
+      "baseline_packet_sha256": "58ebc2878a3070cfd9f8e59453ecd17d19c4e510eba25e716850fa9b40f3fb29",
+      "boundary_kind": "column",
+      "chain_id": "chain-7dc6fa7387ff19729850e8bef93e1749f2f675125c1ee407b351b1be39dcb3ec",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t4_packet_id": "T4-MQM-87f59718bd9202f9d547",
+      "t4_packet_sha256": "630c2caf3188d81b86864f86e80479a9993fc0497acbdeb7da1afccfa6da1edd"
+    },
+    {
+      "baseline_packet_id": "BASE-T4-MQM-5c4c20d0b339a8d987e8",
+      "baseline_packet_sha256": "cb7d66dfea4b39f3775a0ca9f9927b86896e3298b18cfa0e31765a38e4ed9e29",
+      "boundary_kind": "column",
+      "chain_id": "chain-bd3b8f5e21564575d76a923e2a3ea7214473fd6637fc1e84e9f46ccd08a3d3ec",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t4_packet_id": "T4-MQM-8bb67c8ad3127514028a",
+      "t4_packet_sha256": "736e12a985d99ad230fc74b155358e524216aa621891a4487f8460f9f175494d"
+    },
+    {
+      "baseline_packet_id": "BASE-T4-MQM-49f0fbae36fca7fa0c1b",
+      "baseline_packet_sha256": "601842be254ad66ce4dc586bef0274b4ce0d451865ed5dbebdbfd83464f5defc",
+      "boundary_kind": "column",
+      "chain_id": "chain-d21292f34c5f76002141470ce06de542343e85cf22456f65854c1a7b5beab10b",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t4_packet_id": "T4-MQM-ad7524b206a3eb7fe612",
+      "t4_packet_sha256": "237b7cbe23f2c3eb07a80fef778af94d9e8ac9c1b19041a2cc6cb4aa9aa70c4f"
+    },
+    {
+      "baseline_packet_id": "BASE-T4-MQM-284b46eb76e567395b85",
+      "baseline_packet_sha256": "7978a8b2b1e57e35da50583131c3144f1c94db37e9b38fa1fb62a8307b5b25b4",
+      "boundary_kind": "column",
+      "chain_id": "chain-b2c73d0ead297bfaf32caf70e05f5e2d5044849984352f96268aaf11af70ab6f",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t4_packet_id": "T4-MQM-5685cd593279e5fb7662",
+      "t4_packet_sha256": "7d1015f25981978fd5f15fb39dd843ecaf87b41b67e6cc0935ea3fda27e0ebf3"
+    },
+    {
+      "baseline_packet_id": "BASE-T4-MQM-9d3352b804477f4cb03b",
+      "baseline_packet_sha256": "806bf689db85405ea38e83ab58ba293b37c5b2c1c234549d22e0161ba1dbe8b8",
+      "boundary_kind": "page",
+      "chain_id": "chain-f437e8c32f8a034f0d3b2771bc25f8c7dd4ad804435735c25d936a546c76d099",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t4_packet_id": "T4-MQM-1628e7278176198734fe",
+      "t4_packet_sha256": "4150519205b29682d74e62f65021b751a7b703f71b662946458b5ee7b0b92a19"
+    },
+    {
+      "baseline_packet_id": "BASE-T4-MQM-bfd58eb7d9c004c7310b",
+      "baseline_packet_sha256": "4d9c4ec0fa6cf591a51a912e3a28851d474b660f94d129523bfa58b814282c33",
+      "boundary_kind": "column",
+      "chain_id": "chain-04ed20197273619151b4bbaf98a6e6b9d467e331b634a1bed2355ebc01bada18",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t4_packet_id": "T4-MQM-a71ad46f1a00270ec445",
+      "t4_packet_sha256": "7162676415f65df7618c09985c90c4d794ac65bf769ff8bea9c37c8ea726abc6"
+    },
+    {
+      "baseline_packet_id": "BASE-T4-MQM-3344792494fe3bedd48f",
+      "baseline_packet_sha256": "1794a963a4a050fb789683bf8942587876ab1dd34a182e1f9d301907974eba34",
+      "boundary_kind": "column",
+      "chain_id": "chain-2e23feadc924099b9aa1920421ddf3a98f1e51996f91b9291555a23e4f4f5530",
+      "document_id": "Courier-en",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t4_packet_id": "T4-MQM-35404c663a8c2f945c41",
+      "t4_packet_sha256": "485a30aa77a997cbceea619088d281c3c90c96a4904da1c6ff036ae0e320fca7"
+    },
+    {
+      "baseline_packet_id": "BASE-T4-MQM-485a1ff5d41297897cee",
+      "baseline_packet_sha256": "9e112a3c2c89fe9ae08f388ff26b405f06fc4bb57a0dd6ce178f1e9ece34c308",
+      "boundary_kind": "column",
+      "chain_id": "chain-9d60894dc6a4bee26149b84f9a068833bfa3f8238b318a733ea6d051bcb93832",
+      "document_id": "FD-en-v2",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t4_packet_id": "T4-MQM-1d3c376e5df8004a9c53",
+      "t4_packet_sha256": "0b9654181a688566755142f8adc3244eb5bc2dba8824ac6278a2078a2b84f50d"
+    },
+    {
+      "baseline_packet_id": "BASE-T4-MQM-89345e5b6583bb637a88",
+      "baseline_packet_sha256": "2ad4149e73b708a86f1978885b9fcdddd85d521a56276976a526da5af4c6ae34",
+      "boundary_kind": "column",
+      "chain_id": "chain-b91d9aaaac7b915d5bea39be2764dca9d5f576f8127f0f8bd8dd7cbf1593311d",
+      "document_id": "FD-en-v2",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t4_packet_id": "T4-MQM-a1ffc4d34b975ddfc7c9",
+      "t4_packet_sha256": "9fc21e437868960b894b58bdd9fbcc784aa89f3a8f13b98add08b123efecceb1"
+    },
+    {
+      "baseline_packet_id": "BASE-T4-MQM-6adc291ab987dba5191c",
+      "baseline_packet_sha256": "18359aa133fa3837456d53874c723812a7cfac3fe8edad0f22b59582d3dd4ec5",
+      "boundary_kind": "column",
+      "chain_id": "chain-1a3e54fe322e416620c71a2d924d95aadf11bc690d0ea542d6b5ae3964fdc854",
+      "document_id": "FD-en-v2",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t4_packet_id": "T4-MQM-ddedafd72ae7ee0f6ba7",
+      "t4_packet_sha256": "3e8039f69c8d64456610b0342aad0e64100a3635a847c29d62b6167df2503e48"
+    },
+    {
+      "baseline_packet_id": "BASE-T4-MQM-938acd638b407539e6a5",
+      "baseline_packet_sha256": "b14308ca39b45f161dbd14b7bb7e1093c8455f2565d1d7f69c4b90e4e089c0bf",
+      "boundary_kind": "column",
+      "chain_id": "chain-197c96fd45bfa933e3ebfef82333ae807e5d9e3306fc9cd719de18e20048d152",
+      "document_id": "ITU-zh",
+      "member_count": 2,
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t4_packet_id": "T4-MQM-692b7b51e0249e7f6c47",
+      "t4_packet_sha256": "bbf2fb2027c003a2c962471f88bc5335b3044c4c6583cec38cafc839ed98eb05"
+    }
+  ],
+  "chain_metrics_sha256": "0890db63d258be1fb6c99c3f8ccde609c36f34e9ba8e1bbc005eef90048b4c9a",
+  "mapping": {
+    "failed_members": 0,
+    "failure_items": [],
+    "mapped_members": 35
+  },
+  "packets": {
+    "expected": 17,
+    "generated": 17
+  },
+  "paired": {
+    "coverage": [
+      {
+        "document_id": "Courier-en",
+        "mapped_members": 27,
+        "scored_chains": 13,
+        "total_chains": 13,
+        "total_members": 27
+      },
+      {
+        "document_id": "FD-en-v2",
+        "mapped_members": 6,
+        "scored_chains": 3,
+        "total_chains": 3,
+        "total_members": 6
+      },
+      {
+        "document_id": "ITU-zh",
+        "mapped_members": 2,
+        "scored_chains": 1,
+        "total_chains": 1,
+        "total_members": 2
+      },
+      {
+        "document_id": "ALL",
+        "mapped_members": 35,
+        "scored_chains": 17,
+        "total_chains": 17,
+        "total_members": 35
+      }
+    ],
+    "groups": [
+      {
+        "chains": 13,
+        "directional_metric_counts": {
+          "T4": 6,
+          "TIE": 1
+        },
+        "document_id": "Courier-en",
+        "metrics": {
+          "adequacy": {
+            "baseline_mean": 2.923076923076923,
+            "delta_t4_minus_baseline": 0.6923076923076925,
+            "higher_is_better": true,
+            "t4_mean": 3.6153846153846154,
+            "winner": "T4"
+          },
+          "boundary_break": {
+            "baseline_mean": 0.38461538461538464,
+            "delta_t4_minus_baseline": -0.38461538461538464,
+            "higher_is_better": false,
+            "t4_mean": 0.0,
+            "winner": "T4"
+          },
+          "coherence": {
+            "baseline_mean": 3.3076923076923075,
+            "delta_t4_minus_baseline": 0.6923076923076925,
+            "higher_is_better": true,
+            "t4_mean": 4.0,
+            "winner": "T4"
+          },
+          "duplication": {
+            "baseline_mean": 0.0,
+            "delta_t4_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t4_mean": 0.0,
+            "winner": "TIE"
+          },
+          "fluency": {
+            "baseline_mean": 2.8461538461538463,
+            "delta_t4_minus_baseline": 0.6923076923076921,
+            "higher_is_better": true,
+            "t4_mean": 3.5384615384615383,
+            "winner": "T4"
+          },
+          "omission": {
+            "baseline_mean": 0.15384615384615385,
+            "delta_t4_minus_baseline": -0.07692307692307693,
+            "higher_is_better": false,
+            "t4_mean": 0.07692307692307693,
+            "winner": "T4"
+          },
+          "penalty": {
+            "baseline_mean": 3.1538461538461537,
+            "delta_t4_minus_baseline": -2.3076923076923075,
+            "higher_is_better": false,
+            "t4_mean": 0.8461538461538461,
+            "winner": "T4"
+          }
+        },
+        "verdict": "T4_BETTER"
+      },
+      {
+        "chains": 3,
+        "directional_metric_counts": {
+          "BASELINE": 3,
+          "TIE": 4
+        },
+        "document_id": "FD-en-v2",
+        "metrics": {
+          "adequacy": {
+            "baseline_mean": 3.6666666666666665,
+            "delta_t4_minus_baseline": -0.33333333333333304,
+            "higher_is_better": true,
+            "t4_mean": 3.3333333333333335,
+            "winner": "BASELINE"
+          },
+          "boundary_break": {
+            "baseline_mean": 0.0,
+            "delta_t4_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t4_mean": 0.0,
+            "winner": "TIE"
+          },
+          "coherence": {
+            "baseline_mean": 4.0,
+            "delta_t4_minus_baseline": 0.0,
+            "higher_is_better": true,
+            "t4_mean": 4.0,
+            "winner": "TIE"
+          },
+          "duplication": {
+            "baseline_mean": 0.0,
+            "delta_t4_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t4_mean": 0.0,
+            "winner": "TIE"
+          },
+          "fluency": {
+            "baseline_mean": 3.3333333333333335,
+            "delta_t4_minus_baseline": -0.3333333333333335,
+            "higher_is_better": true,
+            "t4_mean": 3.0,
+            "winner": "BASELINE"
+          },
+          "omission": {
+            "baseline_mean": 0.0,
+            "delta_t4_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t4_mean": 0.0,
+            "winner": "TIE"
+          },
+          "penalty": {
+            "baseline_mean": 0.6666666666666666,
+            "delta_t4_minus_baseline": 0.33333333333333337,
+            "higher_is_better": false,
+            "t4_mean": 1.0,
+            "winner": "BASELINE"
+          }
+        },
+        "verdict": "BASELINE_BETTER"
+      },
+      {
+        "chains": 1,
+        "directional_metric_counts": {
+          "BASELINE": 3,
+          "TIE": 4
+        },
+        "document_id": "ITU-zh",
+        "metrics": {
+          "adequacy": {
+            "baseline_mean": 4.0,
+            "delta_t4_minus_baseline": -1.0,
+            "higher_is_better": true,
+            "t4_mean": 3.0,
+            "winner": "BASELINE"
+          },
+          "boundary_break": {
+            "baseline_mean": 0.0,
+            "delta_t4_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t4_mean": 0.0,
+            "winner": "TIE"
+          },
+          "coherence": {
+            "baseline_mean": 4.0,
+            "delta_t4_minus_baseline": 0.0,
+            "higher_is_better": true,
+            "t4_mean": 4.0,
+            "winner": "TIE"
+          },
+          "duplication": {
+            "baseline_mean": 0.0,
+            "delta_t4_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t4_mean": 0.0,
+            "winner": "TIE"
+          },
+          "fluency": {
+            "baseline_mean": 4.0,
+            "delta_t4_minus_baseline": -1.0,
+            "higher_is_better": true,
+            "t4_mean": 3.0,
+            "winner": "BASELINE"
+          },
+          "omission": {
+            "baseline_mean": 0.0,
+            "delta_t4_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t4_mean": 0.0,
+            "winner": "TIE"
+          },
+          "penalty": {
+            "baseline_mean": 0.0,
+            "delta_t4_minus_baseline": 1.0,
+            "higher_is_better": false,
+            "t4_mean": 1.0,
+            "winner": "BASELINE"
+          }
+        },
+        "verdict": "BASELINE_BETTER"
+      },
+      {
+        "chains": 17,
+        "directional_metric_counts": {
+          "T4": 6,
+          "TIE": 1
+        },
+        "document_id": "ALL",
+        "metrics": {
+          "adequacy": {
+            "baseline_mean": 3.1176470588235294,
+            "delta_t4_minus_baseline": 0.4117647058823528,
+            "higher_is_better": true,
+            "t4_mean": 3.5294117647058822,
+            "winner": "T4"
+          },
+          "boundary_break": {
+            "baseline_mean": 0.29411764705882354,
+            "delta_t4_minus_baseline": -0.29411764705882354,
+            "higher_is_better": false,
+            "t4_mean": 0.0,
+            "winner": "T4"
+          },
+          "coherence": {
+            "baseline_mean": 3.4705882352941178,
+            "delta_t4_minus_baseline": 0.5294117647058822,
+            "higher_is_better": true,
+            "t4_mean": 4.0,
+            "winner": "T4"
+          },
+          "duplication": {
+            "baseline_mean": 0.0,
+            "delta_t4_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t4_mean": 0.0,
+            "winner": "TIE"
+          },
+          "fluency": {
+            "baseline_mean": 3.0,
+            "delta_t4_minus_baseline": 0.4117647058823528,
+            "higher_is_better": true,
+            "t4_mean": 3.411764705882353,
+            "winner": "T4"
+          },
+          "omission": {
+            "baseline_mean": 0.11764705882352941,
+            "delta_t4_minus_baseline": -0.058823529411764705,
+            "higher_is_better": false,
+            "t4_mean": 0.058823529411764705,
+            "winner": "T4"
+          },
+          "penalty": {
+            "baseline_mean": 2.5294117647058822,
+            "delta_t4_minus_baseline": -1.6470588235294117,
+            "higher_is_better": false,
+            "t4_mean": 0.8823529411764706,
+            "winner": "T4"
+          }
+        },
+        "verdict": "T4_BETTER"
+      }
+    ],
+    "rows": 17
+  },
+  "run_id": "project_T4",
+  "schema_version": 1,
+  "scoring": {
+    "baseline_terminal_status_counts": {
+      "SCORED": 17
+    },
+    "t4_terminal_status_counts": {
+      "SCORED": 17
+    }
+  },
+  "source_comparability_sha256": "d6e8b7e64ef98d097b83ddbdabd0d29d6a26291397fbf9444a18345350422d03",
+  "status": "COMPLETE",
+  "universe": {
+    "chains": 17,
+    "documents": {
+      "Courier-en": {
+        "chains": 13,
+        "members": 27
+      },
+      "FD-en-v2": {
+        "chains": 3,
+        "members": 6
+      },
+      "ITU-zh": {
+        "chains": 1,
+        "members": 2
+      }
+    },
+    "members": 35
+  }
+}

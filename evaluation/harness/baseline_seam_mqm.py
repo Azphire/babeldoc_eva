@@ -317,7 +317,7 @@ def _match_chain_packet(
     ]
     if len(matches) != 1:
         raise ValueError(
-            f"chain {chain.get('chain_id')} matched {len(matches)} T3 packets by source/order/boundary"
+            f"chain {chain.get('chain_id')} matched {len(matches)} arm packets by source/order/boundary"
         )
     return matches[0]
 
@@ -342,10 +342,10 @@ def _write_csv(path: Path, rows: list[dict[str, Any]], fields: list[str]) -> Non
 
 
 def _make_baseline_packet(
-    t3_packet: dict[str, Any], targets: dict[str, str]
+    arm_packet: dict[str, Any], targets: dict[str, str], run_id: str = "project_T3"
 ) -> dict[str, Any]:
     core = {
-        key: deepcopy(t3_packet[key])
+        key: deepcopy(arm_packet[key])
         for key in (
             "family",
             "boundary_kind",
@@ -361,8 +361,55 @@ def _make_baseline_packet(
             raise ValueError(f"missing baseline target for role {role}")
         member["text"] = targets[role]
     digest_payload = {"schema_version": 1, **core}
-    packet_id = f"BASE-T3-MQM-{canonical_sha256(digest_payload)[:20]}"
+    readable = "T4" if "t4" in run_id.lower() else "T3"
+    packet_id = f"BASE-{readable}-MQM-{canonical_sha256(digest_payload)[:20]}"
     return {"schema_version": 1, "packet_id": packet_id, **core}
+
+
+def _runtime_expectations(
+    manifest: dict[str, Any], chain_payload: dict[str, Any]
+) -> tuple[dict[str, dict[str, int]], list[tuple[str, dict[str, Any]]]]:
+    """Derive the document/chain/member universe only from the current run."""
+    document_ids = {str(value["sample_id"]) for value in manifest["documents"]}
+    chain_documents = {
+        str(value["document_id"]): value
+        for value in chain_payload.get("documents", [])
+    }
+    if set(chain_documents) != document_ids:
+        raise ValueError(
+            f"chain documents={sorted(chain_documents)}, expected={sorted(document_ids)}"
+        )
+    expectations: dict[str, dict[str, int]] = {}
+    chains: list[tuple[str, dict[str, Any]]] = []
+    for document_id in sorted(document_ids):
+        payload = chain_documents[document_id]
+        items = [
+            value
+            for value in payload.get("items", [])
+            if value.get("outcome") == "joint_success"
+        ]
+        member_count = sum(len(value.get("source_members", [])) for value in items)
+        expected = next(
+            value.get("trace_expectations", {}).get("chain", {})
+            for value in manifest["documents"]
+            if value["sample_id"] == document_id
+        )
+        if not items:
+            raise ValueError(f"{document_id} has no joint_success chain")
+        if expected and (
+            len(items) != int(expected.get("chains", -1))
+            or member_count != int(expected.get("members", -1))
+        ):
+            raise ValueError(
+                f"{document_id} chains/members={len(items)}/{member_count}, "
+                f"expected={expected.get('chains')}/{expected.get('members')}"
+            )
+        expectations[document_id] = {
+            "chains": len(items),
+            "members": member_count,
+        }
+        chains.extend((document_id, value) for value in items)
+    return expectations, chains
 
 
 def prepare(
@@ -370,7 +417,7 @@ def prepare(
     baseline_manifest_path: Path,
     *,
     overrides_path: Path | None = None,
-    require_api_key: bool = True,
+    require_api_key: bool = False,
 ) -> dict[str, Any]:
     run_dir = run_dir.resolve()
     root = repo_root(run_dir)
@@ -379,15 +426,21 @@ def prepare(
         raise ValueError("OPENAI_API_KEY is not set")
     if not baseline_manifest_path.is_file():
         raise ValueError(f"missing baseline manifest: {baseline_manifest_path}")
+    manifest = read_json(run_dir / "input_manifest.json")
+    document_ids = {str(value["sample_id"]) for value in manifest["documents"]}
+    if not document_ids:
+        raise ValueError("current run manifest has no documents")
+    arm_key = "t4" if manifest.get("profile") == "project_t4" else "t3"
+    run_id = str(manifest["run_id"])
     baseline_manifest = read_json(baseline_manifest_path)
     samples = {
         str(value.get("sample_id")): value
         for value in baseline_manifest.get("samples", [])
-        if value.get("sample_id") in EXPECTED_DOCUMENTS
+        if value.get("sample_id") in document_ids
     }
-    if set(samples) != set(EXPECTED_DOCUMENTS):
+    if set(samples) != document_ids:
         raise ValueError(
-            f"baseline manifest documents={sorted(samples)}, expected={sorted(EXPECTED_DOCUMENTS)}"
+            f"baseline manifest documents={sorted(samples)}, expected={sorted(document_ids)}"
         )
 
     tracking_records: dict[str, list[dict[str, Any]]] = {}
@@ -432,9 +485,9 @@ def prepare(
         str(value["sample_id"]): value
         for value in comparability_payload.get("documents", [])
     }
-    if set(comparability) != set(EXPECTED_DOCUMENTS):
+    if set(comparability) != document_ids:
         raise ValueError(
-            f"source comparability documents={sorted(comparability)}, expected={sorted(EXPECTED_DOCUMENTS)}"
+            f"source comparability documents={sorted(comparability)}, expected={sorted(document_ids)}"
         )
     page_maps: dict[str, dict[int, int]] = {}
     for document_id, value in comparability.items():
@@ -444,7 +497,7 @@ def prepare(
                 f"{comparability_path}: {document_id} status={status}, expected a comparable status"
             )
         page_map = {
-            int(row["t3_page"]): int(row["upstream_page"])
+            int(row.get("arm_page", row.get("t3_page"))): int(row["upstream_page"])
             for row in value.get("page_mapping", [])
         }
         if not page_map:
@@ -454,53 +507,30 @@ def prepare(
 
     chain_path = run_dir / "project_trace/chain_metrics.json"
     chain_payload = read_json(chain_path)
-    chain_documents = {
-        str(value["document_id"]): value for value in chain_payload.get("documents", [])
-    }
-    if set(chain_documents) != set(EXPECTED_DOCUMENTS):
-        raise ValueError(
-            f"chain documents={sorted(chain_documents)}, expected={sorted(EXPECTED_DOCUMENTS)}"
-        )
-    chains: list[tuple[str, dict[str, Any]]] = []
-    for document_id, expected in EXPECTED_DOCUMENTS.items():
-        payload = chain_documents[document_id]
-        items = [
-            value
-            for value in payload.get("items", [])
-            if value.get("outcome") == "joint_success"
-        ]
-        member_count = sum(len(value.get("source_members", [])) for value in items)
-        if len(items) != expected["chains"] or member_count != expected["members"]:
-            raise ValueError(
-                f"{chain_path}: {document_id} chains/members={len(items)}/{member_count}, "
-                f"expected={expected['chains']}/{expected['members']}"
-            )
-        chains.extend((document_id, value) for value in items)
-    if len(chains) != EXPECTED_CHAINS:
-        raise ValueError(
-            f"T3 joint_success chains={len(chains)}, expected={EXPECTED_CHAINS}"
-        )
+    expectations, chains = _runtime_expectations(manifest, chain_payload)
+    expected_chains = len(chains)
+    expected_members = sum(value["members"] for value in expectations.values())
 
-    t3_packet_dir = run_dir / "automated_judge/packets"
-    t3_packets, t3_packet_hashes = _packet_index(t3_packet_dir)
-    if len(t3_packets) != EXPECTED_CHAINS:
-        raise ValueError(f"T3 packets={len(t3_packets)}, expected={EXPECTED_CHAINS}")
-    t3_result_path = run_dir / "automated_judge/item_results.jsonl"
-    t3_results = read_jsonl(t3_result_path)
-    if len(t3_results) != EXPECTED_CHAINS:
+    arm_packet_dir = run_dir / "automated_judge/packets"
+    arm_packets, arm_packet_hashes = _packet_index(arm_packet_dir)
+    if len(arm_packets) != expected_chains:
+        raise ValueError(f"arm packets={len(arm_packets)}, expected={expected_chains}")
+    arm_result_path = run_dir / "automated_judge/item_results.jsonl"
+    arm_results = read_jsonl(arm_result_path)
+    if len(arm_results) != expected_chains:
         raise ValueError(
-            f"T3 MQM results={len(t3_results)}, expected={EXPECTED_CHAINS}"
+            f"arm MQM results={len(arm_results)}, expected={expected_chains}"
         )
-    result_ids = {str(value["packet_id"]) for value in t3_results}
-    if result_ids != set(t3_packets) or any(
-        value.get("terminal_status") != "SCORED" for value in t3_results
+    result_ids = {str(value["packet_id"]) for value in arm_results}
+    if result_ids != set(arm_packets) or any(
+        value.get("terminal_status") != "SCORED" for value in arm_results
     ):
         raise ValueError(
-            "T3 MQM result universe must exactly match the 16 packets and be SCORED"
+            f"arm MQM result universe must exactly match {expected_chains} packets and be SCORED"
         )
 
     override_file = overrides_path or (
-        root / "evaluation/config/project_T3_baseline_seam_overrides.json"
+        root / f"evaluation/config/{run_id}_baseline_seam_overrides.json"
     )
     overrides = _load_overrides(_resolve(override_file, root))
     output_dir = run_dir / "baseline_same_seams"
@@ -510,14 +540,14 @@ def prepare(
 
     mappings: list[dict[str, Any]] = []
     chain_bindings: list[dict[str, Any]] = []
-    used_t3_packets: set[str] = set()
+    used_arm_packets: set[str] = set()
     for document_id, chain in chains:
         chain_id = str(chain["chain_id"])
-        t3_packet_id, t3_packet = _match_chain_packet(chain, t3_packets)
-        if t3_packet_id in used_t3_packets:
-            raise ValueError(f"T3 packet matched more than one chain: {t3_packet_id}")
-        used_t3_packets.add(t3_packet_id)
-        boundary_kind = str(t3_packet["boundary_kind"])
+        arm_packet_id, arm_packet = _match_chain_packet(chain, arm_packets)
+        if arm_packet_id in used_arm_packets:
+            raise ValueError(f"arm packet matched more than one chain: {arm_packet_id}")
+        used_arm_packets.add(arm_packet_id)
+        boundary_kind = str(arm_packet["boundary_kind"])
         roles: list[str] = []
         for member in chain.get("source_members", []):
             role = str(member["role"])
@@ -526,13 +556,13 @@ def prepare(
             match = _SOURCE_REF.fullmatch(source_ref)
             if match is None:
                 raise ValueError(f"invalid T3 source_ref {source_ref!r} in {chain_id}")
-            t3_page = int(match.group("page"))
+            arm_page = int(match.group("page"))
             source_index = int(match.group("index"))
-            if t3_page not in page_maps[document_id]:
+            if arm_page not in page_maps[document_id]:
                 raise ValueError(
-                    f"{comparability_path}: {document_id} has no mapping for T3 page {t3_page}"
+                    f"{comparability_path}: {document_id} has no mapping for arm page {arm_page}"
                 )
-            baseline_page = page_maps[document_id][t3_page]
+            baseline_page = page_maps[document_id][arm_page]
             baseline_source_ref = f"p{baseline_page}#{source_index}"
             override_key = f"{chain_id}:{role}"
             record, method, reason = _match_member(
@@ -546,14 +576,14 @@ def prepare(
                 {
                     "schema_version": 1,
                     "chain_id": chain_id,
-                    "t3_packet_id": t3_packet_id,
+                    f"{arm_key}_packet_id": arm_packet_id,
                     "baseline_packet_id": None,
                     "document_id": document_id,
                     "boundary_kind": boundary_kind,
                     "role": role,
-                    "t3_source_ref": source_ref,
-                    "t3_source_text": str(member.get("text", "")),
-                    "t3_page": t3_page,
+                    f"{arm_key}_source_ref": source_ref,
+                    f"{arm_key}_source_text": str(member.get("text", "")),
+                    f"{arm_key}_page": arm_page,
                     "baseline_page": baseline_page,
                     "baseline_record": _record_pointer(record) if record else None,
                     "match_method": method,
@@ -569,8 +599,8 @@ def prepare(
                 "boundary_kind": boundary_kind,
                 "member_count": len(roles),
                 "roles": roles,
-                "t3_packet_id": t3_packet_id,
-                "t3_packet_sha256": t3_packet_hashes[t3_packet_id],
+                f"{arm_key}_packet_id": arm_packet_id,
+                f"{arm_key}_packet_sha256": arm_packet_hashes[arm_packet_id],
             }
         )
 
@@ -583,10 +613,12 @@ def prepare(
             "chains": len(chain_bindings),
             "members": len(mappings),
             "documents": {
-                document_id: EXPECTED_DOCUMENTS[document_id]
-                for document_id in sorted(EXPECTED_DOCUMENTS)
+                document_id: expectations[document_id]
+                for document_id in sorted(expectations)
             },
         },
+        "arm_key": arm_key,
+        "run_id": run_id,
         "mapping": {
             "mapped_members": len(mappings) - len(failures),
             "failed_members": len(failures),
@@ -602,8 +634,8 @@ def prepare(
         "baseline_manifest": baseline_manifest_path.relative_to(root).as_posix(),
         "baseline_identities": baseline_identities,
         "source_comparability_sha256": sha256_file(comparability_path),
-        "t3_chain_metrics_sha256": sha256_file(chain_path),
-        "t3_item_results_sha256": sha256_file(t3_result_path),
+        "chain_metrics_sha256": sha256_file(chain_path),
+        "arm_item_results_sha256": sha256_file(arm_result_path),
         "chain_bindings": chain_bindings,
     }
     write_json(output_dir / "summary.json", preflight_summary)
@@ -615,8 +647,8 @@ def prepare(
         raise ValueError(
             f"baseline seam mapping incomplete: {len(mappings) - len(failures)}/{len(mappings)}; {details}"
         )
-    if len(mappings) != EXPECTED_MEMBERS:
-        raise ValueError(f"mapped members={len(mappings)}, expected={EXPECTED_MEMBERS}")
+    if len(mappings) != expected_members:
+        raise ValueError(f"mapped members={len(mappings)}, expected={expected_members}")
 
     by_chain: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for row in mappings:
@@ -628,7 +660,9 @@ def prepare(
             str(value["role"]): str(value["baseline_target"])
             for value in by_chain[chain_id]
         }
-        packet = _make_baseline_packet(t3_packets[binding["t3_packet_id"]], targets)
+        packet = _make_baseline_packet(
+            arm_packets[binding[f"{arm_key}_packet_id"]], targets, run_id
+        )
         binding["baseline_packet_id"] = packet["packet_id"]
         for row in by_chain[chain_id]:
             row["baseline_packet_id"] = packet["packet_id"]
@@ -653,7 +687,7 @@ def prepare(
     preflight_summary["chain_bindings"] = chain_bindings
     preflight_summary["packets"] = {
         "generated": len(baseline_packets),
-        "expected": EXPECTED_CHAINS,
+        "expected": expected_chains,
     }
     write_json(output_dir / "summary.json", preflight_summary)
     return {
@@ -661,8 +695,8 @@ def prepare(
         "packets": len(baseline_packets),
         "mapped_members": len(mappings),
         "documents": {
-            document_id: EXPECTED_DOCUMENTS[document_id]
-            for document_id in sorted(EXPECTED_DOCUMENTS)
+            document_id: expectations[document_id]
+            for document_id in sorted(expectations)
         },
     }
 
@@ -670,37 +704,41 @@ def prepare(
 def _paired_rows(
     bindings: list[dict[str, Any]],
     baseline_results: dict[str, dict[str, Any]],
-    t3_results: dict[str, dict[str, Any]],
+    arm_results: dict[str, dict[str, Any]],
+    arm_key: str = "t3",
 ) -> list[dict[str, Any]]:
     rows: list[dict[str, Any]] = []
     for binding in bindings:
         baseline = baseline_results[str(binding["baseline_packet_id"])]
-        t3 = t3_results[str(binding["t3_packet_id"])]
+        arm = arm_results[str(binding[f"{arm_key}_packet_id"])]
         row: dict[str, Any] = {
             "document_id": binding["document_id"],
             "chain_id": binding["chain_id"],
             "boundary_kind": binding["boundary_kind"],
             "member_count": binding["member_count"],
             "baseline_packet_id": binding["baseline_packet_id"],
-            "t3_packet_id": binding["t3_packet_id"],
+            f"{arm_key}_packet_id": binding[f"{arm_key}_packet_id"],
         }
         for metric, _ in PAIRED_METRICS:
             baseline_value: float | int
-            t3_value: float | int
+            arm_value: float | int
             if metric in {"omission", "duplication", "boundary_break"}:
                 baseline_value = int(bool(baseline[metric]))
-                t3_value = int(bool(t3[metric]))
+                arm_value = int(bool(arm[metric]))
             else:
                 baseline_value = baseline[metric]
-                t3_value = t3[metric]
+                arm_value = arm[metric]
             row[f"baseline_{metric}"] = baseline_value
-            row[f"t3_{metric}"] = t3_value
-            row[f"delta_{metric}"] = t3_value - baseline_value
+            row[f"{arm_key}_{metric}"] = arm_value
+            row[f"delta_{metric}"] = arm_value - baseline_value
         rows.append(row)
     return rows
 
 
-def _summarize_paired(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
+def _summarize_paired(
+    rows: list[dict[str, Any]], arm_key: str = "t3"
+) -> list[dict[str, Any]]:
+    arm_label = arm_key.upper()
     groups: list[tuple[str, list[dict[str, Any]]]] = [
         (document_id, [row for row in rows if row["document_id"] == document_id])
         for document_id in sorted({str(row["document_id"]) for row in rows})
@@ -714,27 +752,27 @@ def _summarize_paired(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
             baseline_mean = sum(
                 float(row[f"baseline_{metric}"]) for row in values
             ) / len(values)
-            t3_mean = sum(float(row[f"t3_{metric}"]) for row in values) / len(values)
-            delta = t3_mean - baseline_mean
+            arm_mean = sum(float(row[f"{arm_key}_{metric}"]) for row in values) / len(values)
+            delta = arm_mean - baseline_mean
             if abs(delta) <= 1e-12:
                 winner = "TIE"
             elif (delta > 0) == higher_is_better:
-                winner = "T3"
+                winner = arm_label
             else:
                 winner = "BASELINE"
             winners[winner] += 1
             metrics[metric] = {
                 "baseline_mean": baseline_mean,
-                "t3_mean": t3_mean,
-                "delta_t3_minus_baseline": delta,
+                f"{arm_key}_mean": arm_mean,
+                f"delta_{arm_key}_minus_baseline": delta,
                 "higher_is_better": higher_is_better,
                 "winner": winner,
             }
-        if winners["T3"] > winners["BASELINE"]:
-            verdict = "T3_BETTER"
-        elif winners["BASELINE"] > winners["T3"]:
+        if winners[arm_label] > winners["BASELINE"]:
+            verdict = f"{arm_label}_BETTER"
+        elif winners["BASELINE"] > winners[arm_label]:
             verdict = "BASELINE_BETTER"
-        elif winners["T3"] == winners["BASELINE"] == 0:
+        elif winners[arm_label] == winners["BASELINE"] == 0:
             verdict = "TIED"
         else:
             verdict = "MIXED"
@@ -755,49 +793,52 @@ def aggregate(run_dir: Path) -> dict[str, Any]:
     output_dir = run_dir / "baseline_same_seams"
     summary = read_json(output_dir / "summary.json")
     bindings = summary.get("chain_bindings", [])
+    arm_key = str(summary.get("arm_key", "t3"))
+    expected_documents = summary.get("universe", {}).get("documents", {})
+    expected_chains = int(summary.get("universe", {}).get("chains", 0))
     baseline_rows = read_jsonl(output_dir / "item_results.jsonl")
-    t3_rows = read_jsonl(run_dir / "automated_judge/item_results.jsonl")
-    if len(bindings) != EXPECTED_CHAINS:
+    arm_rows = read_jsonl(run_dir / "automated_judge/item_results.jsonl")
+    if len(bindings) != expected_chains:
         raise ValueError(
-            f"baseline chain bindings={len(bindings)}, expected={EXPECTED_CHAINS}"
+            f"baseline chain bindings={len(bindings)}, expected={expected_chains}"
         )
-    if len(baseline_rows) != EXPECTED_CHAINS or any(
+    if len(baseline_rows) != expected_chains or any(
         value.get("terminal_status") != "SCORED" for value in baseline_rows
     ):
         raise ValueError(
-            "baseline same-seam MQM must contain 16 SCORED rows before aggregation"
+            f"baseline same-seam MQM must contain {expected_chains} SCORED rows before aggregation"
         )
-    if len(t3_rows) != EXPECTED_CHAINS or any(
-        value.get("terminal_status") != "SCORED" for value in t3_rows
+    if len(arm_rows) != expected_chains or any(
+        value.get("terminal_status") != "SCORED" for value in arm_rows
     ):
-        raise ValueError("T3 MQM must contain 16 SCORED rows before aggregation")
+        raise ValueError(f"{arm_key.upper()} MQM must contain {expected_chains} SCORED rows before aggregation")
     baseline_results = {str(value["packet_id"]): value for value in baseline_rows}
-    t3_results = {str(value["packet_id"]): value for value in t3_rows}
+    arm_results = {str(value["packet_id"]): value for value in arm_rows}
     expected_baseline = {str(value["baseline_packet_id"]) for value in bindings}
-    expected_t3 = {str(value["t3_packet_id"]) for value in bindings}
-    if set(baseline_results) != expected_baseline or set(t3_results) != expected_t3:
-        raise ValueError("baseline/T3 result universe does not match chain bindings")
-    paired = _paired_rows(bindings, baseline_results, t3_results)
+    expected_arm = {str(value[f"{arm_key}_packet_id"]) for value in bindings}
+    if set(baseline_results) != expected_baseline or set(arm_results) != expected_arm:
+        raise ValueError("baseline/arm result universe does not match chain bindings")
+    paired = _paired_rows(bindings, baseline_results, arm_results, arm_key)
     if (
-        len(paired) != EXPECTED_CHAINS
-        or len({row["chain_id"] for row in paired}) != EXPECTED_CHAINS
+        len(paired) != expected_chains
+        or len({row["chain_id"] for row in paired}) != expected_chains
     ):
-        raise ValueError("paired comparison must contain 16 distinct chain_id rows")
+        raise ValueError(f"paired comparison must contain {expected_chains} distinct chain_id rows")
     fields = [
         "document_id",
         "chain_id",
         "boundary_kind",
         "member_count",
         "baseline_packet_id",
-        "t3_packet_id",
+        f"{arm_key}_packet_id",
     ]
     for metric, _ in PAIRED_METRICS:
-        fields.extend((f"baseline_{metric}", f"t3_{metric}", f"delta_{metric}"))
+        fields.extend((f"baseline_{metric}", f"{arm_key}_{metric}", f"delta_{metric}"))
     _write_csv(output_dir / "paired_items.csv", paired, fields)
-    grouped = _summarize_paired(paired)
+    grouped = _summarize_paired(paired, arm_key)
     mapping = read_jsonl(output_dir / "mapping.jsonl")
     coverage = []
-    for document_id in (*sorted(EXPECTED_DOCUMENTS), "ALL"):
+    for document_id in (*sorted(expected_documents), "ALL"):
         document_mapping = (
             mapping
             if document_id == "ALL"
@@ -830,10 +871,10 @@ def aggregate(run_dir: Path) -> dict[str, Any]:
                         ).items()
                     )
                 ),
-                "t3_terminal_status_counts": dict(
+                f"{arm_key}_terminal_status_counts": dict(
                     sorted(
                         Counter(
-                            str(value["terminal_status"]) for value in t3_rows
+                            str(value["terminal_status"]) for value in arm_rows
                         ).items()
                     )
                 ),
@@ -855,10 +896,11 @@ def aggregate(run_dir: Path) -> dict[str, Any]:
 
 def run(
     run_dir: Path,
-    model: str,
+    model: str | None,
     *,
     rerun_incomplete: bool = False,
     prompt_version: str = "v1",
+    model_selection_path: Path | None = None,
 ) -> dict[str, Any]:
     run_dir = run_dir.resolve()
     root = repo_root(run_dir)
@@ -874,6 +916,7 @@ def run(
         / "baseline_same_seams_mqm_run.json",
         rerun_incomplete=rerun_incomplete,
         prompt_version=prompt_version,
+        model_selection_path=model_selection_path,
     )
     if result["status"] in {"COMPLETE", "ALREADY_LOCKED"}:
         paired = aggregate(run_dir)
@@ -897,47 +940,53 @@ def validate_outputs(run_dir: Path) -> list[str]:
     if errors:
         return errors
     summary = read_json(output_dir / "summary.json")
+    arm_key = str(summary.get("arm_key", "t3"))
+    expected_documents = summary.get("universe", {}).get("documents", {})
+    expected_chains = int(summary.get("universe", {}).get("chains", 0))
+    expected_members = int(summary.get("universe", {}).get("members", 0))
     mapping = read_jsonl(output_dir / "mapping.jsonl")
     baseline_results = read_jsonl(output_dir / "item_results.jsonl")
     packets, packet_hashes = _packet_index(output_dir / "packets")
     if summary.get("status") != "COMPLETE":
         errors.append(f"baseline same-seam summary status={summary.get('status')}")
-    if len(mapping) != EXPECTED_MEMBERS or any(
+    if len(mapping) != expected_members or any(
         value.get("status") != "MAPPED" for value in mapping
     ):
-        errors.append("baseline same-seam mapping must contain 33 MAPPED members")
+        errors.append(
+            f"baseline same-seam mapping must contain {expected_members} MAPPED members"
+        )
     document_members = Counter(str(value.get("document_id")) for value in mapping)
-    for document_id, expected in EXPECTED_DOCUMENTS.items():
+    for document_id, expected in expected_documents.items():
         if document_members[document_id] != expected["members"]:
             errors.append(
                 f"baseline mapping {document_id} members={document_members[document_id]}, expected={expected['members']}"
             )
-    if len(packets) != EXPECTED_CHAINS:
+    if len(packets) != expected_chains:
         errors.append(
-            f"baseline packet count={len(packets)}, expected={EXPECTED_CHAINS}"
+            f"baseline packet count={len(packets)}, expected={expected_chains}"
         )
-    if len(baseline_results) != EXPECTED_CHAINS or any(
+    if len(baseline_results) != expected_chains or any(
         value.get("terminal_status") != "SCORED" for value in baseline_results
     ):
-        errors.append("baseline item results must contain 16 SCORED rows")
+        errors.append(f"baseline item results must contain {expected_chains} SCORED rows")
     if {str(value["packet_id"]) for value in baseline_results} != set(packets):
         errors.append("baseline item result universe does not match packet universe")
 
     bindings = summary.get("chain_bindings", [])
-    if len(bindings) != EXPECTED_CHAINS:
+    if len(bindings) != expected_chains:
         errors.append(
-            f"baseline chain bindings={len(bindings)}, expected={EXPECTED_CHAINS}"
+            f"baseline chain bindings={len(bindings)}, expected={expected_chains}"
         )
-    t3_packets, current_t3_hashes = _packet_index(run_dir / "automated_judge/packets")
+    arm_packets, current_arm_hashes = _packet_index(run_dir / "automated_judge/packets")
     for binding in bindings:
-        t3_id = str(binding.get("t3_packet_id"))
+        arm_id = str(binding.get(f"{arm_key}_packet_id"))
         baseline_id = str(binding.get("baseline_packet_id"))
-        if current_t3_hashes.get(t3_id) != binding.get("t3_packet_sha256"):
-            errors.append(f"T3 packet hash changed: {t3_id}")
+        if current_arm_hashes.get(arm_id) != binding.get(f"{arm_key}_packet_sha256"):
+            errors.append(f"arm packet hash changed: {arm_id}")
             continue
         baseline = packets.get(baseline_id)
-        t3 = t3_packets.get(t3_id)
-        if baseline is None or t3 is None:
+        arm = arm_packets.get(arm_id)
+        if baseline is None or arm is None:
             errors.append(f"missing bound packet for chain {binding.get('chain_id')}")
             continue
         for key in (
@@ -947,36 +996,40 @@ def validate_outputs(run_dir: Path) -> list[str]:
             "target_language",
             "source_members",
         ):
-            if baseline.get(key) != t3.get(key):
+            if baseline.get(key) != arm.get(key):
                 errors.append(
-                    f"baseline/T3 packet mismatch for {binding.get('chain_id')}: {key}"
+                    f"baseline/arm packet mismatch for {binding.get('chain_id')}: {key}"
                 )
         if [value.get("role") for value in baseline.get("target_members", [])] != [
-            value.get("role") for value in t3.get("target_members", [])
+            value.get("role") for value in arm.get("target_members", [])
         ]:
             errors.append(
-                f"baseline/T3 target role mismatch for {binding.get('chain_id')}"
+                f"baseline/arm target role mismatch for {binding.get('chain_id')}"
             )
         if packet_hashes.get(baseline_id) != binding.get("baseline_packet_sha256"):
             errors.append(f"baseline packet hash changed: {baseline_id}")
-    t3_result_path = run_dir / "automated_judge/item_results.jsonl"
-    if sha256_file(t3_result_path) != summary.get("t3_item_results_sha256"):
-        errors.append("T3 item_results.jsonl hash changed after baseline prepare")
+    arm_result_path = run_dir / "automated_judge/item_results.jsonl"
+    if sha256_file(arm_result_path) != summary.get("arm_item_results_sha256"):
+        errors.append("arm item_results.jsonl hash changed after baseline prepare")
 
     with (output_dir / "paired_items.csv").open(encoding="utf-8", newline="") as handle:
         paired = list(csv.DictReader(handle))
     if (
-        len(paired) != EXPECTED_CHAINS
-        or len({value.get("chain_id") for value in paired}) != EXPECTED_CHAINS
+        len(paired) != expected_chains
+        or len({value.get("chain_id") for value in paired}) != expected_chains
     ):
-        errors.append("paired_items.csv must contain 16 distinct chain_id rows")
+        errors.append(
+            f"paired_items.csv must contain {expected_chains} distinct chain_id rows"
+        )
     overall = [
         value
         for value in summary.get("paired", {}).get("groups", [])
         if value.get("document_id") == "ALL"
     ]
-    if len(overall) != 1 or overall[0].get("chains") != EXPECTED_CHAINS:
-        errors.append("baseline paired summary must contain the 16-chain ALL group")
+    if len(overall) != 1 or overall[0].get("chains") != expected_chains:
+        errors.append(
+            f"baseline paired summary must contain the {expected_chains}-chain ALL group"
+        )
     return errors
 
 

@@ -1,0 +1,919 @@
+{
+  "arm_id": "project_T4",
+  "discovered_documents": 5,
+  "documents": [
+    {
+      "arm_id": "project_T4",
+      "artifact_identity_status": "FROZEN_AT_PREPARE",
+      "decision_counts": {
+        "drop_caps": 3,
+        "page_kinds": 1,
+        "terms": 14
+      },
+      "decision_match_status": "MATCH",
+      "decisions": "examples/ci/output_T4/Courier-en.decisions.json",
+      "decisions_path": "examples/ci/output_T4/Courier-en.decisions.json",
+      "decisions_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "direction": "en-zh",
+      "hitl_applied_decisions_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "joint_success_only": true,
+      "run_status": {
+        "completed": true,
+        "status": "complete",
+        "translation_performed": true
+      },
+      "sample_id": "Courier-en",
+      "sidecars": {
+        "article_context": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/article_context.report.json",
+          "readable": true,
+          "sha256": "b7e93b23bf4164138bf96e4b0590ffab9d1b3abd8b24d74a0f4ccf9a6ef042bb"
+        },
+        "article_flow": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/article_flow.report.json",
+          "readable": true,
+          "sha256": "ac5dd5702c1dc224c463eac430c098d9553abafae1f99fdc0cd8ab5b3bda12bb"
+        },
+        "article_ir": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/article_ir.json",
+          "readable": true,
+          "sha256": "18e5e3851e13b1235084850d473b465d8c5feadbb4e1b026a26494050e85ae62"
+        },
+        "article_map": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/article_map.json",
+          "readable": true,
+          "sha256": "b9b31b7074099d91d55bc7949a8e8b4c993cec8df8e06772c567484c03e56319"
+        },
+        "chain": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/chain_report.json",
+          "readable": true,
+          "sha256": "908fb9402a9085a27530f273483ed0bd21e5de5d8e3e42d1589d4a8f1c4a990c"
+        },
+        "chain_translation": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/chain_translation.report.json",
+          "readable": true,
+          "sha256": "ae73aa0bf5bd77e55f1fa2597ccb30f6a748543da77df36228918cd1abc0ab7e"
+        },
+        "demo_coverage": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/demo_coverage.report.json",
+          "readable": true,
+          "sha256": "0edc226c44fb3bfd9d311c68b6e0e86f7c63fbfb4724a69caed55dfb7a195ec1"
+        },
+        "drop_cap": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/drop_cap.report.json",
+          "readable": true,
+          "sha256": "c9ba86756d296370809b3786f402badc1d999423e30b60246aad1652ce5b0d7e"
+        },
+        "drop_cap_apply": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/drop_cap_apply.report.json",
+          "readable": true,
+          "sha256": "fdde0f3c601411b5e25ec938a08e893c7d562d0f6e0fac610af486f9d2e80f31"
+        },
+        "drop_cap_intent": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/drop_cap_intent.report.json",
+          "readable": true,
+          "sha256": "1658b521b70fbb941457afcd7c0572cc72e8c1cd2c3e2e3809610cb35e071984"
+        },
+        "drop_cap_render": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/drop_cap_render.report.json",
+          "readable": true,
+          "sha256": "7daa01f229b25c1cc24c0132a2cc6e73ddab7b856fbb1d2e71950a677e947c7f"
+        },
+        "element_classification": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/element_classification.report.json",
+          "readable": true,
+          "sha256": "4931cb9fdddfb9a87ded4b2b4196bd50bf89c0d1c86b93a4a11832ef1b786ac1"
+        },
+        "hitl_apply": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/hitl_apply.report.json",
+          "readable": true,
+          "sha256": "9a6cecd80d7d0bd013581178e2f83e1e3ff42a07edb175dfa58a3dc5eb1cefa2"
+        },
+        "indent_policy": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/indent_policy.report.json",
+          "readable": true,
+          "sha256": "6fd11d76e86c475fc0edf43193b84b1fd734cf8d16d31a394437c9b02ddcb8be"
+        },
+        "issues_after": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/issues.after.json",
+          "readable": true,
+          "sha256": "42097ecc50ecdd6f602689b229119d8255da0a0f06bedcb4e0b672d8e9a18dcd"
+        },
+        "issues_before": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/issues.before.json",
+          "readable": true,
+          "sha256": "5e39d0821005dd7f56a19bb7b1d3c9735e9bc28f211abdfafd7fc4e3564fbe0f"
+        },
+        "layout": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/layout_report.json",
+          "readable": true,
+          "sha256": "e0e9fa617914e002788d9979925271e2eec2bf7acf467d11fc5bf0b5cc4a3666"
+        },
+        "minimal_run": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/minimal_run.report.json",
+          "readable": true,
+          "sha256": "cae300ba03b4fca539ef6b7312bd4e493bcc9b0b555f53d972bbf6cbea73344a"
+        },
+        "page_classify": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/page_classify.report.json",
+          "readable": true,
+          "sha256": "debc7a1af555411ec8dcb6b30ee90e90af52f20f78c10b7817df9abcb5465fbe"
+        },
+        "repair_decisions": {
+          "format": "jsonl",
+          "outer_type": "jsonl",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/repair_decisions.jsonl",
+          "readable": true,
+          "rows": 2,
+          "sha256": "ceabcf92b77e81380198f2a77acb3c5eeceb3ea7946a24979df02bf811152456"
+        },
+        "review": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/Courier-en.review.json",
+          "readable": true,
+          "sha256": "cbe8c0b01aa4bbc8bec8b705c79fd9cff9a43e289c0168d82d035b286df26ff1"
+        },
+        "termination": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/termination.json",
+          "readable": true,
+          "sha256": "6ff8dc39f8bee0a40b0ff30faf6321ea17752d972c15182275738b4c9709e182"
+        },
+        "title_typeset": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/title_typeset.report.json",
+          "readable": true,
+          "sha256": "4dfd549ded58a63243dfa7500482fe9a9ea4012805f36fda5951c5fa4fb8f06d"
+        },
+        "translate_tracking": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/Courier-en/work/Courier-en/translate_tracking.json",
+          "readable": true,
+          "sha256": "39734060d167229d67faf6ac67c66a640d01602b45c0cb19df3f14e7864fef24"
+        }
+      },
+      "source_page_sizes": [
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ]
+      ],
+      "source_pages": 8,
+      "source_pdf": "examples/ci/output_T4/Courier-en/work/Courier-en/input.pdf",
+      "source_rotations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_sha256": "1cd33913d4212a46bf904096167d4b9829ea786718ca41e78916e94d53386e32",
+      "target_page_sizes": [
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ]
+      ],
+      "target_pages": 8,
+      "target_pdf": "examples/ci/output_T4/Courier-en/Courier-en.no_watermark.zh.mono.pdf",
+      "target_rotations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "target_sha256": "c4bb4e35f1159bc76a338353c1bc67ed1f98aec1b954c074fca4f3b784e61e24",
+      "trace_expectations": {
+        "chain": {
+          "chains": 13,
+          "members": 27
+        }
+      },
+      "tracking": "examples/ci/output_T4/Courier-en/work/Courier-en/translate_tracking.json",
+      "work_dir": "examples/ci/output_T4/Courier-en/work/Courier-en"
+    },
+    {
+      "arm_id": "project_T4",
+      "artifact_identity_status": "FROZEN_AT_PREPARE",
+      "decision_counts": {
+        "drop_caps": 1,
+        "page_kinds": 1,
+        "terms": 5
+      },
+      "decision_match_status": "MATCH",
+      "decisions": "examples/ci/output_T4/FD-en-v2.decisions.json",
+      "decisions_path": "examples/ci/output_T4/FD-en-v2.decisions.json",
+      "decisions_sha256": "c15c46cd23455a0facff1912451bb1cc1263b1d9b390d96a32d402e2f638e17a",
+      "direction": "en-zh",
+      "hitl_applied_decisions_sha256": "c15c46cd23455a0facff1912451bb1cc1263b1d9b390d96a32d402e2f638e17a",
+      "joint_success_only": true,
+      "run_status": {
+        "completed": true,
+        "status": "complete",
+        "translation_performed": true
+      },
+      "sample_id": "FD-en-v2",
+      "sidecars": {
+        "article_context": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/article_context.report.json",
+          "readable": true,
+          "sha256": "52ae0abc1a0e0b4edadc4c8d6b14d0b4b8d2d440023160e34011c251cc66e9d5"
+        },
+        "article_flow": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/article_flow.report.json",
+          "readable": true,
+          "sha256": "ac5dd5702c1dc224c463eac430c098d9553abafae1f99fdc0cd8ab5b3bda12bb"
+        },
+        "article_ir": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/article_ir.json",
+          "readable": true,
+          "sha256": "9dc735ab5021840a8955117fdbc947efbe933d3d8d578a748576b7467d15a470"
+        },
+        "article_map": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/article_map.json",
+          "readable": true,
+          "sha256": "c130d94e4a704e553f71d0091ec72ed3b4a128ed6031f7b4b6b0faaf03c03a1b"
+        },
+        "chain": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/chain_report.json",
+          "readable": true,
+          "sha256": "d8ccdc402fa9a7dc83b490f96ee56878ccdc945729259e69cf22883e4223d1b7"
+        },
+        "chain_translation": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/chain_translation.report.json",
+          "readable": true,
+          "sha256": "9fefcf36a0039bc218167e9eb8fac717a0a53e210b2f96710fb03f817cd5efd5"
+        },
+        "demo_coverage": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/demo_coverage.report.json",
+          "readable": true,
+          "sha256": "beb9bce48185a1250ea07776c49f31c8ee3721de3ec4063703592650970dc12e"
+        },
+        "drop_cap": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/drop_cap.report.json",
+          "readable": true,
+          "sha256": "40e14d7ba75280aca2d27e136f177390665fa2e2d9f0b57818db7a76d37237ce"
+        },
+        "drop_cap_apply": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/drop_cap_apply.report.json",
+          "readable": true,
+          "sha256": "8c04a160caabb3db03b06cdd45616545fada8687c0d4d66fff796e74fa1ec919"
+        },
+        "drop_cap_intent": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/drop_cap_intent.report.json",
+          "readable": true,
+          "sha256": "b695cc17143da93f93d880130e9cc21b6690041255662d2afdd5c134cae52810"
+        },
+        "drop_cap_render": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/drop_cap_render.report.json",
+          "readable": true,
+          "sha256": "86ee5f065ca14ba78d3828632bf8deae93274c86ebfac85e17d591c1cd1ab7ed"
+        },
+        "element_classification": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/element_classification.report.json",
+          "readable": true,
+          "sha256": "304fcc686aaf8d2b85754db88ed44c38c667e2a884c5d10eb56700db4306443d"
+        },
+        "hitl_apply": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/hitl_apply.report.json",
+          "readable": true,
+          "sha256": "54e75fb51dc3b3fcfa1794d33f0e029f0169f37e6c0aae845609d32b524d4cda"
+        },
+        "indent_policy": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/indent_policy.report.json",
+          "readable": true,
+          "sha256": "40393918f6d06955922f9b20ddefe2d428a575e83bff09af7d69d0bcf69a6601"
+        },
+        "issues_after": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/issues.after.json",
+          "readable": true,
+          "sha256": "4b62b189b69b922a46039ae73dc58c1ee80808b328eaa3985ec1d477318a5042"
+        },
+        "issues_before": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/issues.before.json",
+          "readable": true,
+          "sha256": "cab2b49553c34bee3ed8a36bf7bafede8c357cdab227d20269900c796ce26ead"
+        },
+        "layout": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/layout_report.json",
+          "readable": true,
+          "sha256": "efd5ffba0ed97d9c08b21af97229691256de4c533196b675d238de05aa8be3ec"
+        },
+        "minimal_run": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/minimal_run.report.json",
+          "readable": true,
+          "sha256": "603d4556bb6eac3d5bd6e7078278b1a498cb4308fa15281ae13975445e7c7dc6"
+        },
+        "page_classify": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/page_classify.report.json",
+          "readable": true,
+          "sha256": "b2fd9990851dd41eda6fbd6a8a5a8276e919923d6a7e0b1a6b95e615d66b1f54"
+        },
+        "repair_decisions": {
+          "format": "jsonl",
+          "outer_type": "jsonl",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/repair_decisions.jsonl",
+          "readable": true,
+          "rows": 3,
+          "sha256": "4f5b205827e1572e5e8985842de630db132f3345b05819013bebead1f10074d1"
+        },
+        "review": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/FD-en-v2.review.json",
+          "readable": true,
+          "sha256": "df5134cf451b948ca2527a9332f9debbdd7ed92cfe17b486ad66fdea739299b1"
+        },
+        "termination": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/termination.json",
+          "readable": true,
+          "sha256": "a8c89796d38de996e95eded0d7770f42722edfba81b31f0230a5405f4ef80a37"
+        },
+        "title_typeset": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/title_typeset.report.json",
+          "readable": true,
+          "sha256": "3d82008ca11e05cad64ff7868474d0e029944553e3ca5033268e0fc83bf84f83"
+        },
+        "translate_tracking": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/translate_tracking.json",
+          "readable": true,
+          "sha256": "3bebcaa7f2401bd11bcd8468d61349ec2734b175230b7bc3b721f7d4b4fbb481"
+        }
+      },
+      "source_page_sizes": [
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ]
+      ],
+      "source_pages": 9,
+      "source_pdf": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/input.pdf",
+      "source_rotations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_sha256": "eea87f15178c2018756884b32b9750f0a1cdde285255619de1bf20bb2bd86a5e",
+      "target_page_sizes": [
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ]
+      ],
+      "target_pages": 9,
+      "target_pdf": "examples/ci/output_T4/FD-en-v2/FD-en-v2.no_watermark.zh.mono.pdf",
+      "target_rotations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "target_sha256": "d43de4056488b64d266b464c5725cd132487abc42e13f60204924d99cf6476a7",
+      "trace_expectations": {
+        "chain": {
+          "chains": 3,
+          "members": 6
+        }
+      },
+      "tracking": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2/translate_tracking.json",
+      "work_dir": "examples/ci/output_T4/FD-en-v2/work/FD-en-v2"
+    },
+    {
+      "arm_id": "project_T4",
+      "artifact_identity_status": "FROZEN_AT_PREPARE",
+      "decision_counts": {
+        "drop_caps": 0,
+        "page_kinds": 8,
+        "terms": 11
+      },
+      "decision_match_status": "MATCH",
+      "decisions": "examples/ci/output_T4/ITU-zh.decisions.json",
+      "decisions_path": "examples/ci/output_T4/ITU-zh.decisions.json",
+      "decisions_sha256": "d23fcaada0b4b80cf50af8bb74d1d93a5eb810cdaaff040fd18fad841b3254b6",
+      "direction": "zh-en",
+      "hitl_applied_decisions_sha256": "d23fcaada0b4b80cf50af8bb74d1d93a5eb810cdaaff040fd18fad841b3254b6",
+      "joint_success_only": true,
+      "run_status": {
+        "completed": true,
+        "status": "complete",
+        "translation_performed": true
+      },
+      "sample_id": "ITU-zh",
+      "sidecars": {
+        "article_context": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/article_context.report.json",
+          "readable": true,
+          "sha256": "f23bc7d50be5e69332cfa71acdd8f38a5fe6b02439e9612836d4fbe2a067ed8b"
+        },
+        "article_flow": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/article_flow.report.json",
+          "readable": true,
+          "sha256": "ac5dd5702c1dc224c463eac430c098d9553abafae1f99fdc0cd8ab5b3bda12bb"
+        },
+        "article_ir": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/article_ir.json",
+          "readable": true,
+          "sha256": "08178be46961ad0db14d7b6d7164a24d87a0a036c99fea3179de1544458ac5ea"
+        },
+        "article_map": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/article_map.json",
+          "readable": true,
+          "sha256": "a0ec1a00bf4d29b3c2703f8421e2d79d4340cdbe249979d18fc66c56903b50ef"
+        },
+        "chain": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/chain_report.json",
+          "readable": true,
+          "sha256": "e01d64d6244c96b685993462c5556aaa5c24ea3ad1d78a1e3cc4f9f84bacdfd7"
+        },
+        "chain_translation": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/chain_translation.report.json",
+          "readable": true,
+          "sha256": "7d45893a9dc04febceeb6ef39863987ed1e42717963c91c2e7d420f3a35a9937"
+        },
+        "demo_coverage": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/demo_coverage.report.json",
+          "readable": true,
+          "sha256": "53dcd82715f8c5d1c6be076dbca6e30ce5d2905852245f574474ee67f9113805"
+        },
+        "drop_cap": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/drop_cap.report.json",
+          "readable": true,
+          "sha256": "db5dfc51b664b60bfed587dc5c69a6758c08f8028cd6cec8afef15990812cc89"
+        },
+        "drop_cap_apply": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/drop_cap_apply.report.json",
+          "readable": true,
+          "sha256": "cf02e7f9e1b30c053b4147767ad32617a551be1aa8578311b91567a73b35919c"
+        },
+        "drop_cap_intent": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/drop_cap_intent.report.json",
+          "readable": true,
+          "sha256": "4aa6dabbe15ae1a4143f5e5e957d72bd1b902e2e102bec9f47e1e3b5cdbe4d24"
+        },
+        "drop_cap_render": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/drop_cap_render.report.json",
+          "readable": true,
+          "sha256": "45de02e0c8f69ecd22d0435a64a6289d6befc82e25f8e67e6f672773b59ec1f9"
+        },
+        "element_classification": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/element_classification.report.json",
+          "readable": true,
+          "sha256": "ed889c019fec248c40dc14990fcc95fa5c3d80aaa0aa316de079ddac192bc13b"
+        },
+        "hitl_apply": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/hitl_apply.report.json",
+          "readable": true,
+          "sha256": "ff44bcbc06b34f83c4d9d8a4a576112023f258b81f6cd9dbfda989b1687f28b9"
+        },
+        "indent_policy": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/indent_policy.report.json",
+          "readable": true,
+          "sha256": "dd57ccf141cd4f63633b954ce4b9ef70391edd5187cbe0b079f02d653dd4a7e9"
+        },
+        "issues_after": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/issues.after.json",
+          "readable": true,
+          "sha256": "d5de294178f06799ccd6ef7a8d9dae5d8b287827ce16037d3884d645f39cbf00"
+        },
+        "issues_before": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/issues.before.json",
+          "readable": true,
+          "sha256": "ef8e7d5a6abb2e6951010f5fefbea4557ba47e8eecfe773ccd7e8030dc93b2c7"
+        },
+        "layout": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/layout_report.json",
+          "readable": true,
+          "sha256": "8307830723ed2c861a4954fa2efda1a1d4f77237d06d17168815f3217b1bd579"
+        },
+        "minimal_run": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/minimal_run.report.json",
+          "readable": true,
+          "sha256": "1c4736972e68cef51a89d63f8f81bc94bcf6de6bec863d00e802ce7d545349b2"
+        },
+        "page_classify": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/page_classify.report.json",
+          "readable": true,
+          "sha256": "97acc9a8b98197d646c6cb551b5e7b06b7ff5b5c047bc2bffe94d2b1853e9cc0"
+        },
+        "repair_decisions": {
+          "format": "jsonl",
+          "outer_type": "jsonl",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/repair_decisions.jsonl",
+          "readable": true,
+          "rows": 5,
+          "sha256": "6299f60b911c89834e01de52eb866f6380f338b86b7b3c6719ad8575ea120bae"
+        },
+        "review": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/ITU-zh.review.json",
+          "readable": true,
+          "sha256": "b93b2432d0c6d73d042b3eeb47ed96f4e8f4a44bffde20daa05f79e310aa00e6"
+        },
+        "termination": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/termination.json",
+          "readable": true,
+          "sha256": "4839468c842245e394b3909b2faf5cea9b7a6a67d82dce222bb0a47272c297b1"
+        },
+        "title_typeset": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/title_typeset.report.json",
+          "readable": true,
+          "sha256": "e9e0ad46cbc145e67cf470b6da27b9e8b385d7dccef55b7aa0026e149b93e3b7"
+        },
+        "translate_tracking": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_T4/ITU-zh/work/ITU-zh/translate_tracking.json",
+          "readable": true,
+          "sha256": "0cd9baf0fce8f468ea16aaabaefb4cf4ea49ba42c6d9a13962008cd3c519fe5c"
+        }
+      },
+      "source_page_sizes": [
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ]
+      ],
+      "source_pages": 8,
+      "source_pdf": "examples/ci/output_T4/ITU-zh/work/ITU-zh/input.pdf",
+      "source_rotations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_sha256": "f446faca48e76ced1a367b4c92a73b1435c0967064b579359cadcdb4c20c438d",
+      "target_page_sizes": [
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ]
+      ],
+      "target_pages": 8,
+      "target_pdf": "examples/ci/output_T4/ITU-zh/ITU-zh.no_watermark.en.mono.pdf",
+      "target_rotations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "target_sha256": "67fec7bbb24ca73edfff02429d82e611fd6a31628b696b1e234c237808ab8c66",
+      "trace_expectations": {
+        "chain": {
+          "chains": 1,
+          "members": 2
+        }
+      },
+      "tracking": "examples/ci/output_T4/ITU-zh/work/ITU-zh/translate_tracking.json",
+      "work_dir": "examples/ci/output_T4/ITU-zh/work/ITU-zh"
+    }
+  ],
+  "excluded_documents": [
+    {
+      "direction": "en-zh",
+      "reason": "chain_translation.report.json contains no joint_success chain",
+      "sample_id": "CERNCourier-en",
+      "status": "NO_CHAIN"
+    },
+    {
+      "direction": "en-zh",
+      "reason": "chain_translation.report.json contains no joint_success chain",
+      "sample_id": "Vogue-en",
+      "status": "NO_CHAIN"
+    }
+  ],
+  "profile": "project_t4",
+  "protected_input_root": "examples/ci/output_T4",
+  "run_id": "project_T4",
+  "schema_version": 1
+}

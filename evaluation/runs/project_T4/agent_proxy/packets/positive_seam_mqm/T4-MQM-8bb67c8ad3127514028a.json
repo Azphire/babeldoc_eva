@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "T4-MQM-8bb67c8ad3127514028a",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "Dawn gives off an odour of ferrous humidity mingled with brazier smoke. The Paumari, an Indigenous people of about two thousand souls living in the vast region of Amazonas state in the north-west of the country, have a way of defining themselves that can’t be found"
+    },
+    {
+      "role": "member_2",
+      "text": "in any scientific textbook: “We are the people of the water, the only ones who truly live within it.” When the population of pirarucus, the world’s largest freshwater fish, fell to just 266 adult specimens in 2009, the Paumari faced an existential threat."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "黎明散发着铁质湿气与炉火烟雾交织的气味。保马里，生活在国家西北部亚马逊州广阔地区的约两千名土著人民，有一种无法在任何科学教科"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "书中找到的自我定义方式：“我们是水之民，唯一真正生活在水中的人。”当世界上最大的淡水鱼皮拉鲁库的数量在2009年降至仅266条成年个体时，保马里面临着生存威胁。"
+    }
+  ]
+}

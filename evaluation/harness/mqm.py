@@ -78,6 +78,47 @@ def model_parameters(model: str) -> dict[str, Any]:
     return deepcopy(MODEL_PARAMETERS[model])
 
 
+def resolve_selected_model(
+    model: str | None,
+    model_selection_path: Path | None,
+    root: Path,
+) -> tuple[str, dict[str, Any] | None]:
+    """Resolve and validate the one frozen SELECTED calibration entry."""
+    if model_selection_path is None:
+        if not model:
+            raise ValueError("either model or model_selection_path is required")
+        return model, None
+    path = (
+        model_selection_path.resolve()
+        if model_selection_path.is_absolute()
+        else (root / model_selection_path).resolve()
+    )
+    payload = read_json(path)
+    selected = [
+        value
+        for value in payload.get("models", [])
+        if isinstance(value, dict) and value.get("status") == "SELECTED"
+    ]
+    if payload.get("status") != "PASS" or len(selected) != 1:
+        raise ValueError(
+            f"{path}: expected PASS with exactly one SELECTED model; found {len(selected)}"
+        )
+    selected_model = str(selected[0].get("model", ""))
+    if payload.get("selected_model") != selected_model:
+        raise ValueError(f"{path}: selected_model does not match SELECTED entry")
+    if model is not None and model != selected_model:
+        raise ValueError("command-line model conflicts with frozen model selection")
+    expected_parameters = model_parameters(selected_model)
+    if selected[0].get("parameters") != expected_parameters:
+        raise ValueError(f"{path}: selected model parameters are not frozen harness parameters")
+    provenance = {
+        "path": path.relative_to(root).as_posix(),
+        "sha256": sha256_file(path),
+        "selected_model": selected_model,
+    }
+    return selected_model, provenance
+
+
 def completion_parameters(model: str) -> dict[str, Any]:
     """Return request parameters; client-only retry configuration is omitted."""
     parameters = model_parameters(model)
@@ -151,16 +192,20 @@ def _score_from_raw(
 
 def _run_packet_set(
     run_dir: Path,
-    model: str,
+    model: str | None,
     *,
     packet_dir: Path,
     output_dir: Path,
     ledger_path: Path,
     rerun_incomplete: bool = False,
     prompt_version: str = "v1",
+    model_selection_path: Path | None = None,
 ) -> dict[str, Any]:
     """Run one MQM contract over an explicitly selected packet set."""
     root = repo_root(run_dir)
+    model, selection_provenance = resolve_selected_model(
+        model, model_selection_path, root
+    )
     parameters = model_parameters(model)
     if prompt_version == "v1":
         prompt_path = root / "evaluation/e01/mqm/prompt.txt"
@@ -188,6 +233,7 @@ def _run_packet_set(
             "response_schema_path": schema_path.relative_to(root).as_posix(),
             "response_schema_sha256": sha256_file(schema_path),
             "parameters": parameters,
+            "model_selection": selection_provenance,
         }
         if actual != packet_hashes or any(
             ledger.get(name) != value for name, value in expected_metadata.items()
@@ -243,6 +289,7 @@ def _run_packet_set(
             "response_schema_path": schema_path.relative_to(root).as_posix(),
             "response_schema_sha256": sha256_file(schema_path),
             "parameters": parameters,
+            "model_selection": selection_provenance,
             "response_lock": {"locked": False},
             "items": [
                 {
@@ -258,6 +305,20 @@ def _run_packet_set(
             ],
         }
         write_json(ledger_path, ledger)
+    write_json(
+        output_dir / "provenance.json",
+        {
+            "schema_version": 1,
+            "model": model,
+            "parameters": parameters,
+            "prompt_version": prompt_version,
+            "prompt_path": prompt_path.relative_to(root).as_posix(),
+            "prompt_sha256": sha256_file(prompt_path),
+            "response_schema_path": schema_path.relative_to(root).as_posix(),
+            "response_schema_sha256": sha256_file(schema_path),
+            "model_selection": selection_provenance,
+        },
+    )
     client = None
     if api_key:
         from openai import OpenAI
@@ -358,10 +419,11 @@ def _run_packet_set(
 
 def run(
     run_dir: Path,
-    model: str,
+    model: str | None,
     *,
     rerun_incomplete: bool = False,
     prompt_version: str = "v1",
+    model_selection_path: Path | None = None,
 ) -> dict[str, Any]:
     root = repo_root(run_dir)
     return _run_packet_set(
@@ -372,6 +434,7 @@ def run(
         ledger_path=root / ".runtime/evaluation" / run_dir.name / "automated_mqm_run.json",
         rerun_incomplete=rerun_incomplete,
         prompt_version=prompt_version,
+        model_selection_path=model_selection_path,
     )
 
 
@@ -382,6 +445,7 @@ __all__ = [
     "completion_parameters",
     "create_completion",
     "model_parameters",
+    "resolve_selected_model",
     "run",
     "validate_score_v2",
 ]

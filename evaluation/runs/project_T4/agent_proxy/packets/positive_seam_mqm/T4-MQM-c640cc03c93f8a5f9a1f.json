@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "T4-MQM-c640cc03c93f8a5f9a1f",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "Traditional Indigenous knowledge has gained recognition in recent years, thanks notably to international instruments like the"
+    },
+    {
+      "role": "member_2",
+      "text": "United Nations Declaration on the Rights of Indigenous Peoples — but it is nonetheless threatened by cultural and commercial appropriation."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "传统的土著知识近年来获得了认可，这在很大程度上"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "得益于国际文书，如《联合国土著人民权利宣言》——但它仍然受到文化和商业挪用的威胁。"
+    }
+  ]
+}

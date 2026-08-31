@@ -1,0 +1,11 @@
+{
+  "family": "final_variant",
+  "packet_id": "T4-TRM-22ae2376204ecb1ab5a1",
+  "prescribed_translation": "二号公报",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "2communiqué",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "zh"
+}

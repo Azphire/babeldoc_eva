@@ -1,0 +1,24 @@
+{
+  "arm": "project_T4",
+  "automated_packets": 17,
+  "baseline_documents": 12,
+  "baseline_layout_atomic_results": 170,
+  "common_atomic_results": 1883,
+  "documents": 3,
+  "family_counts": {
+    "drop_cap": 4,
+    "element_role": 138,
+    "final_variant": 15,
+    "page_kind": 10,
+    "page_visual": 25,
+    "positive_seam_mqm": 17,
+    "raw_variant": 15,
+    "repair_residual": 34,
+    "typography_visual": 9
+  },
+  "run_id": "project_T4",
+  "schema_version": 1,
+  "strict_layout_pages": 25,
+  "target_pages": 25,
+  "task_count": 267
+}

@@ -1,0 +1,491 @@
+{
+  "answer_schema": {
+    "answer": "complete answer when new_resolution",
+    "packet_id": "string",
+    "rationale": "short string",
+    "resolution": "adopt_A|adopt_B|new_resolution|unresolved"
+  },
+  "instruction": "Resolve only the listed substantive A/B disagreements from the original anonymous packet and locked answers.",
+  "items": [
+    {
+      "answer_A": {
+        "decision": "body",
+        "packet_id": "T4-ROL-0bf5fc0e396b3d1b940b",
+        "rationale": "paragraph text",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "title",
+        "packet_id": "T4-ROL-0bf5fc0e396b3d1b940b",
+        "rationale": "高层级标题。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          227.996015,
+          119.3026000000001,
+          362.84825500000005,
+          263.0081
+        ],
+        "family": "element_role",
+        "packet_id": "T4-ROL-0bf5fc0e396b3d1b940b",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T4-ROL-0bf5fc0e396b3d1b940b",
+      "png_paths": [
+        "evaluation/runs/project_T4/agent_proxy/rendered/T4-PNG-d9c71d71713924d9d815.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "other_display",
+        "packet_id": "T4-ROL-0ed7623f5b7c64efbbbe",
+        "rationale": "display text",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "title",
+        "packet_id": "T4-ROL-0ed7623f5b7c64efbbbe",
+        "rationale": "高层级标题。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          56.85553999999999,
+          495.34449999999987,
+          208.69491599999992,
+          626.4353
+        ],
+        "family": "element_role",
+        "packet_id": "T4-ROL-0ed7623f5b7c64efbbbe",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T4-ROL-0ed7623f5b7c64efbbbe",
+      "png_paths": [
+        "evaluation/runs/project_T4/agent_proxy/rendered/T4-PNG-55c93005277bd71fd0fc.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "T4-ROL-2fc976f45854f47b476b",
+        "rationale": "no text evidence",
+        "status": "NOT_SCORABLE"
+      },
+      "answer_B": {
+        "decision": "other_display",
+        "packet_id": "T4-ROL-2fc976f45854f47b476b",
+        "rationale": "独立展示信息。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          215.36255,
+          231.78,
+          377.8161729,
+          291.25
+        ],
+        "family": "element_role",
+        "packet_id": "T4-ROL-2fc976f45854f47b476b",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T4-ROL-2fc976f45854f47b476b",
+      "png_paths": [
+        "evaluation/runs/project_T4/agent_proxy/rendered/T4-PNG-bb108f08b250ed0ddcf5.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "pull_quote",
+        "packet_id": "T4-ROL-42769a32f436461dc6b8",
+        "rationale": "quoted display",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "body",
+        "packet_id": "T4-ROL-42769a32f436461dc6b8",
+        "rationale": "连续正文段落。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          232.3231,
+          481.28510000000006,
+          358.59010000000006,
+          572.3051
+        ],
+        "family": "element_role",
+        "packet_id": "T4-ROL-42769a32f436461dc6b8",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T4-ROL-42769a32f436461dc6b8",
+      "png_paths": [
+        "evaluation/runs/project_T4/agent_proxy/rendered/T4-PNG-bdc0eefc35c4f9df8647.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "body",
+        "packet_id": "T4-ROL-5729db77cb8557f25ef2",
+        "rationale": "paragraph text",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "title",
+        "packet_id": "T4-ROL-5729db77cb8557f25ef2",
+        "rationale": "高层级标题。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          56.82448000000001,
+          63.292499999999734,
+          207.474388,
+          158.49409999999978
+        ],
+        "family": "element_role",
+        "packet_id": "T4-ROL-5729db77cb8557f25ef2",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T4-ROL-5729db77cb8557f25ef2",
+      "png_paths": [
+        "evaluation/runs/project_T4/agent_proxy/rendered/T4-PNG-adabcff20eb63a93412b.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "other_display",
+        "packet_id": "T4-ROL-adfd45ddd5d276dd8ed0",
+        "rationale": "display text",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "T4-ROL-adfd45ddd5d276dd8ed0",
+        "rationale": "框内无可判文字。",
+        "status": "NOT_SCORABLE"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          388.19739999999996,
+          423.75225,
+          484.759075,
+          433.16875
+        ],
+        "family": "element_role",
+        "packet_id": "T4-ROL-adfd45ddd5d276dd8ed0",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T4-ROL-adfd45ddd5d276dd8ed0",
+      "png_paths": [
+        "evaluation/runs/project_T4/agent_proxy/rendered/T4-PNG-7bb9880996a6e7638757.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "T4-ROL-b7f7da05a20605d1f40b",
+        "rationale": "no text evidence",
+        "status": "NOT_SCORABLE"
+      },
+      "answer_B": {
+        "decision": "caption",
+        "packet_id": "T4-ROL-b7f7da05a20605d1f40b",
+        "rationale": "图注或图片署名。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          60.7399,
+          662.6743,
+          483.61150000000026,
+          792.1783
+        ],
+        "family": "element_role",
+        "packet_id": "T4-ROL-b7f7da05a20605d1f40b",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T4-ROL-b7f7da05a20605d1f40b",
+      "png_paths": [
+        "evaluation/runs/project_T4/agent_proxy/rendered/T4-PNG-e7bc46ef6585b9c7e4a4.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "body",
+        "packet_id": "T4-ROL-c6a0dbbe3d0fca9a4eeb",
+        "rationale": "paragraph text",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "other_display",
+        "packet_id": "T4-ROL-c6a0dbbe3d0fca9a4eeb",
+        "rationale": "独立展示信息。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          386.12539999999996,
+          255.62724999999995,
+          530.0924,
+          313.38425
+        ],
+        "family": "element_role",
+        "packet_id": "T4-ROL-c6a0dbbe3d0fca9a4eeb",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T4-ROL-c6a0dbbe3d0fca9a4eeb",
+      "png_paths": [
+        "evaluation/runs/project_T4/agent_proxy/rendered/T4-PNG-a1c6f9b1253c912983c6.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "T4-ROL-cd63173f420c3f83069c",
+        "rationale": "no text evidence",
+        "status": "NOT_SCORABLE"
+      },
+      "answer_B": {
+        "decision": "other_display",
+        "packet_id": "T4-ROL-cd63173f420c3f83069c",
+        "rationale": "独立展示信息。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          36.6664,
+          201.712,
+          140.53840000000002,
+          294.672
+        ],
+        "family": "element_role",
+        "packet_id": "T4-ROL-cd63173f420c3f83069c",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T4-ROL-cd63173f420c3f83069c",
+      "png_paths": [
+        "evaluation/runs/project_T4/agent_proxy/rendered/T4-PNG-dc111518dd33315b83f9.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "other_display",
+        "packet_id": "T4-ROL-d655001bb394d51665fc",
+        "rationale": "display text",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "caption",
+        "packet_id": "T4-ROL-d655001bb394d51665fc",
+        "rationale": "图注或图片署名。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          78.16279999999999,
+          554.201,
+          256.3155,
+          576.201
+        ],
+        "family": "element_role",
+        "packet_id": "T4-ROL-d655001bb394d51665fc",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T4-ROL-d655001bb394d51665fc",
+      "png_paths": [
+        "evaluation/runs/project_T4/agent_proxy/rendered/T4-PNG-7a5931055794673f7069.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "body",
+        "packet_id": "T4-ROL-d72af426d15bc07d1a9b",
+        "rationale": "paragraph text",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "pull_quote",
+        "packet_id": "T4-ROL-d72af426d15bc07d1a9b",
+        "rationale": "醒目引语块。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          57.5929,
+          701.3075,
+          329.5621000000001,
+          775.3235
+        ],
+        "family": "element_role",
+        "packet_id": "T4-ROL-d72af426d15bc07d1a9b",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T4-ROL-d72af426d15bc07d1a9b",
+      "png_paths": [
+        "evaluation/runs/project_T4/agent_proxy/rendered/T4-PNG-f5ab34f2b3e47fc01e5c.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "other_display",
+        "packet_id": "T4-ROL-fb94adcfd4c8376467df",
+        "rationale": "display text",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "title",
+        "packet_id": "T4-ROL-fb94adcfd4c8376467df",
+        "rationale": "高层级标题。",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "byline",
+          "caption",
+          "other_display",
+          "pull_quote",
+          "title"
+        ],
+        "bbox": [
+          56.86128000000001,
+          423.2980999999999,
+          206.938212,
+          494.40489999999994
+        ],
+        "family": "element_role",
+        "packet_id": "T4-ROL-fb94adcfd4c8376467df",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "T4-ROL-fb94adcfd4c8376467df",
+      "png_paths": [
+        "evaluation/runs/project_T4/agent_proxy/rendered/T4-PNG-7470cc1901b15a573610.png"
+      ]
+    }
+  ],
+  "review_type": "AGENT_PROXY",
+  "rubrics": {
+    "element_role": {
+      "answer_schema": {
+        "decision": "one allowed role or NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the highlighted element in the anonymous source page. Decide its semantic layout role using the supplied allowed_roles, judging title/body/byline/caption/display context from visible evidence."
+    }
+  },
+  "schema_version": 1
+}

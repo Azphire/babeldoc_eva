@@ -1,0 +1,39 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T4-MQM-cbff35b6b44d9db0d432",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "There are many more examples of how traditional knowledge"
+    },
+    {
+      "role": "member_2",
+      "text": "has proven its worth, in areas as diverse as water management,"
+    },
+    {
+      "role": "member_3",
+      "text": "agroforestry, health and fishing. Far more than a collection of techniques, these practices are also an expression of a worldview. Textile creation, for instance, has served as another form of navigation, this time in a spiritual sense. The woven skirts of Micronesia’s Outer Islands and the strip-weaving traditions of Ghana and Nigeria map community knowledge and cultural identity into symbolic pattern language."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "还有许多其他例子说明"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "在各个不同领域中证明了其价值"
+    },
+    {
+      "candidates": [],
+      "role": "member_3",
+      "text": "农林业、健康和渔业。这些实践远不止是一系列技术的集合，它们也是一种世界观的表达。例如，纺织品的创作在精神层面上提供了另一种导航方式。密克罗尼西亚外岛的编织裙和加纳及尼日利亚的条纹编织传统将社区知识和文化身份融入象征性的图案语言中。"
+    }
+  ]
+}

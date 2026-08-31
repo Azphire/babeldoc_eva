@@ -1,0 +1,11 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T4-TRM-59cfad6634fd44a87abf",
+  "prescribed_translation": "ITU News Magazine",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_term": "国际电联新闻杂志",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "en"
+}

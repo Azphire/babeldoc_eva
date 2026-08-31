@@ -99,8 +99,8 @@ def build_source_comparability(
         baseline_path = _root_path(str(base_value), root) if base_value else None
         row: dict[str, Any] = {
             "sample_id": sample_id,
-            "t3_source_pdf": document["source_pdf"],
-            "t3_source_sha256": document["source_sha256"],
+            "arm_source_pdf": document["source_pdf"],
+            "arm_source_sha256": document["source_sha256"],
             "upstream_source_pdf": str(base_value) if base_value else None,
             "upstream_source_sha256": sha256_file(baseline_path) if baseline_path and baseline_path.is_file() else None,
             "status": "NOT_COMPARABLE_SOURCE_IDENTITY",
@@ -110,16 +110,16 @@ def build_source_comparability(
             row["reason"] = "upstream source PDF is missing"
             documents.append(row)
             continue
-        if row["t3_source_sha256"] == row["upstream_source_sha256"]:
+        if row["arm_source_sha256"] == row["upstream_source_sha256"]:
             signatures = _page_signatures(source_path)
             row.update(
                 {
                     "status": "COMPARABLE_EXACT_SHA256",
                     "page_mapping": [
-                        {"t3_page": item["page"], "upstream_page": item["page"]}
+                        {"arm_page": item["page"], "upstream_page": item["page"]}
                         for item in signatures
                     ],
-                    "t3_page_signatures": signatures,
+                    "arm_page_signatures": signatures,
                     "upstream_page_signatures": signatures,
                     "reason": "source SHA-256 is identical",
                 }
@@ -142,7 +142,7 @@ def build_source_comparability(
                 unique = False
             else:
                 mapping.append(
-                    {"t3_page": int(page["page"]), "upstream_page": int(matches[0]["page"])}
+                    {"arm_page": int(page["page"]), "upstream_page": int(matches[0]["page"])}
                 )
         if unique and len({value["upstream_page"] for value in mapping}) == len(t3_pages):
             row.update(
@@ -154,7 +154,7 @@ def build_source_comparability(
             )
         else:
             row["reason"] = "source SHA differs and page signatures do not form a unique bijection"
-        row["t3_page_signatures"] = t3_pages
+        row["arm_page_signatures"] = t3_pages
         row["upstream_page_signatures"] = upstream_pages
         documents.append(row)
     return {
@@ -452,7 +452,7 @@ def evaluate_common(
     source_documents: list[dict[str, Any]] = []
     arm_documents: list[dict[str, Any]] = []
     results: list[dict[str, Any]] = []
-    project_t3 = manifest.get("profile") == "project_t3"
+    project_profile = manifest.get("profile") in {"project_t3", "project_t4"}
     for document in manifest["documents"]:
         document_id = str(document["sample_id"])
         direction = str(document.get("direction", "en-zh"))
@@ -495,7 +495,7 @@ def evaluate_common(
         for row in document_results:
             row["arm"] = arm
             row["evidence"].setdefault("direction", direction)
-            if project_t3 and row["metric_id"] == "conservation.source_to_translation":
+            if project_profile and row["metric_id"] == "conservation.source_to_translation":
                 continue
             if row["metric_id"] in {"layout.overlap", "layout.alignment"}:
                 row["evidence"]["implementation_status"] = "LEGACY_IMPLEMENTATION"
@@ -505,7 +505,7 @@ def evaluate_common(
                 row["evidence"]["included_in_formal_comparison"] = False
             filtered_document_results.append(row)
         results.extend(filtered_document_results)
-        if project_t3:
+        if project_profile:
             results.extend(
                 _source_handling_coverage(document, root, arm, direction)
             )

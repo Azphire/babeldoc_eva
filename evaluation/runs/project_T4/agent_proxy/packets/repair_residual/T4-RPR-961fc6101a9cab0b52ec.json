@@ -1,0 +1,14 @@
+{
+  "detector_evidence": {
+    "paragraph_refs": [
+      "p2#10",
+      "p2#11"
+    ]
+  },
+  "family": "repair_residual",
+  "issue_kind": "text_text_collision",
+  "packet_id": "T4-RPR-961fc6101a9cab0b52ec",
+  "schema_version": 1,
+  "severity": "medium",
+  "target_language": "en"
+}

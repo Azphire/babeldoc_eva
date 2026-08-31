@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "two_line_embedded_initial",
+    "no_overlap",
+    "no_displacement",
+    "no_duplicate_initial"
+  ],
+  "family": "drop_cap",
+  "packet_id": "T4-DCP-908c8a54cf7efcb0f44d",
+  "schema_version": 1,
+  "source_decision": "keep",
+  "source_language": "en",
+  "target_language": "zh"
+}

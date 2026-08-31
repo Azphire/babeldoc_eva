@@ -10,7 +10,6 @@ from typing import Any
 
 from evaluation.e01.p07 import RUBRICS as E01_RUBRICS
 
-from . import read_json
 from . import write_json
 from .manifest import repo_root
 from .manifest import sha256_file
@@ -70,9 +69,16 @@ def _root_path(value: str, root: Path) -> Path:
     return path.resolve() if path.is_absolute() else (root / path).resolve()
 
 
-def _packet_id(family: str, document_id: str, item_id: str) -> str:
+def _packet_id(
+    family: str,
+    document_id: str,
+    item_id: str,
+    *,
+    run_id: str = "project_T3",
+    prefix: str = "T3",
+) -> str:
     digest = hashlib.sha256(
-        f"project-t3:{family}:{document_id}:{item_id}".encode("utf-8")
+        f"{run_id}:{family}:{document_id}:{item_id}".encode()
     ).hexdigest()[:20]
     prefixes = {
         "positive_seam_mqm": "MQM",
@@ -85,25 +91,36 @@ def _packet_id(family: str, document_id: str, item_id: str) -> str:
         "typography_visual": "TYP",
         "repair_residual": "RPR",
     }
-    return f"T3-{prefixes.get(family, 'REV')}-{digest}"
+    return f"{prefix}-{prefixes.get(family, 'REV')}-{digest}"
 
 
-def _asset_id(side: str, document_id: str, page: int) -> str:
+def _asset_id(
+    side: str,
+    document_id: str,
+    page: int,
+    *,
+    run_id: str = "project_T3",
+    prefix: str = "T3",
+) -> str:
     digest = hashlib.sha256(
-        f"project-t3-render:{side}:{document_id}:{page}".encode("utf-8")
+        f"{run_id}:render:{side}:{document_id}:{page}".encode()
     ).hexdigest()[:20]
-    return f"T3-PNG-{digest}"
+    return f"{prefix}-PNG-{digest}"
 
 
 def _highlight_asset_id(
-    document_id: str, page: int, item_id: str, bbox: list[float]
+    document_id: str,
+    page: int,
+    item_id: str,
+    bbox: list[float],
+    *,
+    run_id: str = "project_T3",
+    prefix: str = "T3",
 ) -> str:
     digest = hashlib.sha256(
-        f"project-t3-render:source-highlight:{document_id}:{page}:{item_id}:{bbox}".encode(
-            "utf-8"
-        )
+        f"{run_id}:render:source-highlight:{document_id}:{page}:{item_id}:{bbox}".encode()
     ).hexdigest()[:20]
-    return f"T3-PNG-{digest}"
+    return f"{prefix}-PNG-{digest}"
 
 
 def _render(path: Path, page_number: int, output: Path) -> str:
@@ -125,12 +142,20 @@ def build_packets(
     manifest: dict[str, Any], trace_outputs: dict[str, list[dict[str, Any]]], run_dir: Path
 ) -> dict[str, Any]:
     root = repo_root(run_dir)
+    run_id = str(manifest["run_id"])
+    readable_prefix = "T4" if manifest.get("profile") == "project_t4" else "T3"
     automatic_root = run_dir / "automated_judge/packets"
     proxy_root = run_dir / "agent_proxy/packets"
     rendered_root = run_dir / "agent_proxy/rendered"
     for directory in (automatic_root, proxy_root):
         directory.mkdir(parents=True, exist_ok=True)
     documents = {str(value["sample_id"]): value for value in manifest["documents"]}
+    languages = {
+        document_id: tuple(
+            str(value.get("direction", "en-zh")).replace("->", "-").split("-", 1)
+        )
+        for document_id, value in documents.items()
+    }
     source_target = {
         document_id: (
             _root_path(str(value["source_pdf"]), root),
@@ -147,7 +172,13 @@ def build_packets(
         for side in sides:
             key = (side, document_id, page)
             if key not in rendered:
-                asset_id = _asset_id(side, document_id, page)
+                asset_id = _asset_id(
+                    side,
+                    document_id,
+                    page,
+                    run_id=run_id,
+                    prefix=readable_prefix,
+                )
                 output = rendered_root / f"{asset_id}.png"
                 path = source_target[document_id][0 if side == "source" else 1]
                 asset_hashes[asset_id] = _render(path, page, output)
@@ -162,7 +193,14 @@ def build_packets(
     ) -> list[str]:
         import pymupdf
 
-        asset_id = _highlight_asset_id(document_id, page_number, item_id, bbox)
+        asset_id = _highlight_asset_id(
+            document_id,
+            page_number,
+            item_id,
+            bbox,
+            run_id=run_id,
+            prefix=readable_prefix,
+        )
         output = rendered_root / f"{asset_id}.png"
         if not output.exists():
             output.parent.mkdir(parents=True, exist_ok=True)
@@ -195,7 +233,13 @@ def build_packets(
         png_paths: list[str] | None = None,
         automated: bool = False,
     ) -> str:
-        packet_id = _packet_id(family, document_id, item_id)
+        packet_id = _packet_id(
+            family,
+            document_id,
+            item_id,
+            run_id=run_id,
+            prefix=readable_prefix,
+        )
         payload = {
             "schema_version": 1,
             "packet_id": packet_id,
@@ -244,8 +288,8 @@ def build_packets(
                 document_id,
                 str(chain["chain_id"]),
                 {
-                    "source_language": "en",
-                    "target_language": "zh",
+                    "source_language": languages[document_id][0],
+                    "target_language": languages[document_id][1],
                     "boundary_kind": (chain.get("boundary_kinds") or ["seam"])[0],
                     "source_members": source_members,
                     "target_members": target_members,
@@ -260,8 +304,8 @@ def build_packets(
                 document_id,
                 f"page:{page_number}",
                 {
-                    "source_language": "en",
-                    "target_language": "zh",
+                    "source_language": languages[document_id][0],
+                    "target_language": languages[document_id][1],
                     "checks": ["visual_layout", "overlap", "overflow", "fragments", "abnormal_whitespace"],
                 },
                 assets(document_id, page_number),
@@ -292,7 +336,7 @@ def build_packets(
                 document_id,
                 item_id,
                 {
-                    "source_language": "en",
+                    "source_language": languages[document_id][0],
                     "allowed_roles": allowed_roles,
                     "bbox": bbox,
                 },
@@ -320,8 +364,8 @@ def build_packets(
                     document_id,
                     str(row["term_id"]),
                     {
-                        "source_language": "en",
-                        "target_language": "zh",
+                        "source_language": languages[document_id][0],
+                        "target_language": languages[document_id][1],
                         "source_term": row["source"],
                         "prescribed_translation": row["actual_applied_target"] or row["current_expected_target"],
                         "target_candidates": candidates,
@@ -347,8 +391,8 @@ def build_packets(
                 document_id,
                 f"page-kind:{page_number}",
                 {
-                    "source_language": "en",
-                    "target_language": "zh",
+                    "source_language": languages[document_id][0],
+                    "target_language": languages[document_id][1],
                     "source_page_kind": decision["human_kind"],
                 },
                 assets(document_id, page_number),
@@ -368,8 +412,8 @@ def build_packets(
                 document_id,
                 item_id,
                 {
-                    "source_language": "en",
-                    "target_language": "zh",
+                    "source_language": languages[document_id][0],
+                    "target_language": languages[document_id][1],
                     "case_kind": kind,
                     "checks": ["readability", "line_wrapping", "first_line_indent", "entry_integrity"],
                 },
@@ -390,8 +434,8 @@ def build_packets(
                 str(item["source_ref"]),
                 {
                     "source_decision": "keep",
-                    "source_language": "en",
-                    "target_language": "zh",
+                    "source_language": languages[document_id][0],
+                    "target_language": languages[document_id][1],
                     "checks": ["two_line_embedded_initial", "no_overlap", "no_displacement", "no_duplicate_initial"],
                 },
                 assets(document_id, page_number),
@@ -410,7 +454,7 @@ def build_packets(
                 document_id,
                 str(issue.get("id")),
                 {
-                    "target_language": "zh",
+                    "target_language": languages[document_id][1],
                     "issue_kind": issue.get("kind"),
                     "severity": issue.get("severity"),
                     "detector_evidence": {
