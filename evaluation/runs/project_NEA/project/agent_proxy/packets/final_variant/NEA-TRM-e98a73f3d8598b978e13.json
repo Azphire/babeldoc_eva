@@ -1,0 +1,11 @@
+{
+  "family": "final_variant",
+  "packet_id": "NEA-TRM-e98a73f3d8598b978e13",
+  "prescribed_translation": "NEA公共事务办公室",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "NEA Office of Public Affairs",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "zh"
+}

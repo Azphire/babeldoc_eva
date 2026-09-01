@@ -1,0 +1,18 @@
+{
+  "allowed_roles": [
+    "body",
+    "caption",
+    "other_display",
+    "pull_quote"
+  ],
+  "bbox": [
+    35.6826,
+    112.51649999999995,
+    156.2806,
+    326.51649999999995
+  ],
+  "family": "element_role",
+  "packet_id": "NEA-ROL-94960240fc386b93f0b1",
+  "schema_version": 1,
+  "source_language": "en"
+}

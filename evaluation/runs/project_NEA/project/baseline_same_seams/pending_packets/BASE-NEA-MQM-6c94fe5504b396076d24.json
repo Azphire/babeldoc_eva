@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "page",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-NEA-MQM-6c94fe5504b396076d24",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "The current Shakespeare in the Streets project, built around As You Like It, tackles the urban"
+    },
+    {
+      "role": "member_2",
+      "text": "and rural divide, which Ridgely believes is “one of, if not the most urgent issue facing the country today.” He further believes that arts organizations may have inadvertently exacerbated this tension between urban communities and rural ones. “It’s so easy for us as arts organizations to be so city- centric; that’s where the resources are,” he said. “It leaves out an enormous number of people who don’t have easy physical access to {v1}urban areas.{v2}”"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "当前的“街头莎士比亚”项目围绕<style id='1'>《皆大欢喜》</style>展开，探讨城市"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "与乡村的分歧，Ridgely认为这是“当今国家面临的最紧迫的问题之一，甚至可能是最紧迫的问题。”他进一步认为，艺术组织可能无意中加剧了城市社区与乡村社区之间的紧张关系。“作为艺术组织，我们很容易以城市为中心；因为资源都在那里，”他说。“这忽略了大量无法轻松进入{v1}城市地区{v2}的人。”"
+    }
+  ]
+}

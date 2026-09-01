@@ -1,0 +1,753 @@
+{
+  "blindness": "Packets omit arm/model/document/file identity, automated scores, and peer answers.",
+  "items": [
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-0b34339c7da2f35d047d",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-0b34339c7da2f35d047d",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-2a3eb75b6aee777aa1ea.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-305cccdec996eba2bc32.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-3cfeba2788a0693d18c5",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-3cfeba2788a0693d18c5",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-b44769252a98fad22827.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-2b5459b87029ef113ebf.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-410fe9de72193ab9cd1f",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-410fe9de72193ab9cd1f",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-a8c71cbf5c186e7da7dc.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-67b4343e47d9459bdb73.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-45618e7b5162f54b5506",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-45618e7b5162f54b5506",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-3586a6f83f0832d18881.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-f6c40e33f21c69c21796.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-51b9d839e65b3e21fd3f",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-51b9d839e65b3e21fd3f",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-ffdcdc51f35c4e900059.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-32302debf4855c55d32e.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-52768a86c61466636d93",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-52768a86c61466636d93",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-58a8f8988c68b37ea63b.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-59c86d2cefd53a0d5d88.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-5c23e2805d78d0bea3cb",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-5c23e2805d78d0bea3cb",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-5ebd5b6a4bbe19a6913b.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-159b534296a4d0b1a1cb.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-5cc1bad6195e43fceafb",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-5cc1bad6195e43fceafb",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-fb726182e026aa15ae60.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-e89c31be0a1703bbc342.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-64d4ced05665b7156b6c",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-64d4ced05665b7156b6c",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-693db1b2e75cd03c64ae.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-94a51f9b94e0ebc05f6f.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-734f83875dd634b9d66f",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-734f83875dd634b9d66f",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-009749e324b1fb341743.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-41faf1417d2ea3561f0f.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-79534c7d08c513317ba3",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-79534c7d08c513317ba3",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-189f782c99439fe040e2.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-0bb12d383034eb19c71b.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-7d2bcb9c2aa3f2f45f41",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-7d2bcb9c2aa3f2f45f41",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-bb966c1a8955b4eb4305.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-1cb1c3eaa0064ac3c8d6.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-7e6f58e72b2995a43264",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-7e6f58e72b2995a43264",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-ed5e84123455df9f68ec.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-7efb8b67809a2d622aab.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-8ed663baa0e9736dc39d",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-8ed663baa0e9736dc39d",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-e7f7aca6f71a1620cd79.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-dc4ac809fc08ca2e5a1f.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-94b64bd7fb841b97d726",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-94b64bd7fb841b97d726",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-e04cedea0068564b14ef.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-34843fb6ad80b24a1ae0.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-9f6bfa66993c1fcf3676",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-9f6bfa66993c1fcf3676",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-4c8b081a52b7cd384e7f.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-1ebe2bc30df247beb19d.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-a590852379e125799c5a",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-a590852379e125799c5a",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-0e18ee02810951b38e72.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-a7a4b05e1efbdc0b708b.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-bba866c504788778c3f0",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-bba866c504788778c3f0",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-9d2526f07f1f1f93353c.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-adbe965166bfedf09b5a.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-c17b2606f81094b12964",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-c17b2606f81094b12964",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-d0829736312c16d71bc0.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-efbce5b28f266524e6f5.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-c7f9f8763f0f473aee11",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-c7f9f8763f0f473aee11",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-58254802f4a6e53203eb.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-2d8c7d25d55d9c0da7f9.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-cca6c83472ea3e4e899b",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-cca6c83472ea3e4e899b",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-14cf079319a0a8fdf0b3.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-07a1098cbcf2a9ffbb79.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-d3db1c986f217fe55884",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-d3db1c986f217fe55884",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-c9bc8cd58676e9024ba2.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-b9cf0d34ec5cb6cb4744.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-e0b02cc1accbf54b7a75",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-e0b02cc1accbf54b7a75",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-97d3a10ca9b09acc3ba1.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-85bb2bbfce135025e05a.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-ff9f2e70c354de1dbe67",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-ff9f2e70c354de1dbe67",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-f84f2bce1df467fb7a2e.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-0d035c99ddc67220292e.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "review_type": "AGENT_PROXY",
+  "rubrics": {
+    "boundary_alignment": {
+      "answer_schema": {
+        "decision": "CAPTURED|OMITTED|DUPLICATED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE",
+        "target_span": "string|null"
+      },
+      "instruction": "Decide whether the source boundary content is captured once in the target candidates. Select CAPTURED, OMITTED, DUPLICATED, or NOT_SCORABLE and quote the best target span when present."
+    },
+    "drop_cap": {
+      "answer_schema": {
+        "decision": "COMPLIANT|NON_COMPLIANT|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "The source decision is keep. Inspect the anonymous source/final pages. Decide whether the Chinese target has a reasonable two-line embedded initial, with no overlap or displacement and no duplicated initial character."
+    },
+    "element_role": {
+      "answer_schema": {
+        "decision": "one allowed role or NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the highlighted element in the anonymous source page. Decide its semantic layout role using the supplied allowed_roles, judging title/body/byline/caption/display context from visible evidence."
+    },
+    "final_variant": {
+      "answer_schema": {
+        "decision": "COMPLIANT|NON_COMPLIANT|OMITTED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE",
+        "target_span": "string|null"
+      },
+      "instruction": "Judge the final PDF independently from the raw output. Use only the supplied anonymous rendered pages/text and decide COMPLIANT, NON_COMPLIANT, OMITTED, or NOT_SCORABLE for the prescribed meaning."
+    },
+    "mid_unit_boundary": {
+      "answer_schema": {
+        "decision": "SEVERED|NOT_SEVERED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Decide whether the final target visibly/linguistically breaks the continuing semantic unit at this page or column boundary."
+    },
+    "page_kind": {
+      "answer_schema": {
+        "decision": "PRESERVED|NOT_PRESERVED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Compare the anonymous source/final PNGs and decide whether the declared source page kind is visibly and reasonably preserved."
+    },
+    "page_visual": {
+      "answer_schema": {
+        "defects": {
+          "abnormal_whitespace": "boolean",
+          "fragments": "boolean",
+          "overflow": "boolean",
+          "overlap": "boolean"
+        },
+        "layout_quality": "integer 1..5|null",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the anonymous source and final-page PNGs. Rate final layout quality 1 (broken) to 5 (excellent) and mark only clearly visible defects."
+    },
+    "positive_seam_mqm": {
+      "answer_schema": {
+        "categories": {
+          "boundary_break": "boolean",
+          "duplication": "boolean",
+          "omission": "boolean"
+        },
+        "mqm_errors": "array of {category,severity,description}",
+        "rationale": "short string",
+        "scores": {
+          "adequacy": "integer 0..100",
+          "boundary_integrity": "integer 0..100",
+          "coherence": "integer 0..100",
+          "duplication": "integer 0..100; 100 means no duplication",
+          "fluency": "integer 0..100",
+          "mqm": "integer 0..100",
+          "omission": "integer 0..100; 100 means no omission"
+        },
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Judge the joined meaning of the two source members against all visible target members. Score adequacy, fluency, coherence, omission, duplication, boundary integrity, and overall MQM quality from 0 (unusable) to 100 (excellent). Also make the three categorical defect decisions."
+    },
+    "raw_variant": {
+      "answer_schema": {
+        "decision": "COMPLIANT|NON_COMPLIANT|OMITTED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE",
+        "target_span": "string|null"
+      },
+      "instruction": "Independently judge whether the raw target expresses the prescribed meaning, even when it is not a strict literal match. Return COMPLIANT, NON_COMPLIANT, OMITTED, or NOT_SCORABLE."
+    },
+    "repair_residual": {
+      "answer_schema": {
+        "decision": "VISIBLE|NOT_VISIBLE|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the anonymous final page and detector evidence. Decide whether the reported residual issue is visibly real. Do not infer internal state."
+    },
+    "term_alignment": {
+      "answer_schema": {
+        "decision": "TARGET_SPAN|OMITTED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE",
+        "target_span": "string|null"
+      },
+      "instruction": "Align this source occurrence to exactly one target span. Return TARGET_SPAN, OMITTED, or NOT_SCORABLE. A paraphrase or transliteration can be a target span."
+    },
+    "typography_visual": {
+      "answer_schema": {
+        "decision": "COMPLIANT|NON_COMPLIANT|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the anonymous source/final pages and the stated case. Decide whether the final title, TOC, or body typography is visibly compliant: readable, appropriately wrapped, and without inappropriate first-line indent."
+    }
+  },
+  "schema_version": 1
+}

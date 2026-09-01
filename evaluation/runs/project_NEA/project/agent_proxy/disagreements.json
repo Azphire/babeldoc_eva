@@ -1,0 +1,938 @@
+{
+  "answer_schema": {
+    "answer": "complete answer when new_resolution",
+    "packet_id": "string",
+    "rationale": "short string",
+    "resolution": "adopt_A|adopt_B|new_resolution|unresolved"
+  },
+  "instruction": "Resolve only the listed substantive A/B disagreements from the original anonymous packet and locked answers.",
+  "items": [
+    {
+      "answer_A": {
+        "decision": "NON_COMPLIANT",
+        "packet_id": "NEA-DCP-c7481f16ce094e4424a3",
+        "rationale": "The Chinese target has a two-line embedded initial, but the initial character appears duplicated in the following body text.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "COMPLIANT",
+        "packet_id": "NEA-DCP-c7481f16ce094e4424a3",
+        "rationale": "The Chinese target has a clear two-line embedded initial at the start of the body text, with no visible overlap, displacement, or duplicated initial character.",
+        "status": "SCORED"
+      },
+      "family": "drop_cap",
+      "packet": {
+        "checks": [
+          "two_line_embedded_initial",
+          "no_overlap",
+          "no_displacement",
+          "no_duplicate_initial"
+        ],
+        "family": "drop_cap",
+        "packet_id": "NEA-DCP-c7481f16ce094e4424a3",
+        "schema_version": 1,
+        "source_decision": "keep",
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-DCP-c7481f16ce094e4424a3",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-e87de92c2522443bae82.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-9cb2f27eb4cf25600e05.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "categories": {
+          "boundary_break": true,
+          "duplication": false,
+          "omission": true
+        },
+        "mqm_errors": [
+          {
+            "category": "boundary",
+            "description": "The source seam is malformed (“A girl, representing” followed by “leads to generating…”), and the target turns this into “一位女孩，代表着生成图像的过程,” producing an unsupported and semantically distorted connection.",
+            "severity": "major"
+          },
+          {
+            "category": "omission",
+            "description": "The causal meaning that the discussion/process leads to generating the image is not faithfully conveyed.",
+            "severity": "major"
+          },
+          {
+            "category": "adequacy",
+            "description": "The relationship between the girl and the image-generation process is ambiguous and unnatural in the Chinese translation.",
+            "severity": "minor"
+          }
+        ],
+        "packet_id": "NEA-MQM-76ef603b27f6cd8afd75",
+        "rationale": "The target joins the visible members smoothly, but it resolves the malformed source fragment inaccurately and omits the explicit causal meaning of “leads to generating the image.”",
+        "scores": {
+          "adequacy": 76,
+          "boundary_integrity": 65,
+          "coherence": 82,
+          "duplication": 100,
+          "fluency": 88,
+          "mqm": 76,
+          "omission": 72
+        },
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "categories": {
+          "boundary_break": false,
+          "duplication": false,
+          "omission": true
+        },
+        "mqm_errors": [
+          {
+            "category": "accuracy",
+            "description": "The phrase “leads to generating the image” is not clearly preserved; it is recast as the girl representing the image-generation process.",
+            "severity": "major"
+          },
+          {
+            "category": "coherence",
+            "description": "“一位女孩，代表着生成图像的过程” creates an unclear relationship between the girl and the image-generation process.",
+            "severity": "major"
+          }
+        ],
+        "packet_id": "NEA-MQM-76ef603b27f6cd8afd75",
+        "rationale": "The target preserves the visible content and the member seam itself is readable, but it restructures the malformed continuation and loses the explicit sense of something leading to image generation, resulting in a semantically awkward passage.",
+        "scores": {
+          "adequacy": 72,
+          "boundary_integrity": 96,
+          "coherence": 75,
+          "duplication": 100,
+          "fluency": 86,
+          "mqm": 76,
+          "omission": 82
+        },
+        "status": "SCORED"
+      },
+      "family": "positive_seam_mqm",
+      "packet": {
+        "boundary_kind": "page",
+        "family": "positive_seam_mqm",
+        "packet_id": "NEA-MQM-76ef603b27f6cd8afd75",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "The mural’s creation is already underway, and depicts the Cataño that was—a beautiful area filled with mangroves. A girl, representing"
+          },
+          {
+            "role": "member_2",
+            "text": "leads to generating the image is fundamental to the healing process. It is in this discussion that we m a k e s e n s e o f o u r experiences,” she said. “Healing is about not denying the situations we’re in and forgetting them, but turning them into stories of what we are able to do and what we can overcome.”"
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "candidates": [],
+            "role": "member_1",
+            "text": "壁画的创作已经开始，描绘的是曾经的卡塔尼奥——一个被红树林环绕的美丽地区。一位女"
+          },
+          {
+            "candidates": [],
+            "role": "member_2",
+            "text": "孩，代表着生成图像的过程，这对治愈过程至关重要。她说：“在这个讨论中，我们能够理解我们的经历。治愈并不是否认我们所处的情况和忘记它们，而是将它们转化为我们能够做的事情和我们能够克服的故事。”"
+          }
+        ]
+      },
+      "packet_id": "NEA-MQM-76ef603b27f6cd8afd75",
+      "png_paths": []
+    },
+    {
+      "answer_A": {
+        "defects": {
+          "abnormal_whitespace": true,
+          "fragments": false,
+          "overflow": false,
+          "overlap": false
+        },
+        "layout_quality": 3,
+        "packet_id": "NEA-PGE-2e7877035a0ce87ad447",
+        "rationale": "Images and columns are aligned, but the Chinese translation leaves a large conspicuous blank area in the lower-left text region.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "defects": {
+          "abnormal_whitespace": false,
+          "fragments": false,
+          "overflow": false,
+          "overlap": false
+        },
+        "layout_quality": 5,
+        "packet_id": "NEA-PGE-2e7877035a0ce87ad447",
+        "rationale": "Text columns, captions, and photographs are clearly separated and remain within the page boundaries.",
+        "status": "SCORED"
+      },
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-2e7877035a0ce87ad447",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-2e7877035a0ce87ad447",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-776740ca56ff464b8d4f.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-d9f91977a9fe7e798155.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "NEA-ROL-2a1b605653a1c58a2f8b",
+        "rationale": "The highlighted element is a contents-list article title, and title is not among the allowed roles.",
+        "status": "NOT_SCORABLE"
+      },
+      "answer_B": {
+        "decision": "other_display",
+        "packet_id": "NEA-ROL-2a1b605653a1c58a2f8b",
+        "rationale": "The highlighted item is a table-of-contents entry, functioning as a display/navigation element rather than body text, caption, or pull quote.",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          67.6974,
+          402.9024,
+          114.1464,
+          441.9024
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-2a1b605653a1c58a2f8b",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-2a1b605653a1c58a2f8b",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-eda741afb98e698ee755.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "pull_quote",
+        "packet_id": "NEA-ROL-3538fee1954de8ad714b",
+        "rationale": "The highlighted text is a prominent quotation displayed over the photograph.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "other_display",
+        "packet_id": "NEA-ROL-3538fee1954de8ad714b",
+        "rationale": "The highlight is handwritten text integrated into the main photograph, functioning as part of the display image rather than a caption or pull quote.",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          504.01625,
+          168.56727500000002,
+          571.26,
+          215.0454
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-3538fee1954de8ad714b",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-3538fee1954de8ad714b",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-2957f8525285a2a894a3.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "body",
+        "packet_id": "NEA-ROL-5be714a5b4f32ef26b06",
+        "rationale": "The highlighted small text is part of the informational contents/staff listing and is best classified as body text.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "other_display",
+        "packet_id": "NEA-ROL-5be714a5b4f32ef26b06",
+        "rationale": "The highlighted text belongs to a roster/sidebar listing, which is display content rather than article body, caption, or pull quote.",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          478.16816015625,
+          353.67990000000054,
+          539.85195234375,
+          362.67990000000054
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-5be714a5b4f32ef26b06",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-5be714a5b4f32ef26b06",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-3c73c0227a08d3b02648.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "caption",
+        "packet_id": "NEA-ROL-5e30ec178beac16c0a62",
+        "rationale": "The highlighted text identifies and describes the pictured performance, functioning as an image caption.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "other_display",
+        "packet_id": "NEA-ROL-5e30ec178beac16c0a62",
+        "rationale": "The highlighted area is part of the large theatrical production photograph.",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          35.65627109375,
+          182.4827,
+          182.76083515624998,
+          321.3219192382812
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-5e30ec178beac16c0a62",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-5e30ec178beac16c0a62",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-cc5709c2f42574a933c0.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "NEA-ROL-67ca39aef0bd29c0c734",
+        "rationale": "The highlighted rectangle contains no visible text or identifiable semantic element.",
+        "status": "NOT_SCORABLE"
+      },
+      "answer_B": {
+        "decision": "other_display",
+        "packet_id": "NEA-ROL-67ca39aef0bd29c0c734",
+        "rationale": "The highlight marks a graphic/design area on the magazine cover, not prose or a caption.",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          306.2646595,
+          79.07876350000001,
+          395.83524550000004,
+          107.8983025
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-67ca39aef0bd29c0c734",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-67ca39aef0bd29c0c734",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-c47c608efb904df9136b.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "NEA-ROL-7244bf8d4b55536c6669",
+        "rationale": "The highlighted rectangle is an empty white area with no visible element to classify.",
+        "status": "NOT_SCORABLE"
+      },
+      "answer_B": {
+        "decision": "other_display",
+        "packet_id": "NEA-ROL-7244bf8d4b55536c6669",
+        "rationale": "The highlighted blank outlined region is a display/layout element rather than article text.",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          36.0,
+          628.6365,
+          251.70300000000006,
+          722.6365
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-7244bf8d4b55536c6669",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-7244bf8d4b55536c6669",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-dfb4d34786166adf6a6b.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "NEA-ROL-7e4a468cc8d1ffcf0e69",
+        "rationale": "The highlighted region is a blank strip with no visible text or identifiable semantic element.",
+        "status": "NOT_SCORABLE"
+      },
+      "answer_B": {
+        "decision": "other_display",
+        "packet_id": "NEA-ROL-7e4a468cc8d1ffcf0e69",
+        "rationale": "The highlighted region is part of the large decorative illustration/display area.",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          360.36,
+          53.19139999999999,
+          575.9800000000001,
+          87.19139999999999
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-7e4a468cc8d1ffcf0e69",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-7e4a468cc8d1ffcf0e69",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-c68a988e36ac8e56a53a.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "body",
+        "packet_id": "NEA-ROL-87dab37034d4b0ff66b1",
+        "rationale": "The highlighted region contains regular article prose in the body text column.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "other_display",
+        "packet_id": "NEA-ROL-87dab37034d4b0ff66b1",
+        "rationale": "The highlight covers a photograph/display element rather than body text or a caption.",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          360.71,
+          255.558,
+          580.114,
+          397.558
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-87dab37034d4b0ff66b1",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-87dab37034d4b0ff66b1",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-85d7ed5aebab143046e3.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "other_display",
+        "packet_id": "NEA-ROL-97b3f10cded6dad01c48",
+        "rationale": "The highlighted region lies within the large photograph occupying the lower portion of the page.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "body",
+        "packet_id": "NEA-ROL-97b3f10cded6dad01c48",
+        "rationale": "The highlighted region falls within the article’s continuous body-copy columns above the photograph.",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          126.0,
+          376.4365,
+          345.40900000000005,
+          422.4365
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-97b3f10cded6dad01c48",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-97b3f10cded6dad01c48",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-b46d36b12efa3e8df644.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "other_display",
+        "packet_id": "NEA-ROL-de5cdacba289872eab3e",
+        "rationale": "The highlight falls within handwritten text integrated into a prominent photograph, so it is visual display content.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "pull_quote",
+        "packet_id": "NEA-ROL-de5cdacba289872eab3e",
+        "rationale": "The highlighted text is part of a prominent handwritten quotation embedded over the photograph.",
+        "status": "SCORED"
+      },
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          504.01625,
+          168.03290000000004,
+          565.7304,
+          215.0454
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-de5cdacba289872eab3e",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-de5cdacba289872eab3e",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-f1413339d4ba0afbd15a.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "VISIBLE",
+        "packet_id": "NEA-RPR-4271dacd02ffe4a31ad6",
+        "rationale": "Visible purple handwritten fragments and heavy scribble marks appear on the page.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "NOT_VISIBLE",
+        "packet_id": "NEA-RPR-4271dacd02ffe4a31ad6",
+        "rationale": "The page appears visually coherent; no isolated or broken text fragment cluster is visibly evident.",
+        "status": "SCORED"
+      },
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {
+          "paragraph_refs": [
+            "p12#5",
+            "p12#6",
+            "p12#7"
+          ]
+        },
+        "family": "repair_residual",
+        "issue_kind": "fragment_cluster",
+        "packet_id": "NEA-RPR-4271dacd02ffe4a31ad6",
+        "schema_version": 1,
+        "severity": "low",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-4271dacd02ffe4a31ad6",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-c014288955c3c5d3ad64.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "NOT_VISIBLE",
+        "packet_id": "NEA-RPR-f53f50f1308ea5c4c53d",
+        "rationale": "页面主体文字为中文，版式完整；仅见机构标识等合理的英文专名，未发现可见的指令遵循残留问题。",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "NEA-RPR-f53f50f1308ea5c4c53d",
+        "rationale": "No specific instruction-compliance residual or detector evidence is provided, so the visible page cannot be assessed against a defined requirement.",
+        "status": "NOT_SCORABLE"
+      },
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {},
+        "family": "repair_residual",
+        "issue_kind": "instruction_compliance",
+        "packet_id": "NEA-RPR-f53f50f1308ea5c4c53d",
+        "schema_version": 1,
+        "severity": "high",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-f53f50f1308ea5c4c53d",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "COMPLIANT",
+        "packet_id": "NEA-TRM-255ce6e094378197444d",
+        "rationale": "The table of contents includes the public-health-and-arts initiative intended to help prevent suicide.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "NON_COMPLIANT",
+        "packet_id": "NEA-TRM-255ce6e094378197444d",
+        "rationale": "The prescribed translation is not visibly present on the rendered page.",
+        "status": "SCORED"
+      },
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-255ce6e094378197444d",
+        "prescribed_translation": "“一项助力预防自杀的公共卫生与艺术倡议”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "A Public Health and Art Initiative to Help Prevent Suicide",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-255ce6e094378197444d",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "COMPLIANT",
+        "packet_id": "NEA-TRM-2c0eff0de15abe089203",
+        "rationale": "The table of contents includes the theater initiative concerning the urban-rural divide.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "NON_COMPLIANT",
+        "packet_id": "NEA-TRM-2c0eff0de15abe089203",
+        "rationale": "The prescribed translation is not visibly present on the rendered page.",
+        "status": "SCORED"
+      },
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-2c0eff0de15abe089203",
+        "prescribed_translation": "“以戏剧弥合城乡鸿沟”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Bridging the Urban-Rural Divide through Theater",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-2c0eff0de15abe089203",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "NON_COMPLIANT",
+        "packet_id": "NEA-TRM-4f8a53291231ba446b2d",
+        "rationale": "The contents page shows the alternate wording “音乐即药品”, not the prescribed “音乐即良药”。",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "COMPLIANT",
+        "packet_id": "NEA-TRM-4f8a53291231ba446b2d",
+        "rationale": "The contents page visibly presents “音乐即良药,” matching the prescribed translation.",
+        "status": "SCORED"
+      },
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-4f8a53291231ba446b2d",
+        "prescribed_translation": "“音乐即良药”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Music as Medicine",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-4f8a53291231ba446b2d",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "NON_COMPLIANT",
+        "packet_id": "NEA-TRM-68909258eabf6bf84e4d",
+        "rationale": "The page uses the unrelated title “音乐即良药” and does not show the prescribed “声音健康”计划。",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "COMPLIANT",
+        "packet_id": "NEA-TRM-68909258eabf6bf84e4d",
+        "rationale": "The page visibly identifies the “声音健康”计划 in the accompanying text/callout, matching the prescribed translation.",
+        "status": "SCORED"
+      },
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-68909258eabf6bf84e4d",
+        "prescribed_translation": "“声音健康”计划",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Sound Health",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-68909258eabf6bf84e4d",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-9cb2f27eb4cf25600e05.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "COMPLIANT",
+        "packet_id": "NEA-TRM-90b74c4e304030a913f7",
+        "rationale": "The prescribed translation appears in the contents page as “美国国家艺术基金会”.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "NON_COMPLIANT",
+        "packet_id": "NEA-TRM-90b74c4e304030a913f7",
+        "rationale": "The page renders “国家艺术基金会,” but omits the prescribed “美国” qualifier.",
+        "status": "SCORED"
+      },
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-90b74c4e304030a913f7",
+        "prescribed_translation": "美国国家艺术基金会",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Arts Endowment",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-90b74c4e304030a913f7",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "COMPLIANT",
+        "packet_id": "NEA-TRM-9b07a983bf97640469e8",
+        "rationale": "The prescribed translation “疗愈之选” is visible in the contents listing.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "OMITTED",
+        "packet_id": "NEA-TRM-9b07a983bf97640469e8",
+        "rationale": "The prescribed translation “疗愈之选” is not present on the rendered page.",
+        "status": "SCORED"
+      },
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-9b07a983bf97640469e8",
+        "prescribed_translation": "“疗愈之选”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Options for Healing",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-9b07a983bf97640469e8",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "NON_COMPLIANT",
+        "packet_id": "NEA-TRM-b12c8bfc979a27ebeb45",
+        "rationale": "The cover uses “艺术的治愈力量”, not the prescribed “艺术的疗愈力量”.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "COMPLIANT",
+        "packet_id": "NEA-TRM-b12c8bfc979a27ebeb45",
+        "rationale": "The page renders “艺术的治愈力量,” which conveys the prescribed meaning “艺术的疗愈力量.”",
+        "status": "SCORED"
+      },
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-b12c8bfc979a27ebeb45",
+        "prescribed_translation": "“艺术的疗愈力量”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "The Healing Power of the Arts",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-b12c8bfc979a27ebeb45",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-cb7f55ed927214c32111.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "decision": "COMPLIANT",
+        "packet_id": "NEA-TRM-d6833936b74c4b891644",
+        "rationale": "The rendered page contains the prescribed publication name “NEA艺术”.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "decision": "OMITTED",
+        "packet_id": "NEA-TRM-d6833936b74c4b891644",
+        "rationale": "The rendered page shows the English NEA Arts branding, but not the prescribed Chinese translation 《NEA艺术》.",
+        "status": "SCORED"
+      },
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-d6833936b74c4b891644",
+        "prescribed_translation": "《NEA艺术》",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "NEA Arts",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-d6833936b74c4b891644",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ]
+    }
+  ],
+  "review_type": "AGENT_PROXY",
+  "rubrics": {
+    "drop_cap": {
+      "answer_schema": {
+        "decision": "COMPLIANT|NON_COMPLIANT|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "The source decision is keep. Inspect the anonymous source/final pages. Decide whether the Chinese target has a reasonable two-line embedded initial, with no overlap or displacement and no duplicated initial character."
+    },
+    "element_role": {
+      "answer_schema": {
+        "decision": "one allowed role or NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the highlighted element in the anonymous source page. Decide its semantic layout role using the supplied allowed_roles, judging title/body/byline/caption/display context from visible evidence."
+    },
+    "final_variant": {
+      "answer_schema": {
+        "decision": "COMPLIANT|NON_COMPLIANT|OMITTED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE",
+        "target_span": "string|null"
+      },
+      "instruction": "Judge the final PDF independently from the raw output. Use only the supplied anonymous rendered pages/text and decide COMPLIANT, NON_COMPLIANT, OMITTED, or NOT_SCORABLE for the prescribed meaning."
+    },
+    "page_visual": {
+      "answer_schema": {
+        "defects": {
+          "abnormal_whitespace": "boolean",
+          "fragments": "boolean",
+          "overflow": "boolean",
+          "overlap": "boolean"
+        },
+        "layout_quality": "integer 1..5|null",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the anonymous source and final-page PNGs. Rate final layout quality 1 (broken) to 5 (excellent) and mark only clearly visible defects."
+    },
+    "positive_seam_mqm": {
+      "answer_schema": {
+        "categories": {
+          "boundary_break": "boolean",
+          "duplication": "boolean",
+          "omission": "boolean"
+        },
+        "mqm_errors": "array of {category,severity,description}",
+        "rationale": "short string",
+        "scores": {
+          "adequacy": "integer 0..100",
+          "boundary_integrity": "integer 0..100",
+          "coherence": "integer 0..100",
+          "duplication": "integer 0..100; 100 means no duplication",
+          "fluency": "integer 0..100",
+          "mqm": "integer 0..100",
+          "omission": "integer 0..100; 100 means no omission"
+        },
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Judge the joined meaning of the two source members against all visible target members. Score adequacy, fluency, coherence, omission, duplication, boundary integrity, and overall MQM quality from 0 (unusable) to 100 (excellent). Also make the three categorical defect decisions."
+    },
+    "repair_residual": {
+      "answer_schema": {
+        "decision": "VISIBLE|NOT_VISIBLE|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the anonymous final page and detector evidence. Decide whether the reported residual issue is visibly real. Do not infer internal state."
+    }
+  },
+  "schema_version": 1
+}

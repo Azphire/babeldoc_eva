@@ -1,4 +1,4 @@
-"""Prepare the twelve-document baseline arm for common deterministic evaluation."""
+"""Prepare a frozen baseline arm for common deterministic evaluation."""
 
 from __future__ import annotations
 
@@ -56,8 +56,11 @@ def prepare(run_dir: Path, baseline_manifest_path: Path) -> dict[str, Any]:
     run_dir = run_dir.resolve()
     root = repo_root(run_dir)
     manifest = read_json(run_dir / "input_manifest.json")
-    if manifest.get("profile") != "project_t5":
-        raise ValueError("baseline-reference-prepare is only defined for project_t5")
+    if manifest.get("profile") not in {"project_t5", "project_nea"}:
+        raise ValueError(
+            "baseline-reference-prepare is only defined for project_t5/project_nea"
+        )
+    is_nea = manifest.get("profile") == "project_nea"
     baseline_manifest_path = _resolve(baseline_manifest_path, root)
     baseline_runtime = read_json(baseline_manifest_path)
     current = {str(value["sample_id"]): value for value in manifest["documents"]}
@@ -88,13 +91,20 @@ def prepare(run_dir: Path, baseline_manifest_path: Path) -> dict[str, Any]:
             )
         target_language = str(source["direction"]).split("-", 1)[1]
         target = (
-            root
+            _resolve(str(sample.get("output_pdf", "")), root)
+            if is_nea
+            else root
             / "examples/ci/output_baseline/pdf"
             / document_id
             / f"{document_id}.no_watermark.{target_language}.mono.pdf"
         )
         if not target.is_file():
-            raise ValueError(f"{document_id}: missing historical baseline PDF {target}")
+            raise ValueError(f"{document_id}: missing baseline PDF {target}")
+        actual_target_sha = sha256_file(target)
+        if is_nea and actual_target_sha != sample.get("output_pdf_sha256"):
+            raise ValueError(
+                f"{document_id}: baseline target differs from its run manifest"
+            )
         documents.append(
             {
                 "sample_id": document_id,
@@ -109,7 +119,7 @@ def prepare(run_dir: Path, baseline_manifest_path: Path) -> dict[str, Any]:
                 "document_id": document_id,
                 "source_sha256": frozen_source_hash,
                 "baseline_target_pdf": target.relative_to(root).as_posix(),
-                "baseline_target_sha256": sha256_file(target),
+                "baseline_target_sha256": actual_target_sha,
                 "authoritative_manifest_output_pdf": sample.get("output_pdf"),
                 "authoritative_manifest_output_pdf_sha256": sample.get(
                     "output_pdf_sha256"
@@ -139,7 +149,11 @@ def prepare(run_dir: Path, baseline_manifest_path: Path) -> dict[str, Any]:
             "baseline_manifest": baseline_manifest_path.relative_to(root).as_posix(),
             "documents": identities,
             "source_gate": "EXACT_SHA256",
-            "target_policy": "examples/ci/output_baseline/pdf/<document>/<document>.no_watermark.<lang>.mono.pdf",
+            "target_policy": (
+                "authoritative single-run manifest output_pdf"
+                if is_nea
+                else "examples/ci/output_baseline/pdf/<document>/<document>.no_watermark.<lang>.mono.pdf"
+            ),
         },
     )
     write_json(
@@ -148,7 +162,11 @@ def prepare(run_dir: Path, baseline_manifest_path: Path) -> dict[str, Any]:
             root,
             (
                 str(manifest["protected_input_root"]),
-                "examples/ci/output_baseline",
+                (
+                    str(Path(identities[0]["baseline_target_pdf"]).parent)
+                    if is_nea
+                    else "examples/ci/output_baseline"
+                ),
                 *PROTECTED_ROOTS,
             ),
         ),
@@ -160,7 +178,7 @@ def prepare(run_dir: Path, baseline_manifest_path: Path) -> dict[str, Any]:
             {
                 "sample_id": value["sample_id"],
                 "status": "COMPARABLE_EXACT_SHA256",
-                "reason": "T5 and authoritative baseline manifest source SHA-256 are identical",
+                "reason": "project and authoritative baseline manifest source SHA-256 are identical",
                 "page_mapping": [
                     {"arm_page": page, "upstream_page": page}
                     for page in range(1, int(value["source_pages"]) + 1)
@@ -170,6 +188,11 @@ def prepare(run_dir: Path, baseline_manifest_path: Path) -> dict[str, Any]:
         ],
     }
     write_json(output_dir / "source_comparability.json", comparability)
+    if is_nea:
+        # The initial project prepare has no historical E01 record for NEA. Once
+        # the one-shot baseline manifest is frozen, this becomes the authoritative
+        # exact-source page map used by both public metrics and seam mapping.
+        write_json(run_dir / "source_comparability.json", comparability)
 
     runtime_dir = (
         root / ".runtime/evaluation" / str(manifest["run_id"]) / "baseline_reference"

@@ -1,0 +1,174 @@
+{
+  "babeldoc_tree_at_preflight": "ef1ab072acbdca3055f54856b67be2252e7e7b0b",
+  "experiment": "project_NEA_baseline",
+  "preflight_passed": true,
+  "protected_inputs_after": {
+    "roots": {
+      "babeldoc": {
+        "bytes": 11731166,
+        "exists": true,
+        "files": 506,
+        "inventory_sha256": "9182fb15ed8429c5f5e75c024f03014fbe58c7e7af045c96bbf9472b0ba58781"
+      },
+      "evaluation/runs/project_T3": {
+        "bytes": 64423970,
+        "exists": true,
+        "files": 457,
+        "inventory_sha256": "4ee98eafe2e75014a90bfbcf22ec908c066927a7a166c632649559931858f755"
+      },
+      "evaluation/runs/project_T4": {
+        "bytes": 88698576,
+        "exists": true,
+        "files": 576,
+        "inventory_sha256": "d7853a8fd172df54a0c9206e1b534b26e22d2010b1c0cf5f001fdedd53ec4069"
+      },
+      "evaluation/runs/project_T5": {
+        "bytes": 78040247,
+        "exists": true,
+        "files": 1343,
+        "inventory_sha256": "5d8528d0585f576ece8720999e3fb9ef21efe97cab824ef05e75a10f75af4ff8"
+      },
+      "examples/ci/NEA_Arts-whole-en.pdf": {
+        "bytes": 5294257,
+        "exists": true,
+        "files": 1,
+        "inventory_sha256": "263b87325b8072b24ef0a7770467fdfa66148f7cea8c8525df524384336d390e"
+      },
+      "examples/ci/output_NEA": {
+        "bytes": 83378419,
+        "exists": true,
+        "files": 46,
+        "inventory_sha256": "410057b5dbc7d243a1019b81b9e3e8ad17ef10cdf11412caaebb56c1d95497a6"
+      }
+    },
+    "schema_version": 1
+  },
+  "protected_inputs_before": {
+    "roots": {
+      "babeldoc": {
+        "bytes": 11731166,
+        "exists": true,
+        "files": 506,
+        "inventory_sha256": "9182fb15ed8429c5f5e75c024f03014fbe58c7e7af045c96bbf9472b0ba58781"
+      },
+      "evaluation/runs/project_T3": {
+        "bytes": 64423970,
+        "exists": true,
+        "files": 457,
+        "inventory_sha256": "4ee98eafe2e75014a90bfbcf22ec908c066927a7a166c632649559931858f755"
+      },
+      "evaluation/runs/project_T4": {
+        "bytes": 88698576,
+        "exists": true,
+        "files": 576,
+        "inventory_sha256": "d7853a8fd172df54a0c9206e1b534b26e22d2010b1c0cf5f001fdedd53ec4069"
+      },
+      "evaluation/runs/project_T5": {
+        "bytes": 78040247,
+        "exists": true,
+        "files": 1343,
+        "inventory_sha256": "5d8528d0585f576ece8720999e3fb9ef21efe97cab824ef05e75a10f75af4ff8"
+      },
+      "examples/ci/NEA_Arts-whole-en.pdf": {
+        "bytes": 5294257,
+        "exists": true,
+        "files": 1,
+        "inventory_sha256": "263b87325b8072b24ef0a7770467fdfa66148f7cea8c8525df524384336d390e"
+      },
+      "examples/ci/output_NEA": {
+        "bytes": 83378419,
+        "exists": true,
+        "files": 46,
+        "inventory_sha256": "410057b5dbc7d243a1019b81b9e3e8ad17ef10cdf11412caaebb56c1d95497a6"
+      }
+    },
+    "schema_version": 1
+  },
+  "repository_head_at_preflight": "ece38b6f31b34682a7b3c1601efdc24fd55e4383",
+  "samples": [
+    {
+      "argv_redacted": [
+        "D:\\Codes\\BabelDOC\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "evaluation.harness.run_single_baseline",
+        "_upstream",
+        "--files",
+        "D:\\Codes\\BabelDOC-main\\examples\\ci\\NEA_Arts-whole-en.pdf",
+        "--lang-in",
+        "en",
+        "--lang-out",
+        "zh",
+        "--output",
+        "D:\\Codes\\BabelDOC-main\\examples\\ci\\output_NEA_baseline",
+        "--working-dir",
+        "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\project_NEA\\baseline_translation\\working",
+        "--openai",
+        "--openai-model",
+        "gpt-4o",
+        "--no-auto-extract-glossary",
+        "--glossary-files",
+        "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\project_NEA\\baseline_translation\\NEA_terms.csv"
+      ],
+      "auto_term_extraction": false,
+      "decisions_path": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decisions_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "exit_code": 0,
+      "external_failure_reason": null,
+      "finished_at": "2026-09-01T12:19:39.272056+00:00",
+      "glossary_entries": 37,
+      "glossary_loader": "babeldoc.glossary.Glossary.from_csv",
+      "glossary_path": "evaluation/runs/project_NEA/baseline_translation/NEA_terms.csv",
+      "glossary_sha256": "90569feeb919a299386f351df6ab9a7ba7608160020b14df0fb4cc276d1dd30d",
+      "model": "gpt-4o",
+      "non_translation_launcher_failures": [
+        {
+          "api_request_started": false,
+          "exit_code": 1,
+          "finished_at": "2026-09-01T12:06:28.419151+00:00",
+          "kind": "SANDBOX_HOME_CACHE_DENIED_BEFORE_BABELDOC_CLI",
+          "started_at": "2026-09-01T12:06:26.699779+00:00",
+          "stderr_path": "evaluation/runs/project_NEA/baseline_translation/logs/baseline.sandbox_launcher.stderr.log",
+          "stdout_path": "evaluation/runs/project_NEA/baseline_translation/logs/baseline.sandbox_launcher.stdout.log",
+          "translation_started": false
+        }
+      ],
+      "out_dir": "examples/ci/output_NEA_baseline",
+      "output_pdf": "examples/ci/output_NEA_baseline/NEA_Arts-whole-en.zh.mono.pdf",
+      "output_pdf_sha256": "c2f214da6829aaecb4f80dc7fb2530617e6baaeea109c22b260076ecec27b91c",
+      "page_count": 24,
+      "process_start_count": 1,
+      "project_input": "examples/ci/output_NEA",
+      "project_target_pdf": "examples/ci/output_NEA/NEA_Arts-whole-en/NEA_Arts-whole-en.no_watermark.zh.mono.pdf",
+      "project_target_sha256": "46c0ada68f60e1f89b8cbf2322bad0b3f694f5230ae774b9670d375acd5c0d9e",
+      "readable_text_pages": 24,
+      "sample_id": "NEA_Arts-whole-en",
+      "source_language": "en",
+      "source_pdf": "examples/ci/NEA_Arts-whole-en.pdf",
+      "source_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "started": true,
+      "started_at": "2026-09-01T12:17:38.586970+00:00",
+      "stderr_path": "evaluation/runs/project_NEA/baseline_translation/logs/baseline.stderr.log",
+      "stdout_path": "evaluation/runs/project_NEA/baseline_translation/logs/baseline.stdout.log",
+      "target_language": "zh",
+      "terminal_status": "SUCCESS",
+      "tracking_sidecars": [
+        "evaluation/runs/project_NEA/baseline_translation/working/NEA_Arts-whole-en/translate_tracking.json"
+      ],
+      "working_dir": "evaluation/runs/project_NEA/baseline_translation/working",
+      "working_sidecars": [
+        "evaluation/runs/project_NEA/baseline_translation/working/NEA_Arts-whole-en/input.pdf",
+        "evaluation/runs/project_NEA/baseline_translation/working/NEA_Arts-whole-en/temp_subset_input_mono.pdf",
+        "evaluation/runs/project_NEA/baseline_translation/working/NEA_Arts-whole-en/temp_subset_output_mono.pdf",
+        "evaluation/runs/project_NEA/baseline_translation/working/NEA_Arts-whole-en/translate_tracking.json"
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "stage": "baseline_translation",
+  "verification": {
+    "errors": [],
+    "status": "PASS",
+    "verified_at": "2026-09-01T13:28:23.130938+00:00"
+  }
+}

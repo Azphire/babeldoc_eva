@@ -1,0 +1,142 @@
+{
+  "arm_id": "project_NEA",
+  "automated_packets": 17,
+  "automated_started_calls": 17,
+  "automated_terminal_status_counts": {
+    "SCORED": 17
+  },
+  "baseline_same_seam": {
+    "overall": {
+      "chains": 17,
+      "directional_metric_counts": {
+        "BASELINE": 1,
+        "NEA": 6
+      },
+      "document_id": "ALL",
+      "metrics": {
+        "adequacy": {
+          "baseline_mean": 3.411764705882353,
+          "delta_nea_minus_baseline": 0.3529411764705883,
+          "higher_is_better": true,
+          "nea_mean": 3.764705882352941,
+          "winner": "NEA"
+        },
+        "boundary_break": {
+          "baseline_mean": 0.17647058823529413,
+          "delta_nea_minus_baseline": -0.17647058823529413,
+          "higher_is_better": false,
+          "nea_mean": 0.0,
+          "winner": "NEA"
+        },
+        "coherence": {
+          "baseline_mean": 3.6470588235294117,
+          "delta_nea_minus_baseline": 0.2941176470588238,
+          "higher_is_better": true,
+          "nea_mean": 3.9411764705882355,
+          "winner": "NEA"
+        },
+        "duplication": {
+          "baseline_mean": 0.11764705882352941,
+          "delta_nea_minus_baseline": -0.11764705882352941,
+          "higher_is_better": false,
+          "nea_mean": 0.0,
+          "winner": "NEA"
+        },
+        "fluency": {
+          "baseline_mean": 2.823529411764706,
+          "delta_nea_minus_baseline": 0.35294117647058787,
+          "higher_is_better": true,
+          "nea_mean": 3.176470588235294,
+          "winner": "NEA"
+        },
+        "omission": {
+          "baseline_mean": 0.0,
+          "delta_nea_minus_baseline": 0.058823529411764705,
+          "higher_is_better": false,
+          "nea_mean": 0.058823529411764705,
+          "winner": "BASELINE"
+        },
+        "penalty": {
+          "baseline_mean": 2.0,
+          "delta_nea_minus_baseline": -1.0588235294117647,
+          "higher_is_better": false,
+          "nea_mean": 0.9411764705882353,
+          "winner": "NEA"
+        }
+      },
+      "verdict": "NEA_BETTER"
+    },
+    "paired_rows": 17,
+    "status": "COMPLETE"
+  },
+  "baseline_same_seam_raw_api_logs": "evaluation/runs/project_NEA/project/baseline_same_seams/raw",
+  "commands": [
+    "python -B -m evaluation.harness.cli prepare --profile project_nea --input examples/ci/output_NEA --run-id project_NEA --out evaluation/runs/project_NEA/project",
+    "python -B -m evaluation.harness.cli automated-mqm --run evaluation/runs/project_NEA/project --prompt-version v2 --model-selection evaluation/runs/mqm_v2_calibration/model_selection.json",
+    "python -B -m evaluation.harness.cli baseline-seam-mqm-prepare --run evaluation/runs/project_NEA/project --baseline-manifest .runtime/e01/translation/run_manifest.json",
+    "python -B -m evaluation.harness.cli baseline-seam-mqm-run --run evaluation/runs/project_NEA/project --prompt-version v2 --model-selection evaluation/runs/mqm_v2_calibration/model_selection.json",
+    "python -B -m evaluation.harness.cli finalize --run evaluation/runs/project_NEA/project",
+    "python -B -m evaluation.harness.cli verify --run evaluation/runs/project_NEA/project"
+  ],
+  "data_failures": [],
+  "documents": 1,
+  "input_identities": [
+    {
+      "sample_id": "NEA_Arts-whole-en",
+      "source_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "target_sha256": "46c0ada68f60e1f89b8cbf2322bad0b3f694f5230ae774b9670d375acd5c0d9e"
+    }
+  ],
+  "input_protection": {
+    "changed_roots": [],
+    "passed": true
+  },
+  "ledger_rows": 2000,
+  "ledger_status_counts": {
+    "NOT_EVALUABLE": 60,
+    "N_A_NO_CASE": 28,
+    "SCORED": 1912
+  },
+  "mqm_reports": {
+    "arm_report": "evaluation/runs/project_NEA/project/final/mqm_NEA_detailed.md",
+    "baseline_report": "evaluation/runs/project_NEA/project/baseline_same_seams/mqm_baseline_detailed.md",
+    "chains": 17,
+    "members": 34,
+    "paired_report": "evaluation/runs/project_NEA/project/baseline_same_seams/mqm_paired_comparison.md"
+  },
+  "nea_reports": {
+    "baseline_page_rows": 24,
+    "comparison_report": "evaluation/runs/project_NEA/comparison/NEA_project_vs_baseline.md",
+    "failures_and_na": 119,
+    "ltcr_pairs": 522,
+    "mqm_paired_rows": 17,
+    "paired_metrics": 39,
+    "project_page_rows": 24,
+    "term_occurrences": 144
+  },
+  "non_scored_rows": 88,
+  "pages": 24,
+  "raw_api_logs": "evaluation/runs/project_NEA/project/automated_judge/raw",
+  "rendered_assets": "evaluation/runs/project_NEA/project/agent_proxy/rendered",
+  "report": "evaluation/runs/project_NEA/project/final/evaluation_report.md",
+  "review_failed": 0,
+  "reviewer_disagreements": 23,
+  "reviewer_tasks": 209,
+  "run_id": "project_NEA",
+  "schema_version": 1,
+  "t5_reports": null,
+  "verification": {
+    "chains": 17,
+    "documents": 1,
+    "errors": [],
+    "ltcr_pairs": 522,
+    "members": 34,
+    "offline_smoke": "PASS",
+    "pages": 24,
+    "product_tree": "ef1ab072acbdca3055f54856b67be2252e7e7b0b",
+    "protected_changed_roots": [],
+    "schema_version": 1,
+    "status": "PASS",
+    "term_occurrences": 144
+  }
+}

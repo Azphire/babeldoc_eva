@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "page",
+  "family": "positive_seam_mqm",
+  "packet_id": "NEA-MQM-d3a37761b9c3f7783926",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "Anderson described how Jane was even the very first to respond when a local media partner requested participant volunteers for a television interview. “She said that she’d love to talk and did an amazing job,” said Anderson. “They filmed her"
+    },
+    {
+      "role": "member_2",
+      "text": "positive,” said Anderson. “People have told us that it’s an amazing way to capture people’s stories, that it sends the message that we are all in this together. Those portraits look just like the rest of us. These survivors, these people, are our people, and talking about suicide is a conversation that we, as a community, can have.”"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "安德森描述了简是如何在当地媒体合作伙伴请求参与者志愿者进行电视采访时，第一时间作出回应的。“她说她很乐意谈谈，并且表现得非常"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "出色，”安德森说。“他们拍摄了她积极的一面，”安德森说。“人们告诉我们，这是一种捕捉人们故事的绝妙方式，传达出我们都是一体的这个信息。这些肖像看起来就像我们其他人一样。这些幸存者，这些人，都是我们的人，谈论自杀是我们作为一个社区可以进行的对话。”"
+    }
+  ]
+}

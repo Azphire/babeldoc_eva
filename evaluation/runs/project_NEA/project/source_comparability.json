@@ -1,0 +1,109 @@
+{
+  "documents": [
+    {
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        },
+        {
+          "arm_page": 7,
+          "upstream_page": 7
+        },
+        {
+          "arm_page": 8,
+          "upstream_page": 8
+        },
+        {
+          "arm_page": 9,
+          "upstream_page": 9
+        },
+        {
+          "arm_page": 10,
+          "upstream_page": 10
+        },
+        {
+          "arm_page": 11,
+          "upstream_page": 11
+        },
+        {
+          "arm_page": 12,
+          "upstream_page": 12
+        },
+        {
+          "arm_page": 13,
+          "upstream_page": 13
+        },
+        {
+          "arm_page": 14,
+          "upstream_page": 14
+        },
+        {
+          "arm_page": 15,
+          "upstream_page": 15
+        },
+        {
+          "arm_page": 16,
+          "upstream_page": 16
+        },
+        {
+          "arm_page": 17,
+          "upstream_page": 17
+        },
+        {
+          "arm_page": 18,
+          "upstream_page": 18
+        },
+        {
+          "arm_page": 19,
+          "upstream_page": 19
+        },
+        {
+          "arm_page": 20,
+          "upstream_page": 20
+        },
+        {
+          "arm_page": 21,
+          "upstream_page": 21
+        },
+        {
+          "arm_page": 22,
+          "upstream_page": 22
+        },
+        {
+          "arm_page": 23,
+          "upstream_page": 23
+        },
+        {
+          "arm_page": 24,
+          "upstream_page": 24
+        }
+      ],
+      "reason": "project and authoritative baseline manifest source SHA-256 are identical",
+      "sample_id": "NEA_Arts-whole-en",
+      "status": "COMPARABLE_EXACT_SHA256"
+    }
+  ],
+  "identity_gate": "exact SHA-256",
+  "schema_version": 1
+}

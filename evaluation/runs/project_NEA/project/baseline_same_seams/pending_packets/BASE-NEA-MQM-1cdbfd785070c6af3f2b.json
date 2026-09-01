@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "page",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-NEA-MQM-1cdbfd785070c6af3f2b",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "Suzi Anderson, programs manager for Clackamas County Arts Alliance and an Ask the Question organizer, recalls the group’s first encounter with Jane. “At the beginning"
+    },
+    {
+      "role": "member_2",
+      "text": "of the program, we had a meet-and-greet with the artists and participants, and she was so physically uncomfortable even being in the space with everyone,” Anderson said, noting that Jane suffered from intense anxiety and was unable to work."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "克拉克默斯县艺术联盟的项目经理兼“问出那个问题”活动组织者苏茜·安德森回忆起该小组与简的第一次接触。“一开始"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "在项目初期，我们与艺术家和参与者进行了见面会，她在与大家同处一个空间时显得非常不自在，”安德森说，并指出简因严重的焦虑而无法工作。"
+    }
+  ]
+}

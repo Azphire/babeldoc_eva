@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "packet_id": "NEA-TRM-8d05d86d147097f3316b",
+  "prescribed_translation": "《NEA艺术》",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "NEA Arts",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "无论我们是在谈论个体还是社区，无论是身体上还是情感上，我们都知道艺术在整个疗愈过程中扮演着重要角色。在本期《NEA艺术》中，我们期待分享美国国家艺术基金会促进我们国家健康和福祉的多种方式。",
+    "国家艺术基金会工作人员"
+  ],
+  "target_language": "zh"
+}

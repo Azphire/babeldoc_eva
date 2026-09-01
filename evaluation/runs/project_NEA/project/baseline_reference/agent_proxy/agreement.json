@@ -1,0 +1,20 @@
+{
+  "element_role": {
+    "coverage": null,
+    "items": 0,
+    "macro_f1": null,
+    "per_role": {}
+  },
+  "families": {
+    "page_visual": {
+      "categorical_agreement": 21,
+      "items": 24,
+      "observed_agreement": 0.875,
+      "substantive_disagreements": 3
+    }
+  },
+  "review_failed": 0,
+  "review_type": "AGENT_PROXY",
+  "schema_version": 1,
+  "task_count": 24
+}

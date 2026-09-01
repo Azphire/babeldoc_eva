@@ -1,0 +1,226 @@
+{
+  "family_counts": {
+    "page_visual": 24
+  },
+  "review_type": "AGENT_PROXY",
+  "schema_version": 1,
+  "task_count": 24,
+  "tasks": [
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-0b34339c7da2f35d047d",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-3cfeba2788a0693d18c5",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-410fe9de72193ab9cd1f",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-45618e7b5162f54b5506",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-51b9d839e65b3e21fd3f",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-52768a86c61466636d93",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-5c23e2805d78d0bea3cb",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-5cc1bad6195e43fceafb",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-64d4ced05665b7156b6c",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-734f83875dd634b9d66f",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-79534c7d08c513317ba3",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-7d2bcb9c2aa3f2f45f41",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-7e6f58e72b2995a43264",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-8ed663baa0e9736dc39d",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-94b64bd7fb841b97d726",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-9f6bfa66993c1fcf3676",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-a590852379e125799c5a",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-bba866c504788778c3f0",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-c17b2606f81094b12964",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-c7f9f8763f0f473aee11",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-cca6c83472ea3e4e899b",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-d3db1c986f217fe55884",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-e0b02cc1accbf54b7a75",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet_id": "PROJECT-NEA-BASE-PGE-ff9f2e70c354de1dbe67",
+      "png_count": 2,
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    }
+  ]
+}

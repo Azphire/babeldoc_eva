@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-NEA-MQM-e478691221678007208e",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "For Creative Forces music therapist Rebecca Vaudreuil, Tourtelot’s experience is indicative of why the cafés are such a critical step in the clinic-to-community continuum. “With traumatic brain injury and post-traumatic stress, there’s a lot of guilt and shame,” said Vaudreuil, who previously worked at the Intrepid Spirit Center at Camp Pendleton, and"
+    },
+    {
+      "role": "member_2",
+      "text": "was instrumental in developing the Community Connections project. But through performance, “it no longer consumes their identity. It’s no longer a secret. You don’t have to be ashamed of it. Audiences are supportive of what the service members are presenting to them through creative expression of their stories.”"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "对于“创意力量”计划的音乐治疗师丽贝卡·沃德鲁尔来说，图尔特洛的经历表明了为什么咖啡馆在临床到社区连续服务体系中是如此关键的一步。沃德鲁尔曾在彭德尔顿营的无畏精神中心工作，她说：“对于创伤性脑损伤和创伤后应激障碍，有很多内疚和羞愧。”"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "她在开发“社区联结”项目中发挥了重要作用。但通过表演，“它不再吞噬他们的身份。这不再是一个秘密。你不必为此感到羞愧。观众支持服务成员通过创意表达他们的故事所呈现的内容。”"
+    }
+  ]
+}

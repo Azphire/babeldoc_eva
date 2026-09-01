@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "page",
+  "family": "positive_seam_mqm",
+  "packet_id": "NEA-MQM-901c3b9125d26b34148d",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "In this version of the project, Shakespeare Festival teaching artists are working with students in both locations on an opt-in, in-school basis. As it’s still early in the process, the students haven’t yet been introduced to As You Like It. They have, however, been engaging in guided"
+    },
+    {
+      "role": "member_2",
+      "text": "activities and writing prompts that mirror the action of the play with questions such as, “Have you ever had a crush? Have you ever run away from something?”"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "在这个项目的版本中，莎士比亚节的教学艺术家正在两个地点与学生进行自愿的校内合作。由于这一过程仍处于早期阶段，学生们尚未接触"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "《皆大欢喜》。然而，他们参与了与剧本情节相呼应的引导活动和写作提示，提出了诸如“你有没有过暗恋？你有没有逃避过什么？”这样的问题。"
+    }
+  ]
+}

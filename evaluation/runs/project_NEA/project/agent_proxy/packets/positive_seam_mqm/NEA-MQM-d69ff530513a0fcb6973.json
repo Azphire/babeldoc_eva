@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "NEA-MQM-d69ff530513a0fcb6973",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "Each Shakespeare in the Streets project is built on a series of relationships. Once Shakespeare Festival St. Louis has identified the"
+    },
+    {
+      "role": "member_2",
+      "text": "neighborhood in which the company wants to work, they build a relationship with a partnering organization in that location. For past projects, partners have included mayors’ offices, libraries, and a number of community nonprofits. Then, with the help of the project partner, a team of artists put together by Shakespeare Festival deploys to the chosen neighborhood over the course of 12 to 18 months, and fosters connections with community members through interviews, story circles, workshops, and other relationship-building activities."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "每个“街头莎士比亚”项目都是建立在一系列"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "关系之上的。一旦圣路易斯莎士比亚戏剧节确定了公司希望工作的社区，他们便会与该地区的合作组织建立关系。在过去的项目中，合作伙伴包括市长办公室、图书馆以及一些社区非营利组织。然后，在项目合作伙伴的帮助下，由圣路易斯莎士比亚戏剧节组建的一支艺术家团队将在12到18个月的时间内前往选定的社区，通过访谈、故事圈、工作坊和其他建立关系的活动与社区成员建立联系。"
+    }
+  ]
+}

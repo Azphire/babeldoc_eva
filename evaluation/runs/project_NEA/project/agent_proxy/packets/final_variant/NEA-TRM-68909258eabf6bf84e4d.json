@@ -1,0 +1,11 @@
+{
+  "family": "final_variant",
+  "packet_id": "NEA-TRM-68909258eabf6bf84e4d",
+  "prescribed_translation": "“声音健康”计划",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "Sound Health",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "zh"
+}

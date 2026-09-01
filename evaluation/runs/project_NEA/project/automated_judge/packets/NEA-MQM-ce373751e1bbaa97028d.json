@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "NEA-MQM-ce373751e1bbaa97028d",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "When retired Navy corpsman Jason Danley finished his tours of Iraq and Afghanistan, “It was really hard to find where I fit because it was almost like I didn’t relate to anybody anymore,” he remembered. “It made it very, very isolating. I just kind of combusted into myself.” Diagnosed with post-traumatic stress disorder (PTSD) and traumatic brain"
+    },
+    {
+      "role": "member_2",
+      "text": "injury (TBI), he participated in music therapy as part of his treatment at Naval Medical Center San Diego, which not only helped him begin to process his painful experiences and rebuild his relationships, but revived a love of music that had become buried beneath the demands of military service, fatherhood, and marriage."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "当退役海军军医杰森·丹利完成在伊拉克和阿富汗的服役时，他回忆道：“我真的很难找到自己的位置，因为我几乎无法再与任何人产生共鸣。”他说：“这让我感到非常孤立。我就像是自我爆炸了一样。”他被诊断为创伤后应激障碍（PTSD）"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "和创伤性脑损伤（TBI），在圣地亚哥海军医疗中心接受治疗期间，他参与了音乐疗法，这不仅帮助他开始处理痛苦的经历和重建人际关系，还唤醒了他对音乐的热爱，这种热爱在军旅生活、为人父和婚姻的压力下几乎被埋没。"
+    }
+  ]
+}

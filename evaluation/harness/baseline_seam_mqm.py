@@ -745,7 +745,7 @@ def prepare(
             f"arm MQM results={len(arm_results)}, expected={expected_chains}"
         )
     result_ids = {str(value["packet_id"]) for value in arm_results}
-    t5_preflight_only = manifest.get("profile") == "project_t5"
+    t5_preflight_only = manifest.get("profile") in {"project_t5", "project_nea"}
     if result_ids != set(arm_packets) or (
         not t5_preflight_only
         and any(value.get("terminal_status") != "SCORED" for value in arm_results)
@@ -868,7 +868,7 @@ def prepare(
         "chain_bindings": chain_bindings,
     }
     write_json(output_dir / "summary.json", preflight_summary)
-    if failures and manifest.get("profile") != "project_t5":
+    if failures and manifest.get("profile") not in {"project_t5", "project_nea"}:
         details = "; ".join(
             f"{value['chain_id']}:{value['role']}={value['reason']}"
             for value in failures
@@ -1039,7 +1039,7 @@ def prepare(
                 "chain_fingerprint": fingerprint,
                 "mapping_status": "REMOVED_FROM_T5_UNIVERSE",
                 "change_status": "REMOVED_FROM_T5_UNIVERSE",
-                "reason": "historical chain is absent from the current T5 universe",
+                "reason": "historical chain is absent from the current arm universe",
                 "baseline_joined_target_hash": None,
                 "reused_from": None,
                 "historical_item_id": None,
@@ -1190,7 +1190,7 @@ def aggregate(run_dir: Path) -> dict[str, Any]:
     run_dir = run_dir.resolve()
     output_dir = run_dir / "baseline_same_seams"
     manifest = read_json(run_dir / "input_manifest.json")
-    is_t5 = manifest.get("profile") == "project_t5"
+    is_t5 = manifest.get("profile") in {"project_t5", "project_nea"}
     summary = read_json(output_dir / "summary.json")
     bindings = summary.get("chain_bindings", [])
     arm_key = str(summary.get("arm_key", "t3"))
@@ -1350,11 +1350,23 @@ def run(
             prompt_version=prompt_version,
             model_selection_path=model_selection_path,
         )
+        pending_raw = scoring_dir / "raw"
+        formal_raw = output_dir / "raw"
+        for source in sorted(pending_raw.glob("*.json")):
+            destination = formal_raw / source.name
+            if destination.exists():
+                if destination.read_bytes() != source.read_bytes():
+                    raise ValueError(
+                        f"baseline raw response collision: {source.name}"
+                    )
+                source.unlink()
+            else:
+                source.replace(destination)
         pending_provenance = read_json(scoring_dir / "provenance.json")
         if _provenance_identity(pending_provenance) != _provenance_identity(
             current_provenance
         ):
-            raise ValueError("T5 and baseline MQM provenance must be identical")
+            raise ValueError("project and baseline MQM provenance must be identical")
         pending_rows = read_jsonl(scoring_dir / "item_results.jsonl")
     else:
         result = {
@@ -1410,6 +1422,7 @@ def run(
     terminal = Counter(str(value["terminal_status"]) for value in combined)
     summary["scoring_account"] = {
         "t5_chains": len(bindings),
+        "arm_chains": len(bindings),
         "new_or_changed_scored": sum(
             value.get("change_status") in {"NEW", "CHANGED"}
             and value.get("terminal_status") == "SCORED"
@@ -1437,7 +1450,7 @@ def validate_outputs(run_dir: Path) -> list[str]:
     errors: list[str] = []
     output_dir = run_dir / "baseline_same_seams"
     manifest = read_json(run_dir / "input_manifest.json")
-    is_t5 = manifest.get("profile") == "project_t5"
+    is_t5 = manifest.get("profile") in {"project_t5", "project_nea"}
     required = (
         "mapping.jsonl",
         "item_results.jsonl",

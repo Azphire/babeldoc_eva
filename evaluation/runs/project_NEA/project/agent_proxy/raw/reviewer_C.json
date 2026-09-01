@@ -1,0 +1,125 @@
+{
+  "items": [
+    {
+      "packet_id": "NEA-DCP-c7481f16ce094e4424a3",
+      "rationale": "The Chinese target shows a clear two-line embedded initial at the start of the body text. The following text continues with the next character rather than duplicating the initial, and there is no visible overlap or displacement.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "NEA-MQM-76ef603b27f6cd8afd75",
+      "rationale": "Answer B is better because the target seam itself is readable and properly joins “女” and “孩”; the primary defect is the inaccurate restructuring and omission of the source’s causal meaning, not a boundary break. Answer A incorrectly treats the semantic distortion as a boundary-integrity failure.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "NEA-PGE-2e7877035a0ce87ad447",
+      "rationale": "The Chinese page remains coherent and fully within the page boundaries, with aligned columns, captions, and images. The visible gaps in the text column are consistent with paragraph separation and do not clearly constitute a layout defect under the rubric’s threshold, so the higher quality rating and no-defect assessment are better supported.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "NEA-ROL-2a1b605653a1c58a2f8b",
+      "rationale": "The highlighted text is a table-of-contents entry, which is a display/navigation element rather than body text, a caption, or a pull quote. Therefore, “other_display” is an allowed and appropriate role.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "NEA-ROL-3538fee1954de8ad714b",
+      "rationale": "The highlighted handwritten wording is embedded directly within the photograph as part of the visual composition, rather than presented as a separately set pull quote. It is therefore best classified as other_display.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "NEA-ROL-5be714a5b4f32ef26b06",
+      "rationale": "The highlighted text is part of the right-hand roster/sidebar listing, a separate informational display element rather than the main article body. It is not a caption or pull quote, so other_display is the better classification.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "NEA-ROL-5e30ec178beac16c0a62",
+      "rationale": "The highlighted bounding box covers a substantial portion of the theatrical production photograph, including the stage and performers, rather than a distinct text caption. It therefore functions as other_display.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "NEA-ROL-67ca39aef0bd29c0c734",
+      "rationale": "The highlighted rectangle is an empty area with no visible text or identifiable graphic/semantic element to assign a layout role. It is therefore not scorable rather than other_display.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "NEA-ROL-7244bf8d4b55536c6669",
+      "rationale": "The highlighted rectangle is visibly an empty white area with no text, image, caption, or other rendered layout element to classify. It is therefore not scorable rather than an other_display element.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "NEA-ROL-7e4a468cc8d1ffcf0e69",
+      "rationale": "The highlighted strip lies within the large decorative illustration at the top of the page, so it is part of a display area rather than an unscorable blank region.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "NEA-ROL-87dab37034d4b0ff66b1",
+      "rationale": "The highlighted region is within the large photograph/display area, showing the image rather than the article’s body text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "NEA-ROL-97b3f10cded6dad01c48",
+      "rationale": "The highlighted bounding box is located within the large photograph occupying the lower portion of the page, not within the article’s body-copy columns. Since a photograph is neither body text, caption, nor pull quote, the appropriate role is other_display.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "NEA-ROL-de5cdacba289872eab3e",
+      "rationale": "The highlighted handwritten text is a prominent quotation integrated into the photograph, making it a pull quote rather than generic display content.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "NEA-RPR-4271dacd02ffe4a31ad6",
+      "rationale": "The purple handwritten elements at the top form a coherent, intentional graphic reading “ASK THE QUESTION,” with deliberate underlines/scribbles. There is no clearly isolated or broken residual text fragment cluster visibly present.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "NEA-RPR-f53f50f1308ea5c4c53d",
+      "rationale": "No detector evidence or specific instruction-compliance requirement is provided against which the visible Chinese page can be evaluated. The page alone does not establish whether a residual issue is present, so NOT_SCORABLE is more appropriate than inferring that no issue exists.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "NEA-TRM-255ce6e094378197444d",
+      "rationale": "The packet marks the prescribed translation as strictly absent and provides no target candidates. The rendered page does not visibly contain the prescribed Chinese translation, so merely listing a related public-health-and-arts initiative does not establish compliance.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "NEA-TRM-2c0eff0de15abe089203",
+      "rationale": "The prescribed Chinese translation “以戏剧弥合城乡鸿沟” is not visibly present in the rendered page, and no target candidate is identified. A merely infers related content from the table of contents rather than demonstrating the prescribed meaning.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "NEA-TRM-4f8a53291231ba446b2d",
+      "rationale": "The rendered contents page visibly uses the prescribed wording “音乐即良药,” so the final PDF is compliant.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "NEA-TRM-68909258eabf6bf84e4d",
+      "rationale": "The page’s title is different, but the accompanying body text/callout visibly identifies the “声音健康”计划, so the prescribed meaning is present. The title alone does not determine compliance.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "NEA-TRM-90b74c4e304030a913f7",
+      "rationale": "The rendered page shows “国家艺术基金会” without the prescribed “美国” qualifier. Because the strict prescribed meaning is “美国国家艺术基金会,” the translation is non-compliant.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "NEA-TRM-9b07a983bf97640469e8",
+      "rationale": "The rendered contents page visibly includes the prescribed translation “疗愈之选” under item 1, so the document is COMPLIANT.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "NEA-TRM-b12c8bfc979a27ebeb45",
+      "rationale": "The rendered cover says “艺术的治愈力量,” while the prescribed translation is “艺术的疗愈力量.” These are related terms, but the displayed wording does not match the prescribed translation, so the result is NON_COMPLIANT.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "NEA-TRM-d6833936b74c4b891644",
+      "rationale": "The rendered page shows the English “NEA Arts” branding but does not contain the prescribed Chinese translation 《NEA艺术》. Therefore the prescribed meaning is omitted.",
+      "resolution": "adopt_B"
+    }
+  ],
+  "locked": true,
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "medium",
+  "review_type": "AGENT_PROXY",
+  "reviewer_role": "C",
+  "schema_version": 1
+}

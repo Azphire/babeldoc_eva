@@ -1,0 +1,19 @@
+{
+  "model": "gpt-5.6-luna",
+  "model_selection": {
+    "path": "evaluation/runs/mqm_v2_calibration/model_selection.json",
+    "selected_model": "gpt-5.6-luna",
+    "sha256": "08bb283193860b757bd4eaf50b784af734b8709bb0778b7abdbcb3a6f02f189a"
+  },
+  "parameters": {
+    "max_completion_tokens": 1200,
+    "max_retries": 0,
+    "reasoning_effort": "medium"
+  },
+  "prompt_path": "evaluation/e01/mqm/v2/prompt.txt",
+  "prompt_sha256": "a2fa7326ed8632a5c96389e9323a7d373a8505aff05ff3d70beb53a08a71433f",
+  "prompt_version": "v2",
+  "response_schema_path": "evaluation/e01/mqm/response_schema.json",
+  "response_schema_sha256": "b3ad4e837a60ee377c89194d922cf7b019261b0f500faecd097374a987c0e426",
+  "schema_version": 1
+}

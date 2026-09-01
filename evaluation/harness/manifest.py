@@ -15,6 +15,7 @@ from . import read_json
 SCHEMA_VERSION = 1
 REQUIRED_DOCUMENT_FIELDS = ("sample_id", "source_pdf", "target_pdf")
 _RUN_LABEL = re.compile(r"(?:^|[_-])(T\d+)$", re.IGNORECASE)
+_NEA_LABEL = re.compile(r"(?:^|[_-])(NEA)$", re.IGNORECASE)
 
 
 def repo_root(start: Path | None = None) -> Path:
@@ -46,6 +47,9 @@ def run_label(manifest: dict[str, Any]) -> str:
     match = _RUN_LABEL.search(run_id)
     if match:
         return match.group(1).upper()
+    nea_match = _NEA_LABEL.search(run_id)
+    if nea_match:
+        return nea_match.group(1).upper()
     readable = re.sub(r"[^A-Za-z0-9]+", "-", run_id).strip("-").upper()
     return readable[:16] or "RUN"
 

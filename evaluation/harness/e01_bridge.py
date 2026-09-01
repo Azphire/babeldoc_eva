@@ -528,6 +528,7 @@ def evaluate_common(
         "project_t3",
         "project_t4",
         "project_t5",
+        "project_nea",
     }
     for document in manifest["documents"]:
         document_id = str(document["sample_id"])

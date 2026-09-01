@@ -1,0 +1,16 @@
+{
+  "baseline_manifest": "evaluation/runs/project_NEA/baseline_translation/run_manifest.json",
+  "documents": [
+    {
+      "authoritative_manifest_output_pdf": "examples/ci/output_NEA_baseline/NEA_Arts-whole-en.zh.mono.pdf",
+      "authoritative_manifest_output_pdf_sha256": "c2f214da6829aaecb4f80dc7fb2530617e6baaeea109c22b260076ecec27b91c",
+      "baseline_target_pdf": "examples/ci/output_NEA_baseline/NEA_Arts-whole-en.zh.mono.pdf",
+      "baseline_target_sha256": "c2f214da6829aaecb4f80dc7fb2530617e6baaeea109c22b260076ecec27b91c",
+      "document_id": "NEA_Arts-whole-en",
+      "source_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9"
+    }
+  ],
+  "schema_version": 1,
+  "source_gate": "EXACT_SHA256",
+  "target_policy": "authoritative single-run manifest output_pdf"
+}

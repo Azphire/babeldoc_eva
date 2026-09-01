@@ -80,6 +80,10 @@ def verify(run_dir: Path) -> list[str]:
     root = repo_root(run_dir)
     manifest_path = run_dir / "input_manifest.json"
     manifest = read_json(manifest_path) if manifest_path.is_file() else {}
+    if manifest.get("profile") == "project_nea":
+        from .nea_verify import verify as verify_nea
+
+        return verify_nea(run_dir)
     required = list(REQUIRED_RUN_FILES)
     if manifest.get("profile") == "project_t5":
         required = [

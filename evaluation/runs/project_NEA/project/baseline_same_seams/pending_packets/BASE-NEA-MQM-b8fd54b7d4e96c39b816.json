@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "page",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-NEA-MQM-b8fd54b7d4e96c39b816",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "The mural’s creation is already underway, and depicts the Cataño that was—a beautiful area filled with mangroves. A girl, representing"
+    },
+    {
+      "role": "member_2",
+      "text": "leads to generating the image is fundamental to the healing process. It is in this discussion that we m a k e s e n s e o f o u r experiences,” she said. “Healing is about not denying the situations we’re in and forgetting them, but turning them into stories of what we are able to do and what we can overcome.”"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "壁画的创作已经在进行中，描绘了曾经的Cataño——一个充满红树林的美丽地区。一个女孩，代表着"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "引导我们生成图像，对于治愈过程至关重要。正是在这种讨论中，我们理解了自己的经历，”她说。“治愈并不是否认我们所处的境况并忘记它们，而是将它们转化为我们能够做到和克服的故事。”"
+    }
+  ]
+}

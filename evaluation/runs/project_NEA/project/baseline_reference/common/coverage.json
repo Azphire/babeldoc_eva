@@ -1,0 +1,298 @@
+{
+  "metrics": [
+    {
+      "coverage": 1.0,
+      "eligible": 48,
+      "items": 49,
+      "metric_id": "conservation.fixed_asset_presence",
+      "scored": 48,
+      "status_counts": {
+        "N_A_NO_CASE": 1,
+        "SCORED": 48
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 1,
+      "metric_id": "conservation.formula_placeholder",
+      "scored": 0,
+      "status_counts": {
+        "N_A_NO_CASE": 1
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 1,
+      "items": 1,
+      "metric_id": "conservation.page_count",
+      "scored": 1,
+      "status_counts": {
+        "SCORED": 1
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 24,
+      "items": 24,
+      "metric_id": "conservation.page_dimensions",
+      "scored": 24,
+      "status_counts": {
+        "SCORED": 24
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 1,
+      "metric_id": "conservation.reading_order",
+      "scored": 0,
+      "status_counts": {
+        "N_A_NO_CASE": 1
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 1,
+      "metric_id": "conservation.source_to_translation",
+      "scored": 0,
+      "status_counts": {
+        "N_A_UNSUPPORTED": 1
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 24,
+      "items": 24,
+      "metric_id": "defects.final_deterministic_census",
+      "scored": 24,
+      "status_counts": {
+        "SCORED": 24
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 1,
+      "metric_id": "glossary.final_pdf_strict_compliance",
+      "scored": 0,
+      "status_counts": {
+        "N_A_NO_CASE": 1
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 1,
+      "metric_id": "glossary.loader_delivery",
+      "scored": 0,
+      "status_counts": {
+        "N_A_NO_CASE": 1
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 1,
+      "metric_id": "glossary.prompt_delivery",
+      "scored": 0,
+      "status_counts": {
+        "N_A_NO_CASE": 1
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 1,
+      "metric_id": "glossary.raw_strict_compliance",
+      "scored": 0,
+      "status_counts": {
+        "N_A_NO_CASE": 1
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 24,
+      "items": 24,
+      "metric_id": "layout.alignment",
+      "scored": 24,
+      "status_counts": {
+        "SCORED": 24
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 48,
+      "items": 49,
+      "metric_id": "layout.fixed_asset_position",
+      "scored": 48,
+      "status_counts": {
+        "N_A_NO_CASE": 1,
+        "SCORED": 48
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 48,
+      "items": 49,
+      "metric_id": "layout.fixed_image_iou",
+      "scored": 48,
+      "status_counts": {
+        "N_A_NO_CASE": 1,
+        "SCORED": 48
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 24,
+      "items": 24,
+      "metric_id": "layout.overlap",
+      "scored": 24,
+      "status_counts": {
+        "SCORED": 24
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 1,
+      "metric_id": "layout.primary_grid_preservation",
+      "scored": 0,
+      "status_counts": {
+        "N_A_NO_CASE": 1
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 24,
+      "items": 24,
+      "metric_id": "layout.reference_free_alignment",
+      "scored": 24,
+      "status_counts": {
+        "SCORED": 24
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 24,
+      "items": 24,
+      "metric_id": "layout.reference_free_overlap",
+      "scored": 24,
+      "status_counts": {
+        "SCORED": 24
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 1,
+      "metric_id": "ltcr.cross_page",
+      "scored": 0,
+      "status_counts": {
+        "N_A_NO_CASE": 1
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 1,
+      "metric_id": "ltcr.document",
+      "scored": 0,
+      "status_counts": {
+        "N_A_NO_CASE": 1
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 1,
+      "metric_id": "project_trace.article_ir.coverage",
+      "scored": 0,
+      "status_counts": {
+        "N_A_UNSUPPORTED": 1
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 1,
+      "metric_id": "project_trace.chain.completeness",
+      "scored": 0,
+      "status_counts": {
+        "N_A_UNSUPPORTED": 1
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 1,
+      "metric_id": "project_trace.classification.element_coverage",
+      "scored": 0,
+      "status_counts": {
+        "N_A_UNSUPPORTED": 1
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 1,
+      "metric_id": "project_trace.drop_cap.compliance",
+      "scored": 0,
+      "status_counts": {
+        "N_A_UNSUPPORTED": 1
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 1,
+      "metric_id": "project_trace.repair.issue_reduction",
+      "scored": 0,
+      "status_counts": {
+        "N_A_UNSUPPORTED": 1
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 1,
+      "metric_id": "project_trace.terms.decision_delivery",
+      "scored": 0,
+      "status_counts": {
+        "N_A_UNSUPPORTED": 1
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 1,
+      "metric_id": "project_trace.typography.compliance",
+      "scored": 0,
+      "status_counts": {
+        "N_A_UNSUPPORTED": 1
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 24,
+      "items": 24,
+      "metric_id": "text_layer.searchable",
+      "scored": 24,
+      "status_counts": {
+        "SCORED": 24
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 24,
+      "items": 24,
+      "metric_id": "text_layer.selectable",
+      "scored": 24,
+      "status_counts": {
+        "SCORED": 24
+      }
+    }
+  ],
+  "schema_version": 1
+}

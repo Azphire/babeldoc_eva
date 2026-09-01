@@ -1,0 +1,519 @@
+{
+  "arm": "project_NEA",
+  "documents": [
+    {
+      "accepted_action_effectiveness": null,
+      "accepted_action_effectiveness_status": "N_A_NO_APPLIED_ACTION",
+      "actions": {
+        "accepted": 0,
+        "affected_elements": 0,
+        "proposed": 3,
+        "refused": 0,
+        "rolled_back": false,
+        "translator_requests": 0
+      },
+      "after": {
+        "by_kind": {
+          "abnormal_blank": 0,
+          "chain_conservation": 0,
+          "fixed_asset_drift": 0,
+          "fragment_cluster": 3,
+          "instruction_compliance": 14,
+          "out_of_page": 0,
+          "text_figure_overlap": 14,
+          "text_text_collision": 0,
+          "untranslated_residue": 0
+        },
+        "total": 31
+      },
+      "before": {
+        "by_kind": {
+          "abnormal_blank": 0,
+          "chain_conservation": 0,
+          "fixed_asset_drift": 0,
+          "fragment_cluster": 3,
+          "instruction_compliance": 14,
+          "out_of_page": 0,
+          "text_figure_overlap": 14,
+          "text_text_collision": 0,
+          "untranslated_residue": 0
+        },
+        "total": 31
+      },
+      "conclusion": "本轮没有产生修复改善",
+      "decision_reference_integrity": true,
+      "document_id": "NEA_Arts-whole-en",
+      "issue_reduction": 0.0,
+      "minimal_run": {
+        "acceptances": [],
+        "accepted_actions": [],
+        "affected_elements": 0,
+        "decisions": [
+          {
+            "action": "no_op",
+            "attempts": 1,
+            "issue_ids": [],
+            "iteration": 1,
+            "kind": "text_figure_overlap",
+            "outcome": "decided",
+            "parameters": {},
+            "reason": "None of the findings meet the conditions for the available actions, as they lack the required asset_class ornament_path in their evidence.",
+            "violations": []
+          },
+          {
+            "action": "no_op",
+            "attempts": 1,
+            "issue_ids": [],
+            "iteration": 1,
+            "kind": "fragment_cluster",
+            "outcome": "decided",
+            "parameters": {},
+            "reason": "All findings have low severity and do not clearly meet the conditions for retypesetting.",
+            "violations": []
+          },
+          {
+            "action": "no_op",
+            "attempts": 1,
+            "issue_ids": [],
+            "iteration": 1,
+            "kind": "instruction_compliance",
+            "outcome": "decided",
+            "parameters": {},
+            "reason": "No action can be applied as there are no conditions that allow for any findings to be addressed.",
+            "violations": []
+          }
+        ],
+        "detection_passes_added": 0,
+        "iterations": 1,
+        "refusals": [],
+        "residual_issues": [
+          {
+            "id": "fragment_cluster:p2:p2#37+p2#38+p2#39+p2#40+p2#41",
+            "kind": "fragment_cluster",
+            "page": 2,
+            "paragraph_refs": [
+              "p2#37",
+              "p2#38",
+              "p2#39",
+              "p2#40",
+              "p2#41"
+            ],
+            "severity": "low"
+          },
+          {
+            "id": "fragment_cluster:p12:p12#5+p12#6+p12#7",
+            "kind": "fragment_cluster",
+            "page": 12,
+            "paragraph_refs": [
+              "p12#5",
+              "p12#6",
+              "p12#7"
+            ],
+            "severity": "low"
+          },
+          {
+            "id": "fragment_cluster:p13:p13#11+p13#12+p13#13+p13#14+p13#15",
+            "kind": "fragment_cluster",
+            "page": 13,
+            "paragraph_refs": [
+              "p13#11",
+              "p13#12",
+              "p13#13",
+              "p13#14",
+              "p13#15"
+            ],
+            "severity": "low"
+          },
+          {
+            "id": "instruction_compliance:p1:The Healing Power of the Arts->“艺术的疗愈力量”:p1:term_adoption:The Healing Power of the Arts->“艺术的疗愈力量”:p1",
+            "kind": "instruction_compliance",
+            "page": 1,
+            "paragraph_refs": [],
+            "severity": "high"
+          },
+          {
+            "id": "instruction_compliance:p2:A Public Health and Art Initiative to Help Prevent Suicide->“一项助力预防自杀的公共卫生与艺术倡议”:p2:term_adoption:A Public Health and Art Initiative to Help Prevent Suicide->“一项助力预防自杀的公共卫生与艺术倡议”:p2",
+            "kind": "instruction_compliance",
+            "page": 2,
+            "paragraph_refs": [],
+            "severity": "high"
+          },
+          {
+            "id": "instruction_compliance:p2:Advancing Recovery->“推进复原”:p2:term_adoption:Advancing Recovery->“推进复原”:p2",
+            "kind": "instruction_compliance",
+            "page": 2,
+            "paragraph_refs": [],
+            "severity": "high"
+          },
+          {
+            "id": "instruction_compliance:p2:Ask the Question->“问出那个问题”:p2:term_adoption:Ask the Question->“问出那个问题”:p2",
+            "kind": "instruction_compliance",
+            "page": 2,
+            "paragraph_refs": [],
+            "severity": "high"
+          },
+          {
+            "id": "instruction_compliance:p2:Bridging the Urban-Rural Divide through Theater->“以戏剧弥合城乡鸿沟”:p2:term_adoption:Bridging the Urban-Rural Divide through Theater->“以戏剧弥合城乡鸿沟”:p2",
+            "kind": "instruction_compliance",
+            "page": 2,
+            "paragraph_refs": [],
+            "severity": "high"
+          },
+          {
+            "id": "instruction_compliance:p2:Community Connections->“社区联结”项目:p2:term_adoption:Community Connections->“社区联结”项目:p2",
+            "kind": "instruction_compliance",
+            "page": 2,
+            "paragraph_refs": [],
+            "severity": "high"
+          },
+          {
+            "id": "instruction_compliance:p2:Music as Medicine->“音乐即良药”:p2:term_adoption:Music as Medicine->“音乐即良药”:p2",
+            "kind": "instruction_compliance",
+            "page": 2,
+            "paragraph_refs": [],
+            "severity": "high"
+          },
+          {
+            "id": "instruction_compliance:p2:Only Connect->“唯有联结”:p2:term_adoption:Only Connect->“唯有联结”:p2",
+            "kind": "instruction_compliance",
+            "page": 2,
+            "paragraph_refs": [],
+            "severity": "high"
+          },
+          {
+            "id": "instruction_compliance:p2:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p2:term_adoption:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p2",
+            "kind": "instruction_compliance",
+            "page": 2,
+            "paragraph_refs": [],
+            "severity": "high"
+          },
+          {
+            "id": "instruction_compliance:p2:The Power of Music in a Healthcare Setting->“医疗环境中的音乐力量”:p2:term_adoption:The Power of Music in a Healthcare Setting->“医疗环境中的音乐力量”:p2",
+            "kind": "instruction_compliance",
+            "page": 2,
+            "paragraph_refs": [],
+            "severity": "high"
+          },
+          {
+            "id": "instruction_compliance:p6:clinic-to-community continuum->临床到社区连续服务体系:p6:term_adoption:clinic-to-community continuum->临床到社区连续服务体系:p6",
+            "kind": "instruction_compliance",
+            "page": 6,
+            "paragraph_refs": [],
+            "severity": "high"
+          },
+          {
+            "id": "instruction_compliance:p7:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p7:term_adoption:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p7",
+            "kind": "instruction_compliance",
+            "page": 7,
+            "paragraph_refs": [],
+            "severity": "high"
+          },
+          {
+            "id": "instruction_compliance:p9:Creative Forces->“创意力量”计划:p9:term_adoption:Creative Forces->“创意力量”计划:p9",
+            "kind": "instruction_compliance",
+            "page": 9,
+            "paragraph_refs": [],
+            "severity": "high"
+          },
+          {
+            "id": "instruction_compliance:p19:Shakespeare Festival St. Louis->圣路易斯莎士比亚戏剧节:p19:term_adoption:Shakespeare Festival St. Louis->圣路易斯莎士比亚戏剧节:p19",
+            "kind": "instruction_compliance",
+            "page": 19,
+            "paragraph_refs": [],
+            "severity": "high"
+          },
+          {
+            "id": "text_figure_overlap:p1:p1#0",
+            "kind": "text_figure_overlap",
+            "page": 1,
+            "paragraph_refs": [
+              "p1#0"
+            ],
+            "severity": "medium"
+          },
+          {
+            "id": "text_figure_overlap:p1:p1#1",
+            "kind": "text_figure_overlap",
+            "page": 1,
+            "paragraph_refs": [
+              "p1#1"
+            ],
+            "severity": "medium"
+          },
+          {
+            "id": "text_figure_overlap:p1:p1#2",
+            "kind": "text_figure_overlap",
+            "page": 1,
+            "paragraph_refs": [
+              "p1#2"
+            ],
+            "severity": "medium"
+          },
+          {
+            "id": "text_figure_overlap:p1:p1#3",
+            "kind": "text_figure_overlap",
+            "page": 1,
+            "paragraph_refs": [
+              "p1#3"
+            ],
+            "severity": "medium"
+          },
+          {
+            "id": "text_figure_overlap:p1:p1#4",
+            "kind": "text_figure_overlap",
+            "page": 1,
+            "paragraph_refs": [
+              "p1#4"
+            ],
+            "severity": "medium"
+          },
+          {
+            "id": "text_figure_overlap:p1:p1#6",
+            "kind": "text_figure_overlap",
+            "page": 1,
+            "paragraph_refs": [
+              "p1#6"
+            ],
+            "severity": "medium"
+          },
+          {
+            "id": "text_figure_overlap:p3:p3#6",
+            "kind": "text_figure_overlap",
+            "page": 3,
+            "paragraph_refs": [
+              "p3#6"
+            ],
+            "severity": "medium"
+          },
+          {
+            "id": "text_figure_overlap:p3:p3#7",
+            "kind": "text_figure_overlap",
+            "page": 3,
+            "paragraph_refs": [
+              "p3#7"
+            ],
+            "severity": "medium"
+          },
+          {
+            "id": "text_figure_overlap:p7:p7#0",
+            "kind": "text_figure_overlap",
+            "page": 7,
+            "paragraph_refs": [
+              "p7#0"
+            ],
+            "severity": "medium"
+          },
+          {
+            "id": "text_figure_overlap:p7:p7#1",
+            "kind": "text_figure_overlap",
+            "page": 7,
+            "paragraph_refs": [
+              "p7#1"
+            ],
+            "severity": "medium"
+          },
+          {
+            "id": "text_figure_overlap:p8:p8#7",
+            "kind": "text_figure_overlap",
+            "page": 8,
+            "paragraph_refs": [
+              "p8#7"
+            ],
+            "severity": "medium"
+          },
+          {
+            "id": "text_figure_overlap:p17:p17#9",
+            "kind": "text_figure_overlap",
+            "page": 17,
+            "paragraph_refs": [
+              "p17#9"
+            ],
+            "severity": "medium"
+          },
+          {
+            "id": "text_figure_overlap:p19:p19#6",
+            "kind": "text_figure_overlap",
+            "page": 19,
+            "paragraph_refs": [
+              "p19#6"
+            ],
+            "severity": "medium"
+          },
+          {
+            "id": "text_figure_overlap:p24:p24#1",
+            "kind": "text_figure_overlap",
+            "page": 24,
+            "paragraph_refs": [
+              "p24#1"
+            ],
+            "severity": "medium"
+          }
+        ],
+        "rolled_back": false,
+        "schema_version": "mapek-loop.v1",
+        "termination": "converged_all_treated",
+        "translator_requests": 0
+      },
+      "residual_high": 14,
+      "residual_low": 17,
+      "review_set": [
+        {
+          "id": "instruction_compliance:p1:The Healing Power of the Arts->“艺术的疗愈力量”:p1:term_adoption:The Healing Power of the Arts->“艺术的疗愈力量”:p1",
+          "kind": "instruction_compliance",
+          "page": 1,
+          "paragraph_refs": [],
+          "severity": "high"
+        },
+        {
+          "id": "instruction_compliance:p2:A Public Health and Art Initiative to Help Prevent Suicide->“一项助力预防自杀的公共卫生与艺术倡议”:p2:term_adoption:A Public Health and Art Initiative to Help Prevent Suicide->“一项助力预防自杀的公共卫生与艺术倡议”:p2",
+          "kind": "instruction_compliance",
+          "page": 2,
+          "paragraph_refs": [],
+          "severity": "high"
+        },
+        {
+          "id": "instruction_compliance:p2:Advancing Recovery->“推进复原”:p2:term_adoption:Advancing Recovery->“推进复原”:p2",
+          "kind": "instruction_compliance",
+          "page": 2,
+          "paragraph_refs": [],
+          "severity": "high"
+        },
+        {
+          "id": "instruction_compliance:p2:Ask the Question->“问出那个问题”:p2:term_adoption:Ask the Question->“问出那个问题”:p2",
+          "kind": "instruction_compliance",
+          "page": 2,
+          "paragraph_refs": [],
+          "severity": "high"
+        },
+        {
+          "id": "instruction_compliance:p2:Bridging the Urban-Rural Divide through Theater->“以戏剧弥合城乡鸿沟”:p2:term_adoption:Bridging the Urban-Rural Divide through Theater->“以戏剧弥合城乡鸿沟”:p2",
+          "kind": "instruction_compliance",
+          "page": 2,
+          "paragraph_refs": [],
+          "severity": "high"
+        },
+        {
+          "id": "instruction_compliance:p2:Community Connections->“社区联结”项目:p2:term_adoption:Community Connections->“社区联结”项目:p2",
+          "kind": "instruction_compliance",
+          "page": 2,
+          "paragraph_refs": [],
+          "severity": "high"
+        },
+        {
+          "id": "instruction_compliance:p2:Music as Medicine->“音乐即良药”:p2:term_adoption:Music as Medicine->“音乐即良药”:p2",
+          "kind": "instruction_compliance",
+          "page": 2,
+          "paragraph_refs": [],
+          "severity": "high"
+        },
+        {
+          "id": "instruction_compliance:p2:Only Connect->“唯有联结”:p2:term_adoption:Only Connect->“唯有联结”:p2",
+          "kind": "instruction_compliance",
+          "page": 2,
+          "paragraph_refs": [],
+          "severity": "high"
+        },
+        {
+          "id": "instruction_compliance:p2:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p2:term_adoption:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p2",
+          "kind": "instruction_compliance",
+          "page": 2,
+          "paragraph_refs": [],
+          "severity": "high"
+        },
+        {
+          "id": "instruction_compliance:p2:The Power of Music in a Healthcare Setting->“医疗环境中的音乐力量”:p2:term_adoption:The Power of Music in a Healthcare Setting->“医疗环境中的音乐力量”:p2",
+          "kind": "instruction_compliance",
+          "page": 2,
+          "paragraph_refs": [],
+          "severity": "high"
+        },
+        {
+          "id": "instruction_compliance:p6:clinic-to-community continuum->临床到社区连续服务体系:p6:term_adoption:clinic-to-community continuum->临床到社区连续服务体系:p6",
+          "kind": "instruction_compliance",
+          "page": 6,
+          "paragraph_refs": [],
+          "severity": "high"
+        },
+        {
+          "id": "instruction_compliance:p7:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p7:term_adoption:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p7",
+          "kind": "instruction_compliance",
+          "page": 7,
+          "paragraph_refs": [],
+          "severity": "high"
+        },
+        {
+          "id": "instruction_compliance:p9:Creative Forces->“创意力量”计划:p9:term_adoption:Creative Forces->“创意力量”计划:p9",
+          "kind": "instruction_compliance",
+          "page": 9,
+          "paragraph_refs": [],
+          "severity": "high"
+        },
+        {
+          "id": "instruction_compliance:p19:Shakespeare Festival St. Louis->圣路易斯莎士比亚戏剧节:p19:term_adoption:Shakespeare Festival St. Louis->圣路易斯莎士比亚戏剧节:p19",
+          "kind": "instruction_compliance",
+          "page": 19,
+          "paragraph_refs": [],
+          "severity": "high"
+        },
+        {
+          "id": "fragment_cluster:p12:p12#5+p12#6+p12#7",
+          "kind": "fragment_cluster",
+          "page": 12,
+          "paragraph_refs": [
+            "p12#5",
+            "p12#6",
+            "p12#7"
+          ],
+          "severity": "low"
+        },
+        {
+          "id": "fragment_cluster:p13:p13#11+p13#12+p13#13+p13#14+p13#15",
+          "kind": "fragment_cluster",
+          "page": 13,
+          "paragraph_refs": [
+            "p13#11",
+            "p13#12",
+            "p13#13",
+            "p13#14",
+            "p13#15"
+          ],
+          "severity": "low"
+        },
+        {
+          "id": "fragment_cluster:p2:p2#37+p2#38+p2#39+p2#40+p2#41",
+          "kind": "fragment_cluster",
+          "page": 2,
+          "paragraph_refs": [
+            "p2#37",
+            "p2#38",
+            "p2#39",
+            "p2#40",
+            "p2#41"
+          ],
+          "severity": "low"
+        },
+        {
+          "id": "text_figure_overlap:p17:p17#9",
+          "kind": "text_figure_overlap",
+          "page": 17,
+          "paragraph_refs": [
+            "p17#9"
+          ],
+          "severity": "medium"
+        },
+        {
+          "id": "text_figure_overlap:p19:p19#6",
+          "kind": "text_figure_overlap",
+          "page": 19,
+          "paragraph_refs": [
+            "p19#6"
+          ],
+          "severity": "medium"
+        }
+      ],
+      "status": "SCORED",
+      "termination_reason": "converged_all_treated"
+    }
+  ],
+  "schema_version": 1
+}

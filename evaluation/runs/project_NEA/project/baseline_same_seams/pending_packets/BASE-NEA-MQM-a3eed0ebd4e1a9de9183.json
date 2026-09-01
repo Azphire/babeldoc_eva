@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "page",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-NEA-MQM-a3eed0ebd4e1a9de9183",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "There are many stark differences between the two populations. For example, Normandy has for a long time been a predominantly African-American community, while Brussels is populated by the descendants of German settlers. Brussels has only one high school serving four communities, and the school’s enrollment hovers"
+    },
+    {
+      "role": "member_2",
+      "text": "around 80 students. Normandy High School, on the other hand, serves 24 St. Louis communities, with an enrollment of nearly 500 students. While Normandy High has a dedicated drama teacher and a thriving fine arts department, Brussels High has no tradition of theater activities."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "<style id='1'>这两个群体之间存在许多显著的差异。</style>例如，诺曼底长期以来主要是一个非裔美国人社区，而布鲁塞尔则由德国移民的后代组成。布鲁塞尔只有一所高中，服务于四个社区，学校的注册人数徘徊在"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "大约80名学生。而诺曼底高中则服务于圣路易斯的24个社区，注册学生人数接近500人。虽然诺曼底高中有专职的戏剧老师和一个繁荣的美术系，但布鲁塞尔高中没有戏剧活动的传统。"
+    }
+  ]
+}

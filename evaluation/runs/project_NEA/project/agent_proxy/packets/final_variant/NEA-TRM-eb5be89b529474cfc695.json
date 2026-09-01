@@ -1,0 +1,11 @@
+{
+  "family": "final_variant",
+  "packet_id": "NEA-TRM-eb5be89b529474cfc695",
+  "prescribed_translation": "“问出那个问题”",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "Ask the Question",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "zh"
+}

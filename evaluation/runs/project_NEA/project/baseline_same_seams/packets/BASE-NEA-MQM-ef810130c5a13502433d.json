@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-NEA-MQM-ef810130c5a13502433d",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "Dr. Mark VandeBraak, a music therapist and thanatologist at Avera Behavioral Health Center who works with Music as"
+    },
+    {
+      "role": "member_2",
+      "text": "Medicine, agreed, noting that the program “can brighten the mood,” as he described it. “It can add a different dimension of the day, something to look forward to, something to provide hope, and something to instill confidence.”"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "马克·范德布拉克博士是阿维拉行为健康中心的音乐治疗师和死亡学家，他与“音乐即良药”合作，"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "他表示同意，并指出该项目“可以改善情绪”。正如他所描述的那样，“它可以为一天增添不同的维度，成为期待的事情，提供希望，并增强信心。”"
+    }
+  ]
+}

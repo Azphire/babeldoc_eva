@@ -1,0 +1,11 @@
+{
+  "family": "final_variant",
+  "packet_id": "NEA-TRM-6f5be08994bf04215c22",
+  "prescribed_translation": "“街头莎士比亚”项目",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "Shakespeare in the Streets",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "zh"
+}

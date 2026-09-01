@@ -1,0 +1,14 @@
+{
+  "case_kind": "toc",
+  "checks": [
+    "readability",
+    "line_wrapping",
+    "first_line_indent",
+    "entry_integrity"
+  ],
+  "family": "typography_visual",
+  "packet_id": "NEA-TYP-7e13a4fe5f755f2777a4",
+  "schema_version": 1,
+  "source_language": "en",
+  "target_language": "zh"
+}

@@ -1,0 +1,11 @@
+{
+  "family": "final_variant",
+  "packet_id": "NEA-TRM-022098e1afc55ac3b9c6",
+  "prescribed_translation": "全国艺术备灾与应急响应联盟",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "National Coalition for Arts Preparedness and Emergency Response",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "zh"
+}

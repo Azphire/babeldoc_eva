@@ -1,0 +1,33 @@
+{
+  "arm": "project_NEA",
+  "documents": [
+    {
+      "article_count": 5,
+      "article_issues": [],
+      "document_id": "NEA_Arts-whole-en",
+      "duplicate_ownership_count": 0,
+      "flow": {
+        "pages_rolled_back": 0,
+        "placements": 0,
+        "reason": "switch_disabled",
+        "segments_applied": 0,
+        "segments_considered": 0,
+        "status": "N_A_NO_CASE",
+        "target_conservation_holds": true
+      },
+      "owner_distribution": {
+        "joint": 34,
+        "none": 35,
+        "ordinary": 185,
+        "preserve": 5
+      },
+      "owner_total": 259,
+      "reference_integrity": false,
+      "region_count": 76,
+      "source_total": 259,
+      "status": "SCORED",
+      "unowned_count": 35
+    }
+  ],
+  "schema_version": 1
+}

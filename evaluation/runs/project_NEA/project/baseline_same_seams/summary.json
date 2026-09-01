@@ -1,0 +1,578 @@
+{
+  "arm_item_results_sha256": "f61b908dffac76e9f12f7fcdae13b9e60e788b8ccb7c9504fb7e20686ac2b00f",
+  "arm_key": "nea",
+  "arm_provenance_sha256": "a2b9d4b148dd63957610d3ea39271a7644438faac73f5fd02bfc0c488a0df58e",
+  "baseline_identities": {
+    "NEA_Arts-whole-en": {
+      "output_pdf": "examples/ci/output_NEA_baseline/NEA_Arts-whole-en.zh.mono.pdf",
+      "output_pdf_sha256": "c2f214da6829aaecb4f80dc7fb2530617e6baaeea109c22b260076ecec27b91c",
+      "tracking_sidecar": "evaluation/runs/project_NEA/baseline_translation/working/NEA_Arts-whole-en/translate_tracking.json",
+      "tracking_sidecar_sha256": "797aef122e58103c84dc3fc03647d1ef8701d6b5acacc2fbc71834e11a3cc84d"
+    }
+  },
+  "baseline_manifest": "evaluation/runs/project_NEA/baseline_translation/run_manifest.json",
+  "chain_bindings": [
+    {
+      "baseline_joined_target_hash": "46127271127ab2c93237626b678983e8dcb144288cb4a591de044fa86bdb2aed",
+      "baseline_packet_id": "BASE-NEA-MQM-53a5c543981b8fe4d0f7",
+      "baseline_packet_sha256": "37f24951300869a6ffa757515d07be0a3a38d993f957e4c7700eb9db17cf7135",
+      "boundary_kind": "column",
+      "chain_fingerprint": "a13fda395356e7c73237e0edb5952e15af726fcda2ee0a60f53a5d402ef6bb67",
+      "chain_id": "chain-257dae8de5c4e4f9e2b2168868affef74a12d5e46ec300834302d7bbb614001a",
+      "change_status": "NEW",
+      "document_id": "NEA_Arts-whole-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "nea_packet_id": "NEA-MQM-ce373751e1bbaa97028d",
+      "nea_packet_sha256": "e9403bc24106f6b68edf42d64a2f4ca6ab49bca818ab887b4e9fc9480bacae7d",
+      "ordered_source_refs": [
+        "p3#3",
+        "p3#4"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ]
+    },
+    {
+      "baseline_joined_target_hash": "3b68c36d1a8cc3ee9d9bb62636dd82dc59407153ff38cd11fc785037f8b445fe",
+      "baseline_packet_id": "BASE-NEA-MQM-ceaa16ad64c5ecdf44b6",
+      "baseline_packet_sha256": "bd7d64cf5bbea0b4a23f21b7e2e70263fbbec0265f79dcdf6278377c71a27f9f",
+      "boundary_kind": "column",
+      "chain_fingerprint": "9e2587510cdf461a4293aadca36cd9d3940d4c09f6927999f7033853498674c2",
+      "chain_id": "chain-0b0923bd56360e9c323b46c50d901c41aa49eeffc722b9db2e2c0f7f7d8d49c9",
+      "change_status": "NEW",
+      "document_id": "NEA_Arts-whole-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "nea_packet_id": "NEA-MQM-8888b1c7acd4da4f74dd",
+      "nea_packet_sha256": "3f7896b61338100b809bea4c7efacc8fc2fc3f18951c00c97c50da7774401d2b",
+      "ordered_source_refs": [
+        "p4#3",
+        "p4#4"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ]
+    },
+    {
+      "baseline_joined_target_hash": "7e210ce87d2db1a49a7ecdf3689d88a459b8325cdc59aaacbb5911603772ce55",
+      "baseline_packet_id": "BASE-NEA-MQM-1016250d8faa9ef1d469",
+      "baseline_packet_sha256": "07bc7ea6a9bcdaeed5acb120282302f3e3baf3069e17418d881bff5915f6e42c",
+      "boundary_kind": "column",
+      "chain_fingerprint": "5e4a764ac98ceec2610b83108ba323d11fc397aecc28deceab5376ae58a9df93",
+      "chain_id": "chain-2fdc629098b368a5549ad774712af197e48445ad1aaf933d2d06a399b54bbbed",
+      "change_status": "NEW",
+      "document_id": "NEA_Arts-whole-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "nea_packet_id": "NEA-MQM-68d3ba93aac96c98c4a9",
+      "nea_packet_sha256": "9851c5c1800f1a12dd3e85e1aaf9a98879ee2927b9618e41129552f9bdb9bf15",
+      "ordered_source_refs": [
+        "p5#7",
+        "p5#8"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ]
+    },
+    {
+      "baseline_joined_target_hash": "bd5e2a604e273a999264a07a241aa0d67fe40a0470df85706678cfa1d83d5d49",
+      "baseline_packet_id": "BASE-NEA-MQM-e478691221678007208e",
+      "baseline_packet_sha256": "0e50529589344fd44e608feca6d8c0f78e25d7f1a1bf43a8d130d71f35030695",
+      "boundary_kind": "column",
+      "chain_fingerprint": "ed03499786873d9b7ffc994737915b8db1e4384d96b59a8ff1773af1d9462cf5",
+      "chain_id": "chain-d7eee1f105d83605302706302bf8a96ab7992de655d20ab2ae2f8ca0a5f91f6a",
+      "change_status": "NEW",
+      "document_id": "NEA_Arts-whole-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "nea_packet_id": "NEA-MQM-8d07c5ec94a786e0e4e7",
+      "nea_packet_sha256": "226f8e5cad864ba9a6ed0556fac6d246cc3c60efcb1c9efa1a21a1fcc8a768b9",
+      "ordered_source_refs": [
+        "p6#2",
+        "p6#3"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ]
+    },
+    {
+      "baseline_joined_target_hash": "87c1130c794f86ed0d56de6f3d99ceed9e6c01b24e72fbbf1fb4c740211227e2",
+      "baseline_packet_id": "BASE-NEA-MQM-5335c000859075872d09",
+      "baseline_packet_sha256": "e15162b2b149541a04908ea0d9a692c98845165afafcb649d1584fa3d22f8099",
+      "boundary_kind": "column",
+      "chain_fingerprint": "baa67ca11832efe7d9d1e10bc6025e637f39d60c47900d89e1a5690784299e6e",
+      "chain_id": "chain-cee67ed82f1902147461cbbf88523769893ad8e6d89ac63126d1f0af21fb27c5",
+      "change_status": "NEW",
+      "document_id": "NEA_Arts-whole-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "nea_packet_id": "NEA-MQM-15985d9a94b871b25a35",
+      "nea_packet_sha256": "ba9e0302d7a7a8cbd4bc7dfe20f510c859b12c9ee76f1962ecf40e641e199988",
+      "ordered_source_refs": [
+        "p8#3",
+        "p8#4"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ]
+    },
+    {
+      "baseline_joined_target_hash": "4359df2355829546d5eae6777a84d206339fb158c613f5575ab070a8f2fee97b",
+      "baseline_packet_id": "BASE-NEA-MQM-b8fd54b7d4e96c39b816",
+      "baseline_packet_sha256": "ddce41eada0aedb2c834c2e0dbce9b7526b83962d082a20fcf17c6efe6143817",
+      "boundary_kind": "page",
+      "chain_fingerprint": "55c4501b729b699fed219d1c4b9ce2fc3584b765d42ae2c21734b313a6ea8ba4",
+      "chain_id": "chain-5b61c9f8fababd00f6d52830567454b6787821946ee810f6c961ce0f62e22c54",
+      "change_status": "NEW",
+      "document_id": "NEA_Arts-whole-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "nea_packet_id": "NEA-MQM-76ef603b27f6cd8afd75",
+      "nea_packet_sha256": "e178d75d1cd8ed2c446617915a44b38e13c9deaef69c81949dfc0d04b42c1bc6",
+      "ordered_source_refs": [
+        "p10#5",
+        "p11#4"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ]
+    },
+    {
+      "baseline_joined_target_hash": "f45e42408d534348e93f4252af7d1c19d290cd9c09ee9fba8a4cbb8e5031dde7",
+      "baseline_packet_id": "BASE-NEA-MQM-1cdbfd785070c6af3f2b",
+      "baseline_packet_sha256": "bcc309304ffd6ddd9b45c37a102414c3e92111dffdc6fe6e0d7c00993e1da3d1",
+      "boundary_kind": "page",
+      "chain_fingerprint": "af3371b1bdea38b05378e910db058d6787457db89f32563f2395be1366ecf8ea",
+      "chain_id": "chain-e9df4006e7543f7a50df338d87ac80b8a848e8c530b2ac37874e2dcaa800d71a",
+      "change_status": "NEW",
+      "document_id": "NEA_Arts-whole-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "nea_packet_id": "NEA-MQM-c57f69135a883282d4b5",
+      "nea_packet_sha256": "86d0253ad069981f160b6e36e0c11d42cb6cd0385c3fb5cea62af68c632b7cda",
+      "ordered_source_refs": [
+        "p13#22",
+        "p14#1"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ]
+    },
+    {
+      "baseline_joined_target_hash": "1a4aad0fac4396a5930be58534dfed69b2f761daa7175965f98202a8151c1303",
+      "baseline_packet_id": "BASE-NEA-MQM-a2a268951e7c480bc3d4",
+      "baseline_packet_sha256": "7acf937f9142743e9aa11e2d62a3ce7dd772268582068474d596b91e38ba63b8",
+      "boundary_kind": "page",
+      "chain_fingerprint": "99336cc413076f5d12a39719b55871083bb8fd1309d67cbaa37284f282e4b0f4",
+      "chain_id": "chain-0a2c12f301122f78d1b583a00ed1cd9d21ca6b5b480c4cdbe7cc71002f89c379",
+      "change_status": "NEW",
+      "document_id": "NEA_Arts-whole-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "nea_packet_id": "NEA-MQM-d3a37761b9c3f7783926",
+      "nea_packet_sha256": "ba23ab1702c1210e6aa5d5b734832060bed613993a288436fc5e9d64eeb4a14d",
+      "ordered_source_refs": [
+        "p14#4",
+        "p15#2"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ]
+    },
+    {
+      "baseline_joined_target_hash": "49612e590c79abd9c73255baacc91081da862d5e72e02e2d5e38b797bd2c387f",
+      "baseline_packet_id": "BASE-NEA-MQM-07e44312fec42df16102",
+      "baseline_packet_sha256": "d28d12e01fd8c7460fcfcd2b8959dfc0fed33b8e6835e47f06d82cc225098299",
+      "boundary_kind": "column",
+      "chain_fingerprint": "ca602c0f6a81e3d9c41d78048f400d311eb7943a336dc4b0e061357fc6c92a56",
+      "chain_id": "chain-a47d7d2949be642bb824fa9a5a2ecb33d3115537a97cf38085ac8d2c088f7a2b",
+      "change_status": "NEW",
+      "document_id": "NEA_Arts-whole-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "nea_packet_id": "NEA-MQM-6722b12fee691433a6f0",
+      "nea_packet_sha256": "c616e109c08aa57386586cf275d95e408db288638c3b83518dcde648c1a554e8",
+      "ordered_source_refs": [
+        "p14#2",
+        "p14#3"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ]
+    },
+    {
+      "baseline_joined_target_hash": "edecaf5535e82ce24376df38de1396d42a37927b982380095dc575cb618c937f",
+      "baseline_packet_id": "BASE-NEA-MQM-ef810130c5a13502433d",
+      "baseline_packet_sha256": "5e6fa8c219702ffcb5e989cc53f1b5344c4095aa0ea182b7b34de1430d00f7b3",
+      "boundary_kind": "column",
+      "chain_fingerprint": "3c20a8332291a3d0084f729388bdd25699808d5dad2a081c9fc3249f15b03493",
+      "chain_id": "chain-60c7c6b8065abaa82becb26ae3c287991d18b8f2a4cd2e7db29e6bb54559d13d",
+      "change_status": "NEW",
+      "document_id": "NEA_Arts-whole-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "nea_packet_id": "NEA-MQM-ef8b7fec284178f017da",
+      "nea_packet_sha256": "fbb09950ea30dbf720e5e870d65304bfac072d44a159f551ee7eaf7c99da9945",
+      "ordered_source_refs": [
+        "p17#5",
+        "p17#6"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ]
+    },
+    {
+      "baseline_joined_target_hash": "5987565785beb8bd075a45155d90f3cd8703ed916b0c950196c853f3fb16a73f",
+      "baseline_packet_id": "BASE-NEA-MQM-54094926f9f9208bf997",
+      "baseline_packet_sha256": "06606803ee737e04191a3dd4f537a0a87084df14a663ee5017f4bacb55851b05",
+      "boundary_kind": "column",
+      "chain_fingerprint": "a6d9efd9a0664302eadb3d8267ed188b6eceb95df675c56b42b0483d87c5c6ca",
+      "chain_id": "chain-2bbdc953fbc4b766ffd1abe7d02ca401e8f9d13f69130429e764829cee423115",
+      "change_status": "NEW",
+      "document_id": "NEA_Arts-whole-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "nea_packet_id": "NEA-MQM-fc7912ef04fc30de1c78",
+      "nea_packet_sha256": "7b7f415c040e580ab74a6170c1b9dd27091cc50b8a42a423ad608c6ce179781d",
+      "ordered_source_refs": [
+        "p17#3",
+        "p17#4"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ]
+    },
+    {
+      "baseline_joined_target_hash": "4b6bbf8b64ee41ed7098cd474b6d529d807aa6f88002cb81eba767766ba32362",
+      "baseline_packet_id": "BASE-NEA-MQM-6c94fe5504b396076d24",
+      "baseline_packet_sha256": "a6cdc72419755294b7b6a71e47f893a85a6a9b4ea017102bc520ac2394af7a31",
+      "boundary_kind": "page",
+      "chain_fingerprint": "f76f9b33a389df18e0e70043f4d6067a6e0ec7812c7b25254268202c65965eb4",
+      "chain_id": "chain-a2dfe7b1673ed9bb3308adfae222146bbbfe278e487bd4b708dc031bea48e6eb",
+      "change_status": "NEW",
+      "document_id": "NEA_Arts-whole-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "nea_packet_id": "NEA-MQM-5125dd9a17f312eb7dad",
+      "nea_packet_sha256": "b8caea25e657fdf0ee49bfb19f9a9090752592d12a6abad8670a28e39a7e5c67",
+      "ordered_source_refs": [
+        "p20#8",
+        "p21#2"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ]
+    },
+    {
+      "baseline_joined_target_hash": "4aa976808cf7e9221e1872bc93ef4be49fe36eef868ef24bd285a6cf3d43dcde",
+      "baseline_packet_id": "BASE-NEA-MQM-a315c5d7e3714aa1eb2c",
+      "baseline_packet_sha256": "923b4fea91368c76172c8cf5eca32af92991ec917a8da1e5f3f1eec263c98f3c",
+      "boundary_kind": "column",
+      "chain_fingerprint": "73dd2a1604b25acf67b8f98354a1b86c55d793572f2fc5cb26dd61dde1fcb92b",
+      "chain_id": "chain-11095848ce6be16ea04f7eb6805587030ebe593a05bdc3af55bd167cfbdda8b1",
+      "change_status": "NEW",
+      "document_id": "NEA_Arts-whole-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "nea_packet_id": "NEA-MQM-d69ff530513a0fcb6973",
+      "nea_packet_sha256": "7d739cb51efd32b65d408f3ba7b4b9fe239d3a4c5d2686c665f55c2dc3787924",
+      "ordered_source_refs": [
+        "p20#4",
+        "p20#5"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ]
+    },
+    {
+      "baseline_joined_target_hash": "602d07d71f90ad10d9bb393979d30a4cbe73470815bf9e2463a8fa968859452f",
+      "baseline_packet_id": "BASE-NEA-MQM-a3eed0ebd4e1a9de9183",
+      "baseline_packet_sha256": "7f20199ea8c0724579e601fe7b92e111a8ee6e6b25a4007e82ea391195b14df6",
+      "boundary_kind": "page",
+      "chain_fingerprint": "2a0c5221caaa24b9bca75f70cfb14737dbb173acaed0b9355b1d93e01db21404",
+      "chain_id": "chain-03064cfdadb201d93a832312a1b969565ac95b576cd78b234f6078bc17ab5118",
+      "change_status": "NEW",
+      "document_id": "NEA_Arts-whole-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "nea_packet_id": "NEA-MQM-5383b9aa26ae8e23156e",
+      "nea_packet_sha256": "460ce9c8c6767bead37b97669fb88e2c579ef527a8ee5bdc2aad43428c3c31f6",
+      "ordered_source_refs": [
+        "p21#7",
+        "p22#1"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ]
+    },
+    {
+      "baseline_joined_target_hash": "9418d5140eb16c678c499890ab25ebc4ecdc2fdb841a930b95357330b83cbf69",
+      "baseline_packet_id": "BASE-NEA-MQM-55e7730fcb3a396ebb09",
+      "baseline_packet_sha256": "22fb06a00135ea50455127d7e3ea2f64dbfaa7f8ab089dd726acb01b58ca9511",
+      "boundary_kind": "column",
+      "chain_fingerprint": "acbc86391493c70744f957d6305af9303678ae2392b28389c1423f496d9591c7",
+      "chain_id": "chain-eb1d23f68c9d8b04778b054b61c8c292f904037c22d504551c8e5c2ba7c4122a",
+      "change_status": "NEW",
+      "document_id": "NEA_Arts-whole-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "nea_packet_id": "NEA-MQM-e57ba772597c39ab8961",
+      "nea_packet_sha256": "0d8386186fbcd4712356ec425dd032033c11824e604c33321fe2e4da8a07455f",
+      "ordered_source_refs": [
+        "p22#3",
+        "p22#4"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ]
+    },
+    {
+      "baseline_joined_target_hash": "3c24e708a9adef4e3f170658afad266eb2f8a9e62f4fa18713d7ffa5620b091e",
+      "baseline_packet_id": "BASE-NEA-MQM-520b414e5287999d769f",
+      "baseline_packet_sha256": "54f7347af885900b924b349b4decb163eaca32d7973c53dbc4cf8b454c04b870",
+      "boundary_kind": "page",
+      "chain_fingerprint": "85e68199c86bb7460e4c3ec6ab28de914226f8de94eebb508f2ef657d4462d83",
+      "chain_id": "chain-7bdc6c860676fc978e143641be404fc18259d0ff4c233a23f43bdc525cd31385",
+      "change_status": "NEW",
+      "document_id": "NEA_Arts-whole-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "nea_packet_id": "NEA-MQM-901c3b9125d26b34148d",
+      "nea_packet_sha256": "6701ce833d2bbbfc58add59af6cbf5a621674e543287bd3582cd650c192efa99",
+      "ordered_source_refs": [
+        "p22#5",
+        "p23#1"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ]
+    },
+    {
+      "baseline_joined_target_hash": "6cbd6513101dbf5e65223d37a2e5bde992f2af1fd308464f2c1c193fdb164d3d",
+      "baseline_packet_id": "BASE-NEA-MQM-78af5c6aedfa0741b2ef",
+      "baseline_packet_sha256": "ec5da79c431b1529b0d74c053189676d948077367db66ad25561d44102776c95",
+      "boundary_kind": "column",
+      "chain_fingerprint": "2b8e89323d7767e21a3c790633f3219ef16bc8f0cd62cdf8bcd5febc4f38c414",
+      "chain_id": "chain-9756deab099cfad427514ec31b973c5f1b22acb62cb22723b61e80a284a848b5",
+      "change_status": "NEW",
+      "document_id": "NEA_Arts-whole-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "nea_packet_id": "NEA-MQM-b465617789d5598afaa3",
+      "nea_packet_sha256": "92b17a9bcc02061c5da528f2c09f627cd2d9b4075431ff951849f1590f1f5390",
+      "ordered_source_refs": [
+        "p23#3",
+        "p23#4"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ]
+    }
+  ],
+  "chain_metrics_sha256": "2f339cbc40bbc2375c07d9ae66daaca7bf5183345d45d5784fb8d3c65162a4b4",
+  "mapping": {
+    "failed_members": 0,
+    "failure_items": [],
+    "mapped_members": 34
+  },
+  "packets": {
+    "expected": 17,
+    "generated": 17,
+    "pending_scoring": 17,
+    "resumable_scored": 0,
+    "reused_identical": 0,
+    "unmapped": 0
+  },
+  "paired": {
+    "coverage": [
+      {
+        "document_id": "NEA_Arts-whole-en",
+        "mapped_members": 34,
+        "scored_chains": 17,
+        "total_chains": 17,
+        "total_members": 34
+      },
+      {
+        "document_id": "ALL",
+        "mapped_members": 34,
+        "scored_chains": 17,
+        "total_chains": 17,
+        "total_members": 34
+      }
+    ],
+    "groups": [
+      {
+        "chains": 17,
+        "directional_metric_counts": {
+          "BASELINE": 1,
+          "NEA": 6
+        },
+        "document_id": "NEA_Arts-whole-en",
+        "metrics": {
+          "adequacy": {
+            "baseline_mean": 3.411764705882353,
+            "delta_nea_minus_baseline": 0.3529411764705883,
+            "higher_is_better": true,
+            "nea_mean": 3.764705882352941,
+            "winner": "NEA"
+          },
+          "boundary_break": {
+            "baseline_mean": 0.17647058823529413,
+            "delta_nea_minus_baseline": -0.17647058823529413,
+            "higher_is_better": false,
+            "nea_mean": 0.0,
+            "winner": "NEA"
+          },
+          "coherence": {
+            "baseline_mean": 3.6470588235294117,
+            "delta_nea_minus_baseline": 0.2941176470588238,
+            "higher_is_better": true,
+            "nea_mean": 3.9411764705882355,
+            "winner": "NEA"
+          },
+          "duplication": {
+            "baseline_mean": 0.11764705882352941,
+            "delta_nea_minus_baseline": -0.11764705882352941,
+            "higher_is_better": false,
+            "nea_mean": 0.0,
+            "winner": "NEA"
+          },
+          "fluency": {
+            "baseline_mean": 2.823529411764706,
+            "delta_nea_minus_baseline": 0.35294117647058787,
+            "higher_is_better": true,
+            "nea_mean": 3.176470588235294,
+            "winner": "NEA"
+          },
+          "omission": {
+            "baseline_mean": 0.0,
+            "delta_nea_minus_baseline": 0.058823529411764705,
+            "higher_is_better": false,
+            "nea_mean": 0.058823529411764705,
+            "winner": "BASELINE"
+          },
+          "penalty": {
+            "baseline_mean": 2.0,
+            "delta_nea_minus_baseline": -1.0588235294117647,
+            "higher_is_better": false,
+            "nea_mean": 0.9411764705882353,
+            "winner": "NEA"
+          }
+        },
+        "verdict": "NEA_BETTER"
+      },
+      {
+        "chains": 17,
+        "directional_metric_counts": {
+          "BASELINE": 1,
+          "NEA": 6
+        },
+        "document_id": "ALL",
+        "metrics": {
+          "adequacy": {
+            "baseline_mean": 3.411764705882353,
+            "delta_nea_minus_baseline": 0.3529411764705883,
+            "higher_is_better": true,
+            "nea_mean": 3.764705882352941,
+            "winner": "NEA"
+          },
+          "boundary_break": {
+            "baseline_mean": 0.17647058823529413,
+            "delta_nea_minus_baseline": -0.17647058823529413,
+            "higher_is_better": false,
+            "nea_mean": 0.0,
+            "winner": "NEA"
+          },
+          "coherence": {
+            "baseline_mean": 3.6470588235294117,
+            "delta_nea_minus_baseline": 0.2941176470588238,
+            "higher_is_better": true,
+            "nea_mean": 3.9411764705882355,
+            "winner": "NEA"
+          },
+          "duplication": {
+            "baseline_mean": 0.11764705882352941,
+            "delta_nea_minus_baseline": -0.11764705882352941,
+            "higher_is_better": false,
+            "nea_mean": 0.0,
+            "winner": "NEA"
+          },
+          "fluency": {
+            "baseline_mean": 2.823529411764706,
+            "delta_nea_minus_baseline": 0.35294117647058787,
+            "higher_is_better": true,
+            "nea_mean": 3.176470588235294,
+            "winner": "NEA"
+          },
+          "omission": {
+            "baseline_mean": 0.0,
+            "delta_nea_minus_baseline": 0.058823529411764705,
+            "higher_is_better": false,
+            "nea_mean": 0.058823529411764705,
+            "winner": "BASELINE"
+          },
+          "penalty": {
+            "baseline_mean": 2.0,
+            "delta_nea_minus_baseline": -1.0588235294117647,
+            "higher_is_better": false,
+            "nea_mean": 0.9411764705882353,
+            "winner": "NEA"
+          }
+        },
+        "verdict": "NEA_BETTER"
+      }
+    ],
+    "rows": 17
+  },
+  "reuse_root": "evaluation/runs",
+  "run_id": "project_NEA",
+  "schema_version": 1,
+  "scoring": {
+    "baseline_terminal_status_counts": {
+      "SCORED": 17
+    },
+    "nea_terminal_status_counts": {
+      "SCORED": 17
+    }
+  },
+  "scoring_account": {
+    "arm_chains": 17,
+    "new_or_changed_scored": 17,
+    "reused_identical": 0,
+    "t5_chains": 17,
+    "terminal_status_counts": {
+      "SCORED": 17
+    },
+    "unmapped": 0
+  },
+  "source_comparability_sha256": "f8412dd1dd62d2437f624ff6dd2455e8131596a8f170c97d854f9e71fd65c279",
+  "status": "COMPLETE",
+  "universe": {
+    "chains": 17,
+    "documents": {
+      "NEA_Arts-whole-en": {
+        "chains": 17,
+        "members": 34
+      }
+    },
+    "members": 34
+  }
+}

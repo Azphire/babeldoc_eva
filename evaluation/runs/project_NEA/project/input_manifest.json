@@ -1,0 +1,1767 @@
+{
+  "arm_id": "project_NEA",
+  "babeldoc_tree_at_prepare": "ef1ab072acbdca3055f54856b67be2252e7e7b0b",
+  "discovered_documents": 1,
+  "documents": [
+    {
+      "arm_id": "project_NEA",
+      "artifact_identity_status": "FROZEN_AT_PREPARE",
+      "decision_counts": {
+        "drop_caps": 1,
+        "page_kinds": 24,
+        "terms": 37
+      },
+      "decision_match_status": "MATCH",
+      "decisions": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decisions_path": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decisions_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "derived_work_source_pdf": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/input.pdf",
+      "direction": "en-zh",
+      "hitl_applied_decisions_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "input_files": [
+        {
+          "bytes": 5294257,
+          "format": "pdf",
+          "page_sizes": [
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ]
+          ],
+          "pages": 24,
+          "path": "examples/ci/NEA_Arts-whole-en.pdf",
+          "readable": true,
+          "rotations": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9"
+        },
+        {
+          "bytes": 5671730,
+          "format": "pdf",
+          "page_sizes": [
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ]
+          ],
+          "pages": 24,
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/NEA_Arts-whole-en.no_watermark.zh.mono.pdf",
+          "readable": true,
+          "rotations": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha256": "46c0ada68f60e1f89b8cbf2322bad0b3f694f5230ae774b9670d375acd5c0d9e"
+        },
+        {
+          "bytes": 5867,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/article_context.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "249d3b57b2542d22cfd515195602dd577288a4d1bd14512e58b2f2650aa19371"
+        },
+        {
+          "bytes": 470,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/article_flow.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "ac5dd5702c1dc224c463eac430c098d9553abafae1f99fdc0cd8ab5b3bda12bb"
+        },
+        {
+          "bytes": 190862,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/article_ir.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "e00e15153e76cc31a63ac6b70da85e6c5a5792279de0263fabfdd5bdbc7e1569"
+        },
+        {
+          "bytes": 25139,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/article_map.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "fc1ea44662cb02f9ef24233979294d0b3da2a95ac3e07eafa1437cbb87023396"
+        },
+        {
+          "bytes": 8461,
+          "error": null,
+          "format": "csv",
+          "outer_type": "csv",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/auto_extractor_glossary.csv",
+          "readable": true,
+          "rows": 441,
+          "sha256": "b800187755dce5d11d73e62936d858385b81ef922978f1707b3be6a229c6ee55"
+        },
+        {
+          "bytes": 261696,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/chain_report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "b5ef0038d4f99278f62799ce96ed910785421fc64a0bd13105beb094bbb78979"
+        },
+        {
+          "bytes": 265132,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/chain_translation.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "93e45df6921828ee1151027926f0ef511acb7a022d2a1f1ae238e85b0f5a1386"
+        },
+        {
+          "bytes": 142605,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/demo_coverage.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "808089e053eb373dbccf1b129dd07338bf60a30255f6d9e3a8e8d3feb5d80782"
+        },
+        {
+          "bytes": 648,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/display_glyph.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "3102b8d415e98947aecf019f3f9ff2297706366a526a1a5cb1500694fbb25b59"
+        },
+        {
+          "bytes": 1798,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/drop_cap.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "45143298c2d5201128c8950d0e48bf56c16f26725c5ea8cb39488146def4f54f"
+        },
+        {
+          "bytes": 1307,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/drop_cap_apply.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "cc99dfd36ce500f1f93a59921928b099e8ad449443b3c96f21942865d8e02364"
+        },
+        {
+          "bytes": 2558,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/drop_cap_intent.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "8b96c44c9c7d2108cec1871fbc19b1ea68853dd1b975af041d5ceeb2c313710c"
+        },
+        {
+          "bytes": 2841,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/drop_cap_render.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "617a996faf86c4f6b53890ae553f16cb0a2c872194db694cf119b336046e7a85"
+        },
+        {
+          "bytes": 398,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/duplicate_ink.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "3697da99cd6d6b7ba0e6cf75e8f740b5e3136f7b41374a7326ae696462562dac"
+        },
+        {
+          "bytes": 225278,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/element_classification.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "3f08b66aa6b4d30bf4562723bbded9e668d6c3e283f5c603f1093119320aba0c"
+        },
+        {
+          "bytes": 5457,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/fragment_stitch.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "9f168b390cb1089336feddebffa8032677faa4ae0f712f1f7168c1ae0cdc1ad3"
+        },
+        {
+          "bytes": 1662,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/furniture.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "098d763e2a24fa9705d4c88dc8086d75c679f2aac6bf870f981ae5662798a1cb"
+        },
+        {
+          "bytes": 17426,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/hitl_apply.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "58bfd80951879d21e69051443846437447e94988f7ffd50d40d99a1c156a6080"
+        },
+        {
+          "bytes": 215246,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/indent_policy.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "96a4fe473de855f0a5dcc824c831b65600148464a37353709d7a0d3a9b3866a7"
+        },
+        {
+          "bytes": 5487164,
+          "format": "pdf",
+          "page_sizes": [
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ]
+          ],
+          "pages": 24,
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/input.pdf",
+          "readable": true,
+          "rotations": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha256": "f0138671891d87219daefe9566f95aa1e9d2010de80f6170b4d96946fe4d7b25"
+        },
+        {
+          "bytes": 46023,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/issues.after.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "99b6a2266b741cb6f50fb4de84b031736bc02a92f9c8d27128c97ae75b359338"
+        },
+        {
+          "bytes": 45851,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/issues.before.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "49948bed28c1ae306afcd7171d570cfce3f77386d20a8f6559d8d1780f09d736"
+        },
+        {
+          "bytes": 120082,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/layout_report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "97999b6d875ae8c35149a3a7cfb235c2b53b573c2cea8ac13302f1b5336217f0"
+        },
+        {
+          "bytes": 658520,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/line_split.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "6cb11048420be00e4a41502a750fceda6ac2e0a901504a2beffb0cee28c842e1"
+        },
+        {
+          "bytes": 1921,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/magazine_config_manifest.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "e07d78ad9e454f935df04da36413d20b330aefaedbf2d0c0c8ef858088e98109"
+        },
+        {
+          "bytes": 13186,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/minimal_run.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "1b3cbb108cc58bf49459dccd2be4b0a39e4668b2405868ec7b72fc374cfceac7"
+        },
+        {
+          "bytes": 36548,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/NEA_Arts-whole-en.review.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "e9701dfa2c14203ac3682a67fa4b9597a8f49777345772f11f478da4a5dd9452"
+        },
+        {
+          "bytes": 52149,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/page_classify.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "8e15b7e93a989165de784cb4022eef7457ba4d2e74222c000c63bba72cc248f5"
+        },
+        {
+          "bytes": 295,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/paren_dedup.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "7f0c7db3535062376dba976764991a244112730f899346a286aed6840910c405"
+        },
+        {
+          "bytes": 616,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/prompts.manifest.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "bfa062f86b76cf012595e576640eaf483844d210d5133a34a974d9cf8a5421fe"
+        },
+        {
+          "bytes": 31971,
+          "error": null,
+          "format": "jsonl",
+          "outer_type": "jsonl",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/repair_decisions.jsonl",
+          "readable": true,
+          "rows": 3,
+          "sha256": "1dfb0a8547d5cae8cbd908ba6098c4a232971cf7c64da788f3451c04573b751c"
+        },
+        {
+          "bytes": 409,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/short_unit.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "bf025b8893de70b139a2de1ab616f0ad43688891975e85f830379d256f189f70"
+        },
+        {
+          "bytes": 8901,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/source_audit.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "07b3bdd52a4c37d796a2ebac60e8ba62699013b712803306010dc58adc189ae9"
+        },
+        {
+          "bytes": 388,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/span_merge.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "a994bc9538d27676e99384944158bf5ff2177463e07421603ac4b18cf5e3392a"
+        },
+        {
+          "bytes": 16793,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/tail_fill.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "8f871eb42ad83ccd0a656ab4bd1b35458638353a8b776c638b653fd4a9c6889f"
+        },
+        {
+          "bytes": 60632956,
+          "format": "pdf",
+          "page_sizes": [
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ]
+          ],
+          "pages": 24,
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/temp_subset_input_mono.pdf",
+          "readable": true,
+          "rotations": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha256": "08364a7432981e3d9739a72c47b378cdf506f708d33cd5d25bfc9ea573778e0b"
+        },
+        {
+          "bytes": 7489861,
+          "format": "pdf",
+          "page_sizes": [
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ]
+          ],
+          "pages": 24,
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/temp_subset_output_mono.pdf",
+          "readable": true,
+          "rotations": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha256": "a9464d59f58814cd18173d39669aff329a5d253e76a5a3413dd9dc7ff9e295da"
+        },
+        {
+          "bytes": 27563,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/term_enforce.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "3715157371b0f056f7d4bbecdddebd54fec7920ad8acd242f9a8394ae122dd71"
+        },
+        {
+          "bytes": 19334,
+          "error": null,
+          "format": "json",
+          "outer_type": "array",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/term_extractor_freq.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "a5352bafed0a6ad3f75f6011e6f1b5089066c1d0c02451c0d7be92267525c9eb"
+        },
+        {
+          "bytes": 174031,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/term_extractor_tracking.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "34a9a43cd38b387ead4795497d6ed398e5de887b2f08fed34adc57743f3b4319"
+        },
+        {
+          "bytes": 9423,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/termination.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "a2a16bd86e58e0628171e52d316bcc3239c33f22b8d6adac6988561de8fe8c54"
+        },
+        {
+          "bytes": 18197,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/title_typeset.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "900cd6d67e60c7d2bbdcc891d4778a930fb6cc76c40b8c76e2218402199e0c83"
+        },
+        {
+          "bytes": 1435461,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/translate_tracking.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "d62d56306377a518ea5c4c43568b36952d9fdf2f45dda547df03b5c48bee1879"
+        },
+        {
+          "bytes": 619,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/word_fit.report.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "abe570448053b24ee4d1ee1ab41a4fabd4b20c4865c93679b69d0aba2a1b35e9"
+        },
+        {
+          "bytes": 3576,
+          "error": null,
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+          "readable": true,
+          "rows": null,
+          "sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568"
+        }
+      ],
+      "joint_success_only": true,
+      "mqm_status": "ELIGIBLE",
+      "optional_sidecars": [],
+      "run_status": {
+        "completed": true,
+        "status": "complete",
+        "translation_performed": true
+      },
+      "sample_id": "NEA_Arts-whole-en",
+      "sidecars": {
+        "article_context": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/article_context.report.json",
+          "readable": true,
+          "sha256": "249d3b57b2542d22cfd515195602dd577288a4d1bd14512e58b2f2650aa19371"
+        },
+        "article_flow": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/article_flow.report.json",
+          "readable": true,
+          "sha256": "ac5dd5702c1dc224c463eac430c098d9553abafae1f99fdc0cd8ab5b3bda12bb"
+        },
+        "article_ir": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/article_ir.json",
+          "readable": true,
+          "sha256": "e00e15153e76cc31a63ac6b70da85e6c5a5792279de0263fabfdd5bdbc7e1569"
+        },
+        "article_map": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/article_map.json",
+          "readable": true,
+          "sha256": "fc1ea44662cb02f9ef24233979294d0b3da2a95ac3e07eafa1437cbb87023396"
+        },
+        "chain": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/chain_report.json",
+          "readable": true,
+          "sha256": "b5ef0038d4f99278f62799ce96ed910785421fc64a0bd13105beb094bbb78979"
+        },
+        "chain_translation": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/chain_translation.report.json",
+          "readable": true,
+          "sha256": "93e45df6921828ee1151027926f0ef511acb7a022d2a1f1ae238e85b0f5a1386"
+        },
+        "demo_coverage": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/demo_coverage.report.json",
+          "readable": true,
+          "sha256": "808089e053eb373dbccf1b129dd07338bf60a30255f6d9e3a8e8d3feb5d80782"
+        },
+        "derived_work_source_pdf": {
+          "format": "pdf",
+          "outer_type": "bytes",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/input.pdf",
+          "readable": true,
+          "sha256": "f0138671891d87219daefe9566f95aa1e9d2010de80f6170b4d96946fe4d7b25"
+        },
+        "drop_cap": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/drop_cap.report.json",
+          "readable": true,
+          "sha256": "45143298c2d5201128c8950d0e48bf56c16f26725c5ea8cb39488146def4f54f"
+        },
+        "drop_cap_apply": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/drop_cap_apply.report.json",
+          "readable": true,
+          "sha256": "cc99dfd36ce500f1f93a59921928b099e8ad449443b3c96f21942865d8e02364"
+        },
+        "drop_cap_intent": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/drop_cap_intent.report.json",
+          "readable": true,
+          "sha256": "8b96c44c9c7d2108cec1871fbc19b1ea68853dd1b975af041d5ceeb2c313710c"
+        },
+        "drop_cap_render": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/drop_cap_render.report.json",
+          "readable": true,
+          "sha256": "617a996faf86c4f6b53890ae553f16cb0a2c872194db694cf119b336046e7a85"
+        },
+        "element_classification": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/element_classification.report.json",
+          "readable": true,
+          "sha256": "3f08b66aa6b4d30bf4562723bbded9e668d6c3e283f5c603f1093119320aba0c"
+        },
+        "hitl_apply": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/hitl_apply.report.json",
+          "readable": true,
+          "sha256": "58bfd80951879d21e69051443846437447e94988f7ffd50d40d99a1c156a6080"
+        },
+        "indent_policy": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/indent_policy.report.json",
+          "readable": true,
+          "sha256": "96a4fe473de855f0a5dcc824c831b65600148464a37353709d7a0d3a9b3866a7"
+        },
+        "issues_after": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/issues.after.json",
+          "readable": true,
+          "sha256": "99b6a2266b741cb6f50fb4de84b031736bc02a92f9c8d27128c97ae75b359338"
+        },
+        "issues_before": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/issues.before.json",
+          "readable": true,
+          "sha256": "49948bed28c1ae306afcd7171d570cfce3f77386d20a8f6559d8d1780f09d736"
+        },
+        "layout": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/layout_report.json",
+          "readable": true,
+          "sha256": "97999b6d875ae8c35149a3a7cfb235c2b53b573c2cea8ac13302f1b5336217f0"
+        },
+        "minimal_run": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/minimal_run.report.json",
+          "readable": true,
+          "sha256": "1b3cbb108cc58bf49459dccd2be4b0a39e4668b2405868ec7b72fc374cfceac7"
+        },
+        "page_classify": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/page_classify.report.json",
+          "readable": true,
+          "sha256": "8e15b7e93a989165de784cb4022eef7457ba4d2e74222c000c63bba72cc248f5"
+        },
+        "repair_decisions": {
+          "format": "jsonl",
+          "outer_type": "jsonl",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/repair_decisions.jsonl",
+          "readable": true,
+          "rows": 3,
+          "sha256": "1dfb0a8547d5cae8cbd908ba6098c4a232971cf7c64da788f3451c04573b751c"
+        },
+        "review": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/NEA_Arts-whole-en.review.json",
+          "readable": true,
+          "sha256": "e9701dfa2c14203ac3682a67fa4b9597a8f49777345772f11f478da4a5dd9452"
+        },
+        "termination": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/termination.json",
+          "readable": true,
+          "sha256": "a2a16bd86e58e0628171e52d316bcc3239c33f22b8d6adac6988561de8fe8c54"
+        },
+        "title_typeset": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/title_typeset.report.json",
+          "readable": true,
+          "sha256": "900cd6d67e60c7d2bbdcc891d4778a930fb6cc76c40b8c76e2218402199e0c83"
+        },
+        "translate_tracking": {
+          "format": "json",
+          "outer_type": "object",
+          "path": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/translate_tracking.json",
+          "readable": true,
+          "sha256": "d62d56306377a518ea5c4c43568b36952d9fdf2f45dda547df03b5c48bee1879"
+        }
+      },
+      "source_page_sizes": [
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ]
+      ],
+      "source_pages": 24,
+      "source_pdf": "examples/ci/NEA_Arts-whole-en.pdf",
+      "source_rotations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_sidecar_identity": {
+        "byte_identical": false,
+        "canonical_source_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+        "content_identity": {
+          "page_identities": [
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "9d10a22f5467b0e309dba45df017ced4c7d103a81ba540094c02f9bc19a19cd6",
+              "page": 1,
+              "render_samples_sha256": "2c3a5816e8cfd9c9da72dfca61c9271a3d4331f7821ed417ea50ba3b5551f716",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "1e9f9c8947ce5dcae13a24983e28e2e40492fbf2ee8f11e33175c0c0027bf9ab",
+              "page": 2,
+              "render_samples_sha256": "19b264932cc3801749d0b0ec764cc76dcafbf977cd61ea540da8a6a3c94d9e75",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "ea30bb4840f3044bbfbf2bf4b1ea4178b30f6ccddbf346fc3c4fc201f1dd5494",
+              "page": 3,
+              "render_samples_sha256": "1802b93ae9a6c161a2ca3801f85ec496c5e780b6c4440e155cf6dc8972bf2769",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "2a81060ee252f981e1cde9b738a7e0832d19abca5d5ac664bc1face0c9bf81e4",
+              "page": 4,
+              "render_samples_sha256": "faca75390e7d95bc3fa28132dbc3f38546e3555e7ffcd09acad79d9ac08aab1d",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "0c11550a1db7bdce79eee06753d6639f67b4423b4df491665add97f40e160c8e",
+              "page": 5,
+              "render_samples_sha256": "b1e62d800c3d5d15d9cf15542b36e4e94f74c639147761eae6257ba5b67eecc2",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "ec38672f45f6564701f326dc3be4cf2d54e46dc852d96d1719843c88d9002b33",
+              "page": 6,
+              "render_samples_sha256": "b9d6e49b33bf62d68359bfcf7fd3b59063644178ce0f0814cd1c62c571dfb754",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "282fa4db8a82c834b970cb969e511dae43def7c2bed879294c0cf464203e606b",
+              "page": 7,
+              "render_samples_sha256": "be9b3e903271481ac41be0c59234f3187756889ef0dce0b9c76adda67119b347",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "02c5e85204a289b07c4864fb5a85921490a18bea3221b34ecd4bc713fd7c055c",
+              "page": 8,
+              "render_samples_sha256": "c2bf823b17f04431fa21166f6bd8ac8f48b33c108bbb1e1e3d9121271909e2e1",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "5a17bf0530566a1810f8735bee77f9eafbb0289a9a9715ee04fa3f67b0abecce",
+              "page": 9,
+              "render_samples_sha256": "a71a97f70978e3fcdeb9adcf56d7ab98a1b07affa5985afe44efc042e37189cc",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "0b66cc4ed5d457d37278517541ac0896677627cfb035e012935a9e473ed12569",
+              "page": 10,
+              "render_samples_sha256": "cc2803d2e5340cc26f98ffbef7119212ae979823106ce68bc6aea8ab2933e20e",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "5184732556afd2aba285a30a1d5091a67494de20096e47c8908a3e4d080e52b0",
+              "page": 11,
+              "render_samples_sha256": "c0e2e28f4d433276112adce837cf0d6cebfa9c3d793373628ab465319543b515",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "1399dad12c8c7fb3798458dd7bf24b5bd718fd937af25861ee5cae11ba07c6ad",
+              "page": 12,
+              "render_samples_sha256": "d4f105742b69505c2427923428ac84932527c223028cbe47ebe5d22718249263",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "863e0f3cb5fccaf44d15ef1e22ec52429f9ed881b1fada1535fd1aec806d9940",
+              "page": 13,
+              "render_samples_sha256": "bcf1292cee5bab92e44a503866e6aef673b46aa5e5469eac50afd4c1226300d2",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "cefdfc2ab2644acaaf7158133631af1b5275249656739712818b72e54b732785",
+              "page": 14,
+              "render_samples_sha256": "ea5f1d22c3493081e07714048c50155d1df910465a0ec05e9a3ecff60a9c67b1",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "7ef640040a3243ca9ca5ed0e5207352f06776b4bfe9f04a76a65b762704bd15b",
+              "page": 15,
+              "render_samples_sha256": "38383ff1967b6c54f6c839e3f6a95c1c0848f313b62986d557c0412efa2026cb",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "4e3cb32278c7bcba74ebc7f8ce267133047d48cdb3d0173fef979216ac171654",
+              "page": 16,
+              "render_samples_sha256": "16a2863cebff8cdde4456d00faaaec9f054dd1edf9a0d70e984b435353d7bcf7",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "861009bf362e7f0b235b8a04f4128e4dc0dfeb72e7ec59b3000e098e7722ef7e",
+              "page": 17,
+              "render_samples_sha256": "8bbc8199cde5720a9b389e05f10a19dd28999ca10581591e6f9d8c19ecbe9959",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "225ffe3565ad53dc80b3b5363edb6811c48e13a41c5d1a877570bf7b00e6315a",
+              "page": 18,
+              "render_samples_sha256": "d0e375540b53ae927539537126e4909d326f48dda81cae37a54f8e9bed561f4d",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "e8199e322ab1c30df4100163bb631b08eeb10ee824b8bb5fb08645874c010cd0",
+              "page": 19,
+              "render_samples_sha256": "5f3e809385ee2fa2b5fa3753b73cfba8ae842801fdd35485335f1f7a74fcd80e",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "09fce47daf0d297360b70dc8e10ed7754c964930acfaa76ae4a8e9329a28a407",
+              "page": 20,
+              "render_samples_sha256": "f1a586b6f2e7e974d6146f3a807ba25ef98c7fde5a2186e3618ba28682008df4",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "44952e8bab60bd7ed7f3919420b1025806d3579598e3c44bde7215f46fded918",
+              "page": 21,
+              "render_samples_sha256": "6585edb73ae47c728da87d7ab61b4c0b1956148f4080a7786f790f12732c5da5",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "fd2ae240a8917ba15a277b40f1ac1b932a7a5d1a9c2a43bf71169f66103e86de",
+              "page": 22,
+              "render_samples_sha256": "74f49e8731c89232087466a1555fc32ba855b2c99e1df67e7ed7cedaf02a70bf",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "d63e7029ee3a1a061c3a54c6028d824fee99f82cf04b4851d2f93123ea26b7d5",
+              "page": 23,
+              "render_samples_sha256": "a8784dc3b19654fdb8e42df14cd34f66ffa9f2b170a1429cd0a98f42b9958d22",
+              "rotation": 0,
+              "width": 612.0
+            },
+            {
+              "height": 792.0,
+              "normalized_text_sha256": "f969a3f0949369faea5c60f6da2063a97b357234d22de737bab7666d96301b2e",
+              "page": 24,
+              "render_samples_sha256": "b76e186fc74eb6e1e10c304358fb11b5337d026c36db982e63dfd56c36b631cc",
+              "rotation": 0,
+              "width": 612.0
+            }
+          ],
+          "pages": 24
+        },
+        "derived_work_source_sha256": "f0138671891d87219daefe9566f95aa1e9d2010de80f6170b4d96946fe4d7b25",
+        "gate": "PAGE_GEOMETRY_NORMALIZED_TEXT_AND_72DPI_RENDER",
+        "status": "MATCH"
+      },
+      "target_page_sizes": [
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ]
+      ],
+      "target_pages": 24,
+      "target_pdf": "examples/ci/output_NEA/NEA_Arts-whole-en/NEA_Arts-whole-en.no_watermark.zh.mono.pdf",
+      "target_rotations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "target_sha256": "46c0ada68f60e1f89b8cbf2322bad0b3f694f5230ae774b9670d375acd5c0d9e",
+      "trace_expectations": {
+        "chain": {
+          "chains": 17,
+          "members": 34
+        }
+      },
+      "tracking": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/translate_tracking.json",
+      "work_dir": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en"
+    }
+  ],
+  "excluded_documents": [],
+  "expected_documents": [
+    "NEA_Arts-whole-en"
+  ],
+  "profile": "project_nea",
+  "protected_input_root": "examples/ci/output_NEA",
+  "repository_head_at_prepare": "ece38b6f31b34682a7b3c1601efdc24fd55e4383",
+  "run_id": "project_NEA",
+  "schema_version": 1
+}

@@ -1,0 +1,17 @@
+{
+  "detector_evidence": {
+    "paragraph_refs": [
+      "p13#11",
+      "p13#12",
+      "p13#13",
+      "p13#14",
+      "p13#15"
+    ]
+  },
+  "family": "repair_residual",
+  "issue_kind": "fragment_cluster",
+  "packet_id": "NEA-RPR-2c53cc3cadbf516465f3",
+  "schema_version": 1,
+  "severity": "low",
+  "target_language": "zh"
+}

@@ -1,0 +1,13 @@
+{
+  "family": "raw_variant",
+  "packet_id": "NEA-TRM-e884024ae39cc10f92fa",
+  "prescribed_translation": "“声音健康”计划",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "Sound Health",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "国家艺术基金会长期以来一直支持将音乐与健康交织在一起的项目，包括最近的“声音健康”计划，该计划与约翰·F·肯尼迪表演艺术中心和美国国立卫生研究院合作，研究大脑如何处理音乐，并通过研究、表演和演示来探讨音乐对健康、科学和教育的影响。艺术基金会还支持了许多涉及音乐与健康结果的研究项目，包括佛罗里达大学的一项研究，该研究评估了专业音乐家在急救和一级创伤护理环境中表演对患者的影响。通过国家艺术基金会创意力量合作伙伴关系，研究还对经历轻度创伤性脑损伤和其他心理健康状况的现役军人进行音乐疗法的效果进行了研究。"
+  ],
+  "target_language": "zh"
+}

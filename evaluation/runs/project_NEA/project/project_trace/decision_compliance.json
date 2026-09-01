@@ -1,0 +1,1089 @@
+{
+  "arm": "project_NEA",
+  "documents": [
+    {
+      "decision_match_status": "MATCH",
+      "decision_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "document_id": "NEA_Arts-whole-en",
+      "eligible_occurrence_decisions": 37,
+      "hitl_decisions_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "rates": {
+        "decision_delivery": 1.0,
+        "final_strict": 0.4864864864864865,
+        "raw_strict": 0.43243243243243246
+      },
+      "rows": [
+        {
+          "actual_applied_target": "《NEA艺术》",
+          "authority": "root_decisions",
+          "current_expected_target": "《NEA艺术》",
+          "decision_present": true,
+          "final_match_count": 2,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 2,
+          "raw_candidates": [
+            "无论我们是在谈论个体还是社区，无论是身体上还是情感上，我们都知道艺术在整个疗愈过程中扮演着重要角色。在本期《NEA艺术》中，我们期待分享美国国家艺术基金会促进我们国家健康和福祉的多种方式。",
+            "国家艺术基金会工作人员"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 0,
+          "source": "NEA Arts",
+          "source_occurrences": 2,
+          "source_pages": [
+            2
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:001",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "美国国家艺术基金会",
+          "authority": "root_decisions",
+          "current_expected_target": "美国国家艺术基金会",
+          "decision_present": true,
+          "final_match_count": 12,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 15,
+          "raw_candidates": [
+            "<style id='1'>美国国家艺术基金会杂志</style>第1期，2019",
+            "为了解决这一令人不安的现象，美国国家艺术基金会于2011年启动了“创意力量”计划。该计划是国家艺术基金会、国防部和退伍军人事务部以及州和地方艺术机构之间的合作，旨在促进服役人员和退伍军人中患有PTSD、TBI及其他心理健康问题的健康与福祉。该倡议在全国各地的军事基地提供创意艺术疗法，并通过远程医疗项目为农村和偏远地区提供服务。",
+            "去年，在每个临床站点社区举行了峰会，来自当地军事基地的领导、州艺术机构的代表和地方艺术管理者聚集在一起，讨论如何最好地建立这些诊所与社区之间的联系。峰会促成了11个“社区联结”项目的创建，每个项目都针对该站点周边社区的独特需求和人群。这些项目将获得来自美国国家艺术基金会的最高50,000美元的支持，并旨在能够在其他社区中复制。",
+            "“美国国家艺术基金会在确保艺术和文化在波多黎各飓风影响后的经济和灾后恢复计划中得到代表方面发挥了关键作用，”ICP的执行董事卡洛斯·R·鲁伊斯·科尔特斯说。“这种支持帮助了艺术家和普通民众。”",
+            "<style id='1'>美国国家艺术基金会</style> {v3}SW 第 {v4}街，华盛顿特区 20506",
+            "马蒂斯曾前往美属维尔京群岛和波多黎各，协助美国国家艺术基金会在毁灭性风暴后的救援工作。这是艺术基金会长期以来应对自然和人为灾害的历史的一部分，并利用艺术促进社区创伤后的康复。例如，在1995年俄克拉荷马城爆炸案后，美国国家艺术基金会主导了设计研讨会，以创建一个纪念碑，纪念在袭击中遇难的168名男女和儿童。在2005年哈维飓风、丽塔飓风和威尔玛飓风之后，艺术基金会投资了70万美元，以支持墨西哥湾沿岸的情感和身体恢复。而在2017年，该机构向佛罗里达州和德克萨斯州的州艺术机构",
+            "在美国国家艺术基金会，我们相信艺术具有独特的治愈能力。我们的投资反映了这一信念：在过去十年中，艺术基金会已拨款485万美元用于治愈艺术项目，这些项目包括通过歌曲创作工作坊改善老年人的认知和社交能力，以及通过创意艺术疗法减轻现役军人和退伍军人的无形创伤。",
+            "国家艺术基金会的州和地区专家ndi Mathis在2017年玛丽亚飓风和厄尔玛飓风摧毁该地区后抵达美属维尔京群岛时，发现了一片后末日的景象。路边堆满了废金属，许多建筑物的屋顶被掀掉，暴露在天空之下。",
+            "在玛丽亚飓风之后，美国国家艺术基金会开展了一项多方位的救助工作，为受影响的州艺术机构——波多黎各文化研究所（ICP）和维尔京群岛艺术委员会——提供紧急资金进行再拨款，并作为联邦自然与文化资源恢复支持职能（NCRRSF）的成员机构，与其他联邦机构（如联邦紧急事务管理局（FEMA）和内政部）协调合作，帮助解决艺术和文化领域的恢复问题。作为NEA在NCRRSF的代表，马蒂斯多次前往美属维尔京群岛和波多黎各，而NEA历史保护官布莱恩·卢舍迄今为止已四次前往波多黎各。通过这些多种方式，艺术基金能够在需要时提供财务支持、技术和政策援助以及领导力。",
+            "问问这个问题的倡议源于俄勒冈州克拉克默斯县艺术联盟与克拉卡马斯县行为健康部门之间的合作，并得到了美国国家艺术基金会的支持。该倡议旨在应对该县自杀率的令人不安的上升，该县是俄勒冈州第三大人口县，",
+            "国家艺术基金会长期以来一直支持将音乐与健康交织在一起的项目，包括最近的“声音健康”计划，该计划与约翰·F·肯尼迪表演艺术中心和美国国立卫生研究院合作，研究大脑如何处理音乐，并通过研究、表演和演示来探讨音乐对健康、科学和教育的影响。艺术基金会还支持了许多涉及音乐与健康结果的研究项目，包括佛罗里达大学的一项研究，该研究评估了专业音乐家在急救和一级创伤护理环境中表演对患者的影响。通过国家艺术基金会创意力量合作伙伴关系，研究还对经历轻度创伤性脑损伤和其他心理健康状况的现役军人进行音乐疗法的效果进行了研究。",
+            "该机构还通过其拨款支持音乐与健康项目，例如南达科他州苏福尔斯的“音乐即良药”项目。南达科他交响乐团（SDSO）与阿维拉健康和桑福德健康合作，为患者、他们的家属和工作人员提供在医疗设施中聆听现场古典音乐的机会。该项目于2018年获得美国国家艺术基金会的“创意联结”拨款。这些拨款支持艺术与非艺术组织之间的合作伙伴关系，例如乐团与医疗设施之间的合作。",
+            "通过“街头莎士比亚”项目，该项目得到了美国国家艺术基金会的支持，组织致力于修复因种族、经济、地理和其他障碍造成的社会脱节和疏离的创伤。",
+            "我们关注位于伊利诺伊州的美国国家艺术基金会资助的雪城艺术，该机构为住院儿童提供艺术教育，给他们提供一个创造性和教育性的出口。我们还与位于马萨诸塞州阿灵顿的真实故事剧院进行交谈，该剧院通过社区讲故事来解决社会和健康问题，例如阿片类药物成瘾。",
+            "玛丽·安妮·卡特 代理主席 美国国家艺术基金会"
+          ],
+          "raw_match_count": 14,
+          "raw_strict": 0,
+          "source": "National Endowment for the Arts",
+          "source_occurrences": 16,
+          "source_pages": [
+            1,
+            2,
+            4,
+            5,
+            8,
+            9,
+            12,
+            16,
+            17,
+            19,
+            24
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:002",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "美国国家艺术基金会",
+          "authority": "root_decisions",
+          "current_expected_target": "美国国家艺术基金会",
+          "decision_present": true,
+          "final_match_count": 12,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 9,
+          "raw_candidates": [
+            "无论我们是在谈论个体还是社区，无论是身体上还是情感上，我们都知道艺术在整个疗愈过程中扮演着重要角色。在本期《NEA艺术》中，我们期待分享美国国家艺术基金会促进我们国家健康和福祉的多种方式。",
+            "国家艺术基金会长期以来一直相信艺术对心理和身体健康的影响力，而“问出那个问题”远非第一个获得支持的以疗愈为导向的项目。美国国家艺术基金会赞助广泛的研究，专注于艺术与健康的交汇点，例如，支持莱斯大学、德雷克塞尔大学、乔治梅森大学、范德比尔特大学及其他领先大学的研究实验室。国家艺术基金会创意力量计划还通过全国各地的创意艺术疗法诊所帮助受伤和受到创伤的军人。",
+            "他表示：“为了使城乡交流有效，我们必须让城市的人走出城市，让乡村的人走出乡村，并将他们带到同一个地方。”他指出，正是美国国家艺术基金会的资金支持使得剧院能够在制作中增加旅行元素。“我们知道，我们必须实际将人们聚集在一起。”",
+            "马蒂斯曾前往美属维尔京群岛和波多黎各，协助美国国家艺术基金会在毁灭性风暴后的救援工作。这是艺术基金会长期以来应对自然和人为灾害的历史的一部分，并利用艺术促进社区创伤后的康复。例如，在1995年俄克拉荷马城爆炸案后，美国国家艺术基金会主导了设计研讨会，以创建一个纪念碑，纪念在袭击中遇难的168名男女和儿童。在2005年哈维飓风、丽塔飓风和威尔玛飓风之后，艺术基金会投资了70万美元，以支持墨西哥湾沿岸的情感和身体恢复。而在2017年，该机构向佛罗里达州和德克萨斯州的州艺术机构",
+            "在美国国家艺术基金会，我们相信艺术具有独特的治愈能力。我们的投资反映了这一信念：在过去十年中，艺术基金会已拨款485万美元用于治愈艺术项目，这些项目包括通过歌曲创作工作坊改善老年人的认知和社交能力，以及通过创意艺术疗法减轻现役军人和退伍军人的无形创伤。",
+            "在玛丽亚飓风之后，美国国家艺术基金会开展了一项多方位的救助工作，为受影响的州艺术机构——波多黎各文化研究所（ICP）和维尔京群岛艺术委员会——提供紧急资金进行再拨款，并作为联邦自然与文化资源恢复支持职能（NCRRSF）的成员机构，与其他联邦机构（如联邦紧急事务管理局（FEMA）和内政部）协调合作，帮助解决艺术和文化领域的恢复问题。作为NEA在NCRRSF的代表，马蒂斯多次前往美属维尔京群岛和波多黎各，而NEA历史保护官布莱恩·卢舍迄今为止已四次前往波多黎各。通过这些多种方式，艺术基金能够在需要时提供财务支持、技术和政策援助以及领导力。",
+            "国家艺术基金会长期以来一直支持将音乐与健康交织在一起的项目，包括最近的“声音健康”计划，该计划与约翰·F·肯尼迪表演艺术中心和美国国立卫生研究院合作，研究大脑如何处理音乐，并通过研究、表演和演示来探讨音乐对健康、科学和教育的影响。艺术基金会还支持了许多涉及音乐与健康结果的研究项目，包括佛罗里达大学的一项研究，该研究评估了专业音乐家在急救和一级创伤护理环境中表演对患者的影响。通过国家艺术基金会创意力量合作伙伴关系，研究还对经历轻度创伤性脑损伤和其他心理健康状况的现役军人进行音乐疗法的效果进行了研究。",
+            "在另一个跨机构合作的例子中，卫生与公共服务部的代表联系了美国国家艺术基金会，寻求关于波多黎各一项行为健康运动中文化方面的建议，以应对飓风后酗酒、药物滥用、抑郁和自杀率的上升。马蒂斯将波多黎各文化研究所与该项目联系起来，在国家艺术基金会的支持下，波多黎各文化研究所雇佣了女性艺术集体莫里维维，与卡塔尼奥的居民共同创作了一幅壁画。卡塔尼奥是一个自飓风以来遭受高药物滥用和自杀率的社区。",
+            "在这个项目中，莎士比亚节与总部位于圣路易斯的城市更新组织超越住房合作。该项目得到了美国国家艺术基金会的“创意联结”资助，这是一项专门旨在支持非营利艺术组织与非艺术合作伙伴共同开展项目的资助计划。"
+          ],
+          "raw_match_count": 9,
+          "raw_strict": 0,
+          "source": "Arts Endowment",
+          "source_occurrences": 10,
+          "source_pages": [
+            2,
+            8,
+            10,
+            13,
+            16,
+            21,
+            23
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:003",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "国家艺术委员会",
+          "authority": "root_decisions",
+          "current_expected_target": "国家艺术委员会",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "国家艺术委员会"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "National Council on the Arts",
+          "source_occurrences": 1,
+          "source_pages": [
+            2
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:004",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "“创意力量”计划",
+          "authority": "root_decisions",
+          "current_expected_target": "“创意力量”计划",
+          "decision_present": true,
+          "final_match_count": 6,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 13,
+          "raw_candidates": [
+            "<style id='1'>疗愈之选</style>《创意力量》社区连接项目的回顾 由丽贝卡·萨顿撰写",
+            "创意力量的社区连接项目概览",
+            "为了解决这一令人不安的现象，美国国家艺术基金会于2011年启动了“创意力量”计划。该计划是国家艺术基金会、国防部和退伍军人事务部以及州和地方艺术机构之间的合作，旨在促进服役人员和退伍军人中患有PTSD、TBI及其他心理健康问题的健康与福祉。该倡议在全国各地的军事基地提供创意艺术疗法，并通过远程医疗项目为农村和偏远地区提供服务。",
+            "现在，回响之乐与彭德尔顿营的无畏精神中心合作，正在通过“社区联结”项目帮助复制丹利一家成功的故事，作为“创意力量”计划的一部分。",
+            "国家艺术基金会长期以来一直相信艺术对心理和身体健康的影响力，而“问出那个问题”远非第一个获得支持的以疗愈为导向的项目。美国国家艺术基金会赞助广泛的研究，专注于艺术与健康的交汇点，例如，支持莱斯大学、德雷克塞尔大学、乔治梅森大学、范德比尔特大学及其他领先大学的研究实验室。国家艺术基金会创意力量计划还通过全国各地的创意艺术疗法诊所帮助受伤和受到创伤的军人。",
+            "活动包括鼓圈、儿童和成人的艺术创作活动，以及六个参与艺术组织的信息，所有组织均出席。来自彭德尔顿营无畏精神中心的“创意力量”音乐治疗项目的患者和恒久之声乐队的退伍军人齐聚一堂进行表演，许多人还与观众分享了他们个人旅程的故事。",
+            "对于“创意力量”计划的音乐治疗师丽贝卡·沃德鲁伊尔来说，Tourtelot的经历表明了这些咖啡馆在临床到社区连续服务体系中为何如此重要。沃德鲁伊尔曾在彭德尔顿营的无畏精神中心工作，",
+            "关于封面：这是在维尔京群岛的面具制作项目中创作的面具之一，该项目帮助了那些因最近的飓风而受到创伤的人。该项目基于国家艺术基金会创意力量计划开发的类似项目。照片由威廉·斯特尔泽拍摄，圣约翰艺术与文化长期恢复小组提供。",
+            "通过“社区联结”项目，“创意力量”计划正在建立临床场所周边社区的艺术组织网络，使患者在治疗后能够继续参与艺术活动，以确保顺利过渡回到平民生活。这些网络还将为未接受临床治疗的现役军人和退伍军人提供选择，<style id='1'>但他们将从与艺术的实践体验中受益</style>。",
+            "丹利一家都很感激通过“创意力量”计划，他们能够像杰森所说的那样，“回馈社会”，并给予他人他们曾经拥有的成功机会。克里斯蒂娜说：“如果你没有前进所需的东西，世界会很可怕。知道这一切都存在，并且无论如何人们都爱你——这就是我们想要做的。”",
+            "在维尔京群岛的面具制作项目中创作的一只面具，帮助了那些受到近期飓风创伤的人们。该项目基于国家艺术基金会创意力量计划开发的类似项目。照片由威廉·斯特尔泽，圣约翰艺术与文化长期恢复小组提供。",
+            "<style id='1'>在她第一次访问维尔京群岛时，</style>马蒂斯与一群当地艺术家和艺术管理者会面，讨论了国家艺术基金会创意力量计划，该计划为经历创伤后应激障碍和创伤性脑损伤的现役军人和退伍军人提供创意艺术疗法。她表示，创意力量的面具制作项目邀请患者创造表达他们感受、记忆和身份的面具，这与维尔京群岛的群体产生了共鸣，因此他们在圣约翰开发了自己的面具制作项目。",
+            "国家艺术基金会长期以来一直支持将音乐与健康交织在一起的项目，包括最近的“声音健康”计划，该计划与约翰·F·肯尼迪表演艺术中心和美国国立卫生研究院合作，研究大脑如何处理音乐，并通过研究、表演和演示来探讨音乐对健康、科学和教育的影响。艺术基金会还支持了许多涉及音乐与健康结果的研究项目，包括佛罗里达大学的一项研究，该研究评估了专业音乐家在急救和一级创伤护理环境中表演对患者的影响。通过国家艺术基金会创意力量合作伙伴关系，研究还对经历轻度创伤性脑损伤和其他心理健康状况的现役军人进行音乐疗法的效果进行了研究。"
+          ],
+          "raw_match_count": 5,
+          "raw_strict": 0,
+          "source": "Creative Forces",
+          "source_occurrences": 15,
+          "source_pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            13,
+            16
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:005",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "“社区联结”项目",
+          "authority": "root_decisions",
+          "current_expected_target": "“社区联结”项目",
+          "decision_present": true,
+          "final_match_count": 5,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 8,
+          "raw_candidates": [
+            "<style id='1'>疗愈之选</style>《创意力量》社区连接项目的回顾 由丽贝卡·萨顿撰写",
+            "创意力量的社区连接项目概览",
+            "现在，回响之乐与彭德尔顿营的无畏精神中心合作，正在通过“社区联结”项目帮助复制丹利一家成功的故事，作为“创意力量”计划的一部分。",
+            "去年，在每个临床站点社区举行了峰会，来自当地军事基地的领导、州艺术机构的代表和地方艺术管理者聚集在一起，讨论如何最好地建立这些诊所与社区之间的联系。峰会促成了11个“社区联结”项目的创建，每个项目都针对该站点周边社区的独特需求和人群。这些项目将获得来自美国国家艺术基金会的最高50,000美元的支持，并旨在能够在其他社区中复制。",
+            "这些项目的范围各不相同。例如，在科罗拉多，艺术家将接受培训，学习如何有效、负责任和富有同情心地与军事人群合作，同时还将向军事健康从业者教授艺术参与对患者的价值。在一个网站上，将维护经过培训的艺术家、艺术组织和军事服务提供者的公共目录。在北卡罗来纳，“社区联结”项目将为军事社区提供开放的工作室时间，并举办参与者作品的巡回展览。",
+            "回响之乐正在领导加利福尼亚项目，与他们在峰会上联系的其他五个组织合作：战斗艺术、退伍军人艺术、我们都这么说、退伍军人社区连接和圣地亚哥退伍军人联盟。在彭德尔顿营的无畏精神中心的支持下，丹利一家担任顾问，每个组织将举办一个弹出式社区创意艺术咖啡馆，该咖啡馆将在圣地亚哥县的不同地点举行。",
+            "并在开发“社区联结”项目中发挥了重要作用。她说：“对于创伤性脑损伤和创伤后应激障碍，很多人会感到内疚和羞愧。但通过表演，这些不再吞噬他们的身份。这不再是一个秘密。你不必为此感到羞愧。观众支持服务成员通过创意表达他们的故事。”",
+            "通过“社区联结”项目，“创意力量”计划正在建立临床场所周边社区的艺术组织网络，使患者在治疗后能够继续参与艺术活动，以确保顺利过渡回到平民生活。这些网络还将为未接受临床治疗的现役军人和退伍军人提供选择，<style id='1'>但他们将从与艺术的实践体验中受益</style>。"
+          ],
+          "raw_match_count": 5,
+          "raw_strict": 0,
+          "source": "Community Connections",
+          "source_occurrences": 8,
+          "source_pages": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:006",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "临床到社区连续服务体系",
+          "authority": "root_decisions",
+          "current_expected_target": "临床到社区连续服务体系",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "对于“创意力量”计划的音乐治疗师丽贝卡·沃德鲁伊尔来说，Tourtelot的经历表明了这些咖啡馆在临床到社区连续服务体系中为何如此重要。沃德鲁伊尔曾在彭德尔顿营的无畏精神中心工作，"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "clinic-to-community continuum",
+          "source_occurrences": 1,
+          "source_pages": [
+            6
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:007",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "创意艺术疗法",
+          "authority": "root_decisions",
+          "current_expected_target": "创意艺术疗法",
+          "decision_present": true,
+          "final_match_count": 3,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 3,
+          "raw_candidates": [
+            "国家艺术基金会长期以来一直相信艺术对心理和身体健康的影响力，而“问出那个问题”远非第一个获得支持的以疗愈为导向的项目。美国国家艺术基金会赞助广泛的研究，专注于艺术与健康的交汇点，例如，支持莱斯大学、德雷克塞尔大学、乔治梅森大学、范德比尔特大学及其他领先大学的研究实验室。国家艺术基金会创意力量计划还通过全国各地的创意艺术疗法诊所帮助受伤和受到创伤的军人。",
+            "在美国国家艺术基金会，我们相信艺术具有独特的治愈能力。我们的投资反映了这一信念：在过去十年中，艺术基金会已拨款485万美元用于治愈艺术项目，这些项目包括通过歌曲创作工作坊改善老年人的认知和社交能力，以及通过创意艺术疗法减轻现役军人和退伍军人的无形创伤。",
+            "<style id='1'>在她第一次访问维尔京群岛时，</style>马蒂斯与一群当地艺术家和艺术管理者会面，讨论了国家艺术基金会创意力量计划，该计划为经历创伤后应激障碍和创伤性脑损伤的现役军人和退伍军人提供创意艺术疗法。她表示，创意力量的面具制作项目邀请患者创造表达他们感受、记忆和身份的面具，这与维尔京群岛的群体产生了共鸣，因此他们在圣约翰开发了自己的面具制作项目。"
+          ],
+          "raw_match_count": 3,
+          "raw_strict": 1,
+          "source": "creative arts therapy",
+          "source_occurrences": 3,
+          "source_pages": [
+            2,
+            9,
+            13
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:008",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "创伤后应激障碍",
+          "authority": "root_decisions",
+          "current_expected_target": "创伤后应激障碍",
+          "decision_present": true,
+          "final_match_count": 4,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 2,
+          "raw_candidates": [
+            "当退役海军军医杰森·丹利完成在伊拉克和阿富汗的服役时，他回忆道：“我真的很难找到自己的位置，因为我几乎无法再与任何人产生共鸣。”他说：“这让我感到非常孤立。我就像是自我爆炸了一样。”他被诊断为创伤后应激障碍（PTSD）",
+            "<style id='1'>在她第一次访问维尔京群岛时，</style>马蒂斯与一群当地艺术家和艺术管理者会面，讨论了国家艺术基金会创意力量计划，该计划为经历创伤后应激障碍和创伤性脑损伤的现役军人和退伍军人提供创意艺术疗法。她表示，创意力量的面具制作项目邀请患者创造表达他们感受、记忆和身份的面具，这与维尔京群岛的群体产生了共鸣，因此他们在圣约翰开发了自己的面具制作项目。"
+          ],
+          "raw_match_count": 2,
+          "raw_strict": 1,
+          "source": "post-traumatic stress disorder",
+          "source_occurrences": 2,
+          "source_pages": [
+            3,
+            9
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:009",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "创伤性脑损伤",
+          "authority": "root_decisions",
+          "current_expected_target": "创伤性脑损伤",
+          "decision_present": true,
+          "final_match_count": 3,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 2,
+          "raw_candidates": [
+            "对于“创意力量”计划的音乐治疗师丽贝卡·沃德鲁伊尔来说，Tourtelot的经历表明了这些咖啡馆在临床到社区连续服务体系中为何如此重要。沃德鲁伊尔曾在彭德尔顿营的无畏精神中心工作，",
+            "国家艺术基金会长期以来一直支持将音乐与健康交织在一起的项目，包括最近的“声音健康”计划，该计划与约翰·F·肯尼迪表演艺术中心和美国国立卫生研究院合作，研究大脑如何处理音乐，并通过研究、表演和演示来探讨音乐对健康、科学和教育的影响。艺术基金会还支持了许多涉及音乐与健康结果的研究项目，包括佛罗里达大学的一项研究，该研究评估了专业音乐家在急救和一级创伤护理环境中表演对患者的影响。通过国家艺术基金会创意力量合作伙伴关系，研究还对经历轻度创伤性脑损伤和其他心理健康状况的现役军人进行音乐疗法的效果进行了研究。"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 0,
+          "source": "traumatic brain injury",
+          "source_occurrences": 3,
+          "source_pages": [
+            3,
+            6,
+            16
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:010",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "回响之乐",
+          "authority": "root_decisions",
+          "current_expected_target": "回响之乐",
+          "decision_present": true,
+          "final_match_count": 4,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 4,
+          "raw_candidates": [
+            "通过杰森的音乐治疗师的推荐，这对夫妇发现了回响之乐的休闲音乐项目，该项目还为经历过创伤的服役人员和退伍军人提供音乐治疗。通过参与该组织的恒久之声乐队，杰森找到了一个持续的情感宣泄渠道，以及他在服役期间非常渴望的友谊。这最终为他打开了一个超越伤痛和服役的更大世界，他继续独自创作和录制音乐，并与孩子们一起创作。",
+            "现在，回响之乐与彭德尔顿营的无畏精神中心合作，正在通过“社区联结”项目帮助复制丹利一家成功的故事，作为“创意力量”计划的一部分。",
+            "回响之乐正在领导加利福尼亚项目，与他们在峰会上联系的其他五个组织合作：战斗艺术、退伍军人艺术、我们都这么说、退伍军人社区连接和圣地亚哥退伍军人联盟。在彭德尔顿营的无畏精神中心的支持下，丹利一家担任顾问，每个组织将举办一个弹出式社区创意艺术咖啡馆，该咖啡馆将在圣地亚哥县的不同地点举行。",
+            "“在音乐{v1}治疗{v2}中，我们总是关注如何为某人创造一个安全的空间来表达自己，”回响之乐的执行董事芭芭拉·鲁尔说。“如果他们在治疗期间与艺术建立联系，那么这就是与社区的连接，他们可以继续努力表达自己、放下负担并感到安全。这将安全的空间扩展到社区中。”"
+          ],
+          "raw_match_count": 4,
+          "raw_strict": 1,
+          "source": "Resounding Joy",
+          "source_occurrences": 4,
+          "source_pages": [
+            4,
+            5
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:011",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "恒久之声",
+          "authority": "root_decisions",
+          "current_expected_target": "恒久之声",
+          "decision_present": true,
+          "final_match_count": 2,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 2,
+          "raw_candidates": [
+            "通过杰森的音乐治疗师的推荐，这对夫妇发现了回响之乐的休闲音乐项目，该项目还为经历过创伤的服役人员和退伍军人提供音乐治疗。通过参与该组织的恒久之声乐队，杰森找到了一个持续的情感宣泄渠道，以及他在服役期间非常渴望的友谊。这最终为他打开了一个超越伤痛和服役的更大世界，他继续独自创作和录制音乐，并与孩子们一起创作。",
+            "活动包括鼓圈、儿童和成人的艺术创作活动，以及六个参与艺术组织的信息，所有组织均出席。来自彭德尔顿营无畏精神中心的“创意力量”音乐治疗项目的患者和恒久之声乐队的退伍军人齐聚一堂进行表演，许多人还与观众分享了他们个人旅程的故事。"
+          ],
+          "raw_match_count": 2,
+          "raw_strict": 1,
+          "source": "Semper Sound",
+          "source_occurrences": 2,
+          "source_pages": [
+            4,
+            5
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:012",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "全国艺术备灾与应急响应联盟",
+          "authority": "root_decisions",
+          "current_expected_target": "全国艺术备灾与应急响应联盟",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "提供了紧急资金，以重新拨款给受到哈维飓风和艾尔玛飓风影响的艺术家和组织。国家艺术基金会还参与了帮助艺术机构准备和应对紧急情况的联盟的指导委员会，包括全国艺术备灾与应急响应联盟（NCAPER）和国家遗产应急工作组（HENTF）。"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "National Coalition for Arts Preparedness and Emergency Response",
+          "source_occurrences": 1,
+          "source_pages": [
+            8
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:013",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "国家遗产应急工作组",
+          "authority": "root_decisions",
+          "current_expected_target": "国家遗产应急工作组",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "提供了紧急资金，以重新拨款给受到哈维飓风和艾尔玛飓风影响的艺术家和组织。国家艺术基金会还参与了帮助艺术机构准备和应对紧急情况的联盟的指导委员会，包括全国艺术备灾与应急响应联盟（NCAPER）和国家遗产应急工作组（HENTF）。"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Heritage Emergency National Task Force",
+          "source_occurrences": 1,
+          "source_pages": [
+            8
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:014",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "自然与文化资源恢复支持职能",
+          "authority": "root_decisions",
+          "current_expected_target": "自然与文化资源恢复支持职能",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "在玛丽亚飓风之后，美国国家艺术基金会开展了一项多方位的救助工作，为受影响的州艺术机构——波多黎各文化研究所（ICP）和维尔京群岛艺术委员会——提供紧急资金进行再拨款，并作为联邦自然与文化资源恢复支持职能（NCRRSF）的成员机构，与其他联邦机构（如联邦紧急事务管理局（FEMA）和内政部）协调合作，帮助解决艺术和文化领域的恢复问题。作为NEA在NCRRSF的代表，马蒂斯多次前往美属维尔京群岛和波多黎各，而NEA历史保护官布莱恩·卢舍迄今为止已四次前往波多黎各。通过这些多种方式，艺术基金能够在需要时提供财务支持、技术和政策援助以及领导力。"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Natural and Cultural Resources Recovery Support Function",
+          "source_occurrences": 1,
+          "source_pages": [
+            8
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:015",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "联邦紧急事务管理局",
+          "authority": "root_decisions",
+          "current_expected_target": "联邦紧急事务管理局",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "在玛丽亚飓风之后，美国国家艺术基金会开展了一项多方位的救助工作，为受影响的州艺术机构——波多黎各文化研究所（ICP）和维尔京群岛艺术委员会——提供紧急资金进行再拨款，并作为联邦自然与文化资源恢复支持职能（NCRRSF）的成员机构，与其他联邦机构（如联邦紧急事务管理局（FEMA）和内政部）协调合作，帮助解决艺术和文化领域的恢复问题。作为NEA在NCRRSF的代表，马蒂斯多次前往美属维尔京群岛和波多黎各，而NEA历史保护官布莱恩·卢舍迄今为止已四次前往波多黎各。通过这些多种方式，艺术基金能够在需要时提供财务支持、技术和政策援助以及领导力。"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Federal Emergency Management Agency",
+          "source_occurrences": 1,
+          "source_pages": [
+            8
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:016",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "“问出那个问题”",
+          "authority": "root_decisions",
+          "current_expected_target": "“问出那个问题”",
+          "decision_present": true,
+          "final_match_count": 10,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 14,
+          "raw_candidates": [
+            "问出那个问题",
+            "在纸上或屏幕上看起来可能很简单，但当以善意对痛苦中的人们说出时，它们可以改变世界并拯救生命。这是“问出那个问题”这一强大概念的核心，这是一个位于俄勒冈州的公共卫生与艺术倡议，探讨自杀这一主题，以及真诚的同情心与创造性表达的结合如何能在悲剧发生之前阻止它们。",
+            "一张自杀幸存者的照片，展出在<style id='1'>“问出那个问题”</style>展览中，部分",
+            "国家艺术基金会长期以来一直相信艺术对心理和身体健康的影响力，而“问出那个问题”远非第一个获得支持的以疗愈为导向的项目。美国国家艺术基金会赞助广泛的研究，专注于艺术与健康的交汇点，例如，支持莱斯大学、德雷克塞尔大学、乔治梅森大学、范德比尔特大学及其他领先大学的研究实验室。国家艺术基金会创意力量计划还通过全国各地的创意艺术疗法诊所帮助受伤和受到创伤的军人。",
+            "“问出那个问题”在2018年上半年开始成形，当时受委托的当地艺术家朱莉·基夫和米克·克伦肖开始采访和拍摄自愿参与该倡议的自杀未遂幸存者。到九月，结果肖像——配以与幸存者斗争相关的引述——作为一场令人惊叹的公共艺术展览的一部分展出。目标？开始关于自杀的对话，打破围绕这一话题的压倒性羞耻和恐惧，为那些痛苦的人提供鼓舞人心的生存故事，并最终鼓励社区成员彼此询问“你还好吗？”——在自杀未遂发生之前阻止它们。",
+            "从该项目的早期阶段开始，显然“问出那个问题”在克拉卡马斯县的居民中引起了共鸣。当组织者首次发布广告，征求曾经自杀未遂的志愿者参与时，回应如潮水般涌来。其中有一封来自简的信，她是一位自杀未遂的幸存者，这里为了保护她的隐私而更改了她的名字，她的经历在许多方面概括了“问出那个问题”的成功。",
+            "一张在<style id='1'>问出那个问题</style>展览中展出的照片。照片由朱莉·基夫拍摄",
+            "希望简的转变只是一个开始。“问出那个问题”正处于培养皿阶段，”安德森说。“没有国家艺术基金会的财政支持，我们无法完成这个项目，我们对此资助深表感谢。我们有很多方法可以扩展它。我们只知道这是一个重要的项目，我们的工作还没有完成。”",
+            "另一张在<style id='1'>“问出那个问题”</style>展览中展出的照片。照片由朱莉·基夫拍摄",
+            "参观者在<style id='1'>“问出那个问题”</style>展览上。照片由苏茜·安德森拍摄",
+            "“问出那个问题”不仅在克拉卡马斯县内激励着勇气，也在俄勒冈州的其他社区中产生影响，周边县市正在形成类似的跨组织联盟，从克拉卡马斯县的组织者那里收集信息和经验教训，为他们自己的“问出那个问题”项目奠定基础。一些最强有力的“问出那个问题”的大使实际上就是参与者自己：一位被特邀的幸存者最近在俄勒冈州阳光河的一次全州会议上担任主讲，支持扩大该项目的覆盖范围、广度和资金的提案。",
+            "在各地社区应对自杀的阴暗回声时，“问出那个问题”的组织者希望该项目的势头能够继续传播知识和希望给那些需要帮助的人。安德森说：“研究表明，绝大多数尝试自杀并幸存下来的人不会再次尝试，而每一个因自杀而死的人背后都有25个尝试过并活下来的人。我希望看到这个项目不仅能减少污名化，还能扩展关于幸存者的康复和韧性的讯息，让他们能够过上充满希望的生活。”",
+            "苏茜·安德森，克拉克默斯县艺术联盟的项目经理以及“问出那个问题”的组织者，回忆起该小",
+            "然而，在创建“问出那个问题”展览的过程中，组织者目睹了一种显著的演变。丹尼尔森说：“当我们在九月开幕时，她以一头漂亮的发型和一条美丽的霓虹粉色裙子出现在那里，光彩照人。” "
+          ],
+          "raw_match_count": 15,
+          "raw_strict": 0,
+          "source": "Ask the Question",
+          "source_occurrences": 20,
+          "source_pages": [
+            2,
+            12,
+            13,
+            14,
+            15
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:017",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "克拉克默斯县艺术联盟",
+          "authority": "root_decisions",
+          "current_expected_target": "克拉克默斯县艺术联盟",
+          "decision_present": true,
+          "final_match_count": 2,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 2,
+          "raw_candidates": [
+            "苏茜·安德森，克拉克默斯县艺术联盟的项目经理以及“问出那个问题”的组织者，回忆起该小",
+            "问问这个问题的倡议源于俄勒冈州克拉克默斯县艺术联盟与克拉卡马斯县行为健康部门之间的合作，并得到了美国国家艺术基金会的支持。该倡议旨在应对该县自杀率的令人不安的上升，该县是俄勒冈州第三大人口县，"
+          ],
+          "raw_match_count": 2,
+          "raw_strict": 1,
+          "source": "Clackamas County Arts Alliance",
+          "source_occurrences": 2,
+          "source_pages": [
+            12,
+            13
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:018",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "“活着走过”",
+          "authority": "root_decisions",
+          "current_expected_target": "“活着走过”",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "包括克拉卡马斯县行为健康部门健康促进协调员尼娜·丹尼尔森在内的组织者，从《活着走过》这一开创性的在线故事和图像集获得灵感，该集展示了自杀未遂幸存者的故事和图像。丹尼尔森说：“围绕自杀及那些曾尝试自杀的人的污名，阻止了人们寻求帮助和与他人建立联系。通过以《活着走过》为模型，我们希望在地方层面上对抗这一现象。”"
+          ],
+          "raw_match_count": 0,
+          "raw_strict": 0,
+          "source": "Live Through This",
+          "source_occurrences": 2,
+          "source_pages": [
+            13
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:019",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "“声音健康”计划",
+          "authority": "root_decisions",
+          "current_expected_target": "“声音健康”计划",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "国家艺术基金会长期以来一直支持将音乐与健康交织在一起的项目，包括最近的“声音健康”计划，该计划与约翰·F·肯尼迪表演艺术中心和美国国立卫生研究院合作，研究大脑如何处理音乐，并通过研究、表演和演示来探讨音乐对健康、科学和教育的影响。艺术基金会还支持了许多涉及音乐与健康结果的研究项目，包括佛罗里达大学的一项研究，该研究评估了专业音乐家在急救和一级创伤护理环境中表演对患者的影响。通过国家艺术基金会创意力量合作伙伴关系，研究还对经历轻度创伤性脑损伤和其他心理健康状况的现役军人进行音乐疗法的效果进行了研究。"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "Sound Health",
+          "source_occurrences": 1,
+          "source_pages": [
+            16
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:020",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "约翰·F·肯尼迪表演艺术中心",
+          "authority": "root_decisions",
+          "current_expected_target": "约翰·F·肯尼迪表演艺术中心",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "国家艺术基金会长期以来一直支持将音乐与健康交织在一起的项目，包括最近的“声音健康”计划，该计划与约翰·F·肯尼迪表演艺术中心和美国国立卫生研究院合作，研究大脑如何处理音乐，并通过研究、表演和演示来探讨音乐对健康、科学和教育的影响。艺术基金会还支持了许多涉及音乐与健康结果的研究项目，包括佛罗里达大学的一项研究，该研究评估了专业音乐家在急救和一级创伤护理环境中表演对患者的影响。通过国家艺术基金会创意力量合作伙伴关系，研究还对经历轻度创伤性脑损伤和其他心理健康状况的现役军人进行音乐疗法的效果进行了研究。"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "John F. Kennedy Center for Performing Arts",
+          "source_occurrences": 1,
+          "source_pages": [
+            16
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:021",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "美国国立卫生研究院",
+          "authority": "root_decisions",
+          "current_expected_target": "美国国立卫生研究院",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "国家艺术基金会长期以来一直支持将音乐与健康交织在一起的项目，包括最近的“声音健康”计划，该计划与约翰·F·肯尼迪表演艺术中心和美国国立卫生研究院合作，研究大脑如何处理音乐，并通过研究、表演和演示来探讨音乐对健康、科学和教育的影响。艺术基金会还支持了许多涉及音乐与健康结果的研究项目，包括佛罗里达大学的一项研究，该研究评估了专业音乐家在急救和一级创伤护理环境中表演对患者的影响。通过国家艺术基金会创意力量合作伙伴关系，研究还对经历轻度创伤性脑损伤和其他心理健康状况的现役军人进行音乐疗法的效果进行了研究。"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 1,
+          "source": "National Institutes of Health",
+          "source_occurrences": 1,
+          "source_pages": [
+            16
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:022",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "“音乐即良药”",
+          "authority": "root_decisions",
+          "current_expected_target": "“音乐即良药”",
+          "decision_present": true,
+          "final_match_count": 10,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 11,
+          "raw_candidates": [
+            "音乐即良药",
+            "达科他风五重奏在阿维拉和平王子退休社区演出，作为“音乐即良药”的回忆计划的一部分。",
+            "为了衡量这些效果，南达科他交响乐团正在进行一项研究，跟踪阿维拉行为健康中心患者在“音乐即良药”演出前后的情绪变化。范德布拉克表示，他在该行为健康设施主持每月的“音乐即良药”演出，这个项目对他所见的患者尤其具有影响力，他们正在应对各种心理健康问题。",
+            "达科他弦乐四重奏（金斗淑、玛格达莱娜·莫泽列夫斯卡、曹佳和林怡君）的排练，定期在南达科他交响乐团的“音乐即良药”项目中于医疗机构演出。",
+            "对于那些将这种体验带给患者及其家人的表演者来说，“音乐即良药”同样令人感到回报。凯瑟说：“他们不断寻找与{v1}他们{v2}接受音乐训练的方式不同的体验音乐的方法。这是他们的全职工作；有时很容易忘记这种感觉。这些患者不断提醒他们音乐如何能够打动人心。”",
+            "南达科他交响乐团首席中提琴演奏家林怡君参与了“音乐即良药”项目，她表示：“我觉得我在帮助{v1}患者{v2}，尽管我只是演奏音乐。我们为他们提供了几分钟的宁静，他们可以放下戒备。”她说：“让我印象最深刻的是，当音乐开始时，人们的面孔开始变得柔和。他们开始专注于音乐，而不是自己的问题。”",
+            "最终，“音乐即良药”放大了音乐的治愈力量，以及它将来自不同背景的人们聚集在一起并提供共同体验的能力。凯瑟说：“这真的成为了一项社区努力。我们都有相同的最终目标。我们希望人们感到良好，希望人们快乐，希望每个人都能对自己的感受进行对话。乐团、医生、患者——这是一个希望改善我们手头情况的社区。”",
+            "南达科他交响乐团首席中提琴演奏家林怡君，曾参与“音乐即良药”项目。",
+            "该机构还通过其拨款支持音乐与健康项目，例如南达科他州苏福尔斯的“音乐即良药”项目。南达科他交响乐团（SDSO）与阿维拉健康和桑福德健康合作，为患者、他们的家属和工作人员提供在医疗设施中聆听现场古典音乐的机会。该项目于2018年获得美国国家艺术基金会的“创意联结”拨款。这些拨款支持艺术与非艺术组织之间的合作伙伴关系，例如乐团与医疗设施之间的合作。",
+            "有时，“音乐即良药”通过揭示患者潜在问题来帮助医学观察。曾有护士观察到由于患者对表演中各种声音的反应而需要解决的感官问题。凯瑟还回忆起一个孩子告诉首席小号演奏者，他在歌曲的不同部分看到了不同的颜色，这使得他的护士发现这个男孩有联觉，这是一种神经系统疾病，其中一种感官通路的刺激会导致第二种感官通路的自动、非自愿体验。",
+            "为了增强“音乐即良药”对老年人的服务，南达科他交响乐团的木管五重奏还与讲故事者达雷尔·菲克博姆合作，开展该项目的"
+          ],
+          "raw_match_count": 11,
+          "raw_strict": 0,
+          "source": "Music as Medicine",
+          "source_occurrences": 14,
+          "source_pages": [
+            2,
+            16,
+            17,
+            18
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:023",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "南达科他交响乐团",
+          "authority": "root_decisions",
+          "current_expected_target": "南达科他交响乐团",
+          "decision_present": true,
+          "final_match_count": 5,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 3,
+          "raw_candidates": [
+            "所有照片由南达科他交响乐团提供",
+            "南达科他交响乐团首席中提琴演奏家林怡君，曾参与“音乐即良药”项目。",
+            "该机构还通过其拨款支持音乐与健康项目，例如南达科他州苏福尔斯的“音乐即良药”项目。南达科他交响乐团（SDSO）与阿维拉健康和桑福德健康合作，为患者、他们的家属和工作人员提供在医疗设施中聆听现场古典音乐的机会。该项目于2018年获得美国国家艺术基金会的“创意联结”拨款。这些拨款支持艺术与非艺术组织之间的合作伙伴关系，例如乐团与医疗设施之间的合作。"
+          ],
+          "raw_match_count": 3,
+          "raw_strict": 1,
+          "source": "South Dakota Symphony Orchestra",
+          "source_occurrences": 3,
+          "source_pages": [
+            16,
+            17,
+            18
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:024",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "“创意联结”",
+          "authority": "root_decisions",
+          "current_expected_target": "“创意联结”",
+          "decision_present": true,
+          "final_match_count": 2,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 2,
+          "raw_candidates": [
+            "该机构还通过其拨款支持音乐与健康项目，例如南达科他州苏福尔斯的“音乐即良药”项目。南达科他交响乐团（SDSO）与阿维拉健康和桑福德健康合作，为患者、他们的家属和工作人员提供在医疗设施中聆听现场古典音乐的机会。该项目于2018年获得美国国家艺术基金会的“创意联结”拨款。这些拨款支持艺术与非艺术组织之间的合作伙伴关系，例如乐团与医疗设施之间的合作。",
+            "在这个项目中，莎士比亚节与总部位于圣路易斯的城市更新组织超越住房合作。该项目得到了美国国家艺术基金会的“创意联结”资助，这是一项专门旨在支持非营利艺术组织与非艺术合作伙伴共同开展项目的资助计划。"
+          ],
+          "raw_match_count": 2,
+          "raw_strict": 1,
+          "source": "Creativity Connects",
+          "source_occurrences": 2,
+          "source_pages": [
+            17,
+            21
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:025",
+          "variant_review_required": false
+        },
+        {
+          "actual_applied_target": "圣路易斯莎士比亚戏剧节",
+          "authority": "root_decisions",
+          "current_expected_target": "圣路易斯莎士比亚戏剧节",
+          "decision_present": true,
+          "final_match_count": 2,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 5,
+          "raw_candidates": [
+            "文学中常被引用的一句话是E.M. 福斯特的名言：“唯有联结。”在这个语境中，福斯特不仅谈论人类之间的相互联系，还谈论人类与艺术的联系。圣路易斯莎士比亚戏剧节对此深有体会。",
+            "根据圣路易斯莎士比亚戏剧节执行董事汤姆·里杰利的说法，“每当你设置障碍或与他人或其他群体隔离时，你就在社会结构中打开了一道伤口。但参与艺术活动可以实现相反的效果，将人们聚集在一起，真正打破这些障碍，让人们跨越障碍，融入他们以某种方式被隔离的社区或邻里。这样的重聚是治愈的。”",
+            "在初步研究阶段之后，与圣路易斯莎士比亚戏剧节合作的剧作家将主导改编莎士比亚的一部剧作，以讲述社区的故事。正如里杰利所描述的，最终的剧本“既借鉴了莎士比亚的文本，也包括社区生成的文本，以及剧作家自己原创的创作。”",
+            "每个“街头莎士比亚”项目都是建立在一系列",
+            "圣路易斯莎士比亚戏剧节的巡演面包车。照片由艾米莉·克林格提供"
+          ],
+          "raw_match_count": 4,
+          "raw_strict": 0,
+          "source": "Shakespeare Festival St. Louis",
+          "source_occurrences": 5,
+          "source_pages": [
+            19,
+            20
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:026",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "“街头莎士比亚”项目",
+          "authority": "root_decisions",
+          "current_expected_target": "“街头莎士比亚”项目",
+          "decision_present": true,
+          "final_match_count": 4,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 4,
+          "raw_candidates": [
+            "2018年在圣路易斯市中心圣路易斯公共图书馆总部台阶上举行的《街头莎士比亚》演出《吹吧，风》的演员阵容。照片由J. David Levy拍摄",
+            "当前的“街头莎士比亚”项目围绕《皆大欢喜》",
+            "每个“街头莎士比亚”项目都是建立在一系列",
+            "通过“街头莎士比亚”项目，该项目得到了美国国家艺术基金会的支持，组织致力于修复因种族、经济、地理和其他障碍造成的社会脱节和疏离的创伤。"
+          ],
+          "raw_match_count": 3,
+          "raw_strict": 0,
+          "source": "Shakespeare in the Streets",
+          "source_occurrences": 4,
+          "source_pages": [
+            19,
+            20
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:027",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "《皆大欢喜》",
+          "authority": "root_decisions",
+          "current_expected_target": "《皆大欢喜》",
+          "decision_present": true,
+          "final_match_count": 4,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 3,
+          "raw_candidates": [
+            "当前的“街头莎士比亚”项目围绕《皆大欢喜》",
+            "在这个项目的版本中，莎士比亚节的教学艺术家正在两个地点与学生进行自愿的校内合作。由于这一过程仍处于早期阶段，学生们尚未接触",
+            "在夏季，这位剧作家将把社区故事与《皆大"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 0,
+          "source": "As You Like It",
+          "source_occurrences": 3,
+          "source_pages": [
+            20,
+            22,
+            23
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:028",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "“疗愈之选”",
+          "authority": "root_decisions",
+          "current_expected_target": "“疗愈之选”",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 1,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "<style id='1'>疗愈之选</style>《创意力量》社区连接项目的回顾 由丽贝卡·萨顿撰写"
+          ],
+          "raw_match_count": 0,
+          "raw_strict": 0,
+          "source": "Options for Healing",
+          "source_occurrences": 1,
+          "source_pages": [
+            2
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:029",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "“推进复原”",
+          "authority": "root_decisions",
+          "current_expected_target": "“推进复原”",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "推进复原"
+          ],
+          "raw_match_count": 0,
+          "raw_strict": 0,
+          "source": "Advancing Recovery",
+          "source_occurrences": 1,
+          "source_pages": [
+            2
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:030",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "“灾害救援中的艺术与文化”",
+          "authority": "root_decisions",
+          "current_expected_target": "“灾害救援中的艺术与文化”",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "灾害救援中的艺术与文化"
+          ],
+          "raw_match_count": 0,
+          "raw_strict": 0,
+          "source": "The Arts and Culture in Disaster Relief",
+          "source_occurrences": 2,
+          "source_pages": [
+            2,
+            7
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:031",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "“一项助力预防自杀的公共卫生与艺术倡议”",
+          "authority": "root_decisions",
+          "current_expected_target": "“一项助力预防自杀的公共卫生与艺术倡议”",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 0,
+          "raw_candidates": [],
+          "raw_match_count": 0,
+          "raw_strict": 0,
+          "source": "A Public Health and Art Initiative to Help Prevent Suicide",
+          "source_occurrences": 2,
+          "source_pages": [
+            2,
+            12
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:032",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "“医疗环境中的音乐力量”",
+          "authority": "root_decisions",
+          "current_expected_target": "“医疗环境中的音乐力量”",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "“医疗环境中的音乐力量”"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 0,
+          "source": "The Power of Music in a Healthcare Setting",
+          "source_occurrences": 2,
+          "source_pages": [
+            2,
+            16
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:033",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "“唯有联结”",
+          "authority": "root_decisions",
+          "current_expected_target": "“唯有联结”",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 2,
+          "raw_candidates": [
+            "唯有联结",
+            "文学中常被引用的一句话是E.M. 福斯特的名言：“唯有联结。”在这个语境中，福斯特不仅谈论人类之间的相互联系，还谈论人类与艺术的联系。圣路易斯莎士比亚戏剧节对此深有体会。"
+          ],
+          "raw_match_count": 0,
+          "raw_strict": 0,
+          "source": "Only Connect",
+          "source_occurrences": 2,
+          "source_pages": [
+            2,
+            19
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:034",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "“以戏剧弥合城乡鸿沟”",
+          "authority": "root_decisions",
+          "current_expected_target": "“以戏剧弥合城乡鸿沟”",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "以戏剧弥合城乡鸿沟"
+          ],
+          "raw_match_count": 0,
+          "raw_strict": 0,
+          "source": "Bridging the Urban-Rural Divide through Theater",
+          "source_occurrences": 2,
+          "source_pages": [
+            2,
+            19
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:035",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "“艺术的疗愈力量”",
+          "authority": "root_decisions",
+          "current_expected_target": "“艺术的疗愈力量”",
+          "decision_present": true,
+          "final_match_count": 0,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 1,
+          "raw_candidates": [
+            "艺术的治愈力量"
+          ],
+          "raw_match_count": 0,
+          "raw_strict": 0,
+          "source": "The Healing Power of the Arts",
+          "source_occurrences": 1,
+          "source_pages": [
+            1
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:036",
+          "variant_review_required": true
+        },
+        {
+          "actual_applied_target": "NEA公共事务办公室",
+          "authority": "root_decisions",
+          "current_expected_target": "NEA公共事务办公室",
+          "decision_present": true,
+          "final_match_count": 1,
+          "final_strict": 0,
+          "glossary_freeze_contains": true,
+          "hitl_skip_reason": null,
+          "hitl_status": "ACCEPTED",
+          "prompt_delivery_hits": 2,
+          "raw_candidates": [
+            "帕洛玛·洛萨达在2019年春季担任NEA公共事务办公室的实习生。",
+            "贾斯廷·怀斯在2019年春季担任国家艺术基金会公共事务办公室的实习生。"
+          ],
+          "raw_match_count": 1,
+          "raw_strict": 0,
+          "source": "NEA Office of Public Affairs",
+          "source_occurrences": 2,
+          "source_pages": [
+            11,
+            18
+          ],
+          "source_status": "PRESENT",
+          "term_id": "term:037",
+          "variant_review_required": true
+        }
+      ],
+      "status": "SCORED",
+      "term_decisions": 37
+    }
+  ],
+  "schema_version": 1
+}

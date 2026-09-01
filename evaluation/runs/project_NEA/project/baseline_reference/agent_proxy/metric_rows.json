@@ -1,0 +1,1884 @@
+{
+  "atomic_results": [
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-0b34339c7da2f35d047d",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:17",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 4.0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-0b34339c7da2f35d047d",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:17",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-0b34339c7da2f35d047d",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:17",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-0b34339c7da2f35d047d",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:17",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-0b34339c7da2f35d047d",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:17",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-3cfeba2788a0693d18c5",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:8",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 4.5
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-3cfeba2788a0693d18c5",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:8",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-3cfeba2788a0693d18c5",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:8",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-3cfeba2788a0693d18c5",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:8",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-3cfeba2788a0693d18c5",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:8",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-410fe9de72193ab9cd1f",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:24",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 4.5
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-410fe9de72193ab9cd1f",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:24",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-410fe9de72193ab9cd1f",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:24",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-410fe9de72193ab9cd1f",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:24",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-410fe9de72193ab9cd1f",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:24",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-45618e7b5162f54b5506",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:15",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 4.0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-45618e7b5162f54b5506",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:15",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-45618e7b5162f54b5506",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:15",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-45618e7b5162f54b5506",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:15",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-45618e7b5162f54b5506",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:15",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-51b9d839e65b3e21fd3f",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:22",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 4.5
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-51b9d839e65b3e21fd3f",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:22",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-51b9d839e65b3e21fd3f",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:22",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-51b9d839e65b3e21fd3f",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:22",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-51b9d839e65b3e21fd3f",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:22",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-52768a86c61466636d93",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:19",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 4.0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-52768a86c61466636d93",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:19",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-52768a86c61466636d93",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:19",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-52768a86c61466636d93",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:19",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-52768a86c61466636d93",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:19",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-5c23e2805d78d0bea3cb",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:14",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 4.5
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-5c23e2805d78d0bea3cb",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:14",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-5c23e2805d78d0bea3cb",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:14",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-5c23e2805d78d0bea3cb",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:14",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-5c23e2805d78d0bea3cb",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:14",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-5cc1bad6195e43fceafb",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:23",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 4.0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-5cc1bad6195e43fceafb",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:23",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-5cc1bad6195e43fceafb",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:23",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-5cc1bad6195e43fceafb",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:23",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-5cc1bad6195e43fceafb",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:23",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-64d4ced05665b7156b6c",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:18",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 4.0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-64d4ced05665b7156b6c",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:18",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-64d4ced05665b7156b6c",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:18",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-64d4ced05665b7156b6c",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:18",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-64d4ced05665b7156b6c",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:18",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-734f83875dd634b9d66f",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:13",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 4.5
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-734f83875dd634b9d66f",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:13",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-734f83875dd634b9d66f",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:13",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-734f83875dd634b9d66f",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:13",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-734f83875dd634b9d66f",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:13",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-79534c7d08c513317ba3",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:2",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 4.5
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-79534c7d08c513317ba3",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:2",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-79534c7d08c513317ba3",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:2",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-79534c7d08c513317ba3",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:2",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-79534c7d08c513317ba3",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:2",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-7d2bcb9c2aa3f2f45f41",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:4",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 4.5
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-7d2bcb9c2aa3f2f45f41",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:4",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-7d2bcb9c2aa3f2f45f41",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:4",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-7d2bcb9c2aa3f2f45f41",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:4",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-7d2bcb9c2aa3f2f45f41",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:4",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-7e6f58e72b2995a43264",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:5",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 4.0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-7e6f58e72b2995a43264",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:5",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-7e6f58e72b2995a43264",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:5",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-7e6f58e72b2995a43264",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:5",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-7e6f58e72b2995a43264",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:5",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-8ed663baa0e9736dc39d",
+        "resolution": "adopt_B",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:20",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 3.5
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 1,
+        "packet_id": "PROJECT-NEA-BASE-PGE-8ed663baa0e9736dc39d",
+        "resolution": "adopt_B",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:20",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 1
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-8ed663baa0e9736dc39d",
+        "resolution": "adopt_B",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:20",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-8ed663baa0e9736dc39d",
+        "resolution": "adopt_B",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:20",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-8ed663baa0e9736dc39d",
+        "resolution": "adopt_B",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:20",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-94b64bd7fb841b97d726",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:12",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 4.0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-94b64bd7fb841b97d726",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:12",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-94b64bd7fb841b97d726",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:12",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-94b64bd7fb841b97d726",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:12",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-94b64bd7fb841b97d726",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:12",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-9f6bfa66993c1fcf3676",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:21",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 4.0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-9f6bfa66993c1fcf3676",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:21",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-9f6bfa66993c1fcf3676",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:21",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-9f6bfa66993c1fcf3676",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:21",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-9f6bfa66993c1fcf3676",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:21",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-a590852379e125799c5a",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:1",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 1.0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-a590852379e125799c5a",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:1",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 1,
+        "packet_id": "PROJECT-NEA-BASE-PGE-a590852379e125799c5a",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:1",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 1
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-a590852379e125799c5a",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:1",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 1,
+        "packet_id": "PROJECT-NEA-BASE-PGE-a590852379e125799c5a",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:1",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 1
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-bba866c504788778c3f0",
+        "resolution": "adopt_B",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:11",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 3.5
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 1,
+        "packet_id": "PROJECT-NEA-BASE-PGE-bba866c504788778c3f0",
+        "resolution": "adopt_B",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:11",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 1
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-bba866c504788778c3f0",
+        "resolution": "adopt_B",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:11",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-bba866c504788778c3f0",
+        "resolution": "adopt_B",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:11",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-bba866c504788778c3f0",
+        "resolution": "adopt_B",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:11",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-c17b2606f81094b12964",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:7",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 3.5
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-c17b2606f81094b12964",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:7",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-c17b2606f81094b12964",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:7",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-c17b2606f81094b12964",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:7",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-c17b2606f81094b12964",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:7",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-c7f9f8763f0f473aee11",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:9",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 4.0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-c7f9f8763f0f473aee11",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:9",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-c7f9f8763f0f473aee11",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:9",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-c7f9f8763f0f473aee11",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:9",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-c7f9f8763f0f473aee11",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:9",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-cca6c83472ea3e4e899b",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:6",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 4.0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-cca6c83472ea3e4e899b",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:6",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-cca6c83472ea3e4e899b",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:6",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-cca6c83472ea3e4e899b",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:6",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-cca6c83472ea3e4e899b",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:6",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-d3db1c986f217fe55884",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:16",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 4.5
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-d3db1c986f217fe55884",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:16",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-d3db1c986f217fe55884",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:16",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-d3db1c986f217fe55884",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:16",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-d3db1c986f217fe55884",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:16",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-e0b02cc1accbf54b7a75",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:10",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 4.0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-e0b02cc1accbf54b7a75",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:10",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-e0b02cc1accbf54b7a75",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:10",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-e0b02cc1accbf54b7a75",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:10",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-e0b02cc1accbf54b7a75",
+        "resolution": "mean_or_agreement",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:10",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "packet_id": "PROJECT-NEA-BASE-PGE-ff9f2e70c354de1dbe67",
+        "resolution": "adopt_A",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:3",
+      "metric_id": "agent_proxy.page_visual.layout_quality",
+      "reason": null,
+      "status": "SCORED",
+      "value": 2.0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-ff9f2e70c354de1dbe67",
+        "resolution": "adopt_A",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:3",
+      "metric_id": "agent_proxy.page_visual.abnormal_whitespace_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 1,
+        "packet_id": "PROJECT-NEA-BASE-PGE-ff9f2e70c354de1dbe67",
+        "resolution": "adopt_A",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:3",
+      "metric_id": "agent_proxy.page_visual.fragments_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 1
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 0,
+        "packet_id": "PROJECT-NEA-BASE-PGE-ff9f2e70c354de1dbe67",
+        "resolution": "adopt_A",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:3",
+      "metric_id": "agent_proxy.page_visual.overflow_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 0
+    },
+    {
+      "arm": "baseline_reference",
+      "document_id": "NEA_Arts-whole-en",
+      "evidence": {
+        "denominator": 1,
+        "numerator": 1,
+        "packet_id": "PROJECT-NEA-BASE-PGE-ff9f2e70c354de1dbe67",
+        "resolution": "adopt_A",
+        "review_type": "AGENT_PROXY"
+      },
+      "item_id": "page:3",
+      "metric_id": "agent_proxy.page_visual.overlap_rate",
+      "reason": null,
+      "status": "SCORED",
+      "value": 1
+    }
+  ],
+  "element_role": {
+    "coverage": null,
+    "items": 0,
+    "macro_f1": null,
+    "per_role": {}
+  },
+  "review_type": "AGENT_PROXY",
+  "schema_version": 1
+}

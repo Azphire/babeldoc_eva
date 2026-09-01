@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 from typing import Any
 
+from evaluation.profiles.project_nea import discover as discover_project_nea
 from evaluation.profiles.project_t3 import discover as discover_project_t3
 from evaluation.profiles.project_t4 import discover as discover_project_t4
 from evaluation.profiles.project_t5 import discover as discover_project_t5
@@ -23,6 +24,7 @@ from .manifest import repo_root
 from .mqm import run as run_mqm
 from .mqm_calibration import run as run_mqm_calibration
 from .review import aggregate as aggregate_reviews
+from .run_single_baseline import _load_api_key
 from .term_audit import prepare as prepare_term_audit
 from .term_audit import review as review_term_audit
 from .term_audit_report import finalize as finalize_term_audit
@@ -39,7 +41,10 @@ def _parser() -> argparse.ArgumentParser:
         "prepare", help="inventory inputs and run deterministic evaluation"
     )
     source = prepare.add_mutually_exclusive_group(required=True)
-    source.add_argument("--profile", choices=("project_t3", "project_t4", "project_t5"))
+    source.add_argument(
+        "--profile",
+        choices=("project_t3", "project_t4", "project_t5", "project_nea"),
+    )
     source.add_argument("--manifest", type=Path)
     prepare.add_argument("--input", type=Path)
     prepare.add_argument("--run-id")
@@ -154,6 +159,15 @@ def _prepare(args: argparse.Namespace) -> dict[str, Any]:
             else (root / args.input).resolve()
         )
         manifest = discover_project_t5(input_dir, root, args.run_id or "project_T5")
+    elif args.profile == "project_nea":
+        if args.input is None:
+            raise ValueError("--profile project_nea requires --input")
+        input_dir = (
+            args.input.resolve()
+            if args.input.is_absolute()
+            else (root / args.input).resolve()
+        )
+        manifest = discover_project_nea(input_dir, root, args.run_id or "project_NEA")
     else:
         if args.input is not None or args.run_id is not None:
             raise ValueError(
@@ -172,6 +186,12 @@ def _prepare(args: argparse.Namespace) -> dict[str, Any]:
 
 def main(argv: list[str] | None = None) -> int:
     args = _parser().parse_args(argv)
+    if args.command in {
+        "automated-mqm",
+        "baseline-seam-mqm-run",
+        "term-audit-review",
+    }:
+        _load_api_key(repo_root())
     if args.command == "prepare":
         result = _prepare(args)
     elif args.command == "automated-mqm":
@@ -211,7 +231,7 @@ def main(argv: list[str] | None = None) -> int:
         manifest = read_json(run_dir / "input_manifest.json")
         proxy = aggregate_reviews(run_dir, str(manifest["arm_id"]))
         baseline_proxy = None
-        if manifest.get("profile") == "project_t5":
+        if manifest.get("profile") in {"project_t5", "project_nea"}:
             baseline_proxy = aggregate_reviews(
                 run_dir / "baseline_reference", "baseline_reference"
             )
@@ -237,7 +257,11 @@ def main(argv: list[str] | None = None) -> int:
             rerun_incomplete=args.rerun_incomplete,
         )
     elif args.command == "term-audit-finalize":
-        result = finalize_term_audit(args.run.resolve())
+        run_dir = args.run.resolve()
+        manifest = read_json(run_dir / "input_manifest.json")
+        if not (run_dir / "agent_proxy/adjudicated.jsonl").is_file():
+            aggregate_reviews(run_dir, str(manifest["arm_id"]))
+        result = finalize_term_audit(run_dir)
     elif args.command == "verify":
         errors = verify_run(args.run.resolve())
         result = {"status": "PASS" if not errors else "FAIL", "errors": errors}

@@ -1,0 +1,11 @@
+{
+  "family": "final_variant",
+  "packet_id": "NEA-TRM-3fa820f4b96355d71926",
+  "prescribed_translation": "美国国家艺术基金会",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "National Endowment for the Arts",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "zh"
+}

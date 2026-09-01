@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "visual_layout",
+    "overlap",
+    "overflow",
+    "fragments",
+    "abnormal_whitespace"
+  ],
+  "family": "page_visual",
+  "packet_id": "NEA-PGE-2e7877035a0ce87ad447",
+  "schema_version": 1,
+  "source_language": "en",
+  "target_language": "zh"
+}

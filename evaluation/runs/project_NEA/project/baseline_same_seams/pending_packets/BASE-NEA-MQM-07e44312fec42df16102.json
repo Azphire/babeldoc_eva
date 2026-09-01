@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-NEA-MQM-07e44312fec42df16102",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "Through the course of creating the Ask the Question exhibition however, organizers witnessed a remarkable evolution. “When we opened the exhibit in September, she was there with a lovely haircut, a beautiful neon pink dress, and she was glowing,” said Danielsen. “She told"
+    },
+    {
+      "role": "member_2",
+      "text": "us that there was something so special to her about sharing her story, and feeling that her experience could help others in need. It gave her courage to believe that such a scary experience in her life—her attempt at suicide—could have a different purpose. The program helped her find a voice that she didn’t know existed.”"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "然而，在创建“问出那个问题”展览的过程中，组织者目睹了一个显著的变化。丹尼尔森说：“当我们在九月份开幕展览时，她穿着一件漂亮的霓虹粉色连衣裙，剪了一个漂亮的发型，整个人容光焕发。”"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "她告诉我们，分享她的故事对她来说有着特别的意义，并且感受到她的经历可以帮助有需要的人。这让她有勇气相信，生活中如此可怕的经历——她的自杀未遂——可以有不同的意义。这个项目帮助她找到了一个她从未意识到的声音。”"
+    }
+  ]
+}

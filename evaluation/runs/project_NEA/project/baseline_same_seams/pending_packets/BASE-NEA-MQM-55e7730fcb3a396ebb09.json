@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-NEA-MQM-55e7730fcb3a396ebb09",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "“What feels painful and what feels like a wound to any person is that feeling of invisibility,"
+    },
+    {
+      "role": "member_2",
+      "text": "of not being seen, of not being understood,” said Ridgely. “The sense of isolation or alienation is as true in Brussels, Illinois, as it is in Normandy, St. Louis, {v1}which is something{v2}we would never know if we weren’t doing the work of going to those communities and getting to know those people.”"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "“对任何人来说，感到痛苦和像伤口一样的感觉，就是那种隐形的感觉，"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "没有被看到，没有被理解，”Ridgely说。“孤立或疏离的感觉在布鲁塞尔，伊利诺伊州和诺曼底，圣路易斯都是一样的{v1}，如果我们不去那些社区，不去了解那些人，我们永远不会知道这一点{v2}。”"
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "items": [
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "PROJECT-NEA-BASE-PGE-0b34339c7da2f35d047d",
+      "rationale": "Clean two-column page with well-contained image and captions; translated text leaves some extra whitespace but no clear layout failure.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "PROJECT-NEA-BASE-PGE-3cfeba2788a0693d18c5",
+      "rationale": "Balanced editorial layout with consistent columns, captions, and two well-aligned images; no visible defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "PROJECT-NEA-BASE-PGE-410fe9de72193ab9cd1f",
+      "rationale": "Strong full-width image and footer composition with contained translated text and clean alignment.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "PROJECT-NEA-BASE-PGE-45618e7b5162f54b5506",
+      "rationale": "Intentionally spacious page with a stable text-and-image structure; no visible clipping, collision, or text fragments.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "PROJECT-NEA-BASE-PGE-51b9d839e65b3e21fd3f",
+      "rationale": "Simple, coherent page structure with aligned top text and large image; all content remains cleanly contained.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "PROJECT-NEA-BASE-PGE-52768a86c61466636d93",
+      "rationale": "Visually coherent feature opener with strong image, title treatment, and lower text columns; no clear structural defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "PROJECT-NEA-BASE-PGE-5c23e2805d78d0bea3cb",
+      "rationale": "Clean magazine layout with balanced columns and image placement; no clearly visible layout defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "PROJECT-NEA-BASE-PGE-5cc1bad6195e43fceafb",
+      "rationale": "Consistent two-column layout and intentional image bleed; no clearly visible defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "PROJECT-NEA-BASE-PGE-64d4ced05665b7156b6c",
+      "rationale": "Well-structured page with clear image, columns, and captions; no visible layout problems.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "PROJECT-NEA-BASE-PGE-734f83875dd634b9d66f",
+      "rationale": "Strong editorial composition with readable text flow and well-integrated image; no clear defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "PROJECT-NEA-BASE-PGE-79534c7d08c513317ba3",
+      "rationale": "Clean contents-page structure with aligned columns and deliberate whitespace; no clearly visible defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "PROJECT-NEA-BASE-PGE-7d2bcb9c2aa3f2f45f41",
+      "rationale": "Balanced editorial layout with a clear text area and intentional full-width image treatment; no visible defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "PROJECT-NEA-BASE-PGE-7e6f58e72b2995a43264",
+      "rationale": "Clean, well-aligned two-page-column layout with no clearly visible rendering defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": true,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 3,
+      "packet_id": "PROJECT-NEA-BASE-PGE-8ed663baa0e9736dc39d",
+      "rationale": "Layout is intact, but the translated text leaves noticeably large and uneven empty areas, especially toward the lower page.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "PROJECT-NEA-BASE-PGE-94b64bd7fb841b97d726",
+      "rationale": "Strong visual hierarchy and clean image/text placement; the translated title and body fit without visible layout defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "PROJECT-NEA-BASE-PGE-9f6bfa66993c1fcf3676",
+      "rationale": "Balanced page composition with readable columns, a well-contained caption, and no clearly visible layout defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": true,
+        "overflow": false,
+        "overlap": true
+      },
+      "layout_quality": 1,
+      "packet_id": "PROJECT-NEA-BASE-PGE-a590852379e125799c5a",
+      "rationale": "The translated cover title is visibly overlaid on the original typography, producing severe collisions and broken-looking title fragments.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": true,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 3,
+      "packet_id": "PROJECT-NEA-BASE-PGE-bba866c504788778c3f0",
+      "rationale": "Images and columns are contained, but the lower-left translated text begins after a conspicuously large blank gap.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 3,
+      "packet_id": "PROJECT-NEA-BASE-PGE-c17b2606f81094b12964",
+      "rationale": "The cover is complete and legible, but the Chinese title is awkwardly positioned with an uneven left/center alignment between lines.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "PROJECT-NEA-BASE-PGE-c7f9f8763f0f473aee11",
+      "rationale": "The translated article page is cleanly composed with aligned columns, image, headings, and sidebar; no clear visual defects are evident.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "PROJECT-NEA-BASE-PGE-cca6c83472ea3e4e899b",
+      "rationale": "The page maintains a strong editorial structure with a full-width image and orderly Chinese text columns; no clear layout defects are visible.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "PROJECT-NEA-BASE-PGE-d3db1c986f217fe55884",
+      "rationale": "The translated cover is well balanced, with a prominent image, consistent title hierarchy, and cleanly placed supporting text.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "PROJECT-NEA-BASE-PGE-e0b02cc1accbf54b7a75",
+      "rationale": "The page has a coherent magazine layout with a well-contained image and readable Chinese article columns; no clear defects are visible.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": true
+      },
+      "layout_quality": 2,
+      "packet_id": "PROJECT-NEA-BASE-PGE-ff9f2e70c354de1dbe67",
+      "rationale": "The Chinese cover title visibly collides with and leaves remnants of the English title, creating severe title overlap and an unclear hierarchy.",
+      "status": "SCORED"
+    }
+  ],
+  "locked": true,
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "medium",
+  "review_type": "AGENT_PROXY",
+  "reviewer_role": "B",
+  "schema_version": 1
+}

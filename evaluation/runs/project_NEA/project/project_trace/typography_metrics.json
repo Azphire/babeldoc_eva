@@ -1,0 +1,206 @@
+{
+  "arm": "project_NEA",
+  "documents": [
+    {
+      "body_decided": 164,
+      "body_elements": 166,
+      "body_indent_application_rate": 0.676829268292683,
+      "body_indent_applied": 111,
+      "document_id": "NEA_Arts-whole-en",
+      "page_kind_decisions": [
+        {
+          "adopted": false,
+          "effective_kind": "editorial",
+          "human_kind": "front_cover",
+          "machine_kind": "sidebar_heavy",
+          "page": 1
+        },
+        {
+          "adopted": false,
+          "effective_kind": "article_opener",
+          "human_kind": "toc",
+          "machine_kind": "front_cover",
+          "page": 2
+        },
+        {
+          "adopted": true,
+          "effective_kind": "article_opener",
+          "human_kind": "article_opener",
+          "machine_kind": "editorial",
+          "page": 3
+        },
+        {
+          "adopted": false,
+          "effective_kind": "article_opener",
+          "human_kind": "article_body",
+          "machine_kind": "editorial",
+          "page": 4
+        },
+        {
+          "adopted": true,
+          "effective_kind": "article_body",
+          "human_kind": "article_body",
+          "machine_kind": "article_body",
+          "page": 5
+        },
+        {
+          "adopted": false,
+          "effective_kind": "article_opener",
+          "human_kind": "article_body",
+          "machine_kind": "front_cover",
+          "page": 6
+        },
+        {
+          "adopted": true,
+          "effective_kind": "article_opener",
+          "human_kind": "article_opener",
+          "machine_kind": "editorial",
+          "page": 7
+        },
+        {
+          "adopted": false,
+          "effective_kind": "article_opener",
+          "human_kind": "article_body",
+          "machine_kind": "article_body",
+          "page": 8
+        },
+        {
+          "adopted": false,
+          "effective_kind": "article_opener",
+          "human_kind": "article_body",
+          "machine_kind": "article_body",
+          "page": 9
+        },
+        {
+          "adopted": true,
+          "effective_kind": "article_body",
+          "human_kind": "article_body",
+          "machine_kind": "advertisement",
+          "page": 10
+        },
+        {
+          "adopted": false,
+          "effective_kind": "article_opener",
+          "human_kind": "article_body",
+          "machine_kind": "article_opener",
+          "page": 11
+        },
+        {
+          "adopted": true,
+          "effective_kind": "article_opener",
+          "human_kind": "article_opener",
+          "machine_kind": "interview",
+          "page": 12
+        },
+        {
+          "adopted": true,
+          "effective_kind": "article_body",
+          "human_kind": "article_body",
+          "machine_kind": "article_body",
+          "page": 13
+        },
+        {
+          "adopted": true,
+          "effective_kind": "article_body",
+          "human_kind": "article_body",
+          "machine_kind": "article_body",
+          "page": 14
+        },
+        {
+          "adopted": false,
+          "effective_kind": "article_opener",
+          "human_kind": "article_body",
+          "machine_kind": "article_opener",
+          "page": 15
+        },
+        {
+          "adopted": true,
+          "effective_kind": "article_opener",
+          "human_kind": "article_opener",
+          "machine_kind": "article_body",
+          "page": 16
+        },
+        {
+          "adopted": false,
+          "effective_kind": "article_opener",
+          "human_kind": "article_body",
+          "machine_kind": "article_body",
+          "page": 17
+        },
+        {
+          "adopted": false,
+          "effective_kind": "article_opener",
+          "human_kind": "article_body",
+          "machine_kind": "contributors",
+          "page": 18
+        },
+        {
+          "adopted": true,
+          "effective_kind": "article_opener",
+          "human_kind": "article_opener",
+          "machine_kind": "article_body",
+          "page": 19
+        },
+        {
+          "adopted": false,
+          "effective_kind": "article_opener",
+          "human_kind": "article_body",
+          "machine_kind": "article_body",
+          "page": 20
+        },
+        {
+          "adopted": true,
+          "effective_kind": "article_body",
+          "human_kind": "article_body",
+          "machine_kind": "back_cover",
+          "page": 21
+        },
+        {
+          "adopted": true,
+          "effective_kind": "article_body",
+          "human_kind": "article_body",
+          "machine_kind": "back_cover",
+          "page": 22
+        },
+        {
+          "adopted": false,
+          "effective_kind": "photo_spread",
+          "human_kind": "article_body",
+          "machine_kind": "back_cover",
+          "page": 23
+        },
+        {
+          "adopted": false,
+          "effective_kind": null,
+          "human_kind": "back_cover",
+          "machine_kind": null,
+          "page": 24
+        }
+      ],
+      "status": "SCORED",
+      "title_failure": 0,
+      "title_success": 0,
+      "titles": [],
+      "toc_elements": [
+        {
+          "final_holder_box": [
+            306.2646595,
+            79.07876350000001,
+            395.83524550000004,
+            107.8983025
+          ],
+          "final_text_box": [
+            306.2646595,
+            85.3478025,
+            328.8151595,
+            107.8983025
+          ],
+          "role": "body",
+          "source_ref": "p1#1",
+          "status": "success"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1
+}

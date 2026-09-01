@@ -1,0 +1,197 @@
+{
+  "assets": [
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-009749e324b1fb341743",
+      "sha256": "90512ecf154a77f709f11098de72bcf529793b3e5e1d8e93898504e2ecbee3cb"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-07a1098cbcf2a9ffbb79",
+      "sha256": "014533c5bc061dda6f70419e25f98a594dbece7ce6b98751435358f460a75678"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-0bb12d383034eb19c71b",
+      "sha256": "bdab73de3d8b43de673f66e4d88d6c67be8bd4efa50cbfeb7bf315c58f6ad48a"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-0d035c99ddc67220292e",
+      "sha256": "e7c210d2bbab85a5e69f3d8d250b9277a8a411daaf665b78a4eb48cd3025ccb8"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-0e18ee02810951b38e72",
+      "sha256": "5c37a81cd012c2a12e1ac28dc03698b5e116a46c8c07a0f082d8b7b360d96601"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-14cf079319a0a8fdf0b3",
+      "sha256": "c5ee167f719df6097db25563e5c16c96df8fb465b95b0406a13be8647581334d"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-159b534296a4d0b1a1cb",
+      "sha256": "7fe29cee29c83113fb66a393005cadbed730a72e6410681b826b8a044b0e7aef"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-189f782c99439fe040e2",
+      "sha256": "4f59a5da4eb7f12f04e11d07e0a4dd58e41b68d29081a9abfafa1ebc1a72a42b"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-1cb1c3eaa0064ac3c8d6",
+      "sha256": "40dbb15bc98fdf097227f5df4b69b4ee45b7c6e4df3a81d4b3d8baab36156daa"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-1ebe2bc30df247beb19d",
+      "sha256": "0107819b613cc61620daabe21b68da9f47e12bb1073a1878a48d7f3ed18716e7"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-2a3eb75b6aee777aa1ea",
+      "sha256": "b99283477e224180059d931d5564bdb0ec4af9761df512aec1a6c2f838712a81"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-2b5459b87029ef113ebf",
+      "sha256": "eb1ae75f0dd5ca7cbb553adf19e91b039f2c6bdb61121adfcc2798f5afc004bd"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-2d8c7d25d55d9c0da7f9",
+      "sha256": "89a61dae41e1d791319993d272e645cf3cc80654c6ec3149bd85fefdca25448d"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-305cccdec996eba2bc32",
+      "sha256": "f5da9b7d89e646322d8c7e72f4cb4224efe05acad818e23ea585cb11de19e85c"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-32302debf4855c55d32e",
+      "sha256": "a1c23d59f1c025964aee05dc1e5a9ddf377a7797db48b90bde0339e7415ae9aa"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-34843fb6ad80b24a1ae0",
+      "sha256": "9542fdd51295089000ca8490cb112702d18097dddb2bd315395b638d9b643325"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-3586a6f83f0832d18881",
+      "sha256": "d3df2ef2b03452fc755482a11bbb5b63fbcd6161f3b068707d5b65d12566e658"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-41faf1417d2ea3561f0f",
+      "sha256": "84cce311bf48cb2f28de2decf1acecba100e6ea8b38aba08fe442bdb24b4a0eb"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-4c8b081a52b7cd384e7f",
+      "sha256": "87b172e779341658c3d6a36139878253ea1b9e7649782fc30438cff532e34a1c"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-58254802f4a6e53203eb",
+      "sha256": "5f718a317da61d7445bc5e4241f6a10826c44fdca48b01148b36d613715f2f9d"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-58a8f8988c68b37ea63b",
+      "sha256": "22ab574238c110ae7748ef1b703c1318d9c9694753798c962b8e8d6c1e87ddcb"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-59c86d2cefd53a0d5d88",
+      "sha256": "ce53c7200070751a1df87d4194eb81cbc7243c06987e95f392e6123d81804b9e"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-5ebd5b6a4bbe19a6913b",
+      "sha256": "561196e3817bdaa83cbcb2950791c7bc2228c642b87269b5cf046b083c731509"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-67b4343e47d9459bdb73",
+      "sha256": "50ae2dbb80805b91c1ee57444d9c3409864271c8ea8035b3d64df25c7c5c395b"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-693db1b2e75cd03c64ae",
+      "sha256": "8fc747197cc2280b4bcb115de301d06a62b498f16069adf5d3dad70f76553a82"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-7efb8b67809a2d622aab",
+      "sha256": "61bfa92fddb61cfd1df4baabb74a59b39aa84d8d58d609d1b93ce50cc6328c4b"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-85bb2bbfce135025e05a",
+      "sha256": "b54980d7b3fa2d71cad72ecdde1b6f5b1285b5b1290cdbd3d73b242b658c85a2"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-94a51f9b94e0ebc05f6f",
+      "sha256": "11e97d936cc8cf72940dbfafd03d08124442a366eb5e6d9320ce986468395864"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-97d3a10ca9b09acc3ba1",
+      "sha256": "d6b919dd0b79f089f9e1c2345751186ca34b18cdbe4e7d98eae754e40c709649"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-9d2526f07f1f1f93353c",
+      "sha256": "108881e8aeae2760a3981ba25f693c1b08c0933a66b3cf8a34344ddb9dd45bfd"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-a7a4b05e1efbdc0b708b",
+      "sha256": "501046f4570f969066c3b30cb13885c23f1cdc993d0545c13af8f2629c613523"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-a8c71cbf5c186e7da7dc",
+      "sha256": "d1cdd1e7a1e1dd95f506c5711e582f6d994c1fb1409bba0f82827263239f6855"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-adbe965166bfedf09b5a",
+      "sha256": "604bd87ccc49d3a58bbd856665c46259d95607a44230333e51f8e203657b852d"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-b44769252a98fad22827",
+      "sha256": "37a955b97efcc7949ce41f58c4b7a4b6b700b19779666ed972c69e28601b479f"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-b9cf0d34ec5cb6cb4744",
+      "sha256": "2ca44130a6a129399385f4b9861b8423f8dfa901116481446b924ca4902fd95a"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-bb966c1a8955b4eb4305",
+      "sha256": "10eb702806e90ed506f3a6e6ea4416296d05a11fd3bd86756bc0dcda2ad7e011"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-c9bc8cd58676e9024ba2",
+      "sha256": "5884d04a541df1f86eb3019a88ce131378894a3665a788458b41d01a4c387405"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-d0829736312c16d71bc0",
+      "sha256": "c2604cda0b5d57af842a3862d664b5b76538894b71d5484490bf747d9ca7c825"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-dc4ac809fc08ca2e5a1f",
+      "sha256": "158b0624e32c15d75e5ff011adf020644f97d30a8abc474ce29dfaba5b5c7652"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-e04cedea0068564b14ef",
+      "sha256": "5207bba190deb9abab835eca6d71779c917c1750bc591b5828fd89219fb43fb2"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-e7f7aca6f71a1620cd79",
+      "sha256": "92b65522745aab3de2a002766f0c86b726332cdfba3fbf6bbd7c96a7d86791cc"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-e89c31be0a1703bbc342",
+      "sha256": "39e6719292917d6486a10370e8ca8fe631acdd35a26e9c50444882357232828d"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-ed5e84123455df9f68ec",
+      "sha256": "43d1c9d1ac3216bfc9cef742f2f953f190462b78d7e2bcfc9a17bc65445f6f37"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-efbce5b28f266524e6f5",
+      "sha256": "9b68379ce76ed53d84810702587b1e616ddd88b757cd1e81de048c3863a25bc7"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-f6c40e33f21c69c21796",
+      "sha256": "17d91f6705d83da339b8dd8761bf982f6476e614ff9df83ddca9e047a62e0fc1"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-f84f2bce1df467fb7a2e",
+      "sha256": "f3f1e3d9ff0f1b451f16fce4586614f11e72dc80bf2d8be4d3e7eb1bc907230d"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-fb726182e026aa15ae60",
+      "sha256": "a390c8eeb8c71e96db9b4dda24c61e30f6fb1f7ae5f845dfd75459aee48d81ad"
+    },
+    {
+      "asset_id": "PROJECT-NEA-BASE-PNG-ffdcdc51f35c4e900059",
+      "sha256": "9f95119663ea82080d2d0c7b39538731c760dcbdabeb1458a891037914d56cb0"
+    }
+  ],
+  "schema_version": 1
+}

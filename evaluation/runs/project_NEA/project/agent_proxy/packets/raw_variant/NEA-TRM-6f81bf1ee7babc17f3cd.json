@@ -1,0 +1,15 @@
+{
+  "family": "raw_variant",
+  "packet_id": "NEA-TRM-6f81bf1ee7babc17f3cd",
+  "prescribed_translation": "《皆大欢喜》",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "As You Like It",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "当前的“街头莎士比亚”项目围绕《皆大欢喜》",
+    "在这个项目的版本中，莎士比亚节的教学艺术家正在两个地点与学生进行自愿的校内合作。由于这一过程仍处于早期阶段，学生们尚未接触",
+    "在夏季，这位剧作家将把社区故事与《皆大"
+  ],
+  "target_language": "zh"
+}

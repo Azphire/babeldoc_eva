@@ -402,3 +402,18 @@ git commit -m "eval: compare NEA project output with baseline"
 ```
 
 提交中不得包含 API key、生成 PDF、渲染图、raw API response、运行缓存或临时日志。
+
+## 12. 执行记录（2026-09-01）
+
+计划已完成，最终 `verify` 与唯一新增离线 smoke 均为 `PASS`。
+
+- 冻结输入：source SHA-256 `91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9`，project target SHA-256 `46c0ada68f60e1f89b8cbf2322bad0b3f694f5230ae774b9670d375acd5c0d9e`，decisions SHA-256 `2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568`。
+- 产品边界：repository HEAD 冻结为 `ece38b6f31b34682a7b3c1601efdc24fd55e4383`，`babeldoc` tree hash 前后均为 `ef1ab072acbdca3055f54856b67be2252e7e7b0b`；T3/T4/T5 历史结果保护清单校验通过。
+- 基线翻译：GPT-4o 实际翻译进程恰好启动一次，24/24 页可读，target SHA-256 `c2f214da6829aaecb4f80dc7fb2530617e6baaeea109c22b260076ecec27b91c`；加载 37 条冻结术语并关闭自动术语抽取。
+- MQM：两臂均覆盖相同的 17 条 chain、34 个成员；project 与 baseline 均为 17/17 `SCORED`。同接缝总体 verdict 为 `NEA_BETTER`，7 个方向性指标中 NEA 赢 6 个；平均 penalty 为 0.9412 vs 2.0000，omission rate 为 0.0588 vs 0.0000。
+- 页面视觉：24/24 页配对；平均 layout quality 为 4.1875 vs 3.8958，win/tie/loss 为 13/10/1。
+- 术语：37 条术语、144 个 source occurrences、522 个 occurrence pairs；严格 final compliance 为 0.7569 vs 0.6181，raw strict compliance 为 0.6944 vs 0.5069。
+- 跨页 LTCR：476 个可评分原子 pair，project 为 0.6870，baseline 为 0.8950；此项 baseline 明显更好，报告未将单刊结果外推为总体产品结论。
+- 代理评审：project A/B 各 209 项、C 仲裁 23 项；baseline A/B 各 24 项、C 仲裁 3 项；最终 review failure 为 0。
+- 最终 ledger 共 2,000 行：1,912 `SCORED`、60 `NOT_EVALUABLE`、28 `N_A_NO_CASE`，无 data failure。
+- 独立完整报告：`evaluation/runs/project_NEA/comparison/NEA_project_vs_baseline.md`。

@@ -1,0 +1,120 @@
+arm,family,item_id,metric_id,status,reason
+project,metric,page:2:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+project,metric,page:2:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+project,metric,page:2:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+project,metric,document,conservation.formula_placeholder,N_A_NO_CASE,source lock declares no formula or placeholder case
+project,metric,document,conservation.reading_order,N_A_NO_CASE,source lock declares no determinable reading-order edge
+project,metric,document,layout.primary_grid_preservation,N_A_NO_CASE,source lock declares no unique primary-grid case
+project,metric,term:001,ltcr.cross_page,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:004,ltcr.cross_page,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:004,ltcr.document,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:007,ltcr.cross_page,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:007,ltcr.document,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:013,ltcr.cross_page,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:013,ltcr.document,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:014,ltcr.cross_page,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:014,ltcr.document,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:015,ltcr.cross_page,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:015,ltcr.document,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:016,ltcr.cross_page,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:016,ltcr.document,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:019,ltcr.cross_page,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:019,ltcr.document,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:020,ltcr.cross_page,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:020,ltcr.document,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:021,ltcr.cross_page,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:021,ltcr.document,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:022,ltcr.cross_page,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:022,ltcr.document,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:029,ltcr.cross_page,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:029,ltcr.document,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:030,ltcr.cross_page,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:030,ltcr.document,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:031,ltcr.cross_page,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:031,ltcr.document,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:032,ltcr.cross_page,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:032,ltcr.document,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:034,ltcr.cross_page,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:034,ltcr.document,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:035,ltcr.cross_page,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:035,ltcr.document,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:036,ltcr.cross_page,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:036,ltcr.document,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,chain-257dae8de5c4e4f9e2b2168868affef74a12d5e46ec300834302d7bbb614001a,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-257dae8de5c4e4f9e2b2168868affef74a12d5e46ec300834302d7bbb614001a,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-0b0923bd56360e9c323b46c50d901c41aa49eeffc722b9db2e2c0f7f7d8d49c9,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-0b0923bd56360e9c323b46c50d901c41aa49eeffc722b9db2e2c0f7f7d8d49c9,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-2fdc629098b368a5549ad774712af197e48445ad1aaf933d2d06a399b54bbbed,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-2fdc629098b368a5549ad774712af197e48445ad1aaf933d2d06a399b54bbbed,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-d7eee1f105d83605302706302bf8a96ab7992de655d20ab2ae2f8ca0a5f91f6a,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-d7eee1f105d83605302706302bf8a96ab7992de655d20ab2ae2f8ca0a5f91f6a,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-cee67ed82f1902147461cbbf88523769893ad8e6d89ac63126d1f0af21fb27c5,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-cee67ed82f1902147461cbbf88523769893ad8e6d89ac63126d1f0af21fb27c5,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-5b61c9f8fababd00f6d52830567454b6787821946ee810f6c961ce0f62e22c54,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-5b61c9f8fababd00f6d52830567454b6787821946ee810f6c961ce0f62e22c54,mid_unit_page_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-e9df4006e7543f7a50df338d87ac80b8a848e8c530b2ac37874e2dcaa800d71a,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-e9df4006e7543f7a50df338d87ac80b8a848e8c530b2ac37874e2dcaa800d71a,mid_unit_page_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-0a2c12f301122f78d1b583a00ed1cd9d21ca6b5b480c4cdbe7cc71002f89c379,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-0a2c12f301122f78d1b583a00ed1cd9d21ca6b5b480c4cdbe7cc71002f89c379,mid_unit_page_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-a47d7d2949be642bb824fa9a5a2ecb33d3115537a97cf38085ac8d2c088f7a2b,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-a47d7d2949be642bb824fa9a5a2ecb33d3115537a97cf38085ac8d2c088f7a2b,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-60c7c6b8065abaa82becb26ae3c287991d18b8f2a4cd2e7db29e6bb54559d13d,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-60c7c6b8065abaa82becb26ae3c287991d18b8f2a4cd2e7db29e6bb54559d13d,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-2bbdc953fbc4b766ffd1abe7d02ca401e8f9d13f69130429e764829cee423115,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-2bbdc953fbc4b766ffd1abe7d02ca401e8f9d13f69130429e764829cee423115,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-a2dfe7b1673ed9bb3308adfae222146bbbfe278e487bd4b708dc031bea48e6eb,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-a2dfe7b1673ed9bb3308adfae222146bbbfe278e487bd4b708dc031bea48e6eb,mid_unit_page_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-11095848ce6be16ea04f7eb6805587030ebe593a05bdc3af55bd167cfbdda8b1,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-11095848ce6be16ea04f7eb6805587030ebe593a05bdc3af55bd167cfbdda8b1,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-03064cfdadb201d93a832312a1b969565ac95b576cd78b234f6078bc17ab5118,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-03064cfdadb201d93a832312a1b969565ac95b576cd78b234f6078bc17ab5118,mid_unit_page_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-eb1d23f68c9d8b04778b054b61c8c292f904037c22d504551c8e5c2ba7c4122a,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-eb1d23f68c9d8b04778b054b61c8c292f904037c22d504551c8e5c2ba7c4122a,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-7bdc6c860676fc978e143641be404fc18259d0ff4c233a23f43bdc525cd31385,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-7bdc6c860676fc978e143641be404fc18259d0ff4c233a23f43bdc525cd31385,mid_unit_page_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-9756deab099cfad427514ec31b973c5f1b22acb62cb22723b61e80a284a848b5,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-9756deab099cfad427514ec31b973c5f1b22acb62cb22723b61e80a284a848b5,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,document,project_trace.article_flow.placement_success,N_A_NO_CASE,no article-flow segment or placement was present
+project,metric,document,project_trace.typography.title_typeset_success,N_A_NO_CASE,no title/heading typeset case
+project,metric,document,project_trace.repair.accepted_action_effectiveness,N_A_NO_CASE,no repair action was accepted
+project,metric,p1#1,agent_proxy.element_role.accuracy,NOT_EVALUABLE,both-category resolution was not scorable from the supplied evidence
+project,metric,p15#2,agent_proxy.element_role.accuracy,NOT_EVALUABLE,both-category resolution was not scorable from the supplied evidence
+project,metric,p23#4,agent_proxy.element_role.accuracy,NOT_EVALUABLE,both-category resolution was not scorable from the supplied evidence
+project,metric,p14#9,agent_proxy.element_role.accuracy,NOT_EVALUABLE,both-category resolution was not scorable from the supplied evidence
+project,metric,instruction_compliance:p6:clinic-to-community continuum->临床到社区连续服务体系:p6:term_adoption:clinic-to-community continuum->临床到社区连续服务体系:p6,agent_proxy.repair_residual.visible_rate,NOT_EVALUABLE,both-category resolution was not scorable from the supplied evidence
+project,metric,instruction_compliance:p7:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p7:term_adoption:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p7,agent_proxy.repair_residual.visible_rate,NOT_EVALUABLE,both-category resolution was not scorable from the supplied evidence
+project,metric,instruction_compliance:p2:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p2:term_adoption:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p2,agent_proxy.repair_residual.visible_rate,NOT_EVALUABLE,both-category resolution was not scorable from the supplied evidence
+project,metric,instruction_compliance:p2:A Public Health and Art Initiative to Help Prevent Suicide->“一项助力预防自杀的公共卫生与艺术倡议”:p2:term_adoption:A Public Health and Art Initiative to Help Prevent Suicide->“一项助力预防自杀的公共卫生与艺术倡议”:p2,agent_proxy.repair_residual.visible_rate,NOT_EVALUABLE,both-category resolution was not scorable from the supplied evidence
+project,metric,instruction_compliance:p2:Only Connect->“唯有联结”:p2:term_adoption:Only Connect->“唯有联结”:p2,agent_proxy.repair_residual.visible_rate,NOT_EVALUABLE,both-category resolution was not scorable from the supplied evidence
+project,metric,instruction_compliance:p2:Ask the Question->“问出那个问题”:p2:term_adoption:Ask the Question->“问出那个问题”:p2,agent_proxy.repair_residual.visible_rate,NOT_EVALUABLE,both-category resolution was not scorable from the supplied evidence
+baseline,metric,page:2:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:2:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:2:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+baseline,metric,tracking,conservation.source_to_translation,N_A_UNSUPPORTED,upstream tracking sidecar is absent
+baseline,metric,document,conservation.formula_placeholder,N_A_NO_CASE,source lock declares no formula or placeholder case
+baseline,metric,document,conservation.reading_order,N_A_NO_CASE,source lock declares no determinable reading-order edge
+baseline,metric,document,layout.primary_grid_preservation,N_A_NO_CASE,source lock declares no unique primary-grid case
+baseline,metric,document,glossary.loader_delivery,N_A_NO_CASE,source lock declares no human glossary term
+baseline,metric,document,glossary.prompt_delivery,N_A_NO_CASE,source lock declares no human glossary term
+baseline,metric,document,glossary.raw_strict_compliance,N_A_NO_CASE,source lock declares no human glossary term
+baseline,metric,document,glossary.final_pdf_strict_compliance,N_A_NO_CASE,source lock declares no human glossary term
+baseline,metric,document,ltcr.cross_page,N_A_NO_CASE,source lock declares no human glossary term
+baseline,metric,document,ltcr.document,N_A_NO_CASE,source lock declares no human glossary term
+baseline,metric,document,project_trace.article_ir.coverage,N_A_UNSUPPORTED,baseline has no same-contract project sidecar operand
+baseline,metric,document,project_trace.chain.completeness,N_A_UNSUPPORTED,baseline has no same-contract project sidecar operand
+baseline,metric,document,project_trace.classification.element_coverage,N_A_UNSUPPORTED,baseline has no same-contract project sidecar operand
+baseline,metric,document,project_trace.drop_cap.compliance,N_A_UNSUPPORTED,baseline has no same-contract project sidecar operand
+baseline,metric,document,project_trace.repair.issue_reduction,N_A_UNSUPPORTED,baseline has no same-contract project sidecar operand
+baseline,metric,document,project_trace.terms.decision_delivery,N_A_UNSUPPORTED,baseline has no same-contract project sidecar operand
+baseline,metric,document,project_trace.typography.compliance,N_A_UNSUPPORTED,baseline has no same-contract project sidecar operand
+baseline,term_alignment,term:NEA_Arts-whole-en:10a95d89d768:occurrence:0004,term.final_strict_compliance,NOT_SCORABLE,NOT_APPLICABLE
+project,term_alignment,term:NEA_Arts-whole-en:bd95d4746c6d:occurrence:0006,term.final_strict_compliance,OMITTED,OMITTED
+project,term_alignment,term:NEA_Arts-whole-en:bd95d4746c6d:occurrence:0008,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+project,term_alignment,term:NEA_Arts-whole-en:bd95d4746c6d:occurrence:0009,term.final_strict_compliance,OMITTED,OMITTED
+project,term_alignment,term:NEA_Arts-whole-en:bd95d4746c6d:occurrence:0010,term.final_strict_compliance,OMITTED,OMITTED
+project,term_alignment,term:NEA_Arts-whole-en:bd95d4746c6d:occurrence:0013,term.final_strict_compliance,OMITTED,OMITTED
+project,term_alignment,term:NEA_Arts-whole-en:bd95d4746c6d:occurrence:0014,term.final_strict_compliance,OMITTED,OMITTED
+project,term_alignment,term:NEA_Arts-whole-en:f0d959d49bac:occurrence:0004,term.final_strict_compliance,OMITTED,OMITTED
+baseline,term_alignment,term:NEA_Arts-whole-en:f0d959d49bac:occurrence:0004,term.final_strict_compliance,NOT_SCORABLE,NOT_APPLICABLE
+project,term_alignment,term:NEA_Arts-whole-en:f0d959d49bac:occurrence:0005,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:NEA_Arts-whole-en:f0d959d49bac:occurrence:0005,term.final_strict_compliance,NOT_SCORABLE,NOT_APPLICABLE

@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "NEA-MQM-15985d9a94b871b25a35",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "Mathis had traveled to the U.S. Virgin Islands, as well as Puerto Rico, to facilitate the National Endowment for the Arts’ relief efforts following the devastating storms. It was part of the Arts Endowment’s long history of responding to natural and man-made disasters, and using the arts to promote healing following community trauma. After the 1995 Oklahoma City bombing, for example, the National Endowment for the Arts led design charrettes to create a memorial honoring the 168 men, women, and children who died in the attack. Following Hurricanes Katrina, Rita, and Wilma in 2005, the Arts Endowment invested $700,000 in support for the Gulf Coast’s emotional and physical recovery. And in 2017, the agency awarded emergency funding to the state arts agencies in Florida and Texas"
+    },
+    {
+      "role": "member_2",
+      "text": "to re-grant to artists and organizations affected by Hurricanes Harvey and Irma. The NEA also sits on the steering committees of coalitions that help arts agencies both prepare for and respond to emergencies, including the National Coalition for Arts Preparedness and Emergency Response (NCAPER) and the Heritage Emergency National Task Force (HENTF)."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "马蒂斯曾前往美属维尔京群岛和波多黎各，协助美国国家艺术基金会在毁灭性风暴后的救援工作。这是艺术基金会长期以来应对自然和人为灾害的历史的一部分，并利用艺术促进社区创伤后的康复。例如，在1995年俄克拉荷马城爆炸案后，美国国家艺术基金会主导了设计研讨会，以创建一个纪念碑，纪念在袭击中遇难的168名男女和儿童。在2005年哈维飓风、丽塔飓风和威尔玛飓风之后，艺术基金会投资了70万美元，以支持墨西哥湾沿岸的情感和身体恢复。而在2017年，该机构向佛罗里达州和德克萨斯州的州艺术机构"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "提供了紧急资金，以重新拨款给受到哈维飓风和艾尔玛飓风影响的艺术家和组织。国家艺术基金会还参与了帮助艺术机构准备和应对紧急情况的联盟的指导委员会，包括全国艺术备灾与应急响应联盟（NCAPER）和国家遗产应急工作组（HENTF）。"
+    }
+  ]
+}

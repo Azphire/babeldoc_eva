@@ -1,0 +1,13 @@
+{
+  "family": "raw_variant",
+  "packet_id": "NEA-TRM-f9858e5ca0bbb7b5eb4d",
+  "prescribed_translation": "“以戏剧弥合城乡鸿沟”",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "Bridging the Urban-Rural Divide through Theater",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "以戏剧弥合城乡鸿沟"
+  ],
+  "target_language": "zh"
+}

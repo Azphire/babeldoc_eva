@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-NEA-MQM-54094926f9f9208bf997",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "“Having the opportunity to help people through a difficult time is something that we really pride ourselves on,” said Kristy Kayser, the SDSO community engagement manager. Kayser"
+    },
+    {
+      "role": "member_2",
+      "text": "said musicians frequently hear from healthcare staff about patients who haven’t left their room in weeks, but get up from their beds because they heard music and wanted to see the performance. For bed-bound hospice p a t i e n t s , e v e n j u s t hearing music drifting to their rooms from the lobby can provide a momentary escape from their circumstances. “It’s about making people feel like they are a part of something,” she said."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "“能够在困难时期帮助他人是我们非常自豪的一件事，”SDSO社区参与经理Kristy Kayser说道。Kayser"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "说音乐家们经常从医护人员那里听到，有些病人已经好几个星期没有离开房间，但因为听到了音乐而起床想去看演出。对于卧床不起的临终关怀病人，即使只是听到从大厅飘来的音乐，也能让他们暂时逃离现实。“这就是让人们感受到他们是某个事物的一部分，”她说。"
+    }
+  ]
+}

@@ -1,0 +1,5650 @@
+{
+  "blindness": "Packets omit arm/model/document/file identity, automated scores, and peer answers.",
+  "items": [
+    {
+      "family": "drop_cap",
+      "packet": {
+        "checks": [
+          "two_line_embedded_initial",
+          "no_overlap",
+          "no_displacement",
+          "no_duplicate_initial"
+        ],
+        "family": "drop_cap",
+        "packet_id": "NEA-DCP-c7481f16ce094e4424a3",
+        "schema_version": 1,
+        "source_decision": "keep",
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-DCP-c7481f16ce094e4424a3",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-e87de92c2522443bae82.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-9cb2f27eb4cf25600e05.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          360.54330000000004,
+          640.6365,
+          580.3093000000001,
+          722.6365
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-01f390c2dc4ede4dd6fc",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-01f390c2dc4ede4dd6fc",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-12280ab42656db5a4359.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          360.36,
+          274.3052,
+          575.9980000000002,
+          356.3052
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-0405c380176bfe0dfbfd",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-0405c380176bfe0dfbfd",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-b227d7ed5c419f1b6cf8.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          269.6826,
+          380.40959999999995,
+          510.58199999999977,
+          434.51649999999995
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-0931ffc10d6fbda691c7",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-0931ffc10d6fbda691c7",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-7d984b4b4950e28656df.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          36.0578,
+          627.3801000000001,
+          261.9691,
+          662.1259
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-103bafc91dd051bd26cf",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-103bafc91dd051bd26cf",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-7b6fe1a02ce7f6b74bcd.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          36.0,
+          568.1166,
+          252.0640000000001,
+          602.1166
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-19006f7e8539ef3463f2",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-19006f7e8539ef3463f2",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-f37f69bbe09be50707c6.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          360.36,
+          197.1914,
+          576.0629999999999,
+          375.1914
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-1bcfa427dab31de8b388",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-1bcfa427dab31de8b388",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-3761faa6821aaa076f14.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          556.207,
+          159.04540000000003,
+          559.378875,
+          165.04540000000003
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-1c2016e6091ad5320341",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-1c2016e6091ad5320341",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-81820e1e43a4b5538d4a.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          36.09375,
+          280.2021749999998,
+          106.23251875,
+          374.6803
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-22f291dff6b5c4dddf7d",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-22f291dff6b5c4dddf7d",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-e1ca92832bd779aa6ba1.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          35.5215842,
+          296.9734354,
+          126.44014039999998,
+          388.14774
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-24c6fd6659c79aadd573",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-24c6fd6659c79aadd573",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-89b00d83e7d76ec40fd1.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          360.36,
+          89.19139999999999,
+          576.0619999999999,
+          195.1914
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-28f5da47653dfcb02a9e",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-28f5da47653dfcb02a9e",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-6a425c794e087adc0ca5.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          263.6304,
+          625.7967,
+          388.0559,
+          697.382
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-29362d6fb8fc7ae4042d",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-29362d6fb8fc7ae4042d",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5af771648687d66beee3.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          472.56116015625,
+          688.4799,
+          545.43603046875,
+          708.2799
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-29f190bdf9018060490c",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-29f190bdf9018060490c",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-d51dbf0d6b1155a27836.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          67.6974,
+          402.9024,
+          114.1464,
+          441.9024
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-2a1b605653a1c58a2f8b",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-2a1b605653a1c58a2f8b",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-eda741afb98e698ee755.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          36.36,
+          53.19139999999999,
+          127.06299999999999,
+          159.1914
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-2ae5a0e9d81d0e74f99f",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-2ae5a0e9d81d0e74f99f",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-07d64c2f44c25cfb570b.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          126.0,
+          566.9166,
+          342.03100000000006,
+          588.9166
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-2cde407efd1e2550626d",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-2cde407efd1e2550626d",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5c21954b531c36213e26.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          36.0,
+          54.656499999999994,
+          252.00999999999985,
+          148.6565
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-2ea6238bee63aeddc7d0",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-2ea6238bee63aeddc7d0",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-66f1534493181d308a61.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          126.1833,
+          580.6365,
+          342.5762999999999,
+          650.6365
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-3019673ad8fb317feabc",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-3019673ad8fb317feabc",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5eabf66302b63b524f64.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          504.01625,
+          168.56727500000002,
+          571.26,
+          215.0454
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-3538fee1954de8ad714b",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-3538fee1954de8ad714b",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-2957f8525285a2a894a3.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          526.71434375,
+          158.96727500000003,
+          531.8345,
+          165.04540000000003
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-370f7e65ddda3876b2fa",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-370f7e65ddda3876b2fa",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-04947c43c8944f9d5bf7.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          360.0,
+          700.4365,
+          575.9920000000001,
+          722.4365
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-3ca54880f8eff6728335",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-3ca54880f8eff6728335",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-2afc4605b8ad2c09459d.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          135.1261692,
+          237.2905,
+          573.759351,
+          365.15567999999996
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-3cccc18394054f3d05bc",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-3cccc18394054f3d05bc",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-9a6cc33623526cf4b3e0.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          37.88623046875,
+          249.2937,
+          572.66845234375,
+          285.085487578125
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-3ebae5629825429bb918",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-3ebae5629825429bb918",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-909e4ed5a8b9198321ae.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          37.697115527343755,
+          201.33338994140624,
+          415.20336055203126,
+          243.413991015625
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-418a1db6cdee73e21d31",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-418a1db6cdee73e21d31",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-ae06e2beba357c6102d6.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          36.36,
+          161.1914,
+          127.061,
+          375.1914
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-43466a63ca8af4edee01",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-43466a63ca8af4edee01",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-6bc009ed8fda9061b826.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          36.0,
+          676.1166,
+          252.01099999999985,
+          722.1166
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-478f65f29014a4eb824c",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-478f65f29014a4eb824c",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-6c13e0ac3a0fcdf77135.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          67.6973,
+          268.0106,
+          112.1183,
+          307.0106
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-4a6bfc6774f99b581cb8",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-4a6bfc6774f99b581cb8",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-034f5fca2c5d14d5cb2b.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          365.09,
+          568.3614,
+          485.66499999999996,
+          722.3614
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-4a9041f9cf860ac42c14",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-4a9041f9cf860ac42c14",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5b52d5261f75a0eea166.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          36.0,
+          53.436500000000024,
+          252.02900000000005,
+          75.43650000000002
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-4ca4227b5a368d2b9f8d",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-4ca4227b5a368d2b9f8d",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-fc16e7d1bfac4e485f8f.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          504.2265625,
+          390.6767749999999,
+          570.9680000000001,
+          437.1549
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-4e91a0e573bfa2df7623",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-4e91a0e573bfa2df7623",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-b6aea5e9346a1c5bfe32.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          126.70999999999998,
+          61.39003124999999,
+          342.7529999999999,
+          97.55799999999999
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-51221f42b7ab984ca6eb",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-51221f42b7ab984ca6eb",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-6424b254c13ace360dbd.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          359.87080000000003,
+          628.9066,
+          579.3827999999997,
+          722.9066
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-52187a479f612dfd9544",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-52187a479f612dfd9544",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5d14d183c776f06ee9f1.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          540.1990000000001,
+          159.04540000000003,
+          543.3708750000001,
+          165.04540000000003
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-52be1f88e36d1a4d9eff",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-52be1f88e36d1a4d9eff",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-f0cf69a2087152c3f20f.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          269.6826,
+          663.432515625,
+          489.06760000000014,
+          722.5165
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-53eda9e2bcbb48a20e58",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-53eda9e2bcbb48a20e58",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-67ee6779a6bb5817244b.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          234.03077490234375,
+          149.66028994140626,
+          572.0439899534375,
+          191.25476132812503
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-5b8f22743defb6ce10df",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-5b8f22743defb6ce10df",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-021d88e9ecd9802525cd.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          478.16816015625,
+          353.67990000000054,
+          539.85195234375,
+          362.67990000000054
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-5be714a5b4f32ef26b06",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-5be714a5b4f32ef26b06",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-3c73c0227a08d3b02648.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          35.65627109375,
+          182.4827,
+          182.76083515624998,
+          321.3219192382812
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-5e30ec178beac16c0a62",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-5e30ec178beac16c0a62",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-cc5709c2f42574a933c0.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          35.6826,
+          52.51649999999995,
+          152.33259999999999,
+          110.51649999999995
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-61a9c35048da8bf9de32",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-61a9c35048da8bf9de32",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-b4637a58f49265bae17a.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          306.2646595,
+          79.07876350000001,
+          395.83524550000004,
+          107.8983025
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-67ca39aef0bd29c0c734",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-67ca39aef0bd29c0c734",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-c47c608efb904df9136b.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          36.0,
+          628.6365,
+          251.70300000000006,
+          722.6365
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-7244bf8d4b55536c6669",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-7244bf8d4b55536c6669",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-dfb4d34786166adf6a6b.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          360.36,
+          53.19139999999999,
+          575.9800000000001,
+          87.19139999999999
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-7e4a468cc8d1ffcf0e69",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-7e4a468cc8d1ffcf0e69",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-c68a988e36ac8e56a53a.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          488.64416015625005,
+          458.63100937500064,
+          529.1944546875001,
+          465.20522812500064
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-8776356e4c4be08305f7",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-8776356e4c4be08305f7",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-03fc00cbac915099ae88.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          360.71,
+          255.558,
+          580.114,
+          397.558
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-87dab37034d4b0ff66b1",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-87dab37034d4b0ff66b1",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-85d7ed5aebab143046e3.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          126.0,
+          650.9166,
+          345.92500000000007,
+          720.9166
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-8ca7a3865cf2037dd06e",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-8ca7a3865cf2037dd06e",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-63e660c8a1e3b9141e1c.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          440.24,
+          326.7625,
+          511.536,
+          342.7625
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-92c611d5a9aaf7bab813",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-92c611d5a9aaf7bab813",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-6e3390a6f5596b1c3318.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          35.6826,
+          112.51649999999995,
+          156.2806,
+          326.51649999999995
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-94960240fc386b93f0b1",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-94960240fc386b93f0b1",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-520ad6752a7b4e798b31.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          126.72,
+          58.30520000000001,
+          342.4289999999998,
+          152.3052
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-95394afa149f35e8fb62",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-95394afa149f35e8fb62",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-bed8031750dd19e73297.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          36.0,
+          616.4365,
+          252.0750000000001,
+          722.4365
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-95c2b2690b9ba5279554",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-95c2b2690b9ba5279554",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-aeb930ccafa223624911.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          126.0,
+          376.4365,
+          345.40900000000005,
+          422.4365
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-97b3f10cded6dad01c48",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-97b3f10cded6dad01c48",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-b46d36b12efa3e8df644.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          270.0,
+          54.656499999999994,
+          486.0329999999998,
+          148.6565
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-a1376ee0b86c36ff0557",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-a1376ee0b86c36ff0557",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-a6d5569b66437adaca46.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          270.0,
+          688.1166,
+          489.31900000000013,
+          722.1166
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-a37d89a76bf12e4d0a12",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-a37d89a76bf12e4d0a12",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-70f7c9d3fc9b77be5d16.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          508.48853125,
+          159.04540000000003,
+          510.87915625,
+          165.12743125000003
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-a7c2ca558eba0a9fac06",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-a7c2ca558eba0a9fac06",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-0fb1b5ac11385ac5cd16.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          270.0,
+          49.89053125000001,
+          486.44300000000004,
+          98.05850000000001
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-ac25139ca374f3dc2080",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-ac25139ca374f3dc2080",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-deed49a2bf8b712b43da.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          551.813125,
+          159.04540000000003,
+          552.9225,
+          165.04540000000003
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-ae375e4878cbc25d31b4",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-ae375e4878cbc25d31b4",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-2366f6c725ec08ff64d5.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          503.37625,
+          255.92727499999995,
+          570.62,
+          292.8054
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-b6518405b6b7b47459e4",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-b6518405b6b7b47459e4",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-d862e82fe610cf4f0a6a.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          67.68,
+          544.1196,
+          91.04100000000001,
+          583.1196
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-c5bfbb1109c8ef69e5e8",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-c5bfbb1109c8ef69e5e8",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-ff44276b26e42c3ca79e.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          70.52,
+          128.2574,
+          111.23599999999999,
+          167.2574
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-c9b7b35faadf3e3b32ea",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-c9b7b35faadf3e3b32ea",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-1ccf5d3d8d56362cf3d3.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          360.45052656250004,
+          579.552515625,
+          580.3653,
+          638.6365
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-d14ef00b04bf50e5c5a9",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-d14ef00b04bf50e5c5a9",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-37d5e093443efce82777.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          35.58,
+          385.3867,
+          550.332,
+          470.8567
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-d18f352106477c025be7",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-d18f352106477c025be7",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-6049fc7a803a2ec5bce5.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          360.0,
+          566.9166,
+          576.0,
+          636.9166
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-d60ac9ffda3908b410aa",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-d60ac9ffda3908b410aa",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-9275d5d33ccb6851b512.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          360.71,
+          63.55799999999999,
+          576.69,
+          85.55799999999999
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-d61abb56db43c8ac2253",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-d61abb56db43c8ac2253",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-1a8772d01e31c8fe42e7.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          126.72,
+          53.19139999999999,
+          342.43199999999973,
+          279.1914
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-d73c7adc28da3f89c059",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-d73c7adc28da3f89c059",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-496d92b36e8cf5018a1e.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          270.0,
+          376.41650000000004,
+          486.02500000000015,
+          482.41650000000004
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-db1c38a2dd8a6b6beb18",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-db1c38a2dd8a6b6beb18",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-d399d12e7786620637e9.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          504.01625,
+          168.03290000000004,
+          565.7304,
+          215.0454
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-de5cdacba289872eab3e",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-de5cdacba289872eab3e",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-f1413339d4ba0afbd15a.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          35.6826,
+          328.51649999999995,
+          255.5426,
+          374.51649999999995
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-e48c71911fc1dedc62ec",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-e48c71911fc1dedc62ec",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-ab4b2b233fce45f78a4c.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          229.37255546875,
+          179.64273203124998,
+          572.22176796875,
+          230.81889999999999
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-e9678da8e478799ada14",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-e9678da8e478799ada14",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-fe4f9f2ebbef41c49813.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          270.0,
+          424.4365,
+          489.715,
+          506.4365
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-eb915a8136bf41b10093",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-eb915a8136bf41b10093",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-b72dac04f990b1d25bde.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          126.72,
+          281.1914,
+          342.403,
+          375.1914
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-ebf3bb47c58ae6ab1c16",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-ebf3bb47c58ae6ab1c16",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-0be48a153e66a1915eab.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          38.653115625,
+          287.085487578125,
+          575.6490196609375,
+          367.66507500000006
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-f0035f2694374a99a68f",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-f0035f2694374a99a68f",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-8ebcfdf446f68e484d3f.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          360.0,
+          638.9166,
+          576.0640000000001,
+          720.9166
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-f2a5aae0c40f11113649",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-f2a5aae0c40f11113649",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-a5bf4ac00abcb2741b76.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          125.6908,
+          364.9066,
+          345.2388000000001,
+          566.9066
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-f3c52bf974b096d37c13",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-f3c52bf974b096d37c13",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-c1d81c9daba6bd192921.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          36.33072499999999,
+          513.05306875,
+          107.6346,
+          561.1601
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-f40a1faff5147b3a72ba",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-f40a1faff5147b3a72ba",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-4cda848ea0289b5053b7.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          125.999,
+          55.44,
+          579.5868807000002,
+          184.8023
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-f8ef34802debc3eb85b4",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-f8ef34802debc3eb85b4",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-825897dd0d3bec8485ac.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "element_role",
+      "packet": {
+        "allowed_roles": [
+          "body",
+          "caption",
+          "other_display",
+          "pull_quote"
+        ],
+        "bbox": [
+          126.1833,
+          652.6365,
+          345.9273000000001,
+          722.6365
+        ],
+        "family": "element_role",
+        "packet_id": "NEA-ROL-fa9d87e8095420a0689e",
+        "schema_version": 1,
+        "source_language": "en"
+      },
+      "packet_id": "NEA-ROL-fa9d87e8095420a0689e",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-9bfc1506f9c9530bd4a5.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-022098e1afc55ac3b9c6",
+        "prescribed_translation": "全国艺术备灾与应急响应联盟",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "National Coalition for Arts Preparedness and Emergency Response",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-022098e1afc55ac3b9c6",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-f6aabe253a86406ea239.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-1027757e1fcfdb4234d4",
+        "prescribed_translation": "临床到社区连续服务体系",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "clinic-to-community continuum",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-1027757e1fcfdb4234d4",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-52c87c05bb11abbbecad.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-1de3db3d47b9d6dd6994",
+        "prescribed_translation": "“社区联结”项目",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Community Connections",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-1de3db3d47b9d6dd6994",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-24b8ffa5da23bfe7a5dc",
+        "prescribed_translation": "《皆大欢喜》",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "As You Like It",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-24b8ffa5da23bfe7a5dc",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-e6c9861d7775766a8f96.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-255ce6e094378197444d",
+        "prescribed_translation": "“一项助力预防自杀的公共卫生与艺术倡议”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "A Public Health and Art Initiative to Help Prevent Suicide",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-255ce6e094378197444d",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-2c0eff0de15abe089203",
+        "prescribed_translation": "“以戏剧弥合城乡鸿沟”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Bridging the Urban-Rural Divide through Theater",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-2c0eff0de15abe089203",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-36db9e7321126e9f21b1",
+        "prescribed_translation": "联邦紧急事务管理局",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Federal Emergency Management Agency",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-36db9e7321126e9f21b1",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-f6aabe253a86406ea239.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-3fa820f4b96355d71926",
+        "prescribed_translation": "美国国家艺术基金会",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "National Endowment for the Arts",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-3fa820f4b96355d71926",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-cb7f55ed927214c32111.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-44a6fca1ff4ee2193ec7",
+        "prescribed_translation": "“活着走过”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Live Through This",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-44a6fca1ff4ee2193ec7",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-af86d9bba7e45f0c9d3a.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-4f8a53291231ba446b2d",
+        "prescribed_translation": "“音乐即良药”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Music as Medicine",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-4f8a53291231ba446b2d",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-68909258eabf6bf84e4d",
+        "prescribed_translation": "“声音健康”计划",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Sound Health",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-68909258eabf6bf84e4d",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-9cb2f27eb4cf25600e05.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-6f5be08994bf04215c22",
+        "prescribed_translation": "“街头莎士比亚”项目",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Shakespeare in the Streets",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-6f5be08994bf04215c22",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5e4cbe08f0489725af97.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-90b74c4e304030a913f7",
+        "prescribed_translation": "美国国家艺术基金会",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Arts Endowment",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-90b74c4e304030a913f7",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-9b07a983bf97640469e8",
+        "prescribed_translation": "“疗愈之选”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Options for Healing",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-9b07a983bf97640469e8",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-9d04bb5b16703c227f9c",
+        "prescribed_translation": "圣路易斯莎士比亚戏剧节",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Shakespeare Festival St. Louis",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-9d04bb5b16703c227f9c",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5e4cbe08f0489725af97.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-b12c8bfc979a27ebeb45",
+        "prescribed_translation": "“艺术的疗愈力量”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "The Healing Power of the Arts",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-b12c8bfc979a27ebeb45",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-cb7f55ed927214c32111.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-c74162936f8ab8eba7c1",
+        "prescribed_translation": "创伤性脑损伤",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "traumatic brain injury",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-c74162936f8ab8eba7c1",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-b72feccf7a7e6eb8ac07.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-cc61e96c3cc1ca5e5b62",
+        "prescribed_translation": "“推进复原”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Advancing Recovery",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-cc61e96c3cc1ca5e5b62",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-d6833936b74c4b891644",
+        "prescribed_translation": "《NEA艺术》",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "NEA Arts",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-d6833936b74c4b891644",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-d75d7811cb584ab479fd",
+        "prescribed_translation": "“唯有联结”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Only Connect",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-d75d7811cb584ab479fd",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-da572d92b3c11a90953c",
+        "prescribed_translation": "“创意力量”计划",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Creative Forces",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-da572d92b3c11a90953c",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-e25f169a2d8ab5dad345",
+        "prescribed_translation": "“灾害救援中的艺术与文化”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "The Arts and Culture in Disaster Relief",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-e25f169a2d8ab5dad345",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-e98a73f3d8598b978e13",
+        "prescribed_translation": "NEA公共事务办公室",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "NEA Office of Public Affairs",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-e98a73f3d8598b978e13",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-6d5cce727f07c141b86a.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-eb5be89b529474cfc695",
+        "prescribed_translation": "“问出那个问题”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Ask the Question",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-eb5be89b529474cfc695",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "final_variant",
+      "packet": {
+        "family": "final_variant",
+        "packet_id": "NEA-TRM-f8dc40ede1fcff7fc944",
+        "prescribed_translation": "“医疗环境中的音乐力量”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "The Power of Music in a Healthcare Setting",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-f8dc40ede1fcff7fc944",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-151338ecc41c02a199cf",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_opener",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-151338ecc41c02a199cf",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-e87de92c2522443bae82.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-9cb2f27eb4cf25600e05.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-1817a0d4db2e6eb388d1",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_body",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-1817a0d4db2e6eb388d1",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5f36635ce460f74816bf.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-6d5cce727f07c141b86a.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-2c0d57e89cbc54fda586",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_body",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-2c0d57e89cbc54fda586",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-2611d8d1030917053893.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-2a0444325a3d31482302.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-3d9f8ef0c9f178f54578",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_body",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-3d9f8ef0c9f178f54578",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-2696b69b0dbaa65feef9.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-e6c9861d7775766a8f96.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-467190e9c04f8827420e",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "front_cover",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-467190e9c04f8827420e",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-4d02c79ef699ac15f8c6.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-cb7f55ed927214c32111.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-4a9d12686f58fde4444e",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_opener",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-4a9d12686f58fde4444e",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-393876365351c8f3f875.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-c014288955c3c5d3ad64.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-4d705b9aea699808159b",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_body",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-4d705b9aea699808159b",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-4714ffeb8cc56d491e5a.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-52c87c05bb11abbbecad.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-519744359d9979b0cfba",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_body",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-519744359d9979b0cfba",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-776740ca56ff464b8d4f.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-d9f91977a9fe7e798155.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-6e8f25a22ae18b5ae539",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_body",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-6e8f25a22ae18b5ae539",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-fafeee06502823968041.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-7041201c8c83c7161654.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-85e356a7a3167d4de94f",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "toc",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-85e356a7a3167d4de94f",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-b8d9219d1ab8172fc4c0.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-905c033895b0a441aedb",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_body",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-905c033895b0a441aedb",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-86d5c9c46ad2d2c04f20.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-727001af99f365021cad.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-97f6841004f362ceb910",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_body",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-97f6841004f362ceb910",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-c5cd143e6711c81a5029.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-52feeeafc2f7fc8c969f.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-9bdce8643123f1fb15fe",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_body",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-9bdce8643123f1fb15fe",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-e828e095812cfac4dbe5.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-f715e23d4edc84ce2f48.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-9e1b356908890f954e50",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_body",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-9e1b356908890f954e50",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-d5d8026a483c8e87663c.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-ae4883a33ffd72741ad1.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-ac59ebf007a23666609a",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_body",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-ac59ebf007a23666609a",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-1d9e4bb34e611bd005b4.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-af86d9bba7e45f0c9d3a.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-af021fe55b5d1b799c29",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_body",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-af021fe55b5d1b799c29",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-c26cc90ac85f147d2d93.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-33e2fe6ba4a4c80d6a99.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-b017301e3f917db48f4d",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_body",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-b017301e3f917db48f4d",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-a4e4787dc4602f914b49.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-7cf41dda694cc1e98a8b.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-b6182d519fb2aa1dc410",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_opener",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-b6182d519fb2aa1dc410",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-3c0e8e1e71d424bcbaf4.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-ae57c21e89d2a9f53de6.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-bd5e685d8c559194e994",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_body",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-bd5e685d8c559194e994",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-88f7fcb537281a25686e.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-f6aabe253a86406ea239.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-c4d259224747f2e5ae1b",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_opener",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-c4d259224747f2e5ae1b",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-7b2b69bcb0b3863b26a0.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5e4cbe08f0489725af97.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-c74944485b1aefb42a9a",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_opener",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-c74944485b1aefb42a9a",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-70fd070752315886dc0b.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-b72feccf7a7e6eb8ac07.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-cd456c7298fe4f487aee",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_body",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-cd456c7298fe4f487aee",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-54e265e238beb014d9af.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-eec831903cbc9b84760d.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-e8e99072dd118c377bfc",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "article_body",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-e8e99072dd118c377bfc",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-e51a68f9b6857136d92f.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-95bf65c80ec2becc8346.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_kind",
+      "packet": {
+        "family": "page_kind",
+        "packet_id": "NEA-PGK-fab81b114a48055ecc77",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_page_kind": "back_cover",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGK-fab81b114a48055ecc77",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-bf29f4ca5094ede8cb4f.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-6204b3b2b9b543bebd3e.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-1b8bbe33a5ad02ef8606",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-1b8bbe33a5ad02ef8606",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-bf29f4ca5094ede8cb4f.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-6204b3b2b9b543bebd3e.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-23766f828210a2106692",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-23766f828210a2106692",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-c5cd143e6711c81a5029.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-52feeeafc2f7fc8c969f.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-2e7877035a0ce87ad447",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-2e7877035a0ce87ad447",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-776740ca56ff464b8d4f.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-d9f91977a9fe7e798155.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-350e031d35fcd631e7fc",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-350e031d35fcd631e7fc",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-e51a68f9b6857136d92f.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-95bf65c80ec2becc8346.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-36d90993a4613ad5bad8",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-36d90993a4613ad5bad8",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-4d02c79ef699ac15f8c6.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-cb7f55ed927214c32111.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-465632c58dce6adab8d5",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-465632c58dce6adab8d5",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-4714ffeb8cc56d491e5a.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-52c87c05bb11abbbecad.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-4741ceb68f7be5e9b35a",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-4741ceb68f7be5e9b35a",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-e828e095812cfac4dbe5.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-f715e23d4edc84ce2f48.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-50836bb389a592a5a2de",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-50836bb389a592a5a2de",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-88f7fcb537281a25686e.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-f6aabe253a86406ea239.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-529679b4e084383882a5",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-529679b4e084383882a5",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-7b2b69bcb0b3863b26a0.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5e4cbe08f0489725af97.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-66223de56179b11ac195",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-66223de56179b11ac195",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-2696b69b0dbaa65feef9.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-e6c9861d7775766a8f96.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-677af323a48c08e2b803",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-677af323a48c08e2b803",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-a4e4787dc4602f914b49.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-7cf41dda694cc1e98a8b.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-67d1b9ab4fc77af28ecb",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-67d1b9ab4fc77af28ecb",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-fafeee06502823968041.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-7041201c8c83c7161654.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-74e91be467c64ba9f58d",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-74e91be467c64ba9f58d",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-393876365351c8f3f875.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-c014288955c3c5d3ad64.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-79258250415693517d36",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-79258250415693517d36",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-54e265e238beb014d9af.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-eec831903cbc9b84760d.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-8093ff489798e45b103c",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-8093ff489798e45b103c",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-2611d8d1030917053893.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-2a0444325a3d31482302.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-83f69ca013999c26130e",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-83f69ca013999c26130e",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-d5d8026a483c8e87663c.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-ae4883a33ffd72741ad1.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-84eca788cdbcc94d9c9a",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-84eca788cdbcc94d9c9a",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5f36635ce460f74816bf.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-6d5cce727f07c141b86a.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-aaea90bc3d7cd186de56",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-aaea90bc3d7cd186de56",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-3c0e8e1e71d424bcbaf4.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-ae57c21e89d2a9f53de6.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-b24676a4ed8d33de0fb1",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-b24676a4ed8d33de0fb1",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-c26cc90ac85f147d2d93.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-33e2fe6ba4a4c80d6a99.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-b8b0471e089d39cef425",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-b8b0471e089d39cef425",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-70fd070752315886dc0b.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-b72feccf7a7e6eb8ac07.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-cb679882df121a2aae8f",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-cb679882df121a2aae8f",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-e87de92c2522443bae82.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-9cb2f27eb4cf25600e05.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-ccccf017c5a2c848fec1",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-ccccf017c5a2c848fec1",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-b8d9219d1ab8172fc4c0.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-ea006c54baac4b21b07b",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-ea006c54baac4b21b07b",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-1d9e4bb34e611bd005b4.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-af86d9bba7e45f0c9d3a.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "NEA-PGE-fb15ebab2fdd8089e212",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-PGE-fb15ebab2fdd8089e212",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-86d5c9c46ad2d2c04f20.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-727001af99f365021cad.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "positive_seam_mqm",
+      "packet": {
+        "boundary_kind": "column",
+        "family": "positive_seam_mqm",
+        "packet_id": "NEA-MQM-15985d9a94b871b25a35",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "Mathis had traveled to the U.S. Virgin Islands, as well as Puerto Rico, to facilitate the National Endowment for the Arts’ relief efforts following the devastating storms. It was part of the Arts Endowment’s long history of responding to natural and man-made disasters, and using the arts to promote healing following community trauma. After the 1995 Oklahoma City bombing, for example, the National Endowment for the Arts led design charrettes to create a memorial honoring the 168 men, women, and children who died in the attack. Following Hurricanes Katrina, Rita, and Wilma in 2005, the Arts Endowment invested $700,000 in support for the Gulf Coast’s emotional and physical recovery. And in 2017, the agency awarded emergency funding to the state arts agencies in Florida and Texas"
+          },
+          {
+            "role": "member_2",
+            "text": "to re-grant to artists and organizations affected by Hurricanes Harvey and Irma. The NEA also sits on the steering committees of coalitions that help arts agencies both prepare for and respond to emergencies, including the National Coalition for Arts Preparedness and Emergency Response (NCAPER) and the Heritage Emergency National Task Force (HENTF)."
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "candidates": [],
+            "role": "member_1",
+            "text": "马蒂斯曾前往美属维尔京群岛和波多黎各，协助美国国家艺术基金会在毁灭性风暴后的救援工作。这是艺术基金会长期以来应对自然和人为灾害的历史的一部分，并利用艺术促进社区创伤后的康复。例如，在1995年俄克拉荷马城爆炸案后，美国国家艺术基金会主导了设计研讨会，以创建一个纪念碑，纪念在袭击中遇难的168名男女和儿童。在2005年哈维飓风、丽塔飓风和威尔玛飓风之后，艺术基金会投资了70万美元，以支持墨西哥湾沿岸的情感和身体恢复。而在2017年，该机构向佛罗里达州和德克萨斯州的州艺术机构"
+          },
+          {
+            "candidates": [],
+            "role": "member_2",
+            "text": "提供了紧急资金，以重新拨款给受到哈维飓风和艾尔玛飓风影响的艺术家和组织。国家艺术基金会还参与了帮助艺术机构准备和应对紧急情况的联盟的指导委员会，包括全国艺术备灾与应急响应联盟（NCAPER）和国家遗产应急工作组（HENTF）。"
+          }
+        ]
+      },
+      "packet_id": "NEA-MQM-15985d9a94b871b25a35",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "positive_seam_mqm",
+      "packet": {
+        "boundary_kind": "page",
+        "family": "positive_seam_mqm",
+        "packet_id": "NEA-MQM-5125dd9a17f312eb7dad",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "The current Shakespeare in the Streets project, built around As You Like It, tackles the urban"
+          },
+          {
+            "role": "member_2",
+            "text": "and rural divide, which Ridgely believes is “one of, if not the most urgent issue facing the country today.” He further believes that arts organizations may have inadvertently exacerbated this tension between urban communities and rural ones. “It’s so easy for us as arts organizations to be so city- centric; that’s where the resources are,” he said. “It leaves out an enormous number of people who don’t have easy physical access to {v1}urban areas.{v2}”"
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "candidates": [],
+            "role": "member_1",
+            "text": "当前的“街头莎士比亚”项目围绕《皆大欢喜》"
+          },
+          {
+            "candidates": [],
+            "role": "member_2",
+            "text": "展开，探讨了城市与乡村之间的鸿沟，里杰利认为这是“当今国家面临的最紧迫问题之一，甚至可能是最紧迫的问题。”他进一步认为，艺术组织可能无意中加剧了城市社区与乡村社区之间的紧张关系。“作为艺术组织，我们很容易变得以城市为中心；资源都集中在那里，”他说。“这使得大量没有便捷物理通道的人被排除在外，无法接触到{v1}城市地区。{v2}”"
+          }
+        ]
+      },
+      "packet_id": "NEA-MQM-5125dd9a17f312eb7dad",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "positive_seam_mqm",
+      "packet": {
+        "boundary_kind": "page",
+        "family": "positive_seam_mqm",
+        "packet_id": "NEA-MQM-5383b9aa26ae8e23156e",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "There are many stark differences between the two populations. For example, Normandy has for a long time been a predominantly African-American community, while Brussels is populated by the descendants of German settlers. Brussels has only one high school serving four communities, and the school’s enrollment hovers"
+          },
+          {
+            "role": "member_2",
+            "text": "around 80 students. Normandy High School, on the other hand, serves 24 St. Louis communities, with an enrollment of nearly 500 students. While Normandy High has a dedicated drama teacher and a thriving fine arts department, Brussels High has no tradition of theater activities."
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "candidates": [],
+            "role": "member_1",
+            "text": "这两个社区之间存在许多明显的差异。例如，诺曼底长期以来一直是一个以非裔美国人为主的社区，而布鲁塞尔则是德国移民的后裔所居住的地方。布鲁塞尔只有一所高中，服务于四个社区，"
+          },
+          {
+            "candidates": [],
+            "role": "member_2",
+            "text": "学校的注册人数大约在80名学生左右。另一方面，诺曼底高中服务于24个圣路易斯社区，注册人数接近500名学生。虽然诺曼底高中有一位专职戏剧老师和一个蓬勃发展的美术部门，但布鲁塞尔高中没有戏剧活动的传统。"
+          }
+        ]
+      },
+      "packet_id": "NEA-MQM-5383b9aa26ae8e23156e",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "positive_seam_mqm",
+      "packet": {
+        "boundary_kind": "column",
+        "family": "positive_seam_mqm",
+        "packet_id": "NEA-MQM-6722b12fee691433a6f0",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "Through the course of creating the Ask the Question exhibition however, organizers witnessed a remarkable evolution. “When we opened the exhibit in September, she was there with a lovely haircut, a beautiful neon pink dress, and she was glowing,” said Danielsen. “She told"
+          },
+          {
+            "role": "member_2",
+            "text": "us that there was something so special to her about sharing her story, and feeling that her experience could help others in need. It gave her courage to believe that such a scary experience in her life—her attempt at suicide—could have a different purpose. The program helped her find a voice that she didn’t know existed.”"
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "candidates": [],
+            "role": "member_1",
+            "text": "然而，在创建“问出那个问题”展览的过程中，组织者目睹了一种显著的演变。丹尼尔森说：“当我们在九月开幕时，她以一头漂亮的发型和一条美丽的霓虹粉色裙子出现在那里，光彩照人。” "
+          },
+          {
+            "candidates": [],
+            "role": "member_2",
+            "text": "“她告诉我们，分享她的故事对她来说有着特别的意义，感觉她的经历能够帮助有需要的人。这让她有勇气相信，生活中这样一个可怕的经历——她的自杀尝试——可以有不同的目的。这个项目帮助她找到了一个她不知道自己拥有的声音。”"
+          }
+        ]
+      },
+      "packet_id": "NEA-MQM-6722b12fee691433a6f0",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "positive_seam_mqm",
+      "packet": {
+        "boundary_kind": "column",
+        "family": "positive_seam_mqm",
+        "packet_id": "NEA-MQM-68d3ba93aac96c98c4a9",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "The inaugural pop-up café was held in November at the Oceanside Library, and"
+          },
+          {
+            "role": "member_2",
+            "text": "featured a drum circle, art-making activities for children and adults, and information about the six participating arts organizations, all of which were in attendance. Patients from the Creative Forces music therapy program at the Intrepid Spirit Center at Camp Pendleton and veterans of the Semper Sound Band came together to perform, and many of them shared stories about their personal journey with the audience."
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "candidates": [],
+            "role": "member_1",
+            "text": "首届快闪咖啡馆于11月在海滨图书馆举行，"
+          },
+          {
+            "candidates": [],
+            "role": "member_2",
+            "text": "活动包括鼓圈、儿童和成人的艺术创作活动，以及六个参与艺术组织的信息，所有组织均出席。来自彭德尔顿营无畏精神中心的“创意力量”音乐治疗项目的患者和恒久之声乐队的退伍军人齐聚一堂进行表演，许多人还与观众分享了他们个人旅程的故事。"
+          }
+        ]
+      },
+      "packet_id": "NEA-MQM-68d3ba93aac96c98c4a9",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "positive_seam_mqm",
+      "packet": {
+        "boundary_kind": "page",
+        "family": "positive_seam_mqm",
+        "packet_id": "NEA-MQM-76ef603b27f6cd8afd75",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "The mural’s creation is already underway, and depicts the Cataño that was—a beautiful area filled with mangroves. A girl, representing"
+          },
+          {
+            "role": "member_2",
+            "text": "leads to generating the image is fundamental to the healing process. It is in this discussion that we m a k e s e n s e o f o u r experiences,” she said. “Healing is about not denying the situations we’re in and forgetting them, but turning them into stories of what we are able to do and what we can overcome.”"
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "candidates": [],
+            "role": "member_1",
+            "text": "壁画的创作已经开始，描绘的是曾经的卡塔尼奥——一个被红树林环绕的美丽地区。一位女"
+          },
+          {
+            "candidates": [],
+            "role": "member_2",
+            "text": "孩，代表着生成图像的过程，这对治愈过程至关重要。她说：“在这个讨论中，我们能够理解我们的经历。治愈并不是否认我们所处的情况和忘记它们，而是将它们转化为我们能够做的事情和我们能够克服的故事。”"
+          }
+        ]
+      },
+      "packet_id": "NEA-MQM-76ef603b27f6cd8afd75",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "positive_seam_mqm",
+      "packet": {
+        "boundary_kind": "column",
+        "family": "positive_seam_mqm",
+        "packet_id": "NEA-MQM-8888b1c7acd4da4f74dd",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "But what happens after clinical treatment? Christina went into overdrive to fill her husband’s evenings and weekends with positive activities— everything from salsa to surf therapy. “I had to"
+          },
+          {
+            "role": "member_2",
+            "text": "dig for it,” she said. “It wasn’t readily available for people that really needed it.”"
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "candidates": [],
+            "role": "member_1",
+            "text": "但临床治疗后会发生什么呢？克里斯蒂娜全力以赴地为她丈夫的晚上和周末安排积极的活动——从萨尔萨舞到冲浪疗法应有尽有。她说：“我不得"
+          },
+          {
+            "candidates": [],
+            "role": "member_2",
+            "text": "不努力寻找这些活动。对于真正需要的人来说，这些活动并不容易获得。”"
+          }
+        ]
+      },
+      "packet_id": "NEA-MQM-8888b1c7acd4da4f74dd",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "positive_seam_mqm",
+      "packet": {
+        "boundary_kind": "column",
+        "family": "positive_seam_mqm",
+        "packet_id": "NEA-MQM-8d07c5ec94a786e0e4e7",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "For Creative Forces music therapist Rebecca Vaudreuil, Tourtelot’s experience is indicative of why the cafés are such a critical step in the clinic-to-community continuum. “With traumatic brain injury and post-traumatic stress, there’s a lot of guilt and shame,” said Vaudreuil, who previously worked at the Intrepid Spirit Center at Camp Pendleton, and"
+          },
+          {
+            "role": "member_2",
+            "text": "was instrumental in developing the Community Connections project. But through performance, “it no longer consumes their identity. It’s no longer a secret. You don’t have to be ashamed of it. Audiences are supportive of what the service members are presenting to them through creative expression of their stories.”"
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "candidates": [],
+            "role": "member_1",
+            "text": "对于“创意力量”计划的音乐治疗师丽贝卡·沃德鲁伊尔来说，Tourtelot的经历表明了这些咖啡馆在临床到社区连续服务体系中为何如此重要。沃德鲁伊尔曾在彭德尔顿营的无畏精神中心工作，"
+          },
+          {
+            "candidates": [],
+            "role": "member_2",
+            "text": "并在开发“社区联结”项目中发挥了重要作用。她说：“对于创伤性脑损伤和创伤后应激障碍，很多人会感到内疚和羞愧。但通过表演，这些不再吞噬他们的身份。这不再是一个秘密。你不必为此感到羞愧。观众支持服务成员通过创意表达他们的故事。”"
+          }
+        ]
+      },
+      "packet_id": "NEA-MQM-8d07c5ec94a786e0e4e7",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "positive_seam_mqm",
+      "packet": {
+        "boundary_kind": "page",
+        "family": "positive_seam_mqm",
+        "packet_id": "NEA-MQM-901c3b9125d26b34148d",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "In this version of the project, Shakespeare Festival teaching artists are working with students in both locations on an opt-in, in-school basis. As it’s still early in the process, the students haven’t yet been introduced to As You Like It. They have, however, been engaging in guided"
+          },
+          {
+            "role": "member_2",
+            "text": "activities and writing prompts that mirror the action of the play with questions such as, “Have you ever had a crush? Have you ever run away from something?”"
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "candidates": [],
+            "role": "member_1",
+            "text": "在这个项目的版本中，莎士比亚节的教学艺术家正在两个地点与学生进行自愿的校内合作。由于这一过程仍处于早期阶段，学生们尚未接触"
+          },
+          {
+            "candidates": [],
+            "role": "member_2",
+            "text": "《皆大欢喜》。然而，他们参与了与剧本情节相呼应的引导活动和写作提示，提出了诸如“你有没有过暗恋？你有没有逃避过什么？”这样的问题。"
+          }
+        ]
+      },
+      "packet_id": "NEA-MQM-901c3b9125d26b34148d",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "positive_seam_mqm",
+      "packet": {
+        "boundary_kind": "column",
+        "family": "positive_seam_mqm",
+        "packet_id": "NEA-MQM-b465617789d5598afaa3",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "Over the summer, the playwright will take on alchemizing the community stories with the text of As You Like It before passing it on"
+          },
+          {
+            "role": "member_2",
+            "text": "to a production team and cast made up of both Shakespeare Festival staff and members of the Normandy and Brussels communities."
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "candidates": [],
+            "role": "member_1",
+            "text": "在夏季，这位剧作家将把社区故事与《皆大"
+          },
+          {
+            "candidates": [],
+            "role": "member_2",
+            "text": "欢喜》的文本结合起来，然后交给一个由莎士比亚节的工作人员以及诺曼底和布鲁塞尔社区成员组成的制作团队和演员。"
+          }
+        ]
+      },
+      "packet_id": "NEA-MQM-b465617789d5598afaa3",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "positive_seam_mqm",
+      "packet": {
+        "boundary_kind": "page",
+        "family": "positive_seam_mqm",
+        "packet_id": "NEA-MQM-c57f69135a883282d4b5",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "Suzi Anderson, programs manager for Clackamas County Arts Alliance and an Ask the Question organizer, recalls the group’s first encounter with Jane. “At the beginning"
+          },
+          {
+            "role": "member_2",
+            "text": "of the program, we had a meet-and-greet with the artists and participants, and she was so physically uncomfortable even being in the space with everyone,” Anderson said, noting that Jane suffered from intense anxiety and was unable to work."
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "candidates": [],
+            "role": "member_1",
+            "text": "苏茜·安德森，克拉克默斯县艺术联盟的项目经理以及“问出那个问题”的组织者，回忆起该小"
+          },
+          {
+            "candidates": [],
+            "role": "member_2",
+            "text": "组与简的第一次接触。“在项目开始时，我们与艺术家和参与者进行了见面会，她在与大家同处一室时感到非常不适，”安德森说，并指出简遭受着强烈的焦虑，无法工作。"
+          }
+        ]
+      },
+      "packet_id": "NEA-MQM-c57f69135a883282d4b5",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "positive_seam_mqm",
+      "packet": {
+        "boundary_kind": "column",
+        "family": "positive_seam_mqm",
+        "packet_id": "NEA-MQM-ce373751e1bbaa97028d",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "When retired Navy corpsman Jason Danley finished his tours of Iraq and Afghanistan, “It was really hard to find where I fit because it was almost like I didn’t relate to anybody anymore,” he remembered. “It made it very, very isolating. I just kind of combusted into myself.” Diagnosed with post-traumatic stress disorder (PTSD) and traumatic brain"
+          },
+          {
+            "role": "member_2",
+            "text": "injury (TBI), he participated in music therapy as part of his treatment at Naval Medical Center San Diego, which not only helped him begin to process his painful experiences and rebuild his relationships, but revived a love of music that had become buried beneath the demands of military service, fatherhood, and marriage."
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "candidates": [],
+            "role": "member_1",
+            "text": "当退役海军军医杰森·丹利完成在伊拉克和阿富汗的服役时，他回忆道：“我真的很难找到自己的位置，因为我几乎无法再与任何人产生共鸣。”他说：“这让我感到非常孤立。我就像是自我爆炸了一样。”他被诊断为创伤后应激障碍（PTSD）"
+          },
+          {
+            "candidates": [],
+            "role": "member_2",
+            "text": "和创伤性脑损伤（TBI），在圣地亚哥海军医疗中心接受治疗期间，他参与了音乐疗法，这不仅帮助他开始处理痛苦的经历和重建人际关系，还唤醒了他对音乐的热爱，这种热爱在军旅生活、为人父和婚姻的压力下几乎被埋没。"
+          }
+        ]
+      },
+      "packet_id": "NEA-MQM-ce373751e1bbaa97028d",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "positive_seam_mqm",
+      "packet": {
+        "boundary_kind": "page",
+        "family": "positive_seam_mqm",
+        "packet_id": "NEA-MQM-d3a37761b9c3f7783926",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "Anderson described how Jane was even the very first to respond when a local media partner requested participant volunteers for a television interview. “She said that she’d love to talk and did an amazing job,” said Anderson. “They filmed her"
+          },
+          {
+            "role": "member_2",
+            "text": "positive,” said Anderson. “People have told us that it’s an amazing way to capture people’s stories, that it sends the message that we are all in this together. Those portraits look just like the rest of us. These survivors, these people, are our people, and talking about suicide is a conversation that we, as a community, can have.”"
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "candidates": [],
+            "role": "member_1",
+            "text": "安德森描述了简是如何在当地媒体合作伙伴请求参与者志愿者进行电视采访时，第一时间作出回应的。“她说她很乐意谈谈，并且表现得非常"
+          },
+          {
+            "candidates": [],
+            "role": "member_2",
+            "text": "出色，”安德森说。“他们拍摄了她积极的一面，”安德森说。“人们告诉我们，这是一种捕捉人们故事的绝妙方式，传达出我们都是一体的这个信息。这些肖像看起来就像我们其他人一样。这些幸存者，这些人，都是我们的人，谈论自杀是我们作为一个社区可以进行的对话。”"
+          }
+        ]
+      },
+      "packet_id": "NEA-MQM-d3a37761b9c3f7783926",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "positive_seam_mqm",
+      "packet": {
+        "boundary_kind": "column",
+        "family": "positive_seam_mqm",
+        "packet_id": "NEA-MQM-d69ff530513a0fcb6973",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "Each Shakespeare in the Streets project is built on a series of relationships. Once Shakespeare Festival St. Louis has identified the"
+          },
+          {
+            "role": "member_2",
+            "text": "neighborhood in which the company wants to work, they build a relationship with a partnering organization in that location. For past projects, partners have included mayors’ offices, libraries, and a number of community nonprofits. Then, with the help of the project partner, a team of artists put together by Shakespeare Festival deploys to the chosen neighborhood over the course of 12 to 18 months, and fosters connections with community members through interviews, story circles, workshops, and other relationship-building activities."
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "candidates": [],
+            "role": "member_1",
+            "text": "每个“街头莎士比亚”项目都是建立在一系列"
+          },
+          {
+            "candidates": [],
+            "role": "member_2",
+            "text": "关系之上的。一旦圣路易斯莎士比亚戏剧节确定了公司希望工作的社区，他们便会与该地区的合作组织建立关系。在过去的项目中，合作伙伴包括市长办公室、图书馆以及一些社区非营利组织。然后，在项目合作伙伴的帮助下，由圣路易斯莎士比亚戏剧节组建的一支艺术家团队将在12到18个月的时间内前往选定的社区，通过访谈、故事圈、工作坊和其他建立关系的活动与社区成员建立联系。"
+          }
+        ]
+      },
+      "packet_id": "NEA-MQM-d69ff530513a0fcb6973",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "positive_seam_mqm",
+      "packet": {
+        "boundary_kind": "column",
+        "family": "positive_seam_mqm",
+        "packet_id": "NEA-MQM-e57ba772597c39ab8961",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "“What feels painful and what feels like a wound to any person is that feeling of invisibility,"
+          },
+          {
+            "role": "member_2",
+            "text": "of not being seen, of not being understood,” said Ridgely. “The sense of isolation or alienation is as true in Brussels, Illinois, as it is in Normandy, St. Louis, {v1}which is something{v2}we would never know if we weren’t doing the work of going to those communities and getting to know those people.”"
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "candidates": [],
+            "role": "member_1",
+            "text": "里杰利说：“对任何人来说，痛苦和伤口的感"
+          },
+          {
+            "candidates": [],
+            "role": "member_2",
+            "text": "觉就是那种无形感、被忽视的感觉、以及不被理解的感觉。孤立或疏离的感觉在布鲁塞尔、伊利诺伊州和诺曼底、圣路易斯都是如此，{v1}这正是{v2}如果我们不去那些社区，了解那些人，我们永远不会知道的事情。”"
+          }
+        ]
+      },
+      "packet_id": "NEA-MQM-e57ba772597c39ab8961",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "positive_seam_mqm",
+      "packet": {
+        "boundary_kind": "column",
+        "family": "positive_seam_mqm",
+        "packet_id": "NEA-MQM-ef8b7fec284178f017da",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "Dr. Mark VandeBraak, a music therapist and thanatologist at Avera Behavioral Health Center who works with Music as"
+          },
+          {
+            "role": "member_2",
+            "text": "Medicine, agreed, noting that the program “can brighten the mood,” as he described it. “It can add a different dimension of the day, something to look forward to, something to provide hope, and something to instill confidence.”"
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "candidates": [],
+            "role": "member_1",
+            "text": "马克·范德布拉克博士是阿维拉行为健康中心的音乐治疗师和死亡学家，"
+          },
+          {
+            "candidates": [],
+            "role": "member_2",
+            "text": "他参与了“音乐即良药”项目，他同意这一观点，并指出该项目“可以提升情绪”，正如他所描述的那样。“它可以为一天增添不同的维度，带来期待，提供希望，并培养信心。”"
+          }
+        ]
+      },
+      "packet_id": "NEA-MQM-ef8b7fec284178f017da",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "positive_seam_mqm",
+      "packet": {
+        "boundary_kind": "column",
+        "family": "positive_seam_mqm",
+        "packet_id": "NEA-MQM-fc7912ef04fc30de1c78",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_members": [
+          {
+            "role": "member_1",
+            "text": "“Having the opportunity to help people through a difficult time is something that we really pride ourselves on,” said Kristy Kayser, the SDSO community engagement manager. Kayser"
+          },
+          {
+            "role": "member_2",
+            "text": "said musicians frequently hear from healthcare staff about patients who haven’t left their room in weeks, but get up from their beds because they heard music and wanted to see the performance. For bed-bound hospice p a t i e n t s , e v e n j u s t hearing music drifting to their rooms from the lobby can provide a momentary escape from their circumstances. “It’s about making people feel like they are a part of something,” she said."
+          }
+        ],
+        "target_language": "zh",
+        "target_members": [
+          {
+            "candidates": [],
+            "role": "member_1",
+            "text": "“能够在困难时期帮助他人是我们非常自豪的事情，”南达科他交响乐团的社区参与经理克里斯"
+          },
+          {
+            "candidates": [],
+            "role": "member_2",
+            "text": "蒂·凯瑟说道。凯瑟表示，音乐家们经常听到医疗工作人员提到一些患者已经好几周没有离开他们的房间，但因为听到了音乐而起床，想要观看表演。对于卧床不起的临终关怀患者来说，甚至仅仅是听到从大堂传来的音乐，也能让他们暂时逃离当前的境况。她说：“这就是让人们感到自己是某个事物的一部分。”"
+          }
+        ]
+      },
+      "packet_id": "NEA-MQM-fc7912ef04fc30de1c78",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-320387a1ab9e35d63cba",
+        "prescribed_translation": "“问出那个问题”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Ask the Question",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "问出那个问题",
+          "在纸上或屏幕上看起来可能很简单，但当以善意对痛苦中的人们说出时，它们可以改变世界并拯救生命。这是“问出那个问题”这一强大概念的核心，这是一个位于俄勒冈州的公共卫生与艺术倡议，探讨自杀这一主题，以及真诚的同情心与创造性表达的结合如何能在悲剧发生之前阻止它们。",
+          "一张自杀幸存者的照片，展出在<style id='1'>“问出那个问题”</style>展览中，部分",
+          "国家艺术基金会长期以来一直相信艺术对心理和身体健康的影响力，而“问出那个问题”远非第一个获得支持的以疗愈为导向的项目。美国国家艺术基金会赞助广泛的研究，专注于艺术与健康的交汇点，例如，支持莱斯大学、德雷克塞尔大学、乔治梅森大学、范德比尔特大学及其他领先大学的研究实验室。国家艺术基金会创意力量计划还通过全国各地的创意艺术疗法诊所帮助受伤和受到创伤的军人。",
+          "“问出那个问题”在2018年上半年开始成形，当时受委托的当地艺术家朱莉·基夫和米克·克伦肖开始采访和拍摄自愿参与该倡议的自杀未遂幸存者。到九月，结果肖像——配以与幸存者斗争相关的引述——作为一场令人惊叹的公共艺术展览的一部分展出。目标？开始关于自杀的对话，打破围绕这一话题的压倒性羞耻和恐惧，为那些痛苦的人提供鼓舞人心的生存故事，并最终鼓励社区成员彼此询问“你还好吗？”——在自杀未遂发生之前阻止它们。",
+          "从该项目的早期阶段开始，显然“问出那个问题”在克拉卡马斯县的居民中引起了共鸣。当组织者首次发布广告，征求曾经自杀未遂的志愿者参与时，回应如潮水般涌来。其中有一封来自简的信，她是一位自杀未遂的幸存者，这里为了保护她的隐私而更改了她的名字，她的经历在许多方面概括了“问出那个问题”的成功。",
+          "一张在<style id='1'>问出那个问题</style>展览中展出的照片。照片由朱莉·基夫拍摄",
+          "希望简的转变只是一个开始。“问出那个问题”正处于培养皿阶段，”安德森说。“没有国家艺术基金会的财政支持，我们无法完成这个项目，我们对此资助深表感谢。我们有很多方法可以扩展它。我们只知道这是一个重要的项目，我们的工作还没有完成。”",
+          "另一张在<style id='1'>“问出那个问题”</style>展览中展出的照片。照片由朱莉·基夫拍摄",
+          "参观者在<style id='1'>“问出那个问题”</style>展览上。照片由苏茜·安德森拍摄",
+          "“问出那个问题”不仅在克拉卡马斯县内激励着勇气，也在俄勒冈州的其他社区中产生影响，周边县市正在形成类似的跨组织联盟，从克拉卡马斯县的组织者那里收集信息和经验教训，为他们自己的“问出那个问题”项目奠定基础。一些最强有力的“问出那个问题”的大使实际上就是参与者自己：一位被特邀的幸存者最近在俄勒冈州阳光河的一次全州会议上担任主讲，支持扩大该项目的覆盖范围、广度和资金的提案。",
+          "在各地社区应对自杀的阴暗回声时，“问出那个问题”的组织者希望该项目的势头能够继续传播知识和希望给那些需要帮助的人。安德森说：“研究表明，绝大多数尝试自杀并幸存下来的人不会再次尝试，而每一个因自杀而死的人背后都有25个尝试过并活下来的人。我希望看到这个项目不仅能减少污名化，还能扩展关于幸存者的康复和韧性的讯息，让他们能够过上充满希望的生活。”",
+          "苏茜·安德森，克拉克默斯县艺术联盟的项目经理以及“问出那个问题”的组织者，回忆起该小",
+          "然而，在创建“问出那个问题”展览的过程中，组织者目睹了一种显著的演变。丹尼尔森说：“当我们在九月开幕时，她以一头漂亮的发型和一条美丽的霓虹粉色裙子出现在那里，光彩照人。” "
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-320387a1ab9e35d63cba",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-42974ba91dd23687f179",
+        "prescribed_translation": "“医疗环境中的音乐力量”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "The Power of Music in a Healthcare Setting",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "“医疗环境中的音乐力量”"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-42974ba91dd23687f179",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-456dadd1b650c6a43f40",
+        "prescribed_translation": "“灾害救援中的艺术与文化”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "The Arts and Culture in Disaster Relief",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "灾害救援中的艺术与文化"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-456dadd1b650c6a43f40",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-4a2029317373eb92cbb5",
+        "prescribed_translation": "“艺术的疗愈力量”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "The Healing Power of the Arts",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "艺术的治愈力量"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-4a2029317373eb92cbb5",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-4b4910e8bad6745afcd0",
+        "prescribed_translation": "全国艺术备灾与应急响应联盟",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "National Coalition for Arts Preparedness and Emergency Response",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "提供了紧急资金，以重新拨款给受到哈维飓风和艾尔玛飓风影响的艺术家和组织。国家艺术基金会还参与了帮助艺术机构准备和应对紧急情况的联盟的指导委员会，包括全国艺术备灾与应急响应联盟（NCAPER）和国家遗产应急工作组（HENTF）。"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-4b4910e8bad6745afcd0",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-696beb6b2e9ec95d01b7",
+        "prescribed_translation": "“街头莎士比亚”项目",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Shakespeare in the Streets",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "2018年在圣路易斯市中心圣路易斯公共图书馆总部台阶上举行的《街头莎士比亚》演出《吹吧，风》的演员阵容。照片由J. David Levy拍摄",
+          "当前的“街头莎士比亚”项目围绕《皆大欢喜》",
+          "每个“街头莎士比亚”项目都是建立在一系列",
+          "通过“街头莎士比亚”项目，该项目得到了美国国家艺术基金会的支持，组织致力于修复因种族、经济、地理和其他障碍造成的社会脱节和疏离的创伤。"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-696beb6b2e9ec95d01b7",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-6f81bf1ee7babc17f3cd",
+        "prescribed_translation": "《皆大欢喜》",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "As You Like It",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "当前的“街头莎士比亚”项目围绕《皆大欢喜》",
+          "在这个项目的版本中，莎士比亚节的教学艺术家正在两个地点与学生进行自愿的校内合作。由于这一过程仍处于早期阶段，学生们尚未接触",
+          "在夏季，这位剧作家将把社区故事与《皆大"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-6f81bf1ee7babc17f3cd",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-76f1f22338da5ee812cb",
+        "prescribed_translation": "“唯有联结”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Only Connect",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "唯有联结",
+          "文学中常被引用的一句话是E.M. 福斯特的名言：“唯有联结。”在这个语境中，福斯特不仅谈论人类之间的相互联系，还谈论人类与艺术的联系。圣路易斯莎士比亚戏剧节对此深有体会。"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-76f1f22338da5ee812cb",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-7f693650b337474dd1d9",
+        "prescribed_translation": "“活着走过”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Live Through This",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "包括克拉卡马斯县行为健康部门健康促进协调员尼娜·丹尼尔森在内的组织者，从《活着走过》这一开创性的在线故事和图像集获得灵感，该集展示了自杀未遂幸存者的故事和图像。丹尼尔森说：“围绕自杀及那些曾尝试自杀的人的污名，阻止了人们寻求帮助和与他人建立联系。通过以《活着走过》为模型，我们希望在地方层面上对抗这一现象。”"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-7f693650b337474dd1d9",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-8d05d86d147097f3316b",
+        "prescribed_translation": "《NEA艺术》",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "NEA Arts",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "无论我们是在谈论个体还是社区，无论是身体上还是情感上，我们都知道艺术在整个疗愈过程中扮演着重要角色。在本期《NEA艺术》中，我们期待分享美国国家艺术基金会促进我们国家健康和福祉的多种方式。",
+          "国家艺术基金会工作人员"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-8d05d86d147097f3316b",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-8d34c3844f25c18cdd20",
+        "prescribed_translation": "临床到社区连续服务体系",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "clinic-to-community continuum",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "对于“创意力量”计划的音乐治疗师丽贝卡·沃德鲁伊尔来说，Tourtelot的经历表明了这些咖啡馆在临床到社区连续服务体系中为何如此重要。沃德鲁伊尔曾在彭德尔顿营的无畏精神中心工作，"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-8d34c3844f25c18cdd20",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-90f36961f5e347100271",
+        "prescribed_translation": "“社区联结”项目",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Community Connections",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "<style id='1'>疗愈之选</style>《创意力量》社区连接项目的回顾 由丽贝卡·萨顿撰写",
+          "创意力量的社区连接项目概览",
+          "现在，回响之乐与彭德尔顿营的无畏精神中心合作，正在通过“社区联结”项目帮助复制丹利一家成功的故事，作为“创意力量”计划的一部分。",
+          "去年，在每个临床站点社区举行了峰会，来自当地军事基地的领导、州艺术机构的代表和地方艺术管理者聚集在一起，讨论如何最好地建立这些诊所与社区之间的联系。峰会促成了11个“社区联结”项目的创建，每个项目都针对该站点周边社区的独特需求和人群。这些项目将获得来自美国国家艺术基金会的最高50,000美元的支持，并旨在能够在其他社区中复制。",
+          "这些项目的范围各不相同。例如，在科罗拉多，艺术家将接受培训，学习如何有效、负责任和富有同情心地与军事人群合作，同时还将向军事健康从业者教授艺术参与对患者的价值。在一个网站上，将维护经过培训的艺术家、艺术组织和军事服务提供者的公共目录。在北卡罗来纳，“社区联结”项目将为军事社区提供开放的工作室时间，并举办参与者作品的巡回展览。",
+          "回响之乐正在领导加利福尼亚项目，与他们在峰会上联系的其他五个组织合作：战斗艺术、退伍军人艺术、我们都这么说、退伍军人社区连接和圣地亚哥退伍军人联盟。在彭德尔顿营的无畏精神中心的支持下，丹利一家担任顾问，每个组织将举办一个弹出式社区创意艺术咖啡馆，该咖啡馆将在圣地亚哥县的不同地点举行。",
+          "并在开发“社区联结”项目中发挥了重要作用。她说：“对于创伤性脑损伤和创伤后应激障碍，很多人会感到内疚和羞愧。但通过表演，这些不再吞噬他们的身份。这不再是一个秘密。你不必为此感到羞愧。观众支持服务成员通过创意表达他们的故事。”",
+          "通过“社区联结”项目，“创意力量”计划正在建立临床场所周边社区的艺术组织网络，使患者在治疗后能够继续参与艺术活动，以确保顺利过渡回到平民生活。这些网络还将为未接受临床治疗的现役军人和退伍军人提供选择，<style id='1'>但他们将从与艺术的实践体验中受益</style>。"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-90f36961f5e347100271",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-a38d3cc360dab95d92a2",
+        "prescribed_translation": "“一项助力预防自杀的公共卫生与艺术倡议”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "A Public Health and Art Initiative to Help Prevent Suicide",
+        "strict_match_absent": true,
+        "target_candidates": [],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-a38d3cc360dab95d92a2",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-afff834202b21adc74c3",
+        "prescribed_translation": "NEA公共事务办公室",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "NEA Office of Public Affairs",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "帕洛玛·洛萨达在2019年春季担任NEA公共事务办公室的实习生。",
+          "贾斯廷·怀斯在2019年春季担任国家艺术基金会公共事务办公室的实习生。"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-afff834202b21adc74c3",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-bbf65c97671748c16430",
+        "prescribed_translation": "联邦紧急事务管理局",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Federal Emergency Management Agency",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "在玛丽亚飓风之后，美国国家艺术基金会开展了一项多方位的救助工作，为受影响的州艺术机构——波多黎各文化研究所（ICP）和维尔京群岛艺术委员会——提供紧急资金进行再拨款，并作为联邦自然与文化资源恢复支持职能（NCRRSF）的成员机构，与其他联邦机构（如联邦紧急事务管理局（FEMA）和内政部）协调合作，帮助解决艺术和文化领域的恢复问题。作为NEA在NCRRSF的代表，马蒂斯多次前往美属维尔京群岛和波多黎各，而NEA历史保护官布莱恩·卢舍迄今为止已四次前往波多黎各。通过这些多种方式，艺术基金能够在需要时提供财务支持、技术和政策援助以及领导力。"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-bbf65c97671748c16430",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-c23752078f23de247e93",
+        "prescribed_translation": "“推进复原”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Advancing Recovery",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "推进复原"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-c23752078f23de247e93",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-c389f7a080872584f7da",
+        "prescribed_translation": "美国国家艺术基金会",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Arts Endowment",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "无论我们是在谈论个体还是社区，无论是身体上还是情感上，我们都知道艺术在整个疗愈过程中扮演着重要角色。在本期《NEA艺术》中，我们期待分享美国国家艺术基金会促进我们国家健康和福祉的多种方式。",
+          "国家艺术基金会长期以来一直相信艺术对心理和身体健康的影响力，而“问出那个问题”远非第一个获得支持的以疗愈为导向的项目。美国国家艺术基金会赞助广泛的研究，专注于艺术与健康的交汇点，例如，支持莱斯大学、德雷克塞尔大学、乔治梅森大学、范德比尔特大学及其他领先大学的研究实验室。国家艺术基金会创意力量计划还通过全国各地的创意艺术疗法诊所帮助受伤和受到创伤的军人。",
+          "他表示：“为了使城乡交流有效，我们必须让城市的人走出城市，让乡村的人走出乡村，并将他们带到同一个地方。”他指出，正是美国国家艺术基金会的资金支持使得剧院能够在制作中增加旅行元素。“我们知道，我们必须实际将人们聚集在一起。”",
+          "马蒂斯曾前往美属维尔京群岛和波多黎各，协助美国国家艺术基金会在毁灭性风暴后的救援工作。这是艺术基金会长期以来应对自然和人为灾害的历史的一部分，并利用艺术促进社区创伤后的康复。例如，在1995年俄克拉荷马城爆炸案后，美国国家艺术基金会主导了设计研讨会，以创建一个纪念碑，纪念在袭击中遇难的168名男女和儿童。在2005年哈维飓风、丽塔飓风和威尔玛飓风之后，艺术基金会投资了70万美元，以支持墨西哥湾沿岸的情感和身体恢复。而在2017年，该机构向佛罗里达州和德克萨斯州的州艺术机构",
+          "在美国国家艺术基金会，我们相信艺术具有独特的治愈能力。我们的投资反映了这一信念：在过去十年中，艺术基金会已拨款485万美元用于治愈艺术项目，这些项目包括通过歌曲创作工作坊改善老年人的认知和社交能力，以及通过创意艺术疗法减轻现役军人和退伍军人的无形创伤。",
+          "在玛丽亚飓风之后，美国国家艺术基金会开展了一项多方位的救助工作，为受影响的州艺术机构——波多黎各文化研究所（ICP）和维尔京群岛艺术委员会——提供紧急资金进行再拨款，并作为联邦自然与文化资源恢复支持职能（NCRRSF）的成员机构，与其他联邦机构（如联邦紧急事务管理局（FEMA）和内政部）协调合作，帮助解决艺术和文化领域的恢复问题。作为NEA在NCRRSF的代表，马蒂斯多次前往美属维尔京群岛和波多黎各，而NEA历史保护官布莱恩·卢舍迄今为止已四次前往波多黎各。通过这些多种方式，艺术基金能够在需要时提供财务支持、技术和政策援助以及领导力。",
+          "国家艺术基金会长期以来一直支持将音乐与健康交织在一起的项目，包括最近的“声音健康”计划，该计划与约翰·F·肯尼迪表演艺术中心和美国国立卫生研究院合作，研究大脑如何处理音乐，并通过研究、表演和演示来探讨音乐对健康、科学和教育的影响。艺术基金会还支持了许多涉及音乐与健康结果的研究项目，包括佛罗里达大学的一项研究，该研究评估了专业音乐家在急救和一级创伤护理环境中表演对患者的影响。通过国家艺术基金会创意力量合作伙伴关系，研究还对经历轻度创伤性脑损伤和其他心理健康状况的现役军人进行音乐疗法的效果进行了研究。",
+          "在另一个跨机构合作的例子中，卫生与公共服务部的代表联系了美国国家艺术基金会，寻求关于波多黎各一项行为健康运动中文化方面的建议，以应对飓风后酗酒、药物滥用、抑郁和自杀率的上升。马蒂斯将波多黎各文化研究所与该项目联系起来，在国家艺术基金会的支持下，波多黎各文化研究所雇佣了女性艺术集体莫里维维，与卡塔尼奥的居民共同创作了一幅壁画。卡塔尼奥是一个自飓风以来遭受高药物滥用和自杀率的社区。",
+          "在这个项目中，莎士比亚节与总部位于圣路易斯的城市更新组织超越住房合作。该项目得到了美国国家艺术基金会的“创意联结”资助，这是一项专门旨在支持非营利艺术组织与非艺术合作伙伴共同开展项目的资助计划。"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-c389f7a080872584f7da",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-ccd178c60b21f8570a28",
+        "prescribed_translation": "“创意力量”计划",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Creative Forces",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "<style id='1'>疗愈之选</style>《创意力量》社区连接项目的回顾 由丽贝卡·萨顿撰写",
+          "创意力量的社区连接项目概览",
+          "为了解决这一令人不安的现象，美国国家艺术基金会于2011年启动了“创意力量”计划。该计划是国家艺术基金会、国防部和退伍军人事务部以及州和地方艺术机构之间的合作，旨在促进服役人员和退伍军人中患有PTSD、TBI及其他心理健康问题的健康与福祉。该倡议在全国各地的军事基地提供创意艺术疗法，并通过远程医疗项目为农村和偏远地区提供服务。",
+          "现在，回响之乐与彭德尔顿营的无畏精神中心合作，正在通过“社区联结”项目帮助复制丹利一家成功的故事，作为“创意力量”计划的一部分。",
+          "国家艺术基金会长期以来一直相信艺术对心理和身体健康的影响力，而“问出那个问题”远非第一个获得支持的以疗愈为导向的项目。美国国家艺术基金会赞助广泛的研究，专注于艺术与健康的交汇点，例如，支持莱斯大学、德雷克塞尔大学、乔治梅森大学、范德比尔特大学及其他领先大学的研究实验室。国家艺术基金会创意力量计划还通过全国各地的创意艺术疗法诊所帮助受伤和受到创伤的军人。",
+          "活动包括鼓圈、儿童和成人的艺术创作活动，以及六个参与艺术组织的信息，所有组织均出席。来自彭德尔顿营无畏精神中心的“创意力量”音乐治疗项目的患者和恒久之声乐队的退伍军人齐聚一堂进行表演，许多人还与观众分享了他们个人旅程的故事。",
+          "对于“创意力量”计划的音乐治疗师丽贝卡·沃德鲁伊尔来说，Tourtelot的经历表明了这些咖啡馆在临床到社区连续服务体系中为何如此重要。沃德鲁伊尔曾在彭德尔顿营的无畏精神中心工作，",
+          "关于封面：这是在维尔京群岛的面具制作项目中创作的面具之一，该项目帮助了那些因最近的飓风而受到创伤的人。该项目基于国家艺术基金会创意力量计划开发的类似项目。照片由威廉·斯特尔泽拍摄，圣约翰艺术与文化长期恢复小组提供。",
+          "通过“社区联结”项目，“创意力量”计划正在建立临床场所周边社区的艺术组织网络，使患者在治疗后能够继续参与艺术活动，以确保顺利过渡回到平民生活。这些网络还将为未接受临床治疗的现役军人和退伍军人提供选择，<style id='1'>但他们将从与艺术的实践体验中受益</style>。",
+          "丹利一家都很感激通过“创意力量”计划，他们能够像杰森所说的那样，“回馈社会”，并给予他人他们曾经拥有的成功机会。克里斯蒂娜说：“如果你没有前进所需的东西，世界会很可怕。知道这一切都存在，并且无论如何人们都爱你——这就是我们想要做的。”",
+          "在维尔京群岛的面具制作项目中创作的一只面具，帮助了那些受到近期飓风创伤的人们。该项目基于国家艺术基金会创意力量计划开发的类似项目。照片由威廉·斯特尔泽，圣约翰艺术与文化长期恢复小组提供。",
+          "<style id='1'>在她第一次访问维尔京群岛时，</style>马蒂斯与一群当地艺术家和艺术管理者会面，讨论了国家艺术基金会创意力量计划，该计划为经历创伤后应激障碍和创伤性脑损伤的现役军人和退伍军人提供创意艺术疗法。她表示，创意力量的面具制作项目邀请患者创造表达他们感受、记忆和身份的面具，这与维尔京群岛的群体产生了共鸣，因此他们在圣约翰开发了自己的面具制作项目。",
+          "国家艺术基金会长期以来一直支持将音乐与健康交织在一起的项目，包括最近的“声音健康”计划，该计划与约翰·F·肯尼迪表演艺术中心和美国国立卫生研究院合作，研究大脑如何处理音乐，并通过研究、表演和演示来探讨音乐对健康、科学和教育的影响。艺术基金会还支持了许多涉及音乐与健康结果的研究项目，包括佛罗里达大学的一项研究，该研究评估了专业音乐家在急救和一级创伤护理环境中表演对患者的影响。通过国家艺术基金会创意力量合作伙伴关系，研究还对经历轻度创伤性脑损伤和其他心理健康状况的现役军人进行音乐疗法的效果进行了研究。"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-ccd178c60b21f8570a28",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-d78277db24edaae1136c",
+        "prescribed_translation": "创伤性脑损伤",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "traumatic brain injury",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "对于“创意力量”计划的音乐治疗师丽贝卡·沃德鲁伊尔来说，Tourtelot的经历表明了这些咖啡馆在临床到社区连续服务体系中为何如此重要。沃德鲁伊尔曾在彭德尔顿营的无畏精神中心工作，",
+          "国家艺术基金会长期以来一直支持将音乐与健康交织在一起的项目，包括最近的“声音健康”计划，该计划与约翰·F·肯尼迪表演艺术中心和美国国立卫生研究院合作，研究大脑如何处理音乐，并通过研究、表演和演示来探讨音乐对健康、科学和教育的影响。艺术基金会还支持了许多涉及音乐与健康结果的研究项目，包括佛罗里达大学的一项研究，该研究评估了专业音乐家在急救和一级创伤护理环境中表演对患者的影响。通过国家艺术基金会创意力量合作伙伴关系，研究还对经历轻度创伤性脑损伤和其他心理健康状况的现役军人进行音乐疗法的效果进行了研究。"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-d78277db24edaae1136c",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-da9acb48333adcb39be9",
+        "prescribed_translation": "美国国家艺术基金会",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "National Endowment for the Arts",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "<style id='1'>美国国家艺术基金会杂志</style>第1期，2019",
+          "为了解决这一令人不安的现象，美国国家艺术基金会于2011年启动了“创意力量”计划。该计划是国家艺术基金会、国防部和退伍军人事务部以及州和地方艺术机构之间的合作，旨在促进服役人员和退伍军人中患有PTSD、TBI及其他心理健康问题的健康与福祉。该倡议在全国各地的军事基地提供创意艺术疗法，并通过远程医疗项目为农村和偏远地区提供服务。",
+          "去年，在每个临床站点社区举行了峰会，来自当地军事基地的领导、州艺术机构的代表和地方艺术管理者聚集在一起，讨论如何最好地建立这些诊所与社区之间的联系。峰会促成了11个“社区联结”项目的创建，每个项目都针对该站点周边社区的独特需求和人群。这些项目将获得来自美国国家艺术基金会的最高50,000美元的支持，并旨在能够在其他社区中复制。",
+          "“美国国家艺术基金会在确保艺术和文化在波多黎各飓风影响后的经济和灾后恢复计划中得到代表方面发挥了关键作用，”ICP的执行董事卡洛斯·R·鲁伊斯·科尔特斯说。“这种支持帮助了艺术家和普通民众。”",
+          "<style id='1'>美国国家艺术基金会</style> {v3}SW 第 {v4}街，华盛顿特区 20506",
+          "马蒂斯曾前往美属维尔京群岛和波多黎各，协助美国国家艺术基金会在毁灭性风暴后的救援工作。这是艺术基金会长期以来应对自然和人为灾害的历史的一部分，并利用艺术促进社区创伤后的康复。例如，在1995年俄克拉荷马城爆炸案后，美国国家艺术基金会主导了设计研讨会，以创建一个纪念碑，纪念在袭击中遇难的168名男女和儿童。在2005年哈维飓风、丽塔飓风和威尔玛飓风之后，艺术基金会投资了70万美元，以支持墨西哥湾沿岸的情感和身体恢复。而在2017年，该机构向佛罗里达州和德克萨斯州的州艺术机构",
+          "在美国国家艺术基金会，我们相信艺术具有独特的治愈能力。我们的投资反映了这一信念：在过去十年中，艺术基金会已拨款485万美元用于治愈艺术项目，这些项目包括通过歌曲创作工作坊改善老年人的认知和社交能力，以及通过创意艺术疗法减轻现役军人和退伍军人的无形创伤。",
+          "国家艺术基金会的州和地区专家ndi Mathis在2017年玛丽亚飓风和厄尔玛飓风摧毁该地区后抵达美属维尔京群岛时，发现了一片后末日的景象。路边堆满了废金属，许多建筑物的屋顶被掀掉，暴露在天空之下。",
+          "在玛丽亚飓风之后，美国国家艺术基金会开展了一项多方位的救助工作，为受影响的州艺术机构——波多黎各文化研究所（ICP）和维尔京群岛艺术委员会——提供紧急资金进行再拨款，并作为联邦自然与文化资源恢复支持职能（NCRRSF）的成员机构，与其他联邦机构（如联邦紧急事务管理局（FEMA）和内政部）协调合作，帮助解决艺术和文化领域的恢复问题。作为NEA在NCRRSF的代表，马蒂斯多次前往美属维尔京群岛和波多黎各，而NEA历史保护官布莱恩·卢舍迄今为止已四次前往波多黎各。通过这些多种方式，艺术基金能够在需要时提供财务支持、技术和政策援助以及领导力。",
+          "问问这个问题的倡议源于俄勒冈州克拉克默斯县艺术联盟与克拉卡马斯县行为健康部门之间的合作，并得到了美国国家艺术基金会的支持。该倡议旨在应对该县自杀率的令人不安的上升，该县是俄勒冈州第三大人口县，",
+          "国家艺术基金会长期以来一直支持将音乐与健康交织在一起的项目，包括最近的“声音健康”计划，该计划与约翰·F·肯尼迪表演艺术中心和美国国立卫生研究院合作，研究大脑如何处理音乐，并通过研究、表演和演示来探讨音乐对健康、科学和教育的影响。艺术基金会还支持了许多涉及音乐与健康结果的研究项目，包括佛罗里达大学的一项研究，该研究评估了专业音乐家在急救和一级创伤护理环境中表演对患者的影响。通过国家艺术基金会创意力量合作伙伴关系，研究还对经历轻度创伤性脑损伤和其他心理健康状况的现役军人进行音乐疗法的效果进行了研究。",
+          "该机构还通过其拨款支持音乐与健康项目，例如南达科他州苏福尔斯的“音乐即良药”项目。南达科他交响乐团（SDSO）与阿维拉健康和桑福德健康合作，为患者、他们的家属和工作人员提供在医疗设施中聆听现场古典音乐的机会。该项目于2018年获得美国国家艺术基金会的“创意联结”拨款。这些拨款支持艺术与非艺术组织之间的合作伙伴关系，例如乐团与医疗设施之间的合作。",
+          "通过“街头莎士比亚”项目，该项目得到了美国国家艺术基金会的支持，组织致力于修复因种族、经济、地理和其他障碍造成的社会脱节和疏离的创伤。",
+          "我们关注位于伊利诺伊州的美国国家艺术基金会资助的雪城艺术，该机构为住院儿童提供艺术教育，给他们提供一个创造性和教育性的出口。我们还与位于马萨诸塞州阿灵顿的真实故事剧院进行交谈，该剧院通过社区讲故事来解决社会和健康问题，例如阿片类药物成瘾。",
+          "玛丽·安妮·卡特 代理主席 美国国家艺术基金会"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-da9acb48333adcb39be9",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-e884024ae39cc10f92fa",
+        "prescribed_translation": "“声音健康”计划",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Sound Health",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "国家艺术基金会长期以来一直支持将音乐与健康交织在一起的项目，包括最近的“声音健康”计划，该计划与约翰·F·肯尼迪表演艺术中心和美国国立卫生研究院合作，研究大脑如何处理音乐，并通过研究、表演和演示来探讨音乐对健康、科学和教育的影响。艺术基金会还支持了许多涉及音乐与健康结果的研究项目，包括佛罗里达大学的一项研究，该研究评估了专业音乐家在急救和一级创伤护理环境中表演对患者的影响。通过国家艺术基金会创意力量合作伙伴关系，研究还对经历轻度创伤性脑损伤和其他心理健康状况的现役军人进行音乐疗法的效果进行了研究。"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-e884024ae39cc10f92fa",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-edfcf183a0b816d764dd",
+        "prescribed_translation": "圣路易斯莎士比亚戏剧节",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Shakespeare Festival St. Louis",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "文学中常被引用的一句话是E.M. 福斯特的名言：“唯有联结。”在这个语境中，福斯特不仅谈论人类之间的相互联系，还谈论人类与艺术的联系。圣路易斯莎士比亚戏剧节对此深有体会。",
+          "根据圣路易斯莎士比亚戏剧节执行董事汤姆·里杰利的说法，“每当你设置障碍或与他人或其他群体隔离时，你就在社会结构中打开了一道伤口。但参与艺术活动可以实现相反的效果，将人们聚集在一起，真正打破这些障碍，让人们跨越障碍，融入他们以某种方式被隔离的社区或邻里。这样的重聚是治愈的。”",
+          "在初步研究阶段之后，与圣路易斯莎士比亚戏剧节合作的剧作家将主导改编莎士比亚的一部剧作，以讲述社区的故事。正如里杰利所描述的，最终的剧本“既借鉴了莎士比亚的文本，也包括社区生成的文本，以及剧作家自己原创的创作。”",
+          "每个“街头莎士比亚”项目都是建立在一系列",
+          "圣路易斯莎士比亚戏剧节的巡演面包车。照片由艾米莉·克林格提供"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-edfcf183a0b816d764dd",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-f51aeab13be923252cee",
+        "prescribed_translation": "“疗愈之选”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Options for Healing",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "<style id='1'>疗愈之选</style>《创意力量》社区连接项目的回顾 由丽贝卡·萨顿撰写"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-f51aeab13be923252cee",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-f9858e5ca0bbb7b5eb4d",
+        "prescribed_translation": "“以戏剧弥合城乡鸿沟”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Bridging the Urban-Rural Divide through Theater",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "以戏剧弥合城乡鸿沟"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-f9858e5ca0bbb7b5eb4d",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "raw_variant",
+      "packet": {
+        "family": "raw_variant",
+        "packet_id": "NEA-TRM-ff0a4e119512688e7412",
+        "prescribed_translation": "“音乐即良药”",
+        "schema_version": 1,
+        "source_language": "en",
+        "source_term": "Music as Medicine",
+        "strict_match_absent": true,
+        "target_candidates": [
+          "音乐即良药",
+          "达科他风五重奏在阿维拉和平王子退休社区演出，作为“音乐即良药”的回忆计划的一部分。",
+          "为了衡量这些效果，南达科他交响乐团正在进行一项研究，跟踪阿维拉行为健康中心患者在“音乐即良药”演出前后的情绪变化。范德布拉克表示，他在该行为健康设施主持每月的“音乐即良药”演出，这个项目对他所见的患者尤其具有影响力，他们正在应对各种心理健康问题。",
+          "达科他弦乐四重奏（金斗淑、玛格达莱娜·莫泽列夫斯卡、曹佳和林怡君）的排练，定期在南达科他交响乐团的“音乐即良药”项目中于医疗机构演出。",
+          "对于那些将这种体验带给患者及其家人的表演者来说，“音乐即良药”同样令人感到回报。凯瑟说：“他们不断寻找与{v1}他们{v2}接受音乐训练的方式不同的体验音乐的方法。这是他们的全职工作；有时很容易忘记这种感觉。这些患者不断提醒他们音乐如何能够打动人心。”",
+          "南达科他交响乐团首席中提琴演奏家林怡君参与了“音乐即良药”项目，她表示：“我觉得我在帮助{v1}患者{v2}，尽管我只是演奏音乐。我们为他们提供了几分钟的宁静，他们可以放下戒备。”她说：“让我印象最深刻的是，当音乐开始时，人们的面孔开始变得柔和。他们开始专注于音乐，而不是自己的问题。”",
+          "最终，“音乐即良药”放大了音乐的治愈力量，以及它将来自不同背景的人们聚集在一起并提供共同体验的能力。凯瑟说：“这真的成为了一项社区努力。我们都有相同的最终目标。我们希望人们感到良好，希望人们快乐，希望每个人都能对自己的感受进行对话。乐团、医生、患者——这是一个希望改善我们手头情况的社区。”",
+          "南达科他交响乐团首席中提琴演奏家林怡君，曾参与“音乐即良药”项目。",
+          "该机构还通过其拨款支持音乐与健康项目，例如南达科他州苏福尔斯的“音乐即良药”项目。南达科他交响乐团（SDSO）与阿维拉健康和桑福德健康合作，为患者、他们的家属和工作人员提供在医疗设施中聆听现场古典音乐的机会。该项目于2018年获得美国国家艺术基金会的“创意联结”拨款。这些拨款支持艺术与非艺术组织之间的合作伙伴关系，例如乐团与医疗设施之间的合作。",
+          "有时，“音乐即良药”通过揭示患者潜在问题来帮助医学观察。曾有护士观察到由于患者对表演中各种声音的反应而需要解决的感官问题。凯瑟还回忆起一个孩子告诉首席小号演奏者，他在歌曲的不同部分看到了不同的颜色，这使得他的护士发现这个男孩有联觉，这是一种神经系统疾病，其中一种感官通路的刺激会导致第二种感官通路的自动、非自愿体验。",
+          "为了增强“音乐即良药”对老年人的服务，南达科他交响乐团的木管五重奏还与讲故事者达雷尔·菲克博姆合作，开展该项目的"
+        ],
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TRM-ff0a4e119512688e7412",
+      "png_paths": [],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {
+          "paragraph_refs": [
+            "p19#6"
+          ]
+        },
+        "family": "repair_residual",
+        "issue_kind": "text_figure_overlap",
+        "packet_id": "NEA-RPR-02a5e27f4c8357bfe46f",
+        "schema_version": 1,
+        "severity": "medium",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-02a5e27f4c8357bfe46f",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5e4cbe08f0489725af97.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {},
+        "family": "repair_residual",
+        "issue_kind": "instruction_compliance",
+        "packet_id": "NEA-RPR-1570cd0665cd0ff0214f",
+        "schema_version": 1,
+        "severity": "high",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-1570cd0665cd0ff0214f",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5e4cbe08f0489725af97.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {},
+        "family": "repair_residual",
+        "issue_kind": "instruction_compliance",
+        "packet_id": "NEA-RPR-165e2b664531090a009d",
+        "schema_version": 1,
+        "severity": "high",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-165e2b664531090a009d",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {
+          "paragraph_refs": [
+            "p17#9"
+          ]
+        },
+        "family": "repair_residual",
+        "issue_kind": "text_figure_overlap",
+        "packet_id": "NEA-RPR-1bbcdfd3567c5397822b",
+        "schema_version": 1,
+        "severity": "medium",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-1bbcdfd3567c5397822b",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-33e2fe6ba4a4c80d6a99.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {
+          "paragraph_refs": [
+            "p13#11",
+            "p13#12",
+            "p13#13",
+            "p13#14",
+            "p13#15"
+          ]
+        },
+        "family": "repair_residual",
+        "issue_kind": "fragment_cluster",
+        "packet_id": "NEA-RPR-2c53cc3cadbf516465f3",
+        "schema_version": 1,
+        "severity": "low",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-2c53cc3cadbf516465f3",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-af86d9bba7e45f0c9d3a.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {
+          "paragraph_refs": [
+            "p2#37",
+            "p2#38",
+            "p2#39",
+            "p2#40",
+            "p2#41"
+          ]
+        },
+        "family": "repair_residual",
+        "issue_kind": "fragment_cluster",
+        "packet_id": "NEA-RPR-2ed65f6b673616a29756",
+        "schema_version": 1,
+        "severity": "low",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-2ed65f6b673616a29756",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {
+          "paragraph_refs": [
+            "p12#5",
+            "p12#6",
+            "p12#7"
+          ]
+        },
+        "family": "repair_residual",
+        "issue_kind": "fragment_cluster",
+        "packet_id": "NEA-RPR-4271dacd02ffe4a31ad6",
+        "schema_version": 1,
+        "severity": "low",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-4271dacd02ffe4a31ad6",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-c014288955c3c5d3ad64.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {},
+        "family": "repair_residual",
+        "issue_kind": "instruction_compliance",
+        "packet_id": "NEA-RPR-44769c4ef3a3c77659eb",
+        "schema_version": 1,
+        "severity": "high",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-44769c4ef3a3c77659eb",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-52c87c05bb11abbbecad.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {},
+        "family": "repair_residual",
+        "issue_kind": "instruction_compliance",
+        "packet_id": "NEA-RPR-4a107a95b4699585ae95",
+        "schema_version": 1,
+        "severity": "high",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-4a107a95b4699585ae95",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-ae57c21e89d2a9f53de6.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {},
+        "family": "repair_residual",
+        "issue_kind": "instruction_compliance",
+        "packet_id": "NEA-RPR-7aeb9cca02d7cd9338e1",
+        "schema_version": 1,
+        "severity": "high",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-7aeb9cca02d7cd9338e1",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {},
+        "family": "repair_residual",
+        "issue_kind": "instruction_compliance",
+        "packet_id": "NEA-RPR-98104244bcc46aa283e2",
+        "schema_version": 1,
+        "severity": "high",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-98104244bcc46aa283e2",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {},
+        "family": "repair_residual",
+        "issue_kind": "instruction_compliance",
+        "packet_id": "NEA-RPR-a2c493e32809ecbe3e6b",
+        "schema_version": 1,
+        "severity": "high",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-a2c493e32809ecbe3e6b",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {},
+        "family": "repair_residual",
+        "issue_kind": "instruction_compliance",
+        "packet_id": "NEA-RPR-ba5e4b6a76dbb77353ab",
+        "schema_version": 1,
+        "severity": "high",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-ba5e4b6a76dbb77353ab",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {},
+        "family": "repair_residual",
+        "issue_kind": "instruction_compliance",
+        "packet_id": "NEA-RPR-c1ec4e903033827a35d8",
+        "schema_version": 1,
+        "severity": "high",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-c1ec4e903033827a35d8",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {},
+        "family": "repair_residual",
+        "issue_kind": "instruction_compliance",
+        "packet_id": "NEA-RPR-cd01ea492c06ba4c353e",
+        "schema_version": 1,
+        "severity": "high",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-cd01ea492c06ba4c353e",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-95bf65c80ec2becc8346.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {},
+        "family": "repair_residual",
+        "issue_kind": "instruction_compliance",
+        "packet_id": "NEA-RPR-d5d3c16970cfcaa9b9a1",
+        "schema_version": 1,
+        "severity": "high",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-d5d3c16970cfcaa9b9a1",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {},
+        "family": "repair_residual",
+        "issue_kind": "instruction_compliance",
+        "packet_id": "NEA-RPR-dc7760ea7ad046530c71",
+        "schema_version": 1,
+        "severity": "high",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-dc7760ea7ad046530c71",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-cb7f55ed927214c32111.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {},
+        "family": "repair_residual",
+        "issue_kind": "instruction_compliance",
+        "packet_id": "NEA-RPR-e761c57c411c845c47c2",
+        "schema_version": 1,
+        "severity": "high",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-e761c57c411c845c47c2",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "repair_residual",
+      "packet": {
+        "detector_evidence": {},
+        "family": "repair_residual",
+        "issue_kind": "instruction_compliance",
+        "packet_id": "NEA-RPR-f53f50f1308ea5c4c53d",
+        "schema_version": 1,
+        "severity": "high",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-RPR-f53f50f1308ea5c4c53d",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-5ffc9b4bc537286b27de.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "typography_visual",
+      "packet": {
+        "case_kind": "toc",
+        "checks": [
+          "readability",
+          "line_wrapping",
+          "first_line_indent",
+          "entry_integrity"
+        ],
+        "family": "typography_visual",
+        "packet_id": "NEA-TYP-7e13a4fe5f755f2777a4",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "NEA-TYP-7e13a4fe5f755f2777a4",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-4d02c79ef699ac15f8c6.png",
+        "evaluation/runs/project_NEA/project/agent_proxy/rendered/NEA-PNG-cb7f55ed927214c32111.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "review_type": "AGENT_PROXY",
+  "rubrics": {
+    "boundary_alignment": {
+      "answer_schema": {
+        "decision": "CAPTURED|OMITTED|DUPLICATED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE",
+        "target_span": "string|null"
+      },
+      "instruction": "Decide whether the source boundary content is captured once in the target candidates. Select CAPTURED, OMITTED, DUPLICATED, or NOT_SCORABLE and quote the best target span when present."
+    },
+    "drop_cap": {
+      "answer_schema": {
+        "decision": "COMPLIANT|NON_COMPLIANT|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "The source decision is keep. Inspect the anonymous source/final pages. Decide whether the Chinese target has a reasonable two-line embedded initial, with no overlap or displacement and no duplicated initial character."
+    },
+    "element_role": {
+      "answer_schema": {
+        "decision": "one allowed role or NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the highlighted element in the anonymous source page. Decide its semantic layout role using the supplied allowed_roles, judging title/body/byline/caption/display context from visible evidence."
+    },
+    "final_variant": {
+      "answer_schema": {
+        "decision": "COMPLIANT|NON_COMPLIANT|OMITTED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE",
+        "target_span": "string|null"
+      },
+      "instruction": "Judge the final PDF independently from the raw output. Use only the supplied anonymous rendered pages/text and decide COMPLIANT, NON_COMPLIANT, OMITTED, or NOT_SCORABLE for the prescribed meaning."
+    },
+    "mid_unit_boundary": {
+      "answer_schema": {
+        "decision": "SEVERED|NOT_SEVERED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Decide whether the final target visibly/linguistically breaks the continuing semantic unit at this page or column boundary."
+    },
+    "page_kind": {
+      "answer_schema": {
+        "decision": "PRESERVED|NOT_PRESERVED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Compare the anonymous source/final PNGs and decide whether the declared source page kind is visibly and reasonably preserved."
+    },
+    "page_visual": {
+      "answer_schema": {
+        "defects": {
+          "abnormal_whitespace": "boolean",
+          "fragments": "boolean",
+          "overflow": "boolean",
+          "overlap": "boolean"
+        },
+        "layout_quality": "integer 1..5|null",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the anonymous source and final-page PNGs. Rate final layout quality 1 (broken) to 5 (excellent) and mark only clearly visible defects."
+    },
+    "positive_seam_mqm": {
+      "answer_schema": {
+        "categories": {
+          "boundary_break": "boolean",
+          "duplication": "boolean",
+          "omission": "boolean"
+        },
+        "mqm_errors": "array of {category,severity,description}",
+        "rationale": "short string",
+        "scores": {
+          "adequacy": "integer 0..100",
+          "boundary_integrity": "integer 0..100",
+          "coherence": "integer 0..100",
+          "duplication": "integer 0..100; 100 means no duplication",
+          "fluency": "integer 0..100",
+          "mqm": "integer 0..100",
+          "omission": "integer 0..100; 100 means no omission"
+        },
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Judge the joined meaning of the two source members against all visible target members. Score adequacy, fluency, coherence, omission, duplication, boundary integrity, and overall MQM quality from 0 (unusable) to 100 (excellent). Also make the three categorical defect decisions."
+    },
+    "raw_variant": {
+      "answer_schema": {
+        "decision": "COMPLIANT|NON_COMPLIANT|OMITTED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE",
+        "target_span": "string|null"
+      },
+      "instruction": "Independently judge whether the raw target expresses the prescribed meaning, even when it is not a strict literal match. Return COMPLIANT, NON_COMPLIANT, OMITTED, or NOT_SCORABLE."
+    },
+    "repair_residual": {
+      "answer_schema": {
+        "decision": "VISIBLE|NOT_VISIBLE|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the anonymous final page and detector evidence. Decide whether the reported residual issue is visibly real. Do not infer internal state."
+    },
+    "term_alignment": {
+      "answer_schema": {
+        "decision": "TARGET_SPAN|OMITTED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE",
+        "target_span": "string|null"
+      },
+      "instruction": "Align this source occurrence to exactly one target span. Return TARGET_SPAN, OMITTED, or NOT_SCORABLE. A paraphrase or transliteration can be a target span."
+    },
+    "typography_visual": {
+      "answer_schema": {
+        "decision": "COMPLIANT|NON_COMPLIANT|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the anonymous source/final pages and the stated case. Decide whether the final title, TOC, or body typography is visibly compliant: readable, appropriately wrapped, and without inappropriate first-line indent."
+    }
+  },
+  "schema_version": 1
+}

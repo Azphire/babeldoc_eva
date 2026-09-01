@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "packet_id": "NEA-TRM-696beb6b2e9ec95d01b7",
+  "prescribed_translation": "“街头莎士比亚”项目",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "Shakespeare in the Streets",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "2018年在圣路易斯市中心圣路易斯公共图书馆总部台阶上举行的《街头莎士比亚》演出《吹吧，风》的演员阵容。照片由J. David Levy拍摄",
+    "当前的“街头莎士比亚”项目围绕《皆大欢喜》",
+    "每个“街头莎士比亚”项目都是建立在一系列",
+    "通过“街头莎士比亚”项目，该项目得到了美国国家艺术基金会的支持，组织致力于修复因种族、经济、地理和其他障碍造成的社会脱节和疏离的创伤。"
+  ],
+  "target_language": "zh"
+}

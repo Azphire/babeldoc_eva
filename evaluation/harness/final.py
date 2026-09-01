@@ -21,6 +21,7 @@ from .baseline_seam_mqm import aggregate as aggregate_baseline_same_seams
 from .manifest import repo_root
 from .manifest import run_label
 from .mqm_report import write_mqm_reports
+from .nea_report import write_nea_reports
 from .t5_report import write_t5_reports
 
 FORMAL_COMPARISON_EXCLUDED_METRICS = frozenset(
@@ -853,7 +854,7 @@ def finalize(run_dir: Path) -> dict[str, Any]:
     _write_csv(run_dir / "final/coverage_and_failures.csv", coverage_rows)
     comparison = (
         []
-        if manifest.get("profile") == "project_t5"
+        if manifest.get("profile") in {"project_t5", "project_nea"}
         else build_comparison(run_dir, common)
     )
     baseline_same_seam = None
@@ -861,13 +862,16 @@ def finalize(run_dir: Path) -> dict[str, Any]:
         baseline_same_seam = aggregate_baseline_same_seams(run_dir)
     mqm_reports = (
         write_mqm_reports(run_dir)
-        if manifest.get("profile") in {"project_t4", "project_t5"}
+        if manifest.get("profile") in {"project_t4", "project_t5", "project_nea"}
         else None
     )
     failures = [row for row in ledger if row["status"] != "SCORED"]
     t5_reports = None
+    nea_reports = None
     if manifest.get("profile") == "project_t5":
         t5_reports = write_t5_reports(run_dir, ledger)
+    elif manifest.get("profile") == "project_nea":
+        nea_reports = write_nea_reports(run_dir, ledger)
     else:
         report = (
             _report_t4(run_dir, manifest, aggregates, comparison, failures)
@@ -928,6 +932,7 @@ def finalize(run_dir: Path) -> dict[str, Any]:
         "baseline_same_seam": baseline_same_seam,
         "mqm_reports": mqm_reports,
         "t5_reports": t5_reports,
+        "nea_reports": nea_reports,
         "reviewer_tasks": agreement.get("task_count"),
         "reviewer_disagreements": sum(
             value.get("substantive_disagreements", 0)
@@ -947,20 +952,23 @@ def finalize(run_dir: Path) -> dict[str, Any]:
             (
                 f"python -B -m evaluation.harness.cli prepare --profile {manifest['profile']} "
                 f"--input {manifest['protected_input_root']} --run-id {manifest['run_id']} --out {run_ref}"
-                if manifest.get("profile") in {"project_t3", "project_t4", "project_t5"}
+                if manifest.get("profile")
+                in {"project_t3", "project_t4", "project_t5", "project_nea"}
                 else f"python -B -m evaluation.harness.cli prepare --manifest <manifest.json> --out {run_ref}"
             ),
             (
                 f"python -B -m evaluation.harness.cli automated-mqm --run {run_ref} --prompt-version v2 "
                 f"--model-selection evaluation/runs/mqm_v2_calibration/model_selection.json"
-                if manifest.get("profile") in {"project_t4", "project_t5"}
+                if manifest.get("profile")
+                in {"project_t4", "project_t5", "project_nea"}
                 else f"python -B -m evaluation.harness.cli automated-mqm --run {run_ref} --model gpt-4o --rerun-incomplete"
             ),
             f"python -B -m evaluation.harness.cli baseline-seam-mqm-prepare --run {run_ref} --baseline-manifest .runtime/e01/translation/run_manifest.json",
             (
                 f"python -B -m evaluation.harness.cli baseline-seam-mqm-run --run {run_ref} --prompt-version v2 "
                 f"--model-selection evaluation/runs/mqm_v2_calibration/model_selection.json"
-                if manifest.get("profile") in {"project_t4", "project_t5"}
+                if manifest.get("profile")
+                in {"project_t4", "project_t5", "project_nea"}
                 else f"python -B -m evaluation.harness.cli baseline-seam-mqm-run --run {run_ref} --model gpt-4o --rerun-incomplete"
             ),
             f"python -B -m evaluation.harness.cli finalize --run {run_ref}",

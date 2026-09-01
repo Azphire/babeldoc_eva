@@ -1,0 +1,13 @@
+{
+  "family": "raw_variant",
+  "packet_id": "NEA-TRM-4a2029317373eb92cbb5",
+  "prescribed_translation": "“艺术的疗愈力量”",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "The Healing Power of the Arts",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "艺术的治愈力量"
+  ],
+  "target_language": "zh"
+}

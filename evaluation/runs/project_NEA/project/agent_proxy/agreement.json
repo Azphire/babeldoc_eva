@@ -1,0 +1,101 @@
+{
+  "element_role": {
+    "coverage": 0.9452054794520548,
+    "items": 69,
+    "macro_f1": 0.2102558414670216,
+    "per_role": {
+      "body": {
+        "f1": 0.326530612244898,
+        "fn": 0,
+        "fp": 33,
+        "precision": 0.1951219512195122,
+        "recall": 1.0,
+        "tp": 8
+      },
+      "caption": {
+        "f1": 0.16666666666666666,
+        "fn": 2,
+        "fp": 8,
+        "precision": 0.1111111111111111,
+        "recall": 0.3333333333333333,
+        "tp": 1
+      },
+      "other_display": {
+        "f1": 0.34782608695652173,
+        "fn": 43,
+        "fp": 2,
+        "precision": 0.8571428571428571,
+        "recall": 0.21818181818181817,
+        "tp": 12
+      },
+      "pull_quote": {
+        "f1": 0.0,
+        "fn": 3,
+        "fp": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0
+      }
+    }
+  },
+  "families": {
+    "drop_cap": {
+      "categorical_agreement": 0,
+      "items": 1,
+      "observed_agreement": 0.0,
+      "substantive_disagreements": 1
+    },
+    "element_role": {
+      "categorical_agreement": 63,
+      "items": 73,
+      "observed_agreement": 0.863013698630137,
+      "substantive_disagreements": 10
+    },
+    "final_variant": {
+      "categorical_agreement": 17,
+      "items": 25,
+      "observed_agreement": 0.68,
+      "substantive_disagreements": 8
+    },
+    "page_kind": {
+      "categorical_agreement": 24,
+      "items": 24,
+      "observed_agreement": 1.0,
+      "substantive_disagreements": 0
+    },
+    "page_visual": {
+      "categorical_agreement": 23,
+      "items": 24,
+      "observed_agreement": 0.9583333333333334,
+      "substantive_disagreements": 1
+    },
+    "positive_seam_mqm": {
+      "categorical_agreement": 16,
+      "items": 17,
+      "observed_agreement": 0.9411764705882353,
+      "substantive_disagreements": 1
+    },
+    "raw_variant": {
+      "categorical_agreement": 25,
+      "items": 25,
+      "observed_agreement": 1.0,
+      "substantive_disagreements": 0
+    },
+    "repair_residual": {
+      "categorical_agreement": 17,
+      "items": 19,
+      "observed_agreement": 0.8947368421052632,
+      "substantive_disagreements": 2
+    },
+    "typography_visual": {
+      "categorical_agreement": 1,
+      "items": 1,
+      "observed_agreement": 1.0,
+      "substantive_disagreements": 0
+    }
+  },
+  "review_failed": 0,
+  "review_type": "AGENT_PROXY",
+  "schema_version": 1,
+  "task_count": 209
+}

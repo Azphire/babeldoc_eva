@@ -1,0 +1,167 @@
+{
+  "answer_schema": {
+    "answer": "complete answer when new_resolution",
+    "packet_id": "string",
+    "rationale": "short string",
+    "resolution": "adopt_A|adopt_B|new_resolution|unresolved"
+  },
+  "instruction": "Resolve only the listed substantive A/B disagreements from the original anonymous packet and locked answers.",
+  "items": [
+    {
+      "answer_A": {
+        "defects": {
+          "abnormal_whitespace": false,
+          "fragments": false,
+          "overflow": false,
+          "overlap": false
+        },
+        "layout_quality": 4,
+        "packet_id": "PROJECT-NEA-BASE-PGE-8ed663baa0e9736dc39d",
+        "rationale": "Image, header, columns, and captions are well aligned. The shorter translated text creates additional open space but does not visibly break the page.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "defects": {
+          "abnormal_whitespace": true,
+          "fragments": false,
+          "overflow": false,
+          "overlap": false
+        },
+        "layout_quality": 3,
+        "packet_id": "PROJECT-NEA-BASE-PGE-8ed663baa0e9736dc39d",
+        "rationale": "Layout is intact, but the translated text leaves noticeably large and uneven empty areas, especially toward the lower page.",
+        "status": "SCORED"
+      },
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-8ed663baa0e9736dc39d",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-8ed663baa0e9736dc39d",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-e7f7aca6f71a1620cd79.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-dc4ac809fc08ca2e5a1f.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "defects": {
+          "abnormal_whitespace": false,
+          "fragments": false,
+          "overflow": false,
+          "overlap": false
+        },
+        "layout_quality": 4,
+        "packet_id": "PROJECT-NEA-BASE-PGE-bba866c504788778c3f0",
+        "rationale": "Images, columns, and captions remain cleanly positioned. The translated copy is shorter and leaves some open space, but there are no clear rendering defects.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "defects": {
+          "abnormal_whitespace": true,
+          "fragments": false,
+          "overflow": false,
+          "overlap": false
+        },
+        "layout_quality": 3,
+        "packet_id": "PROJECT-NEA-BASE-PGE-bba866c504788778c3f0",
+        "rationale": "Images and columns are contained, but the lower-left translated text begins after a conspicuously large blank gap.",
+        "status": "SCORED"
+      },
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-bba866c504788778c3f0",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-bba866c504788778c3f0",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-9d2526f07f1f1f93353c.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-adbe965166bfedf09b5a.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "defects": {
+          "abnormal_whitespace": false,
+          "fragments": true,
+          "overflow": false,
+          "overlap": true
+        },
+        "layout_quality": 2,
+        "packet_id": "PROJECT-NEA-BASE-PGE-ff9f2e70c354de1dbe67",
+        "rationale": "The translated cover title visibly overlaps and partially leaves the original English title elements, creating a broken, layered heading.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "defects": {
+          "abnormal_whitespace": false,
+          "fragments": false,
+          "overflow": false,
+          "overlap": true
+        },
+        "layout_quality": 2,
+        "packet_id": "PROJECT-NEA-BASE-PGE-ff9f2e70c354de1dbe67",
+        "rationale": "The Chinese cover title visibly collides with and leaves remnants of the English title, creating severe title overlap and an unclear hierarchy.",
+        "status": "SCORED"
+      },
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-NEA-BASE-PGE-ff9f2e70c354de1dbe67",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-NEA-BASE-PGE-ff9f2e70c354de1dbe67",
+      "png_paths": [
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-f84f2bce1df467fb7a2e.png",
+        "evaluation/runs/project_NEA/project/baseline_reference/agent_proxy/rendered/PROJECT-NEA-BASE-PNG-0d035c99ddc67220292e.png"
+      ]
+    }
+  ],
+  "review_type": "AGENT_PROXY",
+  "rubrics": {
+    "page_visual": {
+      "answer_schema": {
+        "defects": {
+          "abnormal_whitespace": "boolean",
+          "fragments": "boolean",
+          "overflow": "boolean",
+          "overlap": "boolean"
+        },
+        "layout_quality": "integer 1..5|null",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the anonymous source and final-page PNGs. Rate final layout quality 1 (broken) to 5 (excellent) and mark only clearly visible defects."
+    }
+  },
+  "schema_version": 1
+}

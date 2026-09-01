@@ -28,6 +28,7 @@ PROTECTED_ROOTS = (
     "evaluation/e01/frozen",
     "evaluation/runs/project_T3",
     "evaluation/runs/project_T4",
+    "evaluation/runs/project_T5",
     ".runtime/e01",
 )
 
@@ -64,7 +65,12 @@ def prepare(manifest: dict[str, Any], run_dir: Path) -> dict[str, Any]:
     arm = str(manifest["arm_id"])
     runtime_dir = root / ".runtime/evaluation" / str(manifest["run_id"])
     runtime_dir.mkdir(parents=True, exist_ok=True)
-    if manifest.get("profile") in {"project_t3", "project_t4", "project_t5"}:
+    if manifest.get("profile") in {
+        "project_t3",
+        "project_t4",
+        "project_t5",
+        "project_nea",
+    }:
         protected_roots = (
             str(manifest["protected_input_root"]),
             *PROTECTED_ROOTS,
@@ -74,7 +80,12 @@ def prepare(manifest: dict[str, Any], run_dir: Path) -> dict[str, Any]:
             protected_snapshot(root, protected_roots),
         )
 
-    if manifest.get("profile") in {"project_t3", "project_t4", "project_t5"}:
+    if manifest.get("profile") in {
+        "project_t3",
+        "project_t4",
+        "project_t5",
+        "project_nea",
+    }:
         comparability = build_source_comparability(manifest, root)
         baseline_manifest = discover_e01_baselines(root)
     else:

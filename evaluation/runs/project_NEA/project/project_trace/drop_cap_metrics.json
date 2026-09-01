@@ -1,0 +1,191 @@
+{
+  "arm": "project_NEA",
+  "documents": [
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "items": [
+        {
+          "apply_status": {
+            "box_after": [
+              125.999,
+              55.44,
+              579.5868807000002,
+              173.44
+            ],
+            "box_before": [
+              125.999,
+              55.44,
+              579.5868807000002,
+              184.8023
+            ],
+            "characters_merged": 727,
+            "debug_id": "gEaX3",
+            "decision": "keep",
+            "flatten_status": "applied",
+            "initial": "T",
+            "issue": null,
+            "merged": true,
+            "page": 16,
+            "paragraph": "p16#5",
+            "separator_dropped": 1,
+            "size_ratio": 6.9362,
+            "source": "ruled",
+            "unicode_after": "The National Endowment for the Arts has long supported programs that intertwine ",
+            "unicode_before": "T he National Endowment for the Arts has long supported programs that intertwine",
+            "was_candidate": true
+          },
+          "human_decision": {
+            "candidate_id": "dropcap-c0620078275e4623fa31077fcb08a89b1961f1896ea51c81266d1f73267fa266",
+            "config_version": 2,
+            "decision": "keep",
+            "decision_version": 1,
+            "source_ref": "p16#5",
+            "source_style_hash": "d642014aaa3670b4a0c8aa58a359d112d5adfb3d45268f5839db59a01233fd32",
+            "source_text_fingerprint": "84d0a43cc20671d903fd436e01ad0d57460f966fb086f531c8a03ce975631424"
+          },
+          "intent_status": {
+            "article_id": "article-3c30ff53d4209c4af709d137cfcfcd05cd822963ad5c9c9866b8149099a62634",
+            "binding_proof": {
+              "kind": "same_paragraph_composition",
+              "minimum_size_ratio": 2.0,
+              "owner_ref": "p16#5",
+              "size_ratio": 6.93623,
+              "source_character_count": 1,
+              "unique_owner_count": 1,
+              "unique_visual_count": 1,
+              "visual_initial_ref": "p16#5"
+            },
+            "candidate_fingerprint": "c0620078275e4623fa31077fcb08a89b1961f1896ea51c81266d1f73267fa266",
+            "candidate_id": "dropcap-c0620078275e4623fa31077fcb08a89b1961f1896ea51c81266d1f73267fa266",
+            "config_version": 2,
+            "decision": "keep",
+            "decision_version": 1,
+            "flatten_status": "applied",
+            "generation": 1,
+            "issues": [],
+            "render_status": "applied",
+            "source_anchor": {
+              "evidence": [
+                "font:/TT3",
+                "cid:84",
+                "glyph-ink-top-em:0.808594"
+              ],
+              "initial_box_top_pt": 184.8023,
+              "ink_top_em": 0.808594,
+              "ink_top_pt": 171.5259,
+              "metric_source": "source_font_char_bounding_box",
+              "owner_box_top_pt": 184.8023,
+              "source_font_size": 69.3623
+            },
+            "source_char": "T",
+            "source_codepoint": "U+0054",
+            "source_color": {
+              "alpha": null,
+              "evidence": [
+                "default-fill:DeviceGray",
+                "cs:/CS0",
+                "resolve:/CS0->DeviceCMYK",
+                "gs:/GS0:alpha-unresolved",
+                "fill:DeviceCMYK->(0.0, 0.149, 0.294)"
+              ],
+              "ext_gstate": "/GS0 gs",
+              "fill": {
+                "operator": "scn",
+                "rgb": [
+                  0.0,
+                  0.149,
+                  0.294
+                ],
+                "source_components": [
+                  0.949,
+                  0.588,
+                  0.443,
+                  0.263
+                ],
+                "source_space": "DeviceCMYK"
+              },
+              "stroke": null
+            },
+            "source_ref": "p16#5",
+            "source_style_hash": "d642014aaa3670b4a0c8aa58a359d112d5adfb3d45268f5839db59a01233fd32",
+            "source_text_fingerprint": "84d0a43cc20671d903fd436e01ad0d57460f966fb086f531c8a03ce975631424",
+            "target_char": "美",
+            "target_index": 0,
+            "target_policy": "chinese_two_line_initial",
+            "target_style_hash": "00c440e0b23867d1d265f30c9ba82a4a3386026cc8a189ba080938d53e85132d",
+            "visual_initial_ref": "p16#5"
+          },
+          "page": 16,
+          "render_status": {
+            "after_target_sha256": "40a5c0bb0884675f060d8eb78a7d4efab283e40c12f0e4f15aaeb802fb688d79",
+            "anchor": {
+              "fallback": null,
+              "gap_source_pt": 13.2764,
+              "gap_typeset_pt": 1.4893,
+              "shift_desired_pt": 11.7871,
+              "shift_pt": 11.7871
+            },
+            "before_target_sha256": "40a5c0bb0884675f060d8eb78a7d4efab283e40c12f0e4f15aaeb802fb688d79",
+            "decision": "keep",
+            "direction_policy": "chinese_two_line_initial",
+            "failure_reason": null,
+            "initial_box": [
+              125.999,
+              146.0669,
+              151.7285,
+              171.5259
+            ],
+            "metric_source": "pymupdf.Font.glyph_bbox",
+            "source_ref": "p16#5",
+            "status": "committed",
+            "target_char": "美",
+            "target_index": 0
+          },
+          "source_candidate": true,
+          "source_ref": "p16#5",
+          "structural_compliance": 0,
+          "visible_compliance": null,
+          "visible_status": "PENDING_AGENT_PROXY"
+        }
+      ],
+      "status": "SCORED",
+      "totals": {
+        "decisions": 1,
+        "render_report": {
+          "active": 1,
+          "by_reason": {
+            "box_too_narrow": 0,
+            "decorative_collision": 0,
+            "fixed_asset_changed": 0,
+            "glyph_metrics_unavailable": 0,
+            "initial_is_not_a_letter": 0,
+            "invalid_drop_cap_intent": 0,
+            "no_line_advance": 0,
+            "not_enough_lines": 0,
+            "outside_article_envelope": 0,
+            "outside_page_envelope": 0,
+            "post_render_collision_failed": 0,
+            "post_render_color_failed": 0,
+            "post_render_coverage_failed": 0,
+            "post_render_geometry_failed": 0,
+            "reached_past_its_own_box": 0,
+            "render_exception": 0,
+            "target_policy_mismatch": 0
+          },
+          "by_state": {
+            "committed": 1,
+            "invalid_intent": 0,
+            "render_rollback": 0
+          },
+          "committed": 1,
+          "decided": 1,
+          "failure": 0,
+          "reverted": 0,
+          "set": 1
+        },
+        "structurally_compliant": 0
+      }
+    }
+  ],
+  "schema_version": 1
+}

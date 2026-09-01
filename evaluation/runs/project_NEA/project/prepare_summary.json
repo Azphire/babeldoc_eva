@@ -1,0 +1,24 @@
+{
+  "arm": "project_NEA",
+  "automated_packets": 17,
+  "baseline_documents": 12,
+  "baseline_layout_atomic_results": 170,
+  "common_atomic_results": 1423,
+  "documents": 1,
+  "family_counts": {
+    "drop_cap": 1,
+    "element_role": 73,
+    "final_variant": 25,
+    "page_kind": 24,
+    "page_visual": 24,
+    "positive_seam_mqm": 17,
+    "raw_variant": 25,
+    "repair_residual": 19,
+    "typography_visual": 1
+  },
+  "run_id": "project_NEA",
+  "schema_version": 1,
+  "strict_layout_pages": 24,
+  "target_pages": 24,
+  "task_count": 209
+}

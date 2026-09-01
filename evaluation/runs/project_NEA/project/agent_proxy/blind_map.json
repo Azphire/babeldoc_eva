@@ -1,0 +1,1403 @@
+{
+  "items": {
+    "NEA-DCP-c7481f16ce094e4424a3": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "drop_cap",
+      "item_id": "p16#5",
+      "page": 16,
+      "source_ref": "p16#5"
+    },
+    "NEA-MQM-15985d9a94b871b25a35": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-cee67ed82f1902147461cbbf88523769893ad8e6d89ac63126d1f0af21fb27c5",
+      "page": null
+    },
+    "NEA-MQM-5125dd9a17f312eb7dad": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-a2dfe7b1673ed9bb3308adfae222146bbbfe278e487bd4b708dc031bea48e6eb",
+      "page": null
+    },
+    "NEA-MQM-5383b9aa26ae8e23156e": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-03064cfdadb201d93a832312a1b969565ac95b576cd78b234f6078bc17ab5118",
+      "page": null
+    },
+    "NEA-MQM-6722b12fee691433a6f0": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-a47d7d2949be642bb824fa9a5a2ecb33d3115537a97cf38085ac8d2c088f7a2b",
+      "page": null
+    },
+    "NEA-MQM-68d3ba93aac96c98c4a9": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-2fdc629098b368a5549ad774712af197e48445ad1aaf933d2d06a399b54bbbed",
+      "page": null
+    },
+    "NEA-MQM-76ef603b27f6cd8afd75": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-5b61c9f8fababd00f6d52830567454b6787821946ee810f6c961ce0f62e22c54",
+      "page": null
+    },
+    "NEA-MQM-8888b1c7acd4da4f74dd": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-0b0923bd56360e9c323b46c50d901c41aa49eeffc722b9db2e2c0f7f7d8d49c9",
+      "page": null
+    },
+    "NEA-MQM-8d07c5ec94a786e0e4e7": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-d7eee1f105d83605302706302bf8a96ab7992de655d20ab2ae2f8ca0a5f91f6a",
+      "page": null
+    },
+    "NEA-MQM-901c3b9125d26b34148d": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-7bdc6c860676fc978e143641be404fc18259d0ff4c233a23f43bdc525cd31385",
+      "page": null
+    },
+    "NEA-MQM-b465617789d5598afaa3": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-9756deab099cfad427514ec31b973c5f1b22acb62cb22723b61e80a284a848b5",
+      "page": null
+    },
+    "NEA-MQM-c57f69135a883282d4b5": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-e9df4006e7543f7a50df338d87ac80b8a848e8c530b2ac37874e2dcaa800d71a",
+      "page": null
+    },
+    "NEA-MQM-ce373751e1bbaa97028d": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-257dae8de5c4e4f9e2b2168868affef74a12d5e46ec300834302d7bbb614001a",
+      "page": null
+    },
+    "NEA-MQM-d3a37761b9c3f7783926": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-0a2c12f301122f78d1b583a00ed1cd9d21ca6b5b480c4cdbe7cc71002f89c379",
+      "page": null
+    },
+    "NEA-MQM-d69ff530513a0fcb6973": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-11095848ce6be16ea04f7eb6805587030ebe593a05bdc3af55bd167cfbdda8b1",
+      "page": null
+    },
+    "NEA-MQM-e57ba772597c39ab8961": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-eb1d23f68c9d8b04778b054b61c8c292f904037c22d504551c8e5c2ba7c4122a",
+      "page": null
+    },
+    "NEA-MQM-ef8b7fec284178f017da": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-60c7c6b8065abaa82becb26ae3c287991d18b8f2a4cd2e7db29e6bb54559d13d",
+      "page": null
+    },
+    "NEA-MQM-fc7912ef04fc30de1c78": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-2bbdc953fbc4b766ffd1abe7d02ca401e8f9d13f69130429e764829cee423115",
+      "page": null
+    },
+    "NEA-PGE-1b8bbe33a5ad02ef8606": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:24",
+      "page": 24
+    },
+    "NEA-PGE-23766f828210a2106692": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "NEA-PGE-2e7877035a0ce87ad447": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "NEA-PGE-350e031d35fcd631e7fc": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:9",
+      "page": 9
+    },
+    "NEA-PGE-36d90993a4613ad5bad8": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "NEA-PGE-465632c58dce6adab8d5": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "NEA-PGE-4741ceb68f7be5e9b35a": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:18",
+      "page": 18
+    },
+    "NEA-PGE-50836bb389a592a5a2de": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:8",
+      "page": 8
+    },
+    "NEA-PGE-529679b4e084383882a5": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:19",
+      "page": 19
+    },
+    "NEA-PGE-66223de56179b11ac195": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:20",
+      "page": 20
+    },
+    "NEA-PGE-677af323a48c08e2b803": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:15",
+      "page": 15
+    },
+    "NEA-PGE-67d1b9ab4fc77af28ecb": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:21",
+      "page": 21
+    },
+    "NEA-PGE-74e91be467c64ba9f58d": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:12",
+      "page": 12
+    },
+    "NEA-PGE-79258250415693517d36": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:23",
+      "page": 23
+    },
+    "NEA-PGE-8093ff489798e45b103c": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:10",
+      "page": 10
+    },
+    "NEA-PGE-83f69ca013999c26130e": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:14",
+      "page": 14
+    },
+    "NEA-PGE-84eca788cdbcc94d9c9a": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:11",
+      "page": 11
+    },
+    "NEA-PGE-aaea90bc3d7cd186de56": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:7",
+      "page": 7
+    },
+    "NEA-PGE-b24676a4ed8d33de0fb1": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:17",
+      "page": 17
+    },
+    "NEA-PGE-b8b0471e089d39cef425": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "NEA-PGE-cb679882df121a2aae8f": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:16",
+      "page": 16
+    },
+    "NEA-PGE-ccccf017c5a2c848fec1": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "NEA-PGE-ea006c54baac4b21b07b": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:13",
+      "page": 13
+    },
+    "NEA-PGE-fb15ebab2fdd8089e212": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_visual",
+      "item_id": "page:22",
+      "page": 22
+    },
+    "NEA-PGK-151338ecc41c02a199cf": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:16",
+      "page": 16
+    },
+    "NEA-PGK-1817a0d4db2e6eb388d1": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:11",
+      "page": 11
+    },
+    "NEA-PGK-2c0d57e89cbc54fda586": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:10",
+      "page": 10
+    },
+    "NEA-PGK-3d9f8ef0c9f178f54578": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:20",
+      "page": 20
+    },
+    "NEA-PGK-467190e9c04f8827420e": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:1",
+      "page": 1
+    },
+    "NEA-PGK-4a9d12686f58fde4444e": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:12",
+      "page": 12
+    },
+    "NEA-PGK-4d705b9aea699808159b": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:6",
+      "page": 6
+    },
+    "NEA-PGK-519744359d9979b0cfba": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:5",
+      "page": 5
+    },
+    "NEA-PGK-6e8f25a22ae18b5ae539": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:21",
+      "page": 21
+    },
+    "NEA-PGK-85e356a7a3167d4de94f": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:2",
+      "page": 2
+    },
+    "NEA-PGK-905c033895b0a441aedb": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:22",
+      "page": 22
+    },
+    "NEA-PGK-97f6841004f362ceb910": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:4",
+      "page": 4
+    },
+    "NEA-PGK-9bdce8643123f1fb15fe": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:18",
+      "page": 18
+    },
+    "NEA-PGK-9e1b356908890f954e50": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:14",
+      "page": 14
+    },
+    "NEA-PGK-ac59ebf007a23666609a": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:13",
+      "page": 13
+    },
+    "NEA-PGK-af021fe55b5d1b799c29": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:17",
+      "page": 17
+    },
+    "NEA-PGK-b017301e3f917db48f4d": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:15",
+      "page": 15
+    },
+    "NEA-PGK-b6182d519fb2aa1dc410": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:7",
+      "page": 7
+    },
+    "NEA-PGK-bd5e685d8c559194e994": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:8",
+      "page": 8
+    },
+    "NEA-PGK-c4d259224747f2e5ae1b": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:19",
+      "page": 19
+    },
+    "NEA-PGK-c74944485b1aefb42a9a": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:3",
+      "page": 3
+    },
+    "NEA-PGK-cd456c7298fe4f487aee": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:23",
+      "page": 23
+    },
+    "NEA-PGK-e8e99072dd118c377bfc": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:9",
+      "page": 9
+    },
+    "NEA-PGK-fab81b114a48055ecc77": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "page_kind",
+      "item_id": "page-kind:24",
+      "page": 24
+    },
+    "NEA-ROL-01f390c2dc4ede4dd6fc": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p14#3",
+      "page": 14,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-0405c380176bfe0dfbfd": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p6#3",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-0931ffc10d6fbda691c7": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p17#9",
+      "page": 17,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-103bafc91dd051bd26cf": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p1#5",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "NEA-ROL-19006f7e8539ef3463f2": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p23#3",
+      "page": 23,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-1bcfa427dab31de8b388": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p10#3",
+      "page": 10,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-1c2016e6091ad5320341": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p13#10",
+      "page": 13,
+      "predicted_role": "caption"
+    },
+    "NEA-ROL-22f291dff6b5c4dddf7d": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p10#6",
+      "page": 10,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-24c6fd6659c79aadd573": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p3#6",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "NEA-ROL-28f5da47653dfcb02a9e": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p10#4",
+      "page": 10,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-29362d6fb8fc7ae4042d": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p2#4",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "NEA-ROL-29f190bdf9018060490c": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p2#16",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "NEA-ROL-2a1b605653a1c58a2f8b": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p2#10",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "NEA-ROL-2ae5a0e9d81d0e74f99f": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p11#3",
+      "page": 11,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-2cde407efd1e2550626d": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p22#3",
+      "page": 22,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-2ea6238bee63aeddc7d0": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p3#3",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-3019673ad8fb317feabc": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p14#2",
+      "page": 14,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-3538fee1954de8ad714b": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p13#23",
+      "page": 13,
+      "predicted_role": "caption"
+    },
+    "NEA-ROL-370f7e65ddda3876b2fa": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p13#4",
+      "page": 13,
+      "predicted_role": "caption"
+    },
+    "NEA-ROL-3ca54880f8eff6728335": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p4#4",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-3cccc18394054f3d05bc": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p3#7",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "NEA-ROL-3ebae5629825429bb918": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p16#3",
+      "page": 16,
+      "predicted_role": "other_display"
+    },
+    "NEA-ROL-418a1db6cdee73e21d31": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p7#1",
+      "page": 7,
+      "predicted_role": "other_display"
+    },
+    "NEA-ROL-43466a63ca8af4edee01": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p11#2",
+      "page": 11,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-478f65f29014a4eb824c": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p23#1",
+      "page": 23,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-4a6bfc6774f99b581cb8": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p2#12",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "NEA-ROL-4a9041f9cf860ac42c14": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p11#4",
+      "page": 11,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-4ca4227b5a368d2b9f8d": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p5#7",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-4e91a0e573bfa2df7623": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p11#1",
+      "page": 11,
+      "predicted_role": "caption"
+    },
+    "NEA-ROL-51221f42b7ab984ca6eb": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p20#4",
+      "page": 20,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-52187a479f612dfd9544": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p8#4",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-52be1f88e36d1a4d9eff": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p13#6",
+      "page": 13,
+      "predicted_role": "caption"
+    },
+    "NEA-ROL-53eda9e2bcbb48a20e58": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p17#6",
+      "page": 17,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-5b8f22743defb6ce10df": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p7#0",
+      "page": 7,
+      "predicted_role": "other_display"
+    },
+    "NEA-ROL-5be714a5b4f32ef26b06": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p2#23",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "NEA-ROL-5e30ec178beac16c0a62": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p19#6",
+      "page": 19,
+      "predicted_role": "other_display"
+    },
+    "NEA-ROL-61a9c35048da8bf9de32": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p17#5",
+      "page": 17,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-67ca39aef0bd29c0c734": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p1#1",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-7244bf8d4b55536c6669": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p15#2",
+      "page": 15,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-7e4a468cc8d1ffcf0e69": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p10#5",
+      "page": 10,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-8776356e4c4be08305f7": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p2#20",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "NEA-ROL-87dab37034d4b0ff66b1": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p20#5",
+      "page": 20,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-8ca7a3865cf2037dd06e": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p22#1",
+      "page": 22,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-92c611d5a9aaf7bab813": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p12#2",
+      "page": 12,
+      "predicted_role": "other_display"
+    },
+    "NEA-ROL-94960240fc386b93f0b1": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p17#4",
+      "page": 17,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-95394afa149f35e8fb62": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p6#2",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-95c2b2690b9ba5279554": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p21#2",
+      "page": 21,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-97b3f10cded6dad01c48": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p4#3",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-a1376ee0b86c36ff0557": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p3#4",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-a37d89a76bf12e4d0a12": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p23#4",
+      "page": 23,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-a7c2ca558eba0a9fac06": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p13#2",
+      "page": 13,
+      "predicted_role": "caption"
+    },
+    "NEA-ROL-ac25139ca374f3dc2080": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p13#22",
+      "page": 13,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-ae375e4878cbc25d31b4": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p13#8",
+      "page": 13,
+      "predicted_role": "caption"
+    },
+    "NEA-ROL-b6518405b6b7b47459e4": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p15#1",
+      "page": 15,
+      "predicted_role": "caption"
+    },
+    "NEA-ROL-c5bfbb1109c8ef69e5e8": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p2#8",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "NEA-ROL-c9b7b35faadf3e3b32ea": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p2#14",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "NEA-ROL-d14ef00b04bf50e5c5a9": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p14#4",
+      "page": 14,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-d18f352106477c025be7": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p12#1",
+      "page": 12,
+      "predicted_role": "other_display"
+    },
+    "NEA-ROL-d60ac9ffda3908b410aa": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p22#5",
+      "page": 22,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-d61abb56db43c8ac2253": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p20#8",
+      "page": 20,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-d73c7adc28da3f89c059": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p10#2",
+      "page": 10,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-db1c38a2dd8a6b6beb18": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p5#8",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-de5cdacba289872eab3e": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p13#0",
+      "page": 13,
+      "predicted_role": "caption"
+    },
+    "NEA-ROL-e48c71911fc1dedc62ec": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p17#3",
+      "page": 17,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-e9678da8e478799ada14": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p19#5",
+      "page": 19,
+      "predicted_role": "pull_quote"
+    },
+    "NEA-ROL-eb915a8136bf41b10093": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p21#7",
+      "page": 21,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-ebf3bb47c58ae6ab1c16": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p10#1",
+      "page": 10,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-f0035f2694374a99a68f": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p16#2",
+      "page": 16,
+      "predicted_role": "other_display"
+    },
+    "NEA-ROL-f2a5aae0c40f11113649": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p22#4",
+      "page": 22,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-f3c52bf974b096d37c13": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p8#3",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-f40a1faff5147b3a72ba": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p14#9",
+      "page": 14,
+      "predicted_role": "caption"
+    },
+    "NEA-ROL-f8ef34802debc3eb85b4": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p16#5",
+      "page": 16,
+      "predicted_role": "body"
+    },
+    "NEA-ROL-fa9d87e8095420a0689e": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "element_role",
+      "item_id": "p14#1",
+      "page": 14,
+      "predicted_role": "body"
+    },
+    "NEA-RPR-02a5e27f4c8357bfe46f": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "repair_residual",
+      "issue_id": "text_figure_overlap:p19:p19#6",
+      "item_id": "text_figure_overlap:p19:p19#6",
+      "page": 19
+    },
+    "NEA-RPR-1570cd0665cd0ff0214f": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p19:Shakespeare Festival St. Louis->圣路易斯莎士比亚戏剧节:p19:term_adoption:Shakespeare Festival St. Louis->圣路易斯莎士比亚戏剧节:p19",
+      "item_id": "instruction_compliance:p19:Shakespeare Festival St. Louis->圣路易斯莎士比亚戏剧节:p19:term_adoption:Shakespeare Festival St. Louis->圣路易斯莎士比亚戏剧节:p19",
+      "page": 19
+    },
+    "NEA-RPR-165e2b664531090a009d": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p2:Bridging the Urban-Rural Divide through Theater->“以戏剧弥合城乡鸿沟”:p2:term_adoption:Bridging the Urban-Rural Divide through Theater->“以戏剧弥合城乡鸿沟”:p2",
+      "item_id": "instruction_compliance:p2:Bridging the Urban-Rural Divide through Theater->“以戏剧弥合城乡鸿沟”:p2:term_adoption:Bridging the Urban-Rural Divide through Theater->“以戏剧弥合城乡鸿沟”:p2",
+      "page": 2
+    },
+    "NEA-RPR-1bbcdfd3567c5397822b": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "repair_residual",
+      "issue_id": "text_figure_overlap:p17:p17#9",
+      "item_id": "text_figure_overlap:p17:p17#9",
+      "page": 17
+    },
+    "NEA-RPR-2c53cc3cadbf516465f3": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p13:p13#11+p13#12+p13#13+p13#14+p13#15",
+      "item_id": "fragment_cluster:p13:p13#11+p13#12+p13#13+p13#14+p13#15",
+      "page": 13
+    },
+    "NEA-RPR-2ed65f6b673616a29756": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p2:p2#37+p2#38+p2#39+p2#40+p2#41",
+      "item_id": "fragment_cluster:p2:p2#37+p2#38+p2#39+p2#40+p2#41",
+      "page": 2
+    },
+    "NEA-RPR-4271dacd02ffe4a31ad6": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p12:p12#5+p12#6+p12#7",
+      "item_id": "fragment_cluster:p12:p12#5+p12#6+p12#7",
+      "page": 12
+    },
+    "NEA-RPR-44769c4ef3a3c77659eb": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p6:clinic-to-community continuum->临床到社区连续服务体系:p6:term_adoption:clinic-to-community continuum->临床到社区连续服务体系:p6",
+      "item_id": "instruction_compliance:p6:clinic-to-community continuum->临床到社区连续服务体系:p6:term_adoption:clinic-to-community continuum->临床到社区连续服务体系:p6",
+      "page": 6
+    },
+    "NEA-RPR-4a107a95b4699585ae95": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p7:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p7:term_adoption:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p7",
+      "item_id": "instruction_compliance:p7:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p7:term_adoption:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p7",
+      "page": 7
+    },
+    "NEA-RPR-7aeb9cca02d7cd9338e1": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p2:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p2:term_adoption:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p2",
+      "item_id": "instruction_compliance:p2:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p2:term_adoption:The Arts and Culture in Disaster Relief->“灾害救援中的艺术与文化”:p2",
+      "page": 2
+    },
+    "NEA-RPR-98104244bcc46aa283e2": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p2:A Public Health and Art Initiative to Help Prevent Suicide->“一项助力预防自杀的公共卫生与艺术倡议”:p2:term_adoption:A Public Health and Art Initiative to Help Prevent Suicide->“一项助力预防自杀的公共卫生与艺术倡议”:p2",
+      "item_id": "instruction_compliance:p2:A Public Health and Art Initiative to Help Prevent Suicide->“一项助力预防自杀的公共卫生与艺术倡议”:p2:term_adoption:A Public Health and Art Initiative to Help Prevent Suicide->“一项助力预防自杀的公共卫生与艺术倡议”:p2",
+      "page": 2
+    },
+    "NEA-RPR-a2c493e32809ecbe3e6b": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p2:Only Connect->“唯有联结”:p2:term_adoption:Only Connect->“唯有联结”:p2",
+      "item_id": "instruction_compliance:p2:Only Connect->“唯有联结”:p2:term_adoption:Only Connect->“唯有联结”:p2",
+      "page": 2
+    },
+    "NEA-RPR-ba5e4b6a76dbb77353ab": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p2:The Power of Music in a Healthcare Setting->“医疗环境中的音乐力量”:p2:term_adoption:The Power of Music in a Healthcare Setting->“医疗环境中的音乐力量”:p2",
+      "item_id": "instruction_compliance:p2:The Power of Music in a Healthcare Setting->“医疗环境中的音乐力量”:p2:term_adoption:The Power of Music in a Healthcare Setting->“医疗环境中的音乐力量”:p2",
+      "page": 2
+    },
+    "NEA-RPR-c1ec4e903033827a35d8": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p2:Community Connections->“社区联结”项目:p2:term_adoption:Community Connections->“社区联结”项目:p2",
+      "item_id": "instruction_compliance:p2:Community Connections->“社区联结”项目:p2:term_adoption:Community Connections->“社区联结”项目:p2",
+      "page": 2
+    },
+    "NEA-RPR-cd01ea492c06ba4c353e": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p9:Creative Forces->“创意力量”计划:p9:term_adoption:Creative Forces->“创意力量”计划:p9",
+      "item_id": "instruction_compliance:p9:Creative Forces->“创意力量”计划:p9:term_adoption:Creative Forces->“创意力量”计划:p9",
+      "page": 9
+    },
+    "NEA-RPR-d5d3c16970cfcaa9b9a1": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p2:Music as Medicine->“音乐即良药”:p2:term_adoption:Music as Medicine->“音乐即良药”:p2",
+      "item_id": "instruction_compliance:p2:Music as Medicine->“音乐即良药”:p2:term_adoption:Music as Medicine->“音乐即良药”:p2",
+      "page": 2
+    },
+    "NEA-RPR-dc7760ea7ad046530c71": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p1:The Healing Power of the Arts->“艺术的疗愈力量”:p1:term_adoption:The Healing Power of the Arts->“艺术的疗愈力量”:p1",
+      "item_id": "instruction_compliance:p1:The Healing Power of the Arts->“艺术的疗愈力量”:p1:term_adoption:The Healing Power of the Arts->“艺术的疗愈力量”:p1",
+      "page": 1
+    },
+    "NEA-RPR-e761c57c411c845c47c2": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p2:Advancing Recovery->“推进复原”:p2:term_adoption:Advancing Recovery->“推进复原”:p2",
+      "item_id": "instruction_compliance:p2:Advancing Recovery->“推进复原”:p2:term_adoption:Advancing Recovery->“推进复原”:p2",
+      "page": 2
+    },
+    "NEA-RPR-f53f50f1308ea5c4c53d": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p2:Ask the Question->“问出那个问题”:p2:term_adoption:Ask the Question->“问出那个问题”:p2",
+      "item_id": "instruction_compliance:p2:Ask the Question->“问出那个问题”:p2:term_adoption:Ask the Question->“问出那个问题”:p2",
+      "page": 2
+    },
+    "NEA-TRM-022098e1afc55ac3b9c6": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:013",
+      "page": 8,
+      "term_id": "term:013"
+    },
+    "NEA-TRM-1027757e1fcfdb4234d4": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:007",
+      "page": 6,
+      "term_id": "term:007"
+    },
+    "NEA-TRM-1de3db3d47b9d6dd6994": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:006",
+      "page": 2,
+      "term_id": "term:006"
+    },
+    "NEA-TRM-24b8ffa5da23bfe7a5dc": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:028",
+      "page": 20,
+      "term_id": "term:028"
+    },
+    "NEA-TRM-255ce6e094378197444d": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:032",
+      "page": 2,
+      "term_id": "term:032"
+    },
+    "NEA-TRM-2c0eff0de15abe089203": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:035",
+      "page": 2,
+      "term_id": "term:035"
+    },
+    "NEA-TRM-320387a1ab9e35d63cba": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:017",
+      "page": 2,
+      "term_id": "term:017"
+    },
+    "NEA-TRM-36db9e7321126e9f21b1": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:016",
+      "page": 8,
+      "term_id": "term:016"
+    },
+    "NEA-TRM-3fa820f4b96355d71926": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:002",
+      "page": 1,
+      "term_id": "term:002"
+    },
+    "NEA-TRM-42974ba91dd23687f179": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:033",
+      "page": 2,
+      "term_id": "term:033"
+    },
+    "NEA-TRM-44a6fca1ff4ee2193ec7": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:019",
+      "page": 13,
+      "term_id": "term:019"
+    },
+    "NEA-TRM-456dadd1b650c6a43f40": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:031",
+      "page": 2,
+      "term_id": "term:031"
+    },
+    "NEA-TRM-4a2029317373eb92cbb5": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:036",
+      "page": 1,
+      "term_id": "term:036"
+    },
+    "NEA-TRM-4b4910e8bad6745afcd0": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:013",
+      "page": 8,
+      "term_id": "term:013"
+    },
+    "NEA-TRM-4f8a53291231ba446b2d": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:023",
+      "page": 2,
+      "term_id": "term:023"
+    },
+    "NEA-TRM-68909258eabf6bf84e4d": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:020",
+      "page": 16,
+      "term_id": "term:020"
+    },
+    "NEA-TRM-696beb6b2e9ec95d01b7": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:027",
+      "page": 19,
+      "term_id": "term:027"
+    },
+    "NEA-TRM-6f5be08994bf04215c22": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:027",
+      "page": 19,
+      "term_id": "term:027"
+    },
+    "NEA-TRM-6f81bf1ee7babc17f3cd": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:028",
+      "page": 20,
+      "term_id": "term:028"
+    },
+    "NEA-TRM-76f1f22338da5ee812cb": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:034",
+      "page": 2,
+      "term_id": "term:034"
+    },
+    "NEA-TRM-7f693650b337474dd1d9": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:019",
+      "page": 13,
+      "term_id": "term:019"
+    },
+    "NEA-TRM-8d05d86d147097f3316b": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:001",
+      "page": 2,
+      "term_id": "term:001"
+    },
+    "NEA-TRM-8d34c3844f25c18cdd20": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:007",
+      "page": 6,
+      "term_id": "term:007"
+    },
+    "NEA-TRM-90b74c4e304030a913f7": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:003",
+      "page": 2,
+      "term_id": "term:003"
+    },
+    "NEA-TRM-90f36961f5e347100271": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:006",
+      "page": 2,
+      "term_id": "term:006"
+    },
+    "NEA-TRM-9b07a983bf97640469e8": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:029",
+      "page": 2,
+      "term_id": "term:029"
+    },
+    "NEA-TRM-9d04bb5b16703c227f9c": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:026",
+      "page": 19,
+      "term_id": "term:026"
+    },
+    "NEA-TRM-a38d3cc360dab95d92a2": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:032",
+      "page": 2,
+      "term_id": "term:032"
+    },
+    "NEA-TRM-afff834202b21adc74c3": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:037",
+      "page": 11,
+      "term_id": "term:037"
+    },
+    "NEA-TRM-b12c8bfc979a27ebeb45": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:036",
+      "page": 1,
+      "term_id": "term:036"
+    },
+    "NEA-TRM-bbf65c97671748c16430": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:016",
+      "page": 8,
+      "term_id": "term:016"
+    },
+    "NEA-TRM-c23752078f23de247e93": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:030",
+      "page": 2,
+      "term_id": "term:030"
+    },
+    "NEA-TRM-c389f7a080872584f7da": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:003",
+      "page": 2,
+      "term_id": "term:003"
+    },
+    "NEA-TRM-c74162936f8ab8eba7c1": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:010",
+      "page": 3,
+      "term_id": "term:010"
+    },
+    "NEA-TRM-cc61e96c3cc1ca5e5b62": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:030",
+      "page": 2,
+      "term_id": "term:030"
+    },
+    "NEA-TRM-ccd178c60b21f8570a28": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:005",
+      "page": 2,
+      "term_id": "term:005"
+    },
+    "NEA-TRM-d6833936b74c4b891644": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:001",
+      "page": 2,
+      "term_id": "term:001"
+    },
+    "NEA-TRM-d75d7811cb584ab479fd": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:034",
+      "page": 2,
+      "term_id": "term:034"
+    },
+    "NEA-TRM-d78277db24edaae1136c": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:010",
+      "page": 3,
+      "term_id": "term:010"
+    },
+    "NEA-TRM-da572d92b3c11a90953c": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:005",
+      "page": 2,
+      "term_id": "term:005"
+    },
+    "NEA-TRM-da9acb48333adcb39be9": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:002",
+      "page": 1,
+      "term_id": "term:002"
+    },
+    "NEA-TRM-e25f169a2d8ab5dad345": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:031",
+      "page": 2,
+      "term_id": "term:031"
+    },
+    "NEA-TRM-e884024ae39cc10f92fa": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:020",
+      "page": 16,
+      "term_id": "term:020"
+    },
+    "NEA-TRM-e98a73f3d8598b978e13": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:037",
+      "page": 11,
+      "term_id": "term:037"
+    },
+    "NEA-TRM-eb5be89b529474cfc695": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:017",
+      "page": 2,
+      "term_id": "term:017"
+    },
+    "NEA-TRM-edfcf183a0b816d764dd": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:026",
+      "page": 19,
+      "term_id": "term:026"
+    },
+    "NEA-TRM-f51aeab13be923252cee": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:029",
+      "page": 2,
+      "term_id": "term:029"
+    },
+    "NEA-TRM-f8dc40ede1fcff7fc944": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "final_variant",
+      "item_id": "term:033",
+      "page": 2,
+      "term_id": "term:033"
+    },
+    "NEA-TRM-f9858e5ca0bbb7b5eb4d": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:035",
+      "page": 2,
+      "term_id": "term:035"
+    },
+    "NEA-TRM-ff0a4e119512688e7412": {
+      "document_id": "NEA_Arts-whole-en",
+      "family": "raw_variant",
+      "item_id": "term:023",
+      "page": 2,
+      "term_id": "term:023"
+    },
+    "NEA-TYP-7e13a4fe5f755f2777a4": {
+      "case_kind": "toc",
+      "document_id": "NEA_Arts-whole-en",
+      "family": "typography_visual",
+      "item_id": "toc-page",
+      "page": 1
+    }
+  },
+  "schema_version": 1
+}

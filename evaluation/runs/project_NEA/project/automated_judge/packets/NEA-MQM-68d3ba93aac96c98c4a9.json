@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "NEA-MQM-68d3ba93aac96c98c4a9",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "The inaugural pop-up café was held in November at the Oceanside Library, and"
+    },
+    {
+      "role": "member_2",
+      "text": "featured a drum circle, art-making activities for children and adults, and information about the six participating arts organizations, all of which were in attendance. Patients from the Creative Forces music therapy program at the Intrepid Spirit Center at Camp Pendleton and veterans of the Semper Sound Band came together to perform, and many of them shared stories about their personal journey with the audience."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "首届快闪咖啡馆于11月在海滨图书馆举行，"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "活动包括鼓圈、儿童和成人的艺术创作活动，以及六个参与艺术组织的信息，所有组织均出席。来自彭德尔顿营无畏精神中心的“创意力量”音乐治疗项目的患者和恒久之声乐队的退伍军人齐聚一堂进行表演，许多人还与观众分享了他们个人旅程的故事。"
+    }
+  ]
+}

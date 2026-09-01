@@ -1,0 +1,1727 @@
+{
+  "items": [
+    {
+      "decision": "NON_COMPLIANT",
+      "packet_id": "NEA-DCP-c7481f16ce094e4424a3",
+      "rationale": "The Chinese target has a two-line embedded initial, but the initial character appears duplicated in the following body text.",
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [
+        {
+          "category": "fluency",
+          "description": "“应对自然和人为灾害的历史的一部分” is somewhat literal and awkward in Chinese.",
+          "severity": "minor"
+        }
+      ],
+      "packet_id": "NEA-MQM-15985d9a94b871b25a35",
+      "rationale": "The translation faithfully conveys the complete passage and the seam between members is natural, with only minor stylistic awkwardness in a few phrases.",
+      "scores": {
+        "adequacy": 97,
+        "boundary_integrity": 99,
+        "coherence": 98,
+        "duplication": 100,
+        "fluency": 94,
+        "mqm": 96,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [
+        {
+          "category": "fluency",
+          "description": "“没有便捷物理通道的人” is an awkward rendering of people without easy physical access.",
+          "severity": "minor"
+        }
+      ],
+      "packet_id": "NEA-MQM-5125dd9a17f312eb7dad",
+      "rationale": "The joined translation accurately preserves the argument and flows well across the page boundary; wording around physical access is slightly unnatural but understandable.",
+      "scores": {
+        "adequacy": 96,
+        "boundary_integrity": 99,
+        "coherence": 98,
+        "duplication": 100,
+        "fluency": 93,
+        "mqm": 95,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [
+        {
+          "category": "fluency",
+          "description": "“注册人数大约在80名学生左右” is redundant; a more natural phrasing is “约有80名学生.”",
+          "severity": "minor"
+        }
+      ],
+      "packet_id": "NEA-MQM-5383b9aa26ae8e23156e",
+      "rationale": "The translation accurately conveys all comparisons, figures, and institutional details, and the continuation across members is coherent.",
+      "scores": {
+        "adequacy": 98,
+        "boundary_integrity": 99,
+        "coherence": 99,
+        "duplication": 100,
+        "fluency": 95,
+        "mqm": 97,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [
+        {
+          "category": "fluency",
+          "description": "“找到了一个她不知道自己拥有的声音” is understandable but somewhat literal and could be more idiomatic.",
+          "severity": "minor"
+        }
+      ],
+      "packet_id": "NEA-MQM-6722b12fee691433a6f0",
+      "rationale": "The translation fully preserves the emotional narrative and joins the quotation smoothly, with only minor literalness in the final sentence.",
+      "scores": {
+        "adequacy": 98,
+        "boundary_integrity": 99,
+        "coherence": 99,
+        "duplication": 100,
+        "fluency": 96,
+        "mqm": 97,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "NEA-MQM-68d3ba93aac96c98c4a9",
+      "rationale": "The translation is complete, accurate, and fluent, with a clean continuation from the first member into the event details.",
+      "scores": {
+        "adequacy": 99,
+        "boundary_integrity": 100,
+        "coherence": 99,
+        "duplication": 100,
+        "fluency": 98,
+        "mqm": 99,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": true,
+        "duplication": false,
+        "omission": true
+      },
+      "mqm_errors": [
+        {
+          "category": "boundary",
+          "description": "The source seam is malformed (“A girl, representing” followed by “leads to generating…”), and the target turns this into “一位女孩，代表着生成图像的过程,” producing an unsupported and semantically distorted connection.",
+          "severity": "major"
+        },
+        {
+          "category": "omission",
+          "description": "The causal meaning that the discussion/process leads to generating the image is not faithfully conveyed.",
+          "severity": "major"
+        },
+        {
+          "category": "adequacy",
+          "description": "The relationship between the girl and the image-generation process is ambiguous and unnatural in the Chinese translation.",
+          "severity": "minor"
+        }
+      ],
+      "packet_id": "NEA-MQM-76ef603b27f6cd8afd75",
+      "rationale": "The target joins the visible members smoothly, but it resolves the malformed source fragment inaccurately and omits the explicit causal meaning of “leads to generating the image.”",
+      "scores": {
+        "adequacy": 76,
+        "boundary_integrity": 65,
+        "coherence": 82,
+        "duplication": 100,
+        "fluency": 88,
+        "mqm": 76,
+        "omission": 72
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [
+        {
+          "category": "fluency",
+          "description": "“不得不努力寻找这些活动” is slightly less idiomatic than a direct rendering of having to search hard for access to them.",
+          "severity": "minor"
+        }
+      ],
+      "packet_id": "NEA-MQM-8888b1c7acd4da4f74dd",
+      "rationale": "The translation preserves the meaning and the cross-member sentence seam. Wording is generally fluent, with only minor awkwardness in rendering “dig for it.”",
+      "scores": {
+        "adequacy": 97,
+        "boundary_integrity": 100,
+        "coherence": 98,
+        "duplication": 100,
+        "fluency": 94,
+        "mqm": 96,
+        "omission": 99
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [
+        {
+          "category": "clarity",
+          "description": "“这些不再吞噬他们的身份” is understandable but somewhat literal and slightly unclear in its reference.",
+          "severity": "minor"
+        }
+      ],
+      "packet_id": "NEA-MQM-8d07c5ec94a786e0e4e7",
+      "rationale": "The joined translation accurately conveys the role of the cafés, the therapist’s background, and the quoted explanation. The seam is grammatical and coherent, with only slight ambiguity in the pronoun-like reference to what no longer consumes identity.",
+      "scores": {
+        "adequacy": 97,
+        "boundary_integrity": 100,
+        "coherence": 98,
+        "duplication": 100,
+        "fluency": 96,
+        "mqm": 97,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "NEA-MQM-901c3b9125d26b34148d",
+      "rationale": "The translation fully preserves the project setup, the delayed introduction to the play, and the examples of guided prompts. The cross-page boundary is seamless and the Chinese is fluent.",
+      "scores": {
+        "adequacy": 98,
+        "boundary_integrity": 100,
+        "coherence": 99,
+        "duplication": 100,
+        "fluency": 97,
+        "mqm": 98,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "NEA-MQM-b465617789d5598afaa3",
+      "rationale": "The translation accurately conveys combining community stories with the play text and handing the result to the specified production team and cast. The split title is correctly rejoined across the boundary.",
+      "scores": {
+        "adequacy": 98,
+        "boundary_integrity": 100,
+        "coherence": 99,
+        "duplication": 100,
+        "fluency": 97,
+        "mqm": 98,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "NEA-MQM-c57f69135a883282d4b5",
+      "rationale": "The translation accurately preserves the identification of Anderson, the group’s first encounter with Jane, her discomfort, anxiety, and inability to work. The page seam is grammatical and natural.",
+      "scores": {
+        "adequacy": 98,
+        "boundary_integrity": 100,
+        "coherence": 99,
+        "duplication": 100,
+        "fluency": 97,
+        "mqm": 98,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [
+        {
+          "category": "fluency",
+          "description": "“我就像是自我爆炸了一样” is a somewhat literal and unnatural rendering of “I combusted into myself,” though the intended sense of inward collapse is retained.",
+          "severity": "minor"
+        }
+      ],
+      "packet_id": "NEA-MQM-ce373751e1bbaa97028d",
+      "rationale": "The translation preserves the narrative, quotations, diagnoses, treatment, and therapeutic benefits, and the boundary correctly joins the diagnosis phrase across members. Some quoted imagery is literal but acceptable.",
+      "scores": {
+        "adequacy": 97,
+        "boundary_integrity": 100,
+        "coherence": 98,
+        "duplication": 100,
+        "fluency": 94,
+        "mqm": 96,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [
+        {
+          "category": "fluency",
+          "description": "“传达出我们都是一体的这个信息” is understandable but less idiomatic than wording such as “传达出我们团结一心的信息”。",
+          "severity": "minor"
+        }
+      ],
+      "packet_id": "NEA-MQM-d3a37761b9c3f7783926",
+      "rationale": "The joined translation accurately preserves the meaning and the seam is coherent. Wording is generally natural, with only slight awkwardness in rendering “we are all in this together.”",
+      "scores": {
+        "adequacy": 96,
+        "boundary_integrity": 99,
+        "coherence": 97,
+        "duplication": 100,
+        "fluency": 94,
+        "mqm": 95,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "NEA-MQM-d69ff530513a0fcb6973",
+      "rationale": "The translation accurately conveys the full joined sentence, including the project sequence, partner types, duration, and community activities. The boundary is seamless and the Chinese is fluent.",
+      "scores": {
+        "adequacy": 99,
+        "boundary_integrity": 100,
+        "coherence": 99,
+        "duplication": 100,
+        "fluency": 98,
+        "mqm": 99,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [
+        {
+          "category": "accuracy",
+          "description": "“the feeling of invisibility” is rendered as “无形感,” which is unnatural and less precise than “看不见的感觉” or “隐形感”。",
+          "severity": "minor"
+        },
+        {
+          "category": "fluency",
+          "description": "“这正是如果我们不去那些社区，了解那些人，我们永远不会知道的事情” has awkward Chinese syntax.",
+          "severity": "minor"
+        }
+      ],
+      "packet_id": "NEA-MQM-e57ba772597c39ab8961",
+      "rationale": "The core meaning and all content are present, and the seam is coherent. The rendering of “invisibility” as “无形感” is awkward and slightly imprecise, and the final conditional clause is somewhat cumbersome.",
+      "scores": {
+        "adequacy": 90,
+        "boundary_integrity": 99,
+        "coherence": 94,
+        "duplication": 100,
+        "fluency": 83,
+        "mqm": 87,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [],
+      "packet_id": "NEA-MQM-ef8b7fec284178f017da",
+      "rationale": "The translation faithfully conveys the speaker’s role, the program, and each benefit listed. The seam is natural and the overall Chinese is clear and fluent.",
+      "scores": {
+        "adequacy": 97,
+        "boundary_integrity": 100,
+        "coherence": 98,
+        "duplication": 100,
+        "fluency": 96,
+        "mqm": 97,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "categories": {
+        "boundary_break": false,
+        "duplication": false,
+        "omission": false
+      },
+      "mqm_errors": [
+        {
+          "category": "fluency",
+          "description": "“让人们感到自己是某个事物的一部分” is overly literal; “让人们感到自己属于某个群体/整体” would be more idiomatic.",
+          "severity": "minor"
+        }
+      ],
+      "packet_id": "NEA-MQM-fc7912ef04fc30de1c78",
+      "rationale": "The joined translation accurately covers all source details and preserves the conversational flow across the seam. The final phrase is somewhat literal, but there are no substantive omissions or boundary problems.",
+      "scores": {
+        "adequacy": 97,
+        "boundary_integrity": 100,
+        "coherence": 98,
+        "duplication": 100,
+        "fluency": 94,
+        "mqm": 95,
+        "omission": 100
+      },
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "NEA-PGE-1b8bbe33a5ad02ef8606",
+      "rationale": "Cleanly arranged translated page with consistent image, title, body, rule, and footer placement; no clearly visible layout defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "NEA-PGE-23766f828210a2106692",
+      "rationale": "Overall structure is preserved and text is legible, though the translated columns leave noticeably more unused space than the source.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": true,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 3,
+      "packet_id": "NEA-PGE-2e7877035a0ce87ad447",
+      "rationale": "Images and columns are aligned, but the Chinese translation leaves a large conspicuous blank area in the lower-left text region.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "NEA-PGE-350e031d35fcd631e7fc",
+      "rationale": "Well-balanced magazine layout with aligned image, columns, captions, and readable Chinese text; no visible defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": true,
+        "overflow": false,
+        "overlap": true
+      },
+      "layout_quality": 1,
+      "packet_id": "NEA-PGE-36d90993a4613ad5bad8",
+      "rationale": "The translated cover has severe title collisions, with Chinese and retained English lettering overlapping and isolated translated words disrupting the design.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "NEA-PGE-465632c58dce6adab8d5",
+      "rationale": "Page structure, photograph, columns, and captions remain coherent and readable; minor extra whitespace is not clearly defective.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "NEA-PGE-4741ceb68f7be5e9b35a",
+      "rationale": "Clean two-column page with image and captions aligned; translation leaves some extra whitespace but no clear layout defect.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "NEA-PGE-50836bb389a592a5a2de",
+      "rationale": "Well-structured page with drop cap, columns, captions, and two images aligned consistently; no visible defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "NEA-PGE-529679b4e084383882a5",
+      "rationale": "Image and text blocks are properly positioned, though the translated title appears unusually faint compared with the source.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "NEA-PGE-66223de56179b11ac195",
+      "rationale": "Large feature image and two-column article are cleanly aligned with consistent margins and captions; no clear defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "NEA-PGE-677af323a48c08e2b803",
+      "rationale": "Balanced article layout with image, text column, page header, and caption all cleanly placed; no visible defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "NEA-PGE-67d1b9ab4fc77af28ecb",
+      "rationale": "Clean translation of the article layout with aligned columns, image, caption, and header; no visible defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "NEA-PGE-74e91be467c64ba9f58d",
+      "rationale": "Clean cover layout with readable Chinese title, image, and article text. No clearly visible layout defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "NEA-PGE-79258250415693517d36",
+      "rationale": "Columns, image, and page header are cleanly placed. The large lower-right whitespace appears intentional and does not create a visible defect.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "NEA-PGE-8093ff489798e45b103c",
+      "rationale": "Well-structured page with a full-width illustration and balanced multi-column Chinese text below. No visible overlap or overflow.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "NEA-PGE-83f69ca013999c26130e",
+      "rationale": "Image and surrounding text columns remain aligned and readable after translation. No clearly visible defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "NEA-PGE-84eca788cdbcc94d9c9a",
+      "rationale": "Illustration, captions, side text, and lower photograph are cleanly arranged with no visible collisions or clipping.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 4,
+      "packet_id": "NEA-PGE-aaea90bc3d7cd186de56",
+      "rationale": "Strong, coherent cover composition with centered artwork and title hierarchy. No clearly visible whitespace, overlap, fragment, or overflow defect.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "NEA-PGE-b24676a4ed8d33de0fb1",
+      "rationale": "Clean, well-aligned translated page with consistent columns, image placement, and margins; no visible defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": true
+      },
+      "layout_quality": 2,
+      "packet_id": "NEA-PGE-b8b0471e089d39cef425",
+      "rationale": "The translated cover title is visibly corrupted by overlapping duplicated English and Chinese title elements, substantially damaging the layout.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "NEA-PGE-cb679882df121a2aae8f",
+      "rationale": "Strong, coherent cover layout with correctly positioned image, title, subtitle, byline, and body text; no visible defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "NEA-PGE-ccccf017c5a2c848fec1",
+      "rationale": "Contents page remains clean and structured, with consistent columns, spacing, and alignment throughout.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "NEA-PGE-ea006c54baac4b21b07b",
+      "rationale": "Text, image, caption, and page header are cleanly arranged with balanced margins and no visible layout defects.",
+      "status": "SCORED"
+    },
+    {
+      "defects": {
+        "abnormal_whitespace": false,
+        "fragments": false,
+        "overflow": false,
+        "overlap": false
+      },
+      "layout_quality": 5,
+      "packet_id": "NEA-PGE-fb15ebab2fdd8089e212",
+      "rationale": "Page has a stable two-column text layout and properly placed large image with consistent margins; no visible defects.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-151338ecc41c02a199cf",
+      "rationale": "PRESERVED: The translated page retains the article-opener structure with a large hero image, prominent headline, subtitle, byline, and introductory text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-1817a0d4db2e6eb388d1",
+      "rationale": "PRESERVED: The page remains an article body with the same artwork, image placement, multi-column text, captions, and continuing-page layout.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-2c0d57e89cbc54fda586",
+      "rationale": "PRESERVED: The translated version maintains the article-body format, including the large illustration, header, captions, and multi-column body text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-3d9f8ef0c9f178f54578",
+      "rationale": "PRESERVED: The same article-body composition is retained with the page number, caption, prominent photograph, and two-column article text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-467190e9c04f8827420e",
+      "rationale": "PRESERVED: The translated page clearly remains a front cover, retaining the masthead, dominant mask image, dark cover design, and cover-line hierarchy.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-4a9d12686f58fde4444e",
+      "rationale": "PRESERVED: The article-opener structure remains visible through the large title treatment, subtitle, byline, feature image, caption, and opening text columns.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-4d705b9aea699808159b",
+      "rationale": "The translated page preserves the article-body layout, including the large header image, multi-column text, and caption placement.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-519744359d9979b0cfba",
+      "rationale": "The translated page visibly retains the article-body structure, image arrangement, columns, page numbering, and captions.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-6e8f25a22ae18b5ae539",
+      "rationale": "The translated page preserves the article-body format with multi-column text, prominent full-width photograph, and sidebar caption.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-85e356a7a3167d4de94f",
+      "rationale": "The translated page retains the table-of-contents structure with numbered entries, central introduction, right-side information column, and branding.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-905c033895b0a441aedb",
+      "rationale": "The translated page preserves the article-body design, including page header, columns, sidebar caption, and large bottom photograph.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-97f6841004f362ceb910",
+      "rationale": "The translated page visibly retains the article-body layout with header, multi-column text, caption, and large photograph.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-9bdce8643123f1fb15fe",
+      "rationale": "The translated page preserves the article-body structure, including the masthead, two-column text layout, image placement, caption, and overall page proportions.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-9e1b356908890f954e50",
+      "rationale": "The translated page visibly retains the article-body composition, with surrounding text columns, central photograph, caption, and matching overall layout.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-ac59ebf007a23666609a",
+      "rationale": "The article-body page kind is preserved through the matching headline area, text columns, large right-side image, caption, and overall structure.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-af021fe55b5d1b799c29",
+      "rationale": "The translated page maintains the article-body layout with multi-column text, bottom feature photograph, caption, and comparable spacing and proportions.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-b017301e3f917db48f4d",
+      "rationale": "The translated page preserves the article-body format, including the left text block, right-side gallery image, caption, page numbering, and substantial whitespace.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-b6182d519fb2aa1dc410",
+      "rationale": "The translated page retains the article-opener design with the dark background, framed hero image, prominent title treatment, subtitle, and byline placement.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-bd5e685d8c559194e994",
+      "rationale": "The final preserves the article-body format with the same multi-column text structure, drop cap, and bottom images.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-c4d259224747f2e5ae1b",
+      "rationale": "The final remains a clear article opener with the prominent hero image, feature title, subtitle, byline, and introductory body text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-c74944485b1aefb42a9a",
+      "rationale": "The final preserves the article-opener composition: large hero image, oversized feature headline, subtitle, byline, and opening text, despite some title overlap.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-cd456c7298fe4f487aee",
+      "rationale": "The final preserves the article-body page structure, including the page number, two-column text, and large image occupying the lower left.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-e8e99072dd118c377bfc",
+      "rationale": "The final retains the article-body format with dense multi-column text, embedded upper image, page number, and sidebar caption.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "PRESERVED",
+      "packet_id": "NEA-PGK-fab81b114a48055ecc77",
+      "rationale": "The final clearly preserves the back-cover design with a large upper photo, dark promotional footer, contact information, and social icons.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-01f390c2dc4ede4dd6fc",
+      "rationale": "The highlighted area is within the photograph, so it functions as visual display content.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-0405c380176bfe0dfbfd",
+      "rationale": "The highlighted area is part of the large performance photograph rather than article text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "NEA-ROL-0931ffc10d6fbda691c7",
+      "rationale": "The highlighted area is a paragraph of the main article text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-103bafc91dd051bd26cf",
+      "rationale": "The highlighted area is prominent cover display typography, not body or caption text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-19006f7e8539ef3463f2",
+      "rationale": "The highlighted area lies within the photographic display image.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-1bcfa427dab31de8b388",
+      "rationale": "The highlighted area is within the large illustration, functioning as visual display content.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-1c2016e6091ad5320341",
+      "rationale": "The highlighted text is integrated into a photograph as prominent handwritten display text, rather than body copy or a caption.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-22f291dff6b5c4dddf7d",
+      "rationale": "The highlighted region is part of a large illustrative image, not a text block or caption.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-24c6fd6659c79aadd573",
+      "rationale": "The highlighted region is part of the main photograph on the page.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-28f5da47653dfcb02a9e",
+      "rationale": "The highlighted region is part of a large illustration spanning the upper page.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-29362d6fb8fc7ae4042d",
+      "rationale": "The highlighted element is a prominent National Endowment for the Arts logo displayed on the page.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "caption",
+      "packet_id": "NEA-ROL-29f190bdf9018060490c",
+      "rationale": "The highlighted text is a small descriptive photo credit beneath the image and functions as a caption.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "NEA-ROL-2a1b605653a1c58a2f8b",
+      "rationale": "The highlighted element is a contents-list article title, and title is not among the allowed roles.",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-2ae5a0e9d81d0e74f99f",
+      "rationale": "The highlight is part of a prominent illustration rather than running text or a caption.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-2cde407efd1e2550626d",
+      "rationale": "The highlighted area is within a large photographic display image.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-2ea6238bee63aeddc7d0",
+      "rationale": "The highlight is within the prominent photograph at the top of the feature page.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-3019673ad8fb317feabc",
+      "rationale": "The highlighted area is within the main photographic display.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "pull_quote",
+      "packet_id": "NEA-ROL-3538fee1954de8ad714b",
+      "rationale": "The highlighted text is a prominent quotation displayed over the photograph.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "pull_quote",
+      "packet_id": "NEA-ROL-370f7e65ddda3876b2fa",
+      "rationale": "The highlighted handwritten quotation is prominent text over the photograph and functions as a pull quote.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-3ca54880f8eff6728335",
+      "rationale": "The highlighted region is part of the large photograph, serving as a visual display element rather than article text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-3cccc18394054f3d05bc",
+      "rationale": "The highlighted region lies within the prominent feature photograph and is a visual display element.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-3ebae5629825429bb918",
+      "rationale": "The highlighted region is within the large ensemble photograph and is not a text caption or body passage.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-418a1db6cdee73e21d31",
+      "rationale": "The highlighted region is part of the prominent mask photograph and functions as visual display content.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-43466a63ca8af4edee01",
+      "rationale": "The highlighted region is within the large sketch illustration, making it a visual display element.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-478f65f29014a4eb824c",
+      "rationale": "The highlighted region is part of a photograph, so it functions as an image/display element rather than text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-4a6bfc6774f99b581cb8",
+      "rationale": "The highlighted text is a table-of-contents entry with section information and a byline, functioning as display text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-4a9041f9cf860ac42c14",
+      "rationale": "The highlighted region is part of a large photograph and has no caption or body-text function.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "NEA-ROL-4ca4227b5a368d2b9f8d",
+      "rationale": "The highlighted text is part of the main article prose in a body-text column.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "caption",
+      "packet_id": "NEA-ROL-4e91a0e573bfa2df7623",
+      "rationale": "The highlighted text is a small descriptive credit/caption block adjacent to the photograph.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-51221f42b7ab984ca6eb",
+      "rationale": "The highlighted region is within the photograph, specifically the image area above the vehicle.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-52187a479f612dfd9544",
+      "rationale": "The highlighted region is part of a prominent photograph showing people, functioning as display imagery rather than text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "pull_quote",
+      "packet_id": "NEA-ROL-52be1f88e36d1a4d9eff",
+      "rationale": "The highlighted mark is within the prominent handwritten quotation over the photograph, which functions as pull-quote display text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-53eda9e2bcbb48a20e58",
+      "rationale": "The highlighted region is part of a prominent performance photograph, functioning as display imagery.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-5b8f22743defb6ce10df",
+      "rationale": "The highlighted region is within the prominent cover artwork image, not a caption or body-text block.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "NEA-ROL-5be714a5b4f32ef26b06",
+      "rationale": "The highlighted small text is part of the informational contents/staff listing and is best classified as body text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "caption",
+      "packet_id": "NEA-ROL-5e30ec178beac16c0a62",
+      "rationale": "The highlighted text identifies and describes the pictured performance, functioning as an image caption.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "NEA-ROL-61a9c35048da8bf9de32",
+      "rationale": "The highlighted region is a regular prose paragraph in the article body.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "NEA-ROL-67ca39aef0bd29c0c734",
+      "rationale": "The highlighted rectangle contains no visible text or identifiable semantic element.",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "NEA-ROL-7244bf8d4b55536c6669",
+      "rationale": "The highlighted rectangle is an empty white area with no visible element to classify.",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "NEA-ROL-7e4a468cc8d1ffcf0e69",
+      "rationale": "The highlighted region is a blank strip with no visible text or identifiable semantic element.",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "caption",
+      "packet_id": "NEA-ROL-8776356e4c4be08305f7",
+      "rationale": "The highlighted text is part of the explanatory image-related note, functioning as a caption.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "NEA-ROL-87dab37034d4b0ff66b1",
+      "rationale": "The highlighted region contains regular article prose in the body text column.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-8ca7a3865cf2037dd06e",
+      "rationale": "The highlighted region is part of a large photograph, functioning as a visual display element rather than text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-92c611d5a9aaf7bab813",
+      "rationale": "The highlighted area is within the prominent handwritten subtitle/deck display beneath the main title.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "NEA-ROL-94960240fc386b93f0b1",
+      "rationale": "The highlighted region contains continuous article prose in the main text column.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-95394afa149f35e8fb62",
+      "rationale": "The highlighted region is part of the large feature photograph at the top of the page.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-95c2b2690b9ba5279554",
+      "rationale": "The highlighted region is part of a large performance photograph, serving as a visual display element.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-97b3f10cded6dad01c48",
+      "rationale": "The highlighted region lies within the large photograph occupying the lower portion of the page.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-a1376ee0b86c36ff0557",
+      "rationale": "The highlighted area is part of the prominent hero photograph, functioning as visual display content.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "NEA-ROL-a37d89a76bf12e4d0a12",
+      "rationale": "The highlighted rectangle is in a blank white area with no visible semantic element to classify.",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-a7c2ca558eba0a9fac06",
+      "rationale": "The highlight falls within the main photograph and handwritten visual content, not standalone text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-ac25139ca374f3dc2080",
+      "rationale": "The highlighted area is within the feature photograph and serves as visual display content.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-ae375e4878cbc25d31b4",
+      "rationale": "The highlight is a small portion of the main photograph, rather than a caption or body text element.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-b6518405b6b7b47459e4",
+      "rationale": "The highlighted region is within the displayed photograph of the gallery scene.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-c5bfbb1109c8ef69e5e8",
+      "rationale": "The highlighted text is a table-of-contents entry, functioning as display/navigation text rather than article body, caption, or pull quote.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-c9b7b35faadf3e3b32ea",
+      "rationale": "The highlighted text is a table-of-contents entry with a title and byline, serving a display/navigation function.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "NEA-ROL-d14ef00b04bf50e5c5a9",
+      "rationale": "The highlighted paragraph is part of the main article copy alongside the photograph.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-d18f352106477c025be7",
+      "rationale": "The highlighted area contains prominent feature subtitle/byline material in the display header, not running body text or a caption.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-d60ac9ffda3908b410aa",
+      "rationale": "The highlighted region is within the prominently displayed photograph and has no separate caption or body text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-d61abb56db43c8ac2253",
+      "rationale": "The highlighted region is part of the prominently displayed photograph rather than article text or a caption.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-d73c7adc28da3f89c059",
+      "rationale": "The highlighted region is part of a large sketch illustration, functioning as visual display content rather than article text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "NEA-ROL-db1c38a2dd8a6b6beb18",
+      "rationale": "The highlighted region is continuous article prose in a text column.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-de5cdacba289872eab3e",
+      "rationale": "The highlight falls within handwritten text integrated into a prominent photograph, so it is visual display content.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "NEA-ROL-e48c71911fc1dedc62ec",
+      "rationale": "The highlighted region is a paragraph of the main article text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-e9678da8e478799ada14",
+      "rationale": "The highlighted region is within a large theater photograph used as display imagery.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-eb915a8136bf41b10093",
+      "rationale": "The highlighted region is part of a large performance photograph, functioning as visual display content.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-ebf3bb47c58ae6ab1c16",
+      "rationale": "The highlighted area is within a large illustrative image and contains no body text or caption.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-f0035f2694374a99a68f",
+      "rationale": "The highlighted area is part of the prominent photograph at the top of the page.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-f2a5aae0c40f11113649",
+      "rationale": "The highlighted area lies within the large event photograph, not in surrounding text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "body",
+      "packet_id": "NEA-ROL-f3c52bf974b096d37c13",
+      "rationale": "The highlighted region is primarily associated with the article's visible prose text beneath the introductory material.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "NEA-ROL-f40a1faff5147b3a72ba",
+      "rationale": "The highlighted rectangle falls on blank page space with no discernible text, image, caption, or other display element.",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-f8ef34802debc3eb85b4",
+      "rationale": "The highlighted area is within the prominent photograph of the musicians.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "other_display",
+      "packet_id": "NEA-ROL-fa9d87e8095420a0689e",
+      "rationale": "The highlighted area is part of a prominent photograph, functioning as visual display content rather than body text, caption, or pull quote.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_VISIBLE",
+      "packet_id": "NEA-RPR-02a5e27f4c8357bfe46f",
+      "rationale": "The image, title, and body text are visibly separated; no text-figure overlap is apparent.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_VISIBLE",
+      "packet_id": "NEA-RPR-1570cd0665cd0ff0214f",
+      "rationale": "The page is visibly rendered in Chinese and shows no apparent instruction-compliance defect.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_VISIBLE",
+      "packet_id": "NEA-RPR-165e2b664531090a009d",
+      "rationale": "The contents page appears coherent and complete, with no visible instruction-compliance problem.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_VISIBLE",
+      "packet_id": "NEA-RPR-1bbcdfd3567c5397822b",
+      "rationale": "The text columns and photograph are visibly separated, with no apparent text-figure overlap.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_VISIBLE",
+      "packet_id": "NEA-RPR-2c53cc3cadbf516465f3",
+      "rationale": "The page text and image appear coherent; no visible fragment cluster or stray text fragments are apparent.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_VISIBLE",
+      "packet_id": "NEA-RPR-2ed65f6b673616a29756",
+      "rationale": "The contents page appears coherent and clean, with no visible fragment cluster.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "VISIBLE",
+      "packet_id": "NEA-RPR-4271dacd02ffe4a31ad6",
+      "rationale": "Visible purple handwritten fragments and heavy scribble marks appear on the page.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "NEA-RPR-44769c4ef3a3c77659eb",
+      "rationale": "No specific instruction or detector evidence is provided to assess compliance.",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "NEA-RPR-4a107a95b4699585ae95",
+      "rationale": "No specific instruction or detector evidence is provided to assess compliance.",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "NEA-RPR-7aeb9cca02d7cd9338e1",
+      "rationale": "No specific instruction or detector evidence is provided to assess compliance.",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "NEA-RPR-98104244bcc46aa283e2",
+      "rationale": "No specific instruction or detector evidence is provided to assess compliance.",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_SCORABLE",
+      "packet_id": "NEA-RPR-a2c493e32809ecbe3e6b",
+      "rationale": "No specific instruction or detector evidence is provided to assess compliance.",
+      "status": "NOT_SCORABLE"
+    },
+    {
+      "decision": "NOT_VISIBLE",
+      "packet_id": "NEA-RPR-ba5e4b6a76dbb77353ab",
+      "rationale": "The page is visibly presented in Chinese, with only recognizable branding retained in English; no clear instruction-compliance residual is evident.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_VISIBLE",
+      "packet_id": "NEA-RPR-c1ec4e903033827a35d8",
+      "rationale": "The page is visibly presented in Chinese, with only recognizable branding retained in English; no clear instruction-compliance residual is evident.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_VISIBLE",
+      "packet_id": "NEA-RPR-cd01ea492c06ba4c353e",
+      "rationale": "The article and supporting text are visibly in Chinese; the remaining English appears limited to publication branding or labels and does not clearly establish a residual issue.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_VISIBLE",
+      "packet_id": "NEA-RPR-d5d3c16970cfcaa9b9a1",
+      "rationale": "The page is visibly presented in Chinese, with only recognizable branding retained in English; no clear instruction-compliance residual is evident.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "VISIBLE",
+      "packet_id": "NEA-RPR-dc7760ea7ad046530c71",
+      "rationale": "The cover retains a prominent English headline while the Chinese translation is relegated to a smaller line, making the target-language compliance issue visibly real.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_VISIBLE",
+      "packet_id": "NEA-RPR-e761c57c411c845c47c2",
+      "rationale": "The page is visibly presented in Chinese, with only recognizable branding retained in English; no clear instruction-compliance residual is evident.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NOT_VISIBLE",
+      "packet_id": "NEA-RPR-f53f50f1308ea5c4c53d",
+      "rationale": "页面主体文字为中文，版式完整；仅见机构标识等合理的英文专名，未发现可见的指令遵循残留问题。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-022098e1afc55ac3b9c6",
+      "rationale": "The Chinese article text includes the translated concept of the National Coalition for Arts Preparedness and Emergency Response.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-1027757e1fcfdb4234d4",
+      "rationale": "The rendered Chinese article presents the clinic-to-community continuum concept in its body text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-1de3db3d47b9d6dd6994",
+      "rationale": "The table of contents visibly includes the translated Community Connections project title.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-24b8ffa5da23bfe7a5dc",
+      "rationale": "The article text visibly refers to Shakespeare’s 《皆大欢喜》.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-255ce6e094378197444d",
+      "rationale": "The table of contents includes the public-health-and-arts initiative intended to help prevent suicide.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-2c0eff0de15abe089203",
+      "rationale": "The table of contents includes the theater initiative concerning the urban-rural divide.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-320387a1ab9e35d63cba",
+      "rationale": "至少一个候选准确表达“问出那个问题”，且多处作为项目名称使用。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-36db9e7321126e9f21b1",
+      "rationale": "The prescribed translation appears in the article text as “联邦紧急事务管理局（FEMA）”。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-3fa820f4b96355d71926",
+      "rationale": "The cover subtitle includes “美国国家艺术基金会”。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-42974ba91dd23687f179",
+      "rationale": "候选“医疗环境中的音乐力量”准确表达了 prescribed meaning。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "OMITTED",
+      "packet_id": "NEA-TRM-44a6fca1ff4ee2193ec7",
+      "rationale": "The rendered page contains no visible occurrence of the prescribed translation “活着走过”。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-456dadd1b650c6a43f40",
+      "rationale": "候选“灾害救援中的艺术与文化”准确表达了 prescribed meaning。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-4a2029317373eb92cbb5",
+      "rationale": "“艺术的治愈力量”与“艺术的疗愈力量”语义等价。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-4b4910e8bad6745afcd0",
+      "rationale": "候选中明确出现“全国艺术备灾与应急响应联盟”，准确表达该组织名称。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NON_COMPLIANT",
+      "packet_id": "NEA-TRM-4f8a53291231ba446b2d",
+      "rationale": "The contents page shows the alternate wording “音乐即药品”, not the prescribed “音乐即良药”。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NON_COMPLIANT",
+      "packet_id": "NEA-TRM-68909258eabf6bf84e4d",
+      "rationale": "The page uses the unrelated title “音乐即良药” and does not show the prescribed “声音健康”计划。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-696beb6b2e9ec95d01b7",
+      "rationale": "多个候选明确使用“街头莎士比亚”项目，准确表达源术语。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "OMITTED",
+      "packet_id": "NEA-TRM-6f5be08994bf04215c22",
+      "rationale": "The rendered page contains no visible occurrence of “街头莎士比亚”项目。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-6f81bf1ee7babc17f3cd",
+      "rationale": "The target contains 《皆大欢喜》, the prescribed translation of “As You Like It”.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-76f1f22338da5ee812cb",
+      "rationale": "The target contains “唯有联结”, directly expressing the prescribed translation of “Only Connect”.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-7f693650b337474dd1d9",
+      "rationale": "The target uses 《活着走过》 for “Live Through This”, matching the prescribed meaning.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-8d05d86d147097f3316b",
+      "rationale": "The target contains 《NEA艺术》, the prescribed translation of “NEA Arts”.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-8d34c3844f25c18cdd20",
+      "rationale": "The target contains 临床到社区连续服务体系, accurately expressing “clinic-to-community continuum”.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-90b74c4e304030a913f7",
+      "rationale": "The prescribed translation appears in the contents page as “美国国家艺术基金会”.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-90f36961f5e347100271",
+      "rationale": "The target repeatedly uses “社区联结”项目, accurately expressing “Community Connections”.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-9b07a983bf97640469e8",
+      "rationale": "The prescribed translation “疗愈之选” is visible in the contents listing.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NON_COMPLIANT",
+      "packet_id": "NEA-TRM-9d04bb5b16703c227f9c",
+      "rationale": "The rendered page does not show the prescribed translation “圣路易斯莎士比亚戏剧节”.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "OMITTED",
+      "packet_id": "NEA-TRM-a38d3cc360dab95d92a2",
+      "rationale": "未提供任何目标候选译文， prescribed meaning is omitted.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-afff834202b21adc74c3",
+      "rationale": "候选译文包含“NEA公共事务办公室”，准确表达了目标术语。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NON_COMPLIANT",
+      "packet_id": "NEA-TRM-b12c8bfc979a27ebeb45",
+      "rationale": "The cover uses “艺术的治愈力量”, not the prescribed “艺术的疗愈力量”.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-bbf65c97671748c16430",
+      "rationale": "候选译文明确包含“联邦紧急事务管理局（FEMA）”，表达了目标术语。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-c23752078f23de247e93",
+      "rationale": "候选译文为“推进复原”，与 prescribed meaning 一致。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-c389f7a080872584f7da",
+      "rationale": "候选译文多处包含“美国国家艺术基金会”，表达了 Arts Endowment。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-c74162936f8ab8eba7c1",
+      "rationale": "The prescribed translation “创伤性脑损伤” is visible in the body text.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-cc61e96c3cc1ca5e5b62",
+      "rationale": "The prescribed translation “推进复原” appears in the contents listing.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-ccd178c60b21f8570a28",
+      "rationale": "候选译文多处使用“创意力量”计划，准确表达了目标术语。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-d6833936b74c4b891644",
+      "rationale": "The rendered page contains the prescribed publication name “NEA艺术”.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-d75d7811cb584ab479fd",
+      "rationale": "The contents page shows the prescribed title “唯有联结”.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-d78277db24edaae1136c",
+      "rationale": "候选文本明确包含“轻度创伤性脑损伤”，表达了 prescribed term 的含义。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-da572d92b3c11a90953c",
+      "rationale": "The rendered contents text includes the prescribed “创意力量”计划 translation.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-da9acb48333adcb39be9",
+      "rationale": "多个候选文本明确使用“美国国家艺术基金会”，与 prescribed translation 一致。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-e25f169a2d8ab5dad345",
+      "rationale": "The contents page visibly includes “灾害救援中的艺术与文化”.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-e884024ae39cc10f92fa",
+      "rationale": "候选文本明确使用“声音健康”计划，表达与 prescribed translation 一致。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-e98a73f3d8598b978e13",
+      "rationale": "The rendered article page contains the prescribed NEA公共事务办公室 wording.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-eb5be89b529474cfc695",
+      "rationale": "The contents page visibly shows “问出那个问题”.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-edfcf183a0b816d764dd",
+      "rationale": "候选文本明确使用“圣路易斯莎士比亚戏剧节”，与 prescribed translation 一致。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-f51aeab13be923252cee",
+      "rationale": "候选标题明确使用“疗愈之选”，与 prescribed translation 一致。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-f8dc40ede1fcff7fc944",
+      "rationale": "The prescribed translation “医疗环境中的音乐力量” appears clearly in the table of contents under item 14.",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-f9858e5ca0bbb7b5eb4d",
+      "rationale": "候选文本明确使用“以戏剧弥合城乡鸿沟”，与 prescribed translation 一致。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "COMPLIANT",
+      "packet_id": "NEA-TRM-ff0a4e119512688e7412",
+      "rationale": "目标文本明确包含并使用“音乐即良药”，准确表达了“Music as Medicine”的 prescribed meaning。",
+      "status": "SCORED"
+    },
+    {
+      "decision": "NON_COMPLIANT",
+      "packet_id": "NEA-TYP-7e13a4fe5f755f2777a4",
+      "rationale": "The final page has visibly overlapping English and Chinese typography around the lower title: “WORKING” is collided/duplicated, and the smaller translated lines are poorly positioned. This harms readability and entry integrity.",
+      "status": "SCORED"
+    }
+  ],
+  "locked": true,
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "medium",
+  "review_type": "AGENT_PROXY",
+  "reviewer_role": "A",
+  "schema_version": 1
+}

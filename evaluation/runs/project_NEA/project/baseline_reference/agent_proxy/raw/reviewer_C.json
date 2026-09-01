@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "packet_id": "PROJECT-NEA-BASE-PGE-8ed663baa0e9736dc39d",
+      "rationale": "The translated page has clearly visible, unusually large and uneven empty areas in both text columns, particularly in the lower half, caused by the substantially shorter Chinese text. The image and columns remain aligned with no overflow, overlap, or fragments, so the visible whitespace defect supports B's lower score.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "PROJECT-NEA-BASE-PGE-bba866c504788778c3f0",
+      "rationale": "The translated lower-left text ends substantially earlier than the corresponding source text, leaving a conspicuous unused gap before the caption. Images and columns remain contained, so the abnormal-whitespace defect and lower quality score in B are better supported.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "PROJECT-NEA-BASE-PGE-ff9f2e70c354de1dbe67",
+      "rationale": "The final page clearly shows the Chinese title overlaid on top of retained English title elements, including visible remnants of “FOR HEALING” and overlapping heading components. These remnants constitute visible fragments, so A is more accurate than B.",
+      "resolution": "adopt_A"
+    }
+  ],
+  "locked": true,
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "medium",
+  "review_type": "AGENT_PROXY",
+  "reviewer_role": "C",
+  "schema_version": 1
+}

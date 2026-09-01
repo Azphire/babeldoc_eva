@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "NEA-MQM-8888b1c7acd4da4f74dd",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "But what happens after clinical treatment? Christina went into overdrive to fill her husband’s evenings and weekends with positive activities— everything from salsa to surf therapy. “I had to"
+    },
+    {
+      "role": "member_2",
+      "text": "dig for it,” she said. “It wasn’t readily available for people that really needed it.”"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "但临床治疗后会发生什么呢？克里斯蒂娜全力以赴地为她丈夫的晚上和周末安排积极的活动——从萨尔萨舞到冲浪疗法应有尽有。她说：“我不得"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "不努力寻找这些活动。对于真正需要的人来说，这些活动并不容易获得。”"
+    }
+  ]
+}

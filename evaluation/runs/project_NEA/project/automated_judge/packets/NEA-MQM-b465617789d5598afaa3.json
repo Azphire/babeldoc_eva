@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "NEA-MQM-b465617789d5598afaa3",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "Over the summer, the playwright will take on alchemizing the community stories with the text of As You Like It before passing it on"
+    },
+    {
+      "role": "member_2",
+      "text": "to a production team and cast made up of both Shakespeare Festival staff and members of the Normandy and Brussels communities."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "在夏季，这位剧作家将把社区故事与《皆大"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "欢喜》的文本结合起来，然后交给一个由莎士比亚节的工作人员以及诺曼底和布鲁塞尔社区成员组成的制作团队和演员。"
+    }
+  ]
+}

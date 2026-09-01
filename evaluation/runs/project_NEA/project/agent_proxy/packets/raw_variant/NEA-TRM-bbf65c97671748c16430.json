@@ -1,0 +1,13 @@
+{
+  "family": "raw_variant",
+  "packet_id": "NEA-TRM-bbf65c97671748c16430",
+  "prescribed_translation": "联邦紧急事务管理局",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "Federal Emergency Management Agency",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "在玛丽亚飓风之后，美国国家艺术基金会开展了一项多方位的救助工作，为受影响的州艺术机构——波多黎各文化研究所（ICP）和维尔京群岛艺术委员会——提供紧急资金进行再拨款，并作为联邦自然与文化资源恢复支持职能（NCRRSF）的成员机构，与其他联邦机构（如联邦紧急事务管理局（FEMA）和内政部）协调合作，帮助解决艺术和文化领域的恢复问题。作为NEA在NCRRSF的代表，马蒂斯多次前往美属维尔京群岛和波多黎各，而NEA历史保护官布莱恩·卢舍迄今为止已四次前往波多黎各。通过这些多种方式，艺术基金能够在需要时提供财务支持、技术和政策援助以及领导力。"
+  ],
+  "target_language": "zh"
+}

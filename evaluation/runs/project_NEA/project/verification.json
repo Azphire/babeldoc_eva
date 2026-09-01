@@ -1,0 +1,14 @@
+{
+  "chains": 17,
+  "documents": 1,
+  "errors": [],
+  "ltcr_pairs": 522,
+  "members": 34,
+  "offline_smoke": "PASS",
+  "pages": 24,
+  "product_tree": "ef1ab072acbdca3055f54856b67be2252e7e7b0b",
+  "protected_changed_roots": [],
+  "schema_version": 1,
+  "status": "PASS",
+  "term_occurrences": 144
+}

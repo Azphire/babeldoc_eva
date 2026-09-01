@@ -1,0 +1,11 @@
+{
+  "family": "final_variant",
+  "packet_id": "NEA-TRM-d6833936b74c4b891644",
+  "prescribed_translation": "《NEA艺术》",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "NEA Arts",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "zh"
+}

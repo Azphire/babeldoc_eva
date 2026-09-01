@@ -1,0 +1,857 @@
+{
+  "accounting": [
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 1,
+      "source_pages": [
+        8
+      ],
+      "source_term": "Natural and Cultural Resources Recovery Support Function",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:NEA_Arts-whole-en:04ce2e8ff86a"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 2,
+      "source_pages": [
+        11,
+        18
+      ],
+      "source_term": "NEA Office of Public Affairs",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:083f4c3d41e9"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 1,
+      "source_pages": [
+        1
+      ],
+      "source_term": "The Healing Power of the Arts",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:NEA_Arts-whole-en:0b917ca016f2"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 4,
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_term": "Resounding Joy",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:10a95d89d768"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 8,
+      "source_pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_term": "Community Connections",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:1e2cf10fd076"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 3,
+      "source_pages": [
+        20,
+        22,
+        23
+      ],
+      "source_term": "As You Like It",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:21de906c67b6"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 2,
+      "source_pages": [
+        2,
+        19
+      ],
+      "source_term": "Bridging the Urban-Rural Divide through Theater",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:28fc8d915725"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 15,
+      "source_pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        13,
+        16
+      ],
+      "source_term": "Creative Forces",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:2c495e7bb93c"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 2,
+      "source_pages": [
+        3,
+        9
+      ],
+      "source_term": "post-traumatic stress disorder",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:2f6d20accccc"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 2,
+      "source_pages": [
+        2,
+        7
+      ],
+      "source_term": "The Arts and Culture in Disaster Relief",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:388582a33046"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 1,
+      "source_pages": [
+        16
+      ],
+      "source_term": "National Institutes of Health",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:NEA_Arts-whole-en:3e6ccce6cb77"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "Advancing Recovery",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:NEA_Arts-whole-en:51137d52942c"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 4,
+      "source_pages": [
+        19,
+        20
+      ],
+      "source_term": "Shakespeare in the Streets",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:56e646c84930"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 2,
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_term": "Clackamas County Arts Alliance",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:66270f4ee5fe"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 1,
+      "source_pages": [
+        8
+      ],
+      "source_term": "Federal Emergency Management Agency",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:NEA_Arts-whole-en:67bda268728f"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 2,
+      "source_pages": [
+        2,
+        12
+      ],
+      "source_term": "A Public Health and Art Initiative to Help Prevent Suicide",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:69d4aed651f7"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 16,
+      "source_pages": [
+        1,
+        2,
+        4,
+        5,
+        8,
+        9,
+        12,
+        16,
+        17,
+        19,
+        24
+      ],
+      "source_term": "National Endowment for the Arts",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:704db9c19a61"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 1,
+      "source_pages": [
+        6
+      ],
+      "source_term": "clinic-to-community continuum",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:NEA_Arts-whole-en:7426f43df04c"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 3,
+      "source_pages": [
+        3,
+        6,
+        16
+      ],
+      "source_term": "traumatic brain injury",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:771a55e451f3"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 2,
+      "source_pages": [
+        17,
+        21
+      ],
+      "source_term": "Creativity Connects",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:7938992040f8"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 2,
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_term": "Semper Sound",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:8272c91aa6f4"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 1,
+      "source_pages": [
+        8
+      ],
+      "source_term": "Heritage Emergency National Task Force",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:NEA_Arts-whole-en:876b3b6f2e94"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 1,
+      "source_pages": [
+        16
+      ],
+      "source_term": "Sound Health",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:NEA_Arts-whole-en:92e6781b6fee"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "Options for Healing",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:NEA_Arts-whole-en:99a11fa1a998"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 2,
+      "source_pages": [
+        2,
+        16
+      ],
+      "source_term": "The Power of Music in a Healthcare Setting",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:99f8b027b987"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "National Council on the Arts",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:NEA_Arts-whole-en:9a09b390bf7b"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 2,
+      "source_pages": [
+        13
+      ],
+      "source_term": "Live Through This",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:NEA_Arts-whole-en:9b54c9a9b081"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 1,
+      "source_pages": [
+        8
+      ],
+      "source_term": "National Coalition for Arts Preparedness and Emergency Response",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:NEA_Arts-whole-en:a2112c142aaa"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 20,
+      "source_pages": [
+        2,
+        12,
+        13,
+        14,
+        15
+      ],
+      "source_term": "Ask the Question",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:b374ee4f7416"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 3,
+      "source_pages": [
+        16,
+        17,
+        18
+      ],
+      "source_term": "South Dakota Symphony Orchestra",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:b3c4e6dc6446"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 1,
+      "source_pages": [
+        16
+      ],
+      "source_term": "John F. Kennedy Center for Performing Arts",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:NEA_Arts-whole-en:b64dcf7ea062"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 14,
+      "source_pages": [
+        2,
+        16,
+        17,
+        18
+      ],
+      "source_term": "Music as Medicine",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:bd95d4746c6d"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 2,
+      "source_pages": [
+        2,
+        19
+      ],
+      "source_term": "Only Connect",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:d60648442553"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 3,
+      "source_pages": [
+        2,
+        9,
+        13
+      ],
+      "source_term": "creative arts therapy",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:d8a9e7c42568"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 5,
+      "source_pages": [
+        19,
+        20
+      ],
+      "source_term": "Shakespeare Festival St. Louis",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:f0d959d49bac"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 2,
+      "source_pages": [
+        2
+      ],
+      "source_term": "NEA Arts",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:NEA_Arts-whole-en:f2f04b4f97e3"
+    },
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "occurrences": 10,
+      "source_pages": [
+        2,
+        8,
+        10,
+        13,
+        16,
+        21,
+        23
+      ],
+      "source_term": "Arts Endowment",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:NEA_Arts-whole-en:f9375426b44d"
+    }
+  ],
+  "authority": "CURRENT_PROJECT_DECISIONS",
+  "decision_files": [
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "document_id": "NEA_Arts-whole-en",
+      "drop_cap_count": 1,
+      "hitl_applied_decisions_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "identity_status": "IDENTITY_PASS",
+      "manifest_decision_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "page_kind_count": 24,
+      "schema_errors": [],
+      "schema_status": "VALID",
+      "term_count": 37
+    }
+  ],
+  "normalization": "NFKC_REMOVE_SOFT_HYPHEN_COLLAPSE_WHITESPACE_CASEFOLD_ENGLISH_SOURCE",
+  "schema_version": 1,
+  "terms": [
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "natural and cultural resources recovery support function",
+      "prescribed_target": "自然与文化资源恢复支持职能",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Natural and Cultural Resources Recovery Support Function",
+      "term_id": "term:NEA_Arts-whole-en:04ce2e8ff86a"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "nea office of public affairs",
+      "prescribed_target": "NEA公共事务办公室",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "NEA Office of Public Affairs",
+      "term_id": "term:NEA_Arts-whole-en:083f4c3d41e9"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "the healing power of the arts",
+      "prescribed_target": "“艺术的疗愈力量”",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "The Healing Power of the Arts",
+      "term_id": "term:NEA_Arts-whole-en:0b917ca016f2"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "resounding joy",
+      "prescribed_target": "回响之乐",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Resounding Joy",
+      "term_id": "term:NEA_Arts-whole-en:10a95d89d768"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "community connections",
+      "prescribed_target": "“社区联结”项目",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Community Connections",
+      "term_id": "term:NEA_Arts-whole-en:1e2cf10fd076"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "as you like it",
+      "prescribed_target": "《皆大欢喜》",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "As You Like It",
+      "term_id": "term:NEA_Arts-whole-en:21de906c67b6"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "bridging the urban-rural divide through theater",
+      "prescribed_target": "“以戏剧弥合城乡鸿沟”",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Bridging the Urban-Rural Divide through Theater",
+      "term_id": "term:NEA_Arts-whole-en:28fc8d915725"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "creative forces",
+      "prescribed_target": "“创意力量”计划",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Creative Forces",
+      "term_id": "term:NEA_Arts-whole-en:2c495e7bb93c"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "post-traumatic stress disorder",
+      "prescribed_target": "创伤后应激障碍",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "post-traumatic stress disorder",
+      "term_id": "term:NEA_Arts-whole-en:2f6d20accccc"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "the arts and culture in disaster relief",
+      "prescribed_target": "“灾害救援中的艺术与文化”",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "The Arts and Culture in Disaster Relief",
+      "term_id": "term:NEA_Arts-whole-en:388582a33046"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "national institutes of health",
+      "prescribed_target": "美国国立卫生研究院",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "National Institutes of Health",
+      "term_id": "term:NEA_Arts-whole-en:3e6ccce6cb77"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "advancing recovery",
+      "prescribed_target": "“推进复原”",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Advancing Recovery",
+      "term_id": "term:NEA_Arts-whole-en:51137d52942c"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "shakespeare in the streets",
+      "prescribed_target": "“街头莎士比亚”项目",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Shakespeare in the Streets",
+      "term_id": "term:NEA_Arts-whole-en:56e646c84930"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "clackamas county arts alliance",
+      "prescribed_target": "克拉克默斯县艺术联盟",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Clackamas County Arts Alliance",
+      "term_id": "term:NEA_Arts-whole-en:66270f4ee5fe"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "federal emergency management agency",
+      "prescribed_target": "联邦紧急事务管理局",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Federal Emergency Management Agency",
+      "term_id": "term:NEA_Arts-whole-en:67bda268728f"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "a public health and art initiative to help prevent suicide",
+      "prescribed_target": "“一项助力预防自杀的公共卫生与艺术倡议”",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "A Public Health and Art Initiative to Help Prevent Suicide",
+      "term_id": "term:NEA_Arts-whole-en:69d4aed651f7"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "national endowment for the arts",
+      "prescribed_target": "美国国家艺术基金会",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "National Endowment for the Arts",
+      "term_id": "term:NEA_Arts-whole-en:704db9c19a61"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "clinic-to-community continuum",
+      "prescribed_target": "临床到社区连续服务体系",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "clinic-to-community continuum",
+      "term_id": "term:NEA_Arts-whole-en:7426f43df04c"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "traumatic brain injury",
+      "prescribed_target": "创伤性脑损伤",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "traumatic brain injury",
+      "term_id": "term:NEA_Arts-whole-en:771a55e451f3"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "creativity connects",
+      "prescribed_target": "“创意联结”",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Creativity Connects",
+      "term_id": "term:NEA_Arts-whole-en:7938992040f8"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "semper sound",
+      "prescribed_target": "恒久之声",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Semper Sound",
+      "term_id": "term:NEA_Arts-whole-en:8272c91aa6f4"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "heritage emergency national task force",
+      "prescribed_target": "国家遗产应急工作组",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Heritage Emergency National Task Force",
+      "term_id": "term:NEA_Arts-whole-en:876b3b6f2e94"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "sound health",
+      "prescribed_target": "“声音健康”计划",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Sound Health",
+      "term_id": "term:NEA_Arts-whole-en:92e6781b6fee"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "options for healing",
+      "prescribed_target": "“疗愈之选”",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Options for Healing",
+      "term_id": "term:NEA_Arts-whole-en:99a11fa1a998"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "the power of music in a healthcare setting",
+      "prescribed_target": "“医疗环境中的音乐力量”",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "The Power of Music in a Healthcare Setting",
+      "term_id": "term:NEA_Arts-whole-en:99f8b027b987"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "national council on the arts",
+      "prescribed_target": "国家艺术委员会",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "National Council on the Arts",
+      "term_id": "term:NEA_Arts-whole-en:9a09b390bf7b"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "live through this",
+      "prescribed_target": "“活着走过”",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Live Through This",
+      "term_id": "term:NEA_Arts-whole-en:9b54c9a9b081"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "national coalition for arts preparedness and emergency response",
+      "prescribed_target": "全国艺术备灾与应急响应联盟",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "National Coalition for Arts Preparedness and Emergency Response",
+      "term_id": "term:NEA_Arts-whole-en:a2112c142aaa"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "ask the question",
+      "prescribed_target": "“问出那个问题”",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Ask the Question",
+      "term_id": "term:NEA_Arts-whole-en:b374ee4f7416"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "south dakota symphony orchestra",
+      "prescribed_target": "南达科他交响乐团",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "South Dakota Symphony Orchestra",
+      "term_id": "term:NEA_Arts-whole-en:b3c4e6dc6446"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "john f. kennedy center for performing arts",
+      "prescribed_target": "约翰·F·肯尼迪表演艺术中心",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "John F. Kennedy Center for Performing Arts",
+      "term_id": "term:NEA_Arts-whole-en:b64dcf7ea062"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "music as medicine",
+      "prescribed_target": "“音乐即良药”",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Music as Medicine",
+      "term_id": "term:NEA_Arts-whole-en:bd95d4746c6d"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "only connect",
+      "prescribed_target": "“唯有联结”",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Only Connect",
+      "term_id": "term:NEA_Arts-whole-en:d60648442553"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "creative arts therapy",
+      "prescribed_target": "创意艺术疗法",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "creative arts therapy",
+      "term_id": "term:NEA_Arts-whole-en:d8a9e7c42568"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "shakespeare festival st. louis",
+      "prescribed_target": "圣路易斯莎士比亚戏剧节",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Shakespeare Festival St. Louis",
+      "term_id": "term:NEA_Arts-whole-en:f0d959d49bac"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "nea arts",
+      "prescribed_target": "《NEA艺术》",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "NEA Arts",
+      "term_id": "term:NEA_Arts-whole-en:f2f04b4f97e3"
+    },
+    {
+      "decision_file": "examples/ci/output_NEA/NEA_Arts-whole-en.decisions.json",
+      "decision_file_sha256": "2880c2d63b492f10739bc64f5759b84374ecafebfd5dc33fb29194fa52406568",
+      "direction": "EN_TO_ZH",
+      "document_id": "NEA_Arts-whole-en",
+      "normalized_source_term": "arts endowment",
+      "prescribed_target": "美国国家艺术基金会",
+      "source_pdf_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "source_term": "Arts Endowment",
+      "term_id": "term:NEA_Arts-whole-en:f9375426b44d"
+    }
+  ]
+}

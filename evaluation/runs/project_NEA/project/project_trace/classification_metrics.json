@@ -1,0 +1,2525 @@
+{
+  "arm": "project_NEA",
+  "documents": [
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "element_classification": {
+        "actual_elements": 242,
+        "actual_labelled": 193,
+        "actual_role_distribution": {
+          "body": 149,
+          "caption": 22,
+          "other_display": 17,
+          "pull_quote": 5
+        },
+        "coverage": 0.7975206611570248,
+        "referenced_elements": 62,
+        "referenced_with_labels": 42,
+        "reported_counts": {
+          "classified": 193,
+          "excluded": 49,
+          "pages": 24,
+          "paragraphs": 242,
+          "relabelled": 22
+        }
+      },
+      "page_classification": {
+        "decision_agreement": 0.4583333333333333,
+        "distribution": {
+          "article_body": 6,
+          "article_opener": 15,
+          "editorial": 1,
+          "front_cover": 1,
+          "photo_spread": 1
+        },
+        "human_decisions": [
+          {
+            "agreement": false,
+            "confidence": 0.9,
+            "effective_kind": "editorial",
+            "human_kind": "front_cover",
+            "machine_kind": "sidebar_heavy",
+            "page": 1,
+            "source": "vlm"
+          },
+          {
+            "agreement": false,
+            "confidence": 0.9,
+            "effective_kind": "article_opener",
+            "human_kind": "toc",
+            "machine_kind": "front_cover",
+            "page": 2,
+            "source": "vlm"
+          },
+          {
+            "agreement": true,
+            "confidence": 0.9,
+            "effective_kind": "article_opener",
+            "human_kind": "article_opener",
+            "machine_kind": "editorial",
+            "page": 3,
+            "source": "vlm"
+          },
+          {
+            "agreement": false,
+            "confidence": 0.9,
+            "effective_kind": "article_opener",
+            "human_kind": "article_body",
+            "machine_kind": "editorial",
+            "page": 4,
+            "source": "vlm"
+          },
+          {
+            "agreement": true,
+            "confidence": 0.85,
+            "effective_kind": "article_body",
+            "human_kind": "article_body",
+            "machine_kind": "article_body",
+            "page": 5,
+            "source": "vlm"
+          },
+          {
+            "agreement": false,
+            "confidence": 0.9,
+            "effective_kind": "article_opener",
+            "human_kind": "article_body",
+            "machine_kind": "front_cover",
+            "page": 6,
+            "source": "vlm"
+          },
+          {
+            "agreement": true,
+            "confidence": 0.9,
+            "effective_kind": "article_opener",
+            "human_kind": "article_opener",
+            "machine_kind": "editorial",
+            "page": 7,
+            "source": "vlm"
+          },
+          {
+            "agreement": false,
+            "confidence": 0.85,
+            "effective_kind": "article_opener",
+            "human_kind": "article_body",
+            "machine_kind": "article_body",
+            "page": 8,
+            "source": "vlm"
+          },
+          {
+            "agreement": false,
+            "confidence": 0.85,
+            "effective_kind": "article_opener",
+            "human_kind": "article_body",
+            "machine_kind": "article_body",
+            "page": 9,
+            "source": "vlm"
+          },
+          {
+            "agreement": true,
+            "confidence": 0.9,
+            "effective_kind": "article_body",
+            "human_kind": "article_body",
+            "machine_kind": "advertisement",
+            "page": 10,
+            "source": "vlm"
+          },
+          {
+            "agreement": false,
+            "confidence": 0.9,
+            "effective_kind": "article_opener",
+            "human_kind": "article_body",
+            "machine_kind": "article_opener",
+            "page": 11,
+            "source": "vlm"
+          },
+          {
+            "agreement": true,
+            "confidence": 0.85,
+            "effective_kind": "article_opener",
+            "human_kind": "article_opener",
+            "machine_kind": "interview",
+            "page": 12,
+            "source": "vlm"
+          },
+          {
+            "agreement": true,
+            "confidence": 0.85,
+            "effective_kind": "article_body",
+            "human_kind": "article_body",
+            "machine_kind": "article_body",
+            "page": 13,
+            "source": "vlm"
+          },
+          {
+            "agreement": true,
+            "confidence": 0.85,
+            "effective_kind": "article_body",
+            "human_kind": "article_body",
+            "machine_kind": "article_body",
+            "page": 14,
+            "source": "vlm"
+          },
+          {
+            "agreement": false,
+            "confidence": 0.9,
+            "effective_kind": "article_opener",
+            "human_kind": "article_body",
+            "machine_kind": "article_opener",
+            "page": 15,
+            "source": "vlm"
+          },
+          {
+            "agreement": true,
+            "confidence": 0.85,
+            "effective_kind": "article_opener",
+            "human_kind": "article_opener",
+            "machine_kind": "article_body",
+            "page": 16,
+            "source": "vlm"
+          },
+          {
+            "agreement": false,
+            "confidence": 0.85,
+            "effective_kind": "article_opener",
+            "human_kind": "article_body",
+            "machine_kind": "article_body",
+            "page": 17,
+            "source": "vlm"
+          },
+          {
+            "agreement": false,
+            "confidence": 0.9,
+            "effective_kind": "article_opener",
+            "human_kind": "article_body",
+            "machine_kind": "contributors",
+            "page": 18,
+            "source": "vlm"
+          },
+          {
+            "agreement": true,
+            "confidence": 0.85,
+            "effective_kind": "article_opener",
+            "human_kind": "article_opener",
+            "machine_kind": "article_body",
+            "page": 19,
+            "source": "vlm"
+          },
+          {
+            "agreement": false,
+            "confidence": 0.85,
+            "effective_kind": "article_opener",
+            "human_kind": "article_body",
+            "machine_kind": "article_body",
+            "page": 20,
+            "source": "vlm"
+          },
+          {
+            "agreement": true,
+            "confidence": 0.9,
+            "effective_kind": "article_body",
+            "human_kind": "article_body",
+            "machine_kind": "back_cover",
+            "page": 21,
+            "source": "vlm"
+          },
+          {
+            "agreement": true,
+            "confidence": 0.9,
+            "effective_kind": "article_body",
+            "human_kind": "article_body",
+            "machine_kind": "back_cover",
+            "page": 22,
+            "source": "vlm"
+          },
+          {
+            "agreement": false,
+            "confidence": 0.9,
+            "effective_kind": "photo_spread",
+            "human_kind": "article_body",
+            "machine_kind": "back_cover",
+            "page": 23,
+            "source": "vlm"
+          },
+          {
+            "agreement": false,
+            "confidence": null,
+            "effective_kind": null,
+            "human_kind": "back_cover",
+            "machine_kind": null,
+            "page": 24,
+            "source": null
+          }
+        ],
+        "pages": 24,
+        "vlm_enabled": true
+      },
+      "review_set": [
+        {
+          "bbox": [
+            306.2646595,
+            79.07876350000001,
+            395.83524550000004,
+            107.8983025
+          ],
+          "evidence": {
+            "area_ratio": 0.00532568948570644,
+            "body_font_median": 22.5505,
+            "bottom_ratio": 0.9001530763888889,
+            "decision_reason": "inherited_body",
+            "font_size": 22.5505,
+            "font_size_ratio": 1.0,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "front_cover",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.863764769570707,
+            "width_ratio": 0.14635716666666673
+          },
+          "operation_label": "plain text",
+          "page": 1,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p1#1"
+        },
+        {
+          "bbox": [
+            36.0578,
+            627.3801000000001,
+            261.9691,
+            662.1259
+          ],
+          "evidence": {
+            "area_ratio": 0.016194355415965173,
+            "body_font_median": 22.5505,
+            "bottom_ratio": 0.207853409090909,
+            "decision_reason": "insufficient_title_evidence",
+            "font_size": 14.450000000000045,
+            "font_size_ratio": 0.6407840180927272,
+            "line_count": 2,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "front_cover",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.1639824494949495,
+            "width_ratio": 0.36913611111111116
+          },
+          "operation_label": "other_display",
+          "page": 1,
+          "predicted_role": "other_display",
+          "source_label": "title",
+          "source_ref": "p1#5"
+        },
+        {
+          "bbox": [
+            126.72,
+            281.1914,
+            342.403,
+            375.1914
+          ],
+          "evidence": {
+            "area_ratio": 0.04182800637089853,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.6449603535353535,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 8,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": true,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.5262734848484849,
+            "width_ratio": 0.3524232026143791
+          },
+          "operation_label": "plain text",
+          "page": 10,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p10#1"
+        },
+        {
+          "bbox": [
+            126.72,
+            53.19139999999999,
+            342.43199999999973,
+            279.1914
+          ],
+          "evidence": {
+            "area_ratio": 0.10057872846108129,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.9328391414141415,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 19,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": true,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.6474856060606061,
+            "width_ratio": 0.3524705882352937
+          },
+          "operation_label": "plain text",
+          "page": 10,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p10#2"
+        },
+        {
+          "bbox": [
+            360.36,
+            197.1914,
+            576.0629999999999,
+            375.1914
+          ],
+          "evidence": {
+            "area_ratio": 0.07921356951871653,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.7510209595959597,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 15,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.5262734848484849,
+            "width_ratio": 0.35245588235294095
+          },
+          "operation_label": "plain text",
+          "page": 10,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p10#3"
+        },
+        {
+          "bbox": [
+            360.36,
+            89.19139999999999,
+            576.0619999999999,
+            195.1914
+          ],
+          "evidence": {
+            "area_ratio": 0.0471719069782795,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.8873845959595961,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 9,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": true,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.7535462121212122,
+            "width_ratio": 0.35245424836601286
+          },
+          "operation_label": "plain text",
+          "page": 10,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p10#4"
+        },
+        {
+          "bbox": [
+            360.36,
+            53.19139999999999,
+            575.9800000000001,
+            87.19139999999999
+          ],
+          "evidence": {
+            "area_ratio": 0.015124859708193049,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.9328391414141415,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 3,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.8899098484848486,
+            "width_ratio": 0.3523202614379087
+          },
+          "operation_label": "plain text",
+          "page": 10,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p10#5"
+        },
+        {
+          "bbox": [
+            36.09375,
+            280.2021749999998,
+            106.23251875,
+            374.6803
+          ],
+          "evidence": {
+            "area_ratio": 0.013671394008113421,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.6462093750000003,
+            "decision_reason": "inherited_body",
+            "font_size": 8.0,
+            "font_size_ratio": 0.8,
+            "line_count": 8,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.5269188131313132,
+            "width_ratio": 0.11460583129084967
+          },
+          "operation_label": "plain text",
+          "page": 10,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p10#6"
+        },
+        {
+          "bbox": [
+            504.2265625,
+            390.6767749999999,
+            570.9680000000001,
+            437.1549
+          ],
+          "evidence": {
+            "area_ratio": 0.006399816949735709,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.5067212436868688,
+            "decision_reason": "inherited_caption",
+            "font_size": 8.0,
+            "font_size_ratio": 0.8,
+            "line_count": 3,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.4480367424242424,
+            "width_ratio": 0.10905463643790862
+          },
+          "operation_label": "figure_caption",
+          "page": 11,
+          "predicted_role": "caption",
+          "source_label": "figure_caption",
+          "source_ref": "p11#1"
+        },
+        {
+          "bbox": [
+            36.36,
+            161.1914,
+            127.061,
+            375.1914
+          ],
+          "evidence": {
+            "area_ratio": 0.04004508731101869,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.7964755050505051,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 18,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.5262734848484849,
+            "width_ratio": 0.1482042483660131
+          },
+          "operation_label": "plain text",
+          "page": 11,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p11#2"
+        },
+        {
+          "bbox": [
+            36.36,
+            53.19139999999999,
+            127.06299999999999,
+            159.1914
+          ],
+          "evidence": {
+            "area_ratio": 0.019835854459628967,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.9328391414141415,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 9,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.7990007575757576,
+            "width_ratio": 0.14820751633986926
+          },
+          "operation_label": "plain text",
+          "page": 11,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p11#3"
+        },
+        {
+          "bbox": [
+            365.09,
+            568.3614,
+            485.66499999999996,
+            722.3614
+          ],
+          "evidence": {
+            "area_ratio": 0.03830905047204067,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.2823719696969697,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 13,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": true,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.08792752525252524,
+            "width_ratio": 0.19701797385620914
+          },
+          "operation_label": "plain text",
+          "page": 11,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p11#4"
+        },
+        {
+          "bbox": [
+            35.58,
+            385.3867,
+            550.332,
+            470.8567
+          ],
+          "evidence": {
+            "area_ratio": 0.0907684967320261,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.5134006313131313,
+            "decision_reason": "insufficient_title_evidence",
+            "font_size": 42.0,
+            "font_size_ratio": 4.2,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_opener",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.40548396464646463,
+            "width_ratio": 0.8410980392156862
+          },
+          "operation_label": "other_display",
+          "page": 12,
+          "predicted_role": "other_display",
+          "source_label": "title",
+          "source_ref": "p12#1"
+        },
+        {
+          "bbox": [
+            440.24,
+            326.7625,
+            511.536,
+            342.7625
+          ],
+          "evidence": {
+            "area_ratio": 0.0023534693338614905,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.5874210858585859,
+            "decision_reason": "insufficient_title_evidence",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 2,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_opener",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.5672190656565657,
+            "width_ratio": 0.11649673202614377
+          },
+          "operation_label": "other_display",
+          "page": 12,
+          "predicted_role": "other_display",
+          "source_label": "title",
+          "source_ref": "p12#2"
+        },
+        {
+          "bbox": [
+            504.01625,
+            168.03290000000004,
+            565.7304,
+            215.0454
+          ],
+          "evidence": {
+            "area_ratio": 0.0059857902490489,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.7878372474747474,
+            "decision_reason": "inherited_caption",
+            "font_size": 8.0,
+            "font_size_ratio": 0.8,
+            "line_count": 4,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.7284780303030304,
+            "width_ratio": 0.100840114379085
+          },
+          "operation_label": "figure_caption",
+          "page": 13,
+          "predicted_role": "caption",
+          "source_label": "figure_caption",
+          "source_ref": "p13#0"
+        },
+        {
+          "bbox": [
+            556.207,
+            159.04540000000003,
+            559.378875,
+            165.04540000000003
+          ],
+          "evidence": {
+            "area_ratio": 3.926365369380075e-05,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.7991851010101011,
+            "decision_reason": "inherited_caption",
+            "font_size": 8.0,
+            "font_size_ratio": 0.8,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.7916093434343434,
+            "width_ratio": 0.005182802287581699
+          },
+          "operation_label": "figure_caption",
+          "page": 13,
+          "predicted_role": "caption",
+          "source_label": "figure_caption",
+          "source_ref": "p13#10"
+        },
+        {
+          "bbox": [
+            508.48853125,
+            159.04540000000003,
+            510.87915625,
+            165.12743125000003
+          ],
+          "evidence": {
+            "area_ratio": 2.9997392134232953e-05,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.7991851010101011,
+            "decision_reason": "inherited_caption",
+            "font_size": 8.0,
+            "font_size_ratio": 0.8,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.7915057686237374,
+            "width_ratio": 0.00390625
+          },
+          "operation_label": "figure_caption",
+          "page": 13,
+          "predicted_role": "caption",
+          "source_label": "figure_caption",
+          "source_ref": "p13#2"
+        },
+        {
+          "bbox": [
+            270.0,
+            49.89053125000001,
+            486.44300000000004,
+            98.05850000000001
+          ],
+          "evidence": {
+            "area_ratio": 0.02150925030566336,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.9370069049873737,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 4,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.8761887626262627,
+            "width_ratio": 0.35366503267973864
+          },
+          "operation_label": "plain text",
+          "page": 13,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p13#22"
+        },
+        {
+          "bbox": [
+            504.01625,
+            168.56727500000002,
+            571.26,
+            215.0454
+          ],
+          "evidence": {
+            "area_ratio": 0.006447983548658041,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.7871625315656565,
+            "decision_reason": "inherited_caption",
+            "font_size": 8.0,
+            "font_size_ratio": 0.8,
+            "line_count": 3,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.7284780303030304,
+            "width_ratio": 0.10987540849673198
+          },
+          "operation_label": "figure_caption",
+          "page": 13,
+          "predicted_role": "caption",
+          "source_label": "figure_caption",
+          "source_ref": "p13#23"
+        },
+        {
+          "bbox": [
+            526.71434375,
+            158.96727500000003,
+            531.8345,
+            165.04540000000003
+          ],
+          "evidence": {
+            "area_ratio": 6.42060921862239e-05,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.7992837436868687,
+            "decision_reason": "inherited_caption",
+            "font_size": 8.0,
+            "font_size_ratio": 0.8,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.7916093434343434,
+            "width_ratio": 0.008366268382353001
+          },
+          "operation_label": "figure_caption",
+          "page": 13,
+          "predicted_role": "caption",
+          "source_label": "figure_caption",
+          "source_ref": "p13#4"
+        },
+        {
+          "bbox": [
+            540.1990000000001,
+            159.04540000000003,
+            543.3708750000001,
+            165.04540000000003
+          ],
+          "evidence": {
+            "area_ratio": 3.926365369380075e-05,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.7991851010101011,
+            "decision_reason": "inherited_caption",
+            "font_size": 8.0,
+            "font_size_ratio": 0.8,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.7916093434343434,
+            "width_ratio": 0.005182802287581699
+          },
+          "operation_label": "figure_caption",
+          "page": 13,
+          "predicted_role": "caption",
+          "source_label": "figure_caption",
+          "source_ref": "p13#6"
+        },
+        {
+          "bbox": [
+            551.813125,
+            159.04540000000003,
+            552.9225,
+            165.04540000000003
+          ],
+          "evidence": {
+            "area_ratio": 1.3732607942166767e-05,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.7991851010101011,
+            "decision_reason": "inherited_caption",
+            "font_size": 8.0,
+            "font_size_ratio": 0.8,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.7916093434343434,
+            "width_ratio": 0.0018127042483660131
+          },
+          "operation_label": "figure_caption",
+          "page": 13,
+          "predicted_role": "caption",
+          "source_label": "figure_caption",
+          "source_ref": "p13#8"
+        },
+        {
+          "bbox": [
+            126.1833,
+            652.6365,
+            345.9273000000001,
+            722.6365
+          ],
+          "evidence": {
+            "area_ratio": 0.03173499702911469,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.17596401515151522,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 5,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.08758017676767682,
+            "width_ratio": 0.35905882352941193
+          },
+          "operation_label": "plain text",
+          "page": 14,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p14#1"
+        },
+        {
+          "bbox": [
+            126.1833,
+            580.6365,
+            342.5762999999999,
+            650.6365
+          ],
+          "evidence": {
+            "area_ratio": 0.03125105218855217,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.2668731060606061,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 6,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.17848926767676773,
+            "width_ratio": 0.35358333333333314
+          },
+          "operation_label": "plain text",
+          "page": 14,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p14#2"
+        },
+        {
+          "bbox": [
+            360.54330000000004,
+            640.6365,
+            580.3093000000001,
+            722.6365
+          ],
+          "evidence": {
+            "area_ratio": 0.037179004093219795,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.19111553030303036,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 6,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": true,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.08758017676767682,
+            "width_ratio": 0.3590947712418302
+          },
+          "operation_label": "plain text",
+          "page": 14,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p14#3"
+        },
+        {
+          "bbox": [
+            360.45052656250004,
+            579.552515625,
+            580.3653,
+            638.6365
+          ],
+          "evidence": {
+            "area_ratio": 0.026806960614339712,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.26824177320075765,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 4,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.1936407828282829,
+            "width_ratio": 0.35933786509395427
+          },
+          "operation_label": "plain text",
+          "page": 14,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p14#4"
+        },
+        {
+          "bbox": [
+            36.33072499999999,
+            513.05306875,
+            107.6346,
+            561.1601
+          ],
+          "evidence": {
+            "area_ratio": 0.007076933020711818,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.35220572127525257,
+            "decision_reason": "inherited_caption",
+            "font_size": 8.0,
+            "font_size_ratio": 0.8,
+            "line_count": 4,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.2914645202020201,
+            "width_ratio": 0.11650959967320265
+          },
+          "operation_label": "figure_caption",
+          "page": 14,
+          "predicted_role": "caption",
+          "source_label": "figure_caption",
+          "source_ref": "p14#9"
+        },
+        {
+          "bbox": [
+            503.37625,
+            255.92727499999995,
+            570.62,
+            292.8054
+          ],
+          "evidence": {
+            "area_ratio": 0.005116160415364333,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.6768595012626263,
+            "decision_reason": "inherited_caption",
+            "font_size": 8.0,
+            "font_size_ratio": 0.8,
+            "line_count": 3,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.6302962121212121,
+            "width_ratio": 0.10987540849673198
+          },
+          "operation_label": "figure_caption",
+          "page": 15,
+          "predicted_role": "caption",
+          "source_label": "figure_caption",
+          "source_ref": "p15#1"
+        },
+        {
+          "bbox": [
+            36.0,
+            628.6365,
+            251.70300000000006,
+            722.6365
+          ],
+          "evidence": {
+            "area_ratio": 0.04183188502673798,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.20626704545454552,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 8,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": true,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.08758017676767682,
+            "width_ratio": 0.3524558823529413
+          },
+          "operation_label": "plain text",
+          "page": 15,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p15#2"
+        },
+        {
+          "bbox": [
+            38.653115625,
+            287.085487578125,
+            575.6490196609375,
+            367.66507500000006
+          ],
+          "evidence": {
+            "area_ratio": 0.08927285187341684,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.6375183237649936,
+            "decision_reason": "insufficient_title_evidence",
+            "font_size": 72.49099999999999,
+            "font_size_ratio": 7.2490999999999985,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_opener",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.5357764204545454,
+            "width_ratio": 0.8774442876404206
+          },
+          "operation_label": "other_display",
+          "page": 16,
+          "predicted_role": "other_display",
+          "source_label": "title",
+          "source_ref": "p16#2"
+        },
+        {
+          "bbox": [
+            37.88623046875,
+            249.2937,
+            572.66845234375,
+            285.085487578125
+          ],
+          "evidence": {
+            "area_ratio": 0.039489692030409744,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.6852352272727273,
+            "decision_reason": "insufficient_title_evidence",
+            "font_size": 33.0,
+            "font_size_ratio": 3.3,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_opener",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.6400435762902462,
+            "width_ratio": 0.8738271599264706
+          },
+          "operation_label": "other_display",
+          "page": 16,
+          "predicted_role": "other_display",
+          "source_label": "title",
+          "source_ref": "p16#3"
+        },
+        {
+          "bbox": [
+            125.999,
+            55.44,
+            579.5868807000002,
+            184.8023
+          ],
+          "evidence": {
+            "area_ratio": 0.12105774142461714,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.9299999999999999,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 5,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_opener",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.7666637626262626,
+            "width_ratio": 0.7411566678104577
+          },
+          "operation_label": "plain text",
+          "page": 16,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p16#5"
+        },
+        {
+          "bbox": [
+            35.6826,
+            328.51649999999995,
+            255.5426,
+            374.51649999999995
+          ],
+          "evidence": {
+            "area_ratio": 0.020865435399749124,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.5852064393939395,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 3,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": true,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.5271256313131314,
+            "width_ratio": 0.35924836601307186
+          },
+          "operation_label": "plain text",
+          "page": 17,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p17#3"
+        },
+        {
+          "bbox": [
+            35.6826,
+            112.51649999999995,
+            156.2806,
+            326.51649999999995
+          ],
+          "evidence": {
+            "area_ratio": 0.053244809203142535,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.8579337121212122,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 17,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.587731691919192,
+            "width_ratio": 0.19705555555555554
+          },
+          "operation_label": "plain text",
+          "page": 17,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p17#4"
+        },
+        {
+          "bbox": [
+            35.6826,
+            52.51649999999995,
+            152.33259999999999,
+            110.51649999999995
+          ],
+          "evidence": {
+            "area_ratio": 0.01395841585792566,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.933691287878788,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 5,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.8604589646464648,
+            "width_ratio": 0.19060457516339865
+          },
+          "operation_label": "plain text",
+          "page": 17,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p17#5"
+        },
+        {
+          "bbox": [
+            269.6826,
+            663.432515625,
+            489.06760000000014,
+            722.5165
+          ],
+          "evidence": {
+            "area_ratio": 0.026742382798799647,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.16233268229166672,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 4,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": true,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.08773169191919199,
+            "width_ratio": 0.35847222222222247
+          },
+          "operation_label": "plain text",
+          "page": 17,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p17#6"
+        },
+        {
+          "bbox": [
+            269.6826,
+            380.40959999999995,
+            510.58199999999977,
+            434.51649999999995
+          ],
+          "evidence": {
+            "area_ratio": 0.02689129808266486,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.5196848484848485,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 8,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": true,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.4513680555555556,
+            "width_ratio": 0.39362647058823497
+          },
+          "operation_label": "plain text",
+          "page": 17,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p17#9"
+        },
+        {
+          "bbox": [
+            229.37255546875,
+            179.64273203124998,
+            572.22176796875,
+            230.81889999999999
+          ],
+          "evidence": {
+            "area_ratio": 0.036198811825059546,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.7731783686474115,
+            "decision_reason": "title_candidate_visual_pull_quote",
+            "font_size": 23.0,
+            "font_size_ratio": 2.3,
+            "line_count": 2,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_opener",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.708561994949495,
+            "width_ratio": 0.5602111315359477
+          },
+          "operation_label": "pull_quote",
+          "page": 19,
+          "predicted_role": "pull_quote",
+          "source_label": "title",
+          "source_ref": "p19#5"
+        },
+        {
+          "bbox": [
+            35.65627109375,
+            182.4827,
+            182.76083515624998,
+            321.3219192382812
+          ],
+          "evidence": {
+            "area_ratio": 0.0421368150888485,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.7695925505050505,
+            "decision_reason": "insufficient_title_evidence",
+            "font_size": 190.1958,
+            "font_size_ratio": 19.019579999999998,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_opener",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.5942905060122712,
+            "width_ratio": 0.24036693474264703
+          },
+          "operation_label": "other_display",
+          "page": 19,
+          "predicted_role": "other_display",
+          "source_label": "title",
+          "source_ref": "p19#6"
+        },
+        {
+          "bbox": [
+            67.6974,
+            402.9024,
+            114.1464,
+            441.9024
+          ],
+          "evidence": {
+            "area_ratio": 0.0037373551693404635,
+            "body_font_median": 9.0,
+            "bottom_ratio": 0.4912848484848485,
+            "decision_reason": "body_visual_pull_quote",
+            "font_size": 39.0,
+            "font_size_ratio": 4.333333333333333,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "toc",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.44204242424242424,
+            "width_ratio": 0.07589705882352941
+          },
+          "operation_label": "pull_quote",
+          "page": 2,
+          "predicted_role": "pull_quote",
+          "source_label": "plain text",
+          "source_ref": "p2#10"
+        },
+        {
+          "bbox": [
+            67.6973,
+            268.0106,
+            112.1183,
+            307.0106
+          ],
+          "evidence": {
+            "area_ratio": 0.0035741792929292935,
+            "body_font_median": 9.0,
+            "bottom_ratio": 0.6616027777777777,
+            "decision_reason": "body_visual_pull_quote",
+            "font_size": 39.0,
+            "font_size_ratio": 4.333333333333333,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "toc",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.6123603535353536,
+            "width_ratio": 0.07258333333333335
+          },
+          "operation_label": "pull_quote",
+          "page": 2,
+          "predicted_role": "pull_quote",
+          "source_label": "plain text",
+          "source_ref": "p2#12"
+        },
+        {
+          "bbox": [
+            70.52,
+            128.2574,
+            111.23599999999999,
+            167.2574
+          ],
+          "evidence": {
+            "area_ratio": 0.003276069518716577,
+            "body_font_median": 9.0,
+            "bottom_ratio": 0.8380588383838384,
+            "decision_reason": "body_visual_pull_quote",
+            "font_size": 39.0,
+            "font_size_ratio": 4.333333333333333,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "toc",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.7888164141414142,
+            "width_ratio": 0.06652941176470588
+          },
+          "operation_label": "pull_quote",
+          "page": 2,
+          "predicted_role": "pull_quote",
+          "source_label": "plain text",
+          "source_ref": "p2#14"
+        },
+        {
+          "bbox": [
+            472.56116015625,
+            688.4799,
+            545.43603046875,
+            708.2799
+          ],
+          "evidence": {
+            "area_ratio": 0.002976914636948522,
+            "body_font_median": 9.0,
+            "bottom_ratio": 0.1307071969696969,
+            "decision_reason": "insufficient_title_evidence",
+            "font_size": 9.0,
+            "font_size_ratio": 1.0,
+            "line_count": 2,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "toc",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.10570719696969698,
+            "width_ratio": 0.11907658547794114
+          },
+          "operation_label": "other_display",
+          "page": 2,
+          "predicted_role": "other_display",
+          "source_label": "title",
+          "source_ref": "p2#16"
+        },
+        {
+          "bbox": [
+            488.64416015625005,
+            458.63100937500064,
+            529.1944546875001,
+            465.20522812500064
+          ],
+          "evidence": {
+            "area_ratio": 0.0005499985694885257,
+            "body_font_median": 9.0,
+            "bottom_ratio": 0.4209204427083325,
+            "decision_reason": "insufficient_title_evidence",
+            "font_size": 9.0,
+            "font_size_ratio": 1.0,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "toc",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.4126196614583325,
+            "width_ratio": 0.06625865119485297
+          },
+          "operation_label": "other_display",
+          "page": 2,
+          "predicted_role": "other_display",
+          "source_label": "title",
+          "source_ref": "p2#20"
+        },
+        {
+          "bbox": [
+            478.16816015625,
+            353.67990000000054,
+            539.85195234375,
+            362.67990000000054
+          ],
+          "evidence": {
+            "area_ratio": 0.0011453467057987968,
+            "body_font_median": 9.0,
+            "bottom_ratio": 0.553434469696969,
+            "decision_reason": "insufficient_title_evidence",
+            "font_size": 9.0,
+            "font_size_ratio": 1.0,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "toc",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.5420708333333326,
+            "width_ratio": 0.10079051011029411
+          },
+          "operation_label": "other_display",
+          "page": 2,
+          "predicted_role": "other_display",
+          "source_label": "title",
+          "source_ref": "p2#23"
+        },
+        {
+          "bbox": [
+            263.6304,
+            625.7967,
+            388.0559,
+            697.382
+          ],
+          "evidence": {
+            "area_ratio": 0.018376239406214915,
+            "body_font_median": 9.0,
+            "bottom_ratio": 0.20985265151515153,
+            "decision_reason": "insufficient_title_evidence",
+            "font_size": 38.0,
+            "font_size_ratio": 4.222222222222222,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "toc",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.11946717171717178,
+            "width_ratio": 0.2033096405228758
+          },
+          "operation_label": "other_display",
+          "page": 2,
+          "predicted_role": "other_display",
+          "source_label": "title",
+          "source_ref": "p2#4"
+        },
+        {
+          "bbox": [
+            67.68,
+            544.1196,
+            91.04100000000001,
+            583.1196
+          ],
+          "evidence": {
+            "area_ratio": 0.0018796605763517532,
+            "body_font_median": 9.0,
+            "bottom_ratio": 0.31298030303030305,
+            "decision_reason": "body_visual_pull_quote",
+            "font_size": 39.0,
+            "font_size_ratio": 4.333333333333333,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "toc",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.2637378787878788,
+            "width_ratio": 0.03817156862745099
+          },
+          "operation_label": "pull_quote",
+          "page": 2,
+          "predicted_role": "pull_quote",
+          "source_label": "plain text",
+          "source_ref": "p2#8"
+        },
+        {
+          "bbox": [
+            126.70999999999998,
+            61.39003124999999,
+            342.7529999999999,
+            97.55799999999999
+          ],
+          "evidence": {
+            "area_ratio": 0.01612084173569074,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.922487334280303,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 3,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.876820707070707,
+            "width_ratio": 0.35301143790849654
+          },
+          "operation_label": "plain text",
+          "page": 20,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p20#4"
+        },
+        {
+          "bbox": [
+            360.71,
+            255.558,
+            580.114,
+            397.558
+          ],
+          "evidence": {
+            "area_ratio": 0.0642771010761207,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.6773257575757576,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 10,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.4980328282828283,
+            "width_ratio": 0.3585032679738563
+          },
+          "operation_label": "plain text",
+          "page": 20,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p20#5"
+        },
+        {
+          "bbox": [
+            360.71,
+            63.55799999999999,
+            576.69,
+            85.55799999999999
+          ],
+          "evidence": {
+            "area_ratio": 0.009803013798111842,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.91975,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 2,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.8919722222222223,
+            "width_ratio": 0.3529084967320263
+          },
+          "operation_label": "plain text",
+          "page": 20,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p20#8"
+        },
+        {
+          "bbox": [
+            36.0,
+            616.4365,
+            252.0750000000001,
+            722.4365
+          ],
+          "evidence": {
+            "area_ratio": 0.04725347841156667,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.22167108585858583,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 9,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": true,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.08783270202020199,
+            "width_ratio": 0.35306372549019627
+          },
+          "operation_label": "plain text",
+          "page": 21,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p21#2"
+        },
+        {
+          "bbox": [
+            270.0,
+            424.4365,
+            489.715,
+            506.4365
+          ],
+          "evidence": {
+            "area_ratio": 0.03717037614709183,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.46409532828282823,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 6,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.3605599747474747,
+            "width_ratio": 0.3590114379084967
+          },
+          "operation_label": "plain text",
+          "page": 21,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p21#7"
+        },
+        {
+          "bbox": [
+            126.0,
+            650.9166,
+            345.92500000000007,
+            720.9166
+          ],
+          "evidence": {
+            "area_ratio": 0.031761136693734746,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.17813560606060605,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 5,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.08975176767676765,
+            "width_ratio": 0.3593545751633988
+          },
+          "operation_label": "plain text",
+          "page": 22,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p22#1"
+        },
+        {
+          "bbox": [
+            126.0,
+            566.9166,
+            342.03100000000006,
+            588.9166
+          ],
+          "evidence": {
+            "area_ratio": 0.009805328612926654,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.2841962121212121,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 2,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": true,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.2564184343434343,
+            "width_ratio": 0.35299183006535956
+          },
+          "operation_label": "plain text",
+          "page": 22,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p22#3"
+        },
+        {
+          "bbox": [
+            360.0,
+            638.9166,
+            576.0640000000001,
+            720.9166
+          ],
+          "evidence": {
+            "area_ratio": 0.03655271670957947,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.1932871212121212,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 7,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": true,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.08975176767676765,
+            "width_ratio": 0.35304575163398705
+          },
+          "operation_label": "plain text",
+          "page": 22,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p22#4"
+        },
+        {
+          "bbox": [
+            360.0,
+            566.9166,
+            576.0,
+            636.9166
+          ],
+          "evidence": {
+            "area_ratio": 0.031194295900178255,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.2841962121212121,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 6,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.19581237373737373,
+            "width_ratio": 0.35294117647058826
+          },
+          "operation_label": "plain text",
+          "page": 22,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p22#5"
+        },
+        {
+          "bbox": [
+            36.0,
+            676.1166,
+            252.01099999999985,
+            722.1166
+          ],
+          "evidence": {
+            "area_ratio": 0.020500152670495795,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.1463174242424243,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 4,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": true,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.08823661616161622,
+            "width_ratio": 0.35295915032679714
+          },
+          "operation_label": "plain text",
+          "page": 23,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p23#1"
+        },
+        {
+          "bbox": [
+            36.0,
+            568.1166,
+            252.0640000000001,
+            602.1166
+          ],
+          "evidence": {
+            "area_ratio": 0.01515600448933783,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.2826810606060607,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 3,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.23975176767676773,
+            "width_ratio": 0.3530457516339871
+          },
+          "operation_label": "plain text",
+          "page": 23,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p23#3"
+        },
+        {
+          "bbox": [
+            270.0,
+            688.1166,
+            489.31900000000013,
+            722.1166
+          ],
+          "evidence": {
+            "area_ratio": 0.015384329405162748,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.13116590909090917,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 2,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.08823661616161622,
+            "width_ratio": 0.35836437908496754
+          },
+          "operation_label": "plain text",
+          "page": 23,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p23#4"
+        },
+        {
+          "bbox": [
+            36.0,
+            54.656499999999994,
+            252.00999999999985,
+            148.6565
+          ],
+          "evidence": {
+            "area_ratio": 0.04189142239387335,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.9309892676767676,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 8,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_opener",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.812302398989899,
+            "width_ratio": 0.35295751633986905
+          },
+          "operation_label": "plain text",
+          "page": 3,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p3#3"
+        },
+        {
+          "bbox": [
+            270.0,
+            54.656499999999994,
+            486.0329999999998,
+            148.6565
+          ],
+          "evidence": {
+            "area_ratio": 0.04189588284808869,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.9309892676767676,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 8,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_opener",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.812302398989899,
+            "width_ratio": 0.35299509803921536
+          },
+          "operation_label": "plain text",
+          "page": 3,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p3#4"
+        },
+        {
+          "bbox": [
+            35.5215842,
+            296.9734354,
+            126.44014039999998,
+            388.14774
+          ],
+          "evidence": {
+            "area_ratio": 0.01710205844550698,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.6250335411616161,
+            "decision_reason": "insufficient_title_evidence",
+            "font_size": 127.87419999999997,
+            "font_size_ratio": 12.787419999999997,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_opener",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.5099144696969697,
+            "width_ratio": 0.14855973235294115
+          },
+          "operation_label": "other_display",
+          "page": 3,
+          "predicted_role": "other_display",
+          "source_label": "title",
+          "source_ref": "p3#6"
+        },
+        {
+          "bbox": [
+            135.1261692,
+            237.2905,
+            573.759351,
+            365.15567999999996
+          ],
+          "evidence": {
+            "area_ratio": 0.11571167298976223,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.7003907828282827,
+            "decision_reason": "insufficient_title_evidence",
+            "font_size": 52.5566,
+            "font_size_ratio": 5.255660000000001,
+            "line_count": 2,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_opener",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.5389448484848486,
+            "width_ratio": 0.7167208852941177
+          },
+          "operation_label": "other_display",
+          "page": 3,
+          "predicted_role": "other_display",
+          "source_label": "title",
+          "source_ref": "p3#7"
+        },
+        {
+          "bbox": [
+            126.0,
+            376.4365,
+            345.40900000000005,
+            422.4365
+          ],
+          "evidence": {
+            "area_ratio": 0.020822634019937947,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.5247013888888888,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 3,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.4666205808080808,
+            "width_ratio": 0.3585114379084968
+          },
+          "operation_label": "plain text",
+          "page": 4,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p4#3"
+        },
+        {
+          "bbox": [
+            360.0,
+            700.4365,
+            575.9920000000001,
+            722.4365
+          ],
+          "evidence": {
+            "area_ratio": 0.009803558460421209,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.11561047979797977,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 2,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": true,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.08783270202020199,
+            "width_ratio": 0.35292810457516355
+          },
+          "operation_label": "plain text",
+          "page": 4,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p4#4"
+        },
+        {
+          "bbox": [
+            36.0,
+            53.436500000000024,
+            252.02900000000005,
+            75.43650000000002
+          ],
+          "evidence": {
+            "area_ratio": 0.009805237835875093,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.9325296717171717,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 2,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.9047518939393939,
+            "width_ratio": 0.35298856209150337
+          },
+          "operation_label": "plain text",
+          "page": 5,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p5#7"
+        },
+        {
+          "bbox": [
+            270.0,
+            376.41650000000004,
+            486.02500000000015,
+            482.41650000000004
+          ],
+          "evidence": {
+            "area_ratio": 0.047242543903083155,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.5247266414141414,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 9,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.3908882575757575,
+            "width_ratio": 0.3529820261437911
+          },
+          "operation_label": "plain text",
+          "page": 5,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p5#8"
+        },
+        {
+          "bbox": [
+            126.72,
+            58.30520000000001,
+            342.4289999999998,
+            152.3052
+          ],
+          "evidence": {
+            "area_ratio": 0.04183304862348976,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.9263823232323232,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 8,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.8076954545454545,
+            "width_ratio": 0.35246568627450947
+          },
+          "operation_label": "plain text",
+          "page": 6,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p6#2"
+        },
+        {
+          "bbox": [
+            360.36,
+            274.3052,
+            575.9980000000002,
+            356.3052
+          ],
+          "evidence": {
+            "area_ratio": 0.03648064798309899,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.6536550505050505,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 7,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": true,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.550119696969697,
+            "width_ratio": 0.3523496732026146
+          },
+          "operation_label": "plain text",
+          "page": 6,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p6#3"
+        },
+        {
+          "bbox": [
+            234.03077490234375,
+            149.66028994140626,
+            572.0439899534375,
+            191.25476132812503
+          ],
+          "evidence": {
+            "area_ratio": 0.029006323450550313,
+            "body_font_median": 8.0,
+            "bottom_ratio": 0.8110349874477193,
+            "decision_reason": "insufficient_title_evidence",
+            "font_size": 62.22460000000001,
+            "font_size_ratio": 7.778075000000001,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_opener",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.7585167154947916,
+            "width_ratio": 0.5523091749200879
+          },
+          "operation_label": "other_display",
+          "page": 7,
+          "predicted_role": "other_display",
+          "source_label": "title",
+          "source_ref": "p7#0"
+        },
+        {
+          "bbox": [
+            37.697115527343755,
+            201.33338994140624,
+            415.20336055203126,
+            243.413991015625
+          ],
+          "evidence": {
+            "area_ratio": 0.032774001658558934,
+            "body_font_median": 8.0,
+            "bottom_ratio": 0.7457911743164062,
+            "decision_reason": "insufficient_title_evidence",
+            "font_size": 62.22460000000001,
+            "font_size_ratio": 7.778075000000001,
+            "line_count": 1,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_opener",
+            "quote_shape": false,
+            "sentence_shape": false,
+            "terminal_punctuation": false,
+            "top_ratio": 0.6926591022529988,
+            "width_ratio": 0.6168402696481822
+          },
+          "operation_label": "other_display",
+          "page": 7,
+          "predicted_role": "other_display",
+          "source_label": "title",
+          "source_ref": "p7#1"
+        },
+        {
+          "bbox": [
+            125.6908,
+            364.9066,
+            345.2388000000001,
+            566.9066
+          ],
+          "evidence": {
+            "area_ratio": 0.0914964514425299,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.5392593434343435,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 16,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": false,
+            "top_ratio": 0.28420883838383837,
+            "width_ratio": 0.3587385620915034
+          },
+          "operation_label": "plain text",
+          "page": 8,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p8#3"
+        },
+        {
+          "bbox": [
+            359.87080000000003,
+            628.9066,
+            579.3827999999997,
+            722.9066
+          ],
+          "evidence": {
+            "area_ratio": 0.042570575031359296,
+            "body_font_median": 10.0,
+            "bottom_ratio": 0.20592601010101008,
+            "decision_reason": "inherited_body",
+            "font_size": 10.0,
+            "font_size_ratio": 1.0,
+            "line_count": 7,
+            "main_title_font_ratio": null,
+            "main_title_gap_ratio": null,
+            "main_title_refs": [],
+            "page_kind": "article_body",
+            "quote_shape": false,
+            "sentence_shape": true,
+            "terminal_punctuation": true,
+            "top_ratio": 0.08723914141414138,
+            "width_ratio": 0.35867973856209107
+          },
+          "operation_label": "plain text",
+          "page": 8,
+          "predicted_role": "body",
+          "source_label": "plain text",
+          "source_ref": "p8#4"
+        }
+      ],
+      "status": "SCORED"
+    }
+  ],
+  "schema_version": 1
+}

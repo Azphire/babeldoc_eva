@@ -802,6 +802,9 @@ def _decision_items(
             if isinstance(value, dict)
         }
         for source_ref, verdict in (decisions.get("drop_caps") or {}).items():
+            human_decision = (
+                verdict.get("decision") if isinstance(verdict, dict) else verdict
+            )
             candidate = candidates_by_ref.get(source_ref)
             applied = apply_by_ref.get(source_ref)
             intended = intent_by_ref.get(source_ref)
@@ -810,10 +813,10 @@ def _decision_items(
                 status = "REJECTED_STALE_DECISION"
             elif (
                 applied is not None
-                and applied.get("decision") == verdict
-                and intended.get("decision") == verdict
+                and applied.get("decision") == human_decision
+                and intended.get("decision") == human_decision
                 and rendered is not None
-                and rendered.get("decision") == verdict
+                and rendered.get("decision") == human_decision
                 and rendered.get("status") == "committed"
             ):
                 status = "APPLIED"
@@ -830,7 +833,7 @@ def _decision_items(
                     "item_id": source_ref,
                     "page": page,
                     "status": status,
-                    "expected": verdict,
+                    "expected": human_decision,
                     "actual": (rendered or {}).get("decision"),
                     "visible_status": visible_answer.get("decision", "NOT_EVALUABLE"),
                     "numerator": int(status == "APPLIED"),
@@ -1494,6 +1497,8 @@ def _summary(
     provenance: dict[str, Any],
     pair_rows: list[dict[str, Any]],
     decision_items: list[dict[str, Any]],
+    *,
+    project_label: str = "T5",
 ) -> None:
     paired = [value for value in pair_rows if value["paired_scorable"]]
     t5_num = sum(int(value["T5_consistent"]) for value in paired)
@@ -1506,8 +1511,11 @@ def _summary(
     ]
     page_items = [value for value in decision_items if value["item_type"] == "PAGE_KIND"]
     drop_items = [value for value in decision_items if value["item_type"] == "DROP_CAP"]
+    is_nea = project_label == "NEA"
+    ltcr_report = "ltcr_NEA_vs_baseline.md" if is_nea else "ltcr_T5_vs_baseline.md"
+    decision_report = "decision_audit_NEA.md" if is_nea else "decision_audit_T5.md"
     lines = [
-        "# T5-02 summary",
+        f"# {project_label} term audit summary",
         "",
         f"Current freeze: {provenance['counts']['terms']} human terms, "
         f"{provenance['counts']['occurrences']} source occurrences, and "
@@ -1515,7 +1523,7 @@ def _summary(
         "",
         "## Paired LTCR",
         "",
-        f"On the {len(paired)} pairs scorable in both arms, T5 LTCR is "
+        f"On the {len(paired)} pairs scorable in both arms, {project_label} LTCR is "
         f"{_fmt(_score(t5_num, len(paired)))}, baseline LTCR is "
         f"{_fmt(_score(baseline_num, len(paired)))}, and delta is "
         f"{_fmt((_score(t5_num, len(paired)) - _score(baseline_num, len(paired))) if paired else None)}. "
@@ -1539,7 +1547,7 @@ def _summary(
         "",
         "All direction rows are direct atomic-unit aggregates. See [comparison_by_direction.md](comparison_by_direction.md) for unit and paired-denominator details.",
         "",
-        "Detailed evidence: [LTCR](ltcr_T5_vs_baseline.md), [decision audit](decision_audit_T5.md), and [per-document comparison](comparison_by_document.md).",
+        f"Detailed evidence: [LTCR]({ltcr_report}) and [decision audit]({decision_report}).",
     ]
     (audit_dir / "summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
@@ -1549,6 +1557,7 @@ def finalize(run_dir: Path) -> dict[str, Any]:
     run_dir = run_dir.resolve()
     audit_dir = run_dir / "term_audit"
     manifest = read_json(run_dir / "input_manifest.json")
+    is_nea = manifest.get("profile") == "project_nea"
     universe = read_json(audit_dir / "source_term_universe.json")
     occurrences = read_jsonl(audit_dir / "source_occurrences.jsonl")
     pairs = read_jsonl(audit_dir / "cross_page_pair_universe.jsonl")
@@ -1574,6 +1583,48 @@ def finalize(run_dir: Path) -> dict[str, Any]:
         run_dir, root, manifest, universe, occurrences, t5_rows
     )
     _decision_reports(audit_dir, decision_items)
+    if is_nea:
+        legacy_decision = audit_dir / "decision_audit_T5.md"
+        decision_text = legacy_decision.read_text(encoding="utf-8")
+        (audit_dir / "decision_audit_NEA.md").write_text(
+            decision_text.replace("T5 human", "NEA project human"),
+            encoding="utf-8",
+        )
+        legacy_decision.unlink()
+        legacy_ltcr = audit_dir / "ltcr_T5_vs_baseline.md"
+        (audit_dir / "ltcr_NEA_vs_baseline.md").write_text(
+            legacy_ltcr.read_text(encoding="utf-8").replace("T5", "NEA"),
+            encoding="utf-8",
+        )
+        legacy_ltcr.unlink()
+        occurrence_text = (audit_dir / "ltcr_occurrences_detailed.csv").read_text(
+            encoding="utf-8"
+        )
+        (audit_dir / "term_occurrences_detailed.csv").write_text(
+            occurrence_text,
+            encoding="utf-8",
+        )
+        provenance = read_json(audit_dir / "provenance.json")
+        provenance["status"] = "FINALIZED"
+        provenance["final_counts"] = {
+            "pair_rows": len(pair_rows),
+            "paired_scorable": sum(value["paired_scorable"] for value in pair_rows),
+            "decision_items": len(decision_items),
+            "comparison_document_rows": 0,
+            "comparison_direction_rows": 0,
+            "comparison_deferred_to": "evaluation.harness.nea_report",
+        }
+        from . import write_json
+
+        write_json(audit_dir / "provenance.json", provenance)
+        _summary(
+            audit_dir,
+            provenance,
+            pair_rows,
+            decision_items,
+            project_label="NEA",
+        )
+        return {"status": "PASS", **provenance["final_counts"]}
     document_rows, direction_rows = _comparison_rows(
         run_dir, manifest, pair_rows, decision_items
     )

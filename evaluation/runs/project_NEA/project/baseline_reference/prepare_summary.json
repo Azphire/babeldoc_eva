@@ -1,0 +1,15 @@
+{
+  "arm": "baseline_reference",
+  "automated_packets": 0,
+  "common_atomic_results": 357,
+  "documents": 1,
+  "family_counts": {
+    "page_visual": 24
+  },
+  "run_id": "project_NEA_baseline_reference",
+  "schema_version": 1,
+  "status": "PREPARED",
+  "strict_layout_pages": 24,
+  "target_pages": 24,
+  "task_count": 24
+}

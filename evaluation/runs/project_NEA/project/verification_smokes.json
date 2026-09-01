@@ -1,0 +1,13 @@
+{
+  "baseline_manifest": {
+    "status": "PASS"
+  },
+  "input_protection": {
+    "changed_roots": [],
+    "status": "PASS"
+  },
+  "nea_one_page_manifest": {
+    "status": "PASS"
+  },
+  "schema_version": 1
+}

@@ -1,0 +1,13 @@
+{
+  "detector_evidence": {
+    "paragraph_refs": [
+      "p19#6"
+    ]
+  },
+  "family": "repair_residual",
+  "issue_kind": "text_figure_overlap",
+  "packet_id": "NEA-RPR-02a5e27f4c8357bfe46f",
+  "schema_version": 1,
+  "severity": "medium",
+  "target_language": "zh"
+}

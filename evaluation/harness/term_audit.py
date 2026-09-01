@@ -180,7 +180,8 @@ def _decision_errors(value: Any) -> list[str]:
     for source_ref, verdict in (value.get("drop_caps") or {}).items():
         if not isinstance(source_ref, str) or _SOURCE_REF.fullmatch(source_ref) is None:
             errors.append(f"drop_caps contains invalid source ref {source_ref!r}")
-        if verdict not in {"keep", "flatten"}:
+        decision = verdict.get("decision") if isinstance(verdict, dict) else verdict
+        if decision not in {"keep", "flatten"}:
             errors.append(f"drop_caps[{source_ref!r}] has invalid value {verdict!r}")
     return errors
 
@@ -655,7 +656,7 @@ def _manifest_hash_preflight(
             document_errors.append("missing baseline document")
         else:
             if baseline_document.get("source_sha256") != document.get("source_sha256"):
-                document_errors.append("baseline/T5 source SHA-256 mismatch")
+                document_errors.append("baseline/project source SHA-256 mismatch")
             target_path = baseline_document["output_pdf_path"]
             tracking_path = baseline_document.get("tracking_path")
             if not target_path.is_file():
@@ -665,7 +666,7 @@ def _manifest_hash_preflight(
             if not isinstance(tracking_path, Path) or not tracking_path.is_file():
                 document_errors.append("baseline tracking sidecar count/path invalid")
         for arm_name, target_path in (
-            ("T5", _resolve(str(document["target_pdf"]), root)),
+            ("project", _resolve(str(document["target_pdf"]), root)),
             (
                 "baseline",
                 baseline_document["output_pdf_path"] if baseline_document else None,
@@ -1017,10 +1018,13 @@ def prepare(run_dir: Path, baseline_manifest: Path) -> dict[str, Any]:
     audit_dir = run_dir / "term_audit"
     audit_dir.mkdir(parents=True, exist_ok=True)
     manifest = read_json(run_dir / "input_manifest.json")
-    if len(manifest.get("documents", [])) != EXPECTED_DOCUMENT_COUNT:
+    expected_documents = (
+        1 if manifest.get("profile") == "project_nea" else EXPECTED_DOCUMENT_COUNT
+    )
+    if len(manifest.get("documents", [])) != expected_documents:
         raise ValueError(
-            f"T5 manifest documents={len(manifest.get('documents', []))}, "
-            f"expected={EXPECTED_DOCUMENT_COUNT}"
+            f"term-audit manifest documents={len(manifest.get('documents', []))}, "
+            f"expected={expected_documents}"
         )
     baseline_path = (
         baseline_manifest.resolve()
@@ -1101,7 +1105,7 @@ def prepare(run_dir: Path, baseline_manifest: Path) -> dict[str, Any]:
     ]
     term_universe = {
         "schema_version": TERM_AUDIT_SCHEMA_VERSION,
-        "authority": "CURRENT_T5_DECISIONS",
+        "authority": "CURRENT_PROJECT_DECISIONS",
         "normalization": "NFKC_REMOVE_SOFT_HYPHEN_COLLAPSE_WHITESPACE_CASEFOLD_ENGLISH_SOURCE",
         "terms": terms,
         "accounting": accounting,
@@ -1733,15 +1737,45 @@ def validate_outputs(run_dir: Path) -> list[str]:
     root = repo_root(run_dir)
     audit_dir = run_dir / "term_audit"
     errors: list[str] = []
-    missing = [value for value in EXPECTED_OUTPUTS if not (audit_dir / value).is_file()]
+    manifest = read_json(run_dir / "input_manifest.json")
+    expected_outputs = (
+        tuple(
+            value
+            for value in EXPECTED_OUTPUTS
+            if value
+            not in {
+                "comparison_by_direction.csv",
+                "comparison_by_direction.md",
+                "comparison_by_document.csv",
+                "comparison_by_document.md",
+                "decision_audit_T5.md",
+                "ltcr_T5_vs_baseline.md",
+            }
+        )
+        + (
+            "decision_audit_NEA.md",
+            "ltcr_NEA_vs_baseline.md",
+            "term_occurrences_detailed.csv",
+        )
+        if manifest.get("profile") == "project_nea"
+        else EXPECTED_OUTPUTS
+    )
+    missing = [
+        value for value in expected_outputs if not (audit_dir / value).is_file()
+    ]
     if missing:
         return [f"term audit missing outputs: {missing}"]
     universe = read_json(audit_dir / "source_term_universe.json")
     files = universe.get("decision_files", [])
-    if len(files) != EXPECTED_DOCUMENT_COUNT or len(
+    expected_documents = (
+        1 if manifest.get("profile") == "project_nea" else EXPECTED_DOCUMENT_COUNT
+    )
+    if len(files) != expected_documents or len(
         {value.get("document_id") for value in files}
-    ) != EXPECTED_DOCUMENT_COUNT:
-        errors.append("decision audit must contain 12 unique decision files")
+    ) != expected_documents:
+        errors.append(
+            f"decision audit must contain {expected_documents} unique decision files"
+        )
     occurrences = read_jsonl(audit_dir / "source_occurrences.jsonl")
     occurrence_ids = [value.get("occurrence_id") for value in occurrences]
     if len(occurrence_ids) != len(set(occurrence_ids)):
@@ -1773,18 +1807,18 @@ def validate_outputs(run_dir: Path) -> list[str]:
     csv_rows = _read_csv(audit_dir / "ltcr_pairs_detailed.csv")
     if len(csv_rows) != len(pair_rows):
         errors.append("LTCR pair CSV row count does not match frozen universe")
-    comparison_document = _read_csv(audit_dir / "comparison_by_document.csv")
-    manifest = read_json(run_dir / "input_manifest.json")
-    if {value.get("document_id") for value in comparison_document} != {
-        value.get("sample_id") for value in manifest.get("documents", [])
-    }:
-        errors.append("per-document comparison does not cover all 12 documents")
-    comparison_direction = _read_csv(audit_dir / "comparison_by_direction.csv")
-    if {value.get("direction") for value in comparison_direction} != {
-        "EN_TO_ZH",
-        "ZH_TO_EN",
-    }:
-        errors.append("direction comparison must contain EN_TO_ZH and ZH_TO_EN")
+    if manifest.get("profile") != "project_nea":
+        comparison_document = _read_csv(audit_dir / "comparison_by_document.csv")
+        if {value.get("document_id") for value in comparison_document} != {
+            value.get("sample_id") for value in manifest.get("documents", [])
+        }:
+            errors.append("per-document comparison does not cover every document")
+        comparison_direction = _read_csv(audit_dir / "comparison_by_direction.csv")
+        if {value.get("direction") for value in comparison_direction} != {
+            "EN_TO_ZH",
+            "ZH_TO_EN",
+        }:
+            errors.append("direction comparison must contain EN_TO_ZH and ZH_TO_EN")
     provenance = read_json(audit_dir / "provenance.json")
     changed = [
         path
@@ -1795,7 +1829,12 @@ def validate_outputs(run_dir: Path) -> list[str]:
     if changed:
         errors.append(f"protected layout/MQM artifacts changed: {changed[:10]}")
     report_text = (run_dir / "final/evaluation_report.md").read_text(encoding="utf-8")
-    for target in ("../term_audit/summary.md", "../term_audit/decision_audit_T5.md"):
+    targets = (
+        ("../term_audit/summary.md", "../term_audit/decision_audit_NEA.md")
+        if manifest.get("profile") == "project_nea"
+        else ("../term_audit/summary.md", "../term_audit/decision_audit_T5.md")
+    )
+    for target in targets:
         if target not in report_text:
             errors.append(f"final report is missing term-audit link {target}")
     return errors

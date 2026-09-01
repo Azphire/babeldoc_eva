@@ -1,0 +1,11 @@
+{
+  "family": "final_variant",
+  "packet_id": "NEA-TRM-1027757e1fcfdb4234d4",
+  "prescribed_translation": "临床到社区连续服务体系",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "clinic-to-community continuum",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "zh"
+}

@@ -1,0 +1,11 @@
+{
+  "family": "final_variant",
+  "packet_id": "NEA-TRM-f8dc40ede1fcff7fc944",
+  "prescribed_translation": "“医疗环境中的音乐力量”",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "The Power of Music in a Healthcare Setting",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "zh"
+}

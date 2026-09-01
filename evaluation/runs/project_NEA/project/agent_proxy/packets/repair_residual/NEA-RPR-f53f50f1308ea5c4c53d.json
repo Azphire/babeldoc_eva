@@ -1,0 +1,9 @@
+{
+  "detector_evidence": {},
+  "family": "repair_residual",
+  "issue_kind": "instruction_compliance",
+  "packet_id": "NEA-RPR-f53f50f1308ea5c4c53d",
+  "schema_version": 1,
+  "severity": "high",
+  "target_language": "zh"
+}
