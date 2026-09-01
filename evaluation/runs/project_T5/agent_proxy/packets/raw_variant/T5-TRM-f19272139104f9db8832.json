@@ -1,0 +1,13 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T5-TRM-f19272139104f9db8832",
+  "prescribed_translation": "芭芭拉·斯托拉奇",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "Barbara Storaci",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "芭芭拉·斯托拉奇现在"
+  ],
+  "target_language": "zh"
+}

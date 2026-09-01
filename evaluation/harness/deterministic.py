@@ -26,6 +26,8 @@ PROTECTED_ROOTS = (
     "evaluation/e01/results",
     "evaluation/e01/final",
     "evaluation/e01/frozen",
+    "evaluation/runs/project_T3",
+    "evaluation/runs/project_T4",
     ".runtime/e01",
 )
 
@@ -42,7 +44,7 @@ def _coverage(records: list[dict[str, Any]]) -> dict[str, Any]:
     rows: list[dict[str, Any]] = []
     for metric_id, values in sorted(groups.items()):
         status_counts = Counter(str(value["status"]) for value in values)
-        eligible = sum(value["status"] != "N_A_NO_CASE" for value in values)
+        eligible = sum(not str(value["status"]).startswith("N_A_") for value in values)
         scored = status_counts.get("SCORED", 0)
         rows.append(
             {
@@ -62,7 +64,7 @@ def prepare(manifest: dict[str, Any], run_dir: Path) -> dict[str, Any]:
     arm = str(manifest["arm_id"])
     runtime_dir = root / ".runtime/evaluation" / str(manifest["run_id"])
     runtime_dir.mkdir(parents=True, exist_ok=True)
-    if manifest.get("profile") in {"project_t3", "project_t4"}:
+    if manifest.get("profile") in {"project_t3", "project_t4", "project_t5"}:
         protected_roots = (
             str(manifest["protected_input_root"]),
             *PROTECTED_ROOTS,
@@ -72,7 +74,7 @@ def prepare(manifest: dict[str, Any], run_dir: Path) -> dict[str, Any]:
             protected_snapshot(root, protected_roots),
         )
 
-    if manifest.get("profile") in {"project_t3", "project_t4"}:
+    if manifest.get("profile") in {"project_t3", "project_t4", "project_t5"}:
         comparability = build_source_comparability(manifest, root)
         baseline_manifest = discover_e01_baselines(root)
     else:
@@ -125,7 +127,10 @@ def prepare(manifest: dict[str, Any], run_dir: Path) -> dict[str, Any]:
     all_common = common_results + strict_results + trace_results
     common_dir = run_dir / "common"
     write_jsonl(common_dir / "item_results.jsonl", all_common)
-    write_json(common_dir / "metric_rows.json", {"schema_version": 1, "rows": aggregate_results(all_common)})
+    write_json(
+        common_dir / "metric_rows.json",
+        {"schema_version": 1, "rows": aggregate_results(all_common)},
+    )
     write_json(common_dir / "coverage.json", _coverage(all_common))
     write_jsonl(common_dir / "layout_box_inventory.jsonl", inventory)
     packet_summary = build_packets(manifest, trace_outputs, run_dir)
@@ -134,7 +139,9 @@ def prepare(manifest: dict[str, Any], run_dir: Path) -> dict[str, Any]:
         "run_id": manifest["run_id"],
         "arm": arm,
         "documents": len(manifest["documents"]),
-        "target_pages": sum(int(value["target_pages"]) for value in manifest["documents"]),
+        "target_pages": sum(
+            int(value["target_pages"]) for value in manifest["documents"]
+        ),
         "common_atomic_results": len(all_common),
         "strict_layout_pages": len(inventory),
         "baseline_documents": baseline_manifest["ready_documents"],

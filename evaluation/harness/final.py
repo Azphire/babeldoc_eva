@@ -19,7 +19,9 @@ from . import write_jsonl
 from .baseline_seam_mqm import PAIRED_METRICS
 from .baseline_seam_mqm import aggregate as aggregate_baseline_same_seams
 from .manifest import repo_root
+from .manifest import run_label
 from .mqm_report import write_mqm_reports
+from .t5_report import write_t5_reports
 
 FORMAL_COMPARISON_EXCLUDED_METRICS = frozenset(
     {
@@ -62,7 +64,9 @@ AUTOMATED_MQM_REPORT_METRICS = (
 )
 
 
-def _write_csv(path: Path, rows: list[dict[str, Any]], fields: Iterable[str] | None = None) -> None:
+def _write_csv(
+    path: Path, rows: list[dict[str, Any]], fields: Iterable[str] | None = None
+) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     fieldnames = list(fields or (list(rows[0]) if rows else ["metric_id", "value"]))
     with path.open("w", encoding="utf-8", newline="") as handle:
@@ -103,7 +107,13 @@ def _automated_atomic(run_dir: Path, arm: str) -> list[dict[str, Any]]:
         for key in ("adequacy", "fluency", "coherence", "penalty"):
             rows.append(
                 atomic_result(
-                    f"automated_mqm.{key}", arm, document_id, item_id, "SCORED", item[key], evidence=evidence
+                    f"automated_mqm.{key}",
+                    arm,
+                    document_id,
+                    item_id,
+                    "SCORED",
+                    item[key],
+                    evidence=evidence,
                 )
             )
         for key in ("omission", "duplication", "boundary_break"):
@@ -119,6 +129,22 @@ def _automated_atomic(run_dir: Path, arm: str) -> list[dict[str, Any]]:
                     evidence={**evidence, "numerator": value, "denominator": 1},
                 )
             )
+    manifest = read_json(run_dir / "input_manifest.json")
+    for document in manifest.get("documents", []):
+        chain = document.get("trace_expectations", {}).get("chain", {})
+        if int(chain.get("chains", 0)) != 0:
+            continue
+        rows.append(
+            atomic_result(
+                "automated_mqm.runtime",
+                arm,
+                str(document["sample_id"]),
+                "document",
+                "N_A_NO_CHAIN",
+                reason="document has no joint_success chain",
+                evidence={"chains": 0, "members": 0},
+            )
+        )
     return rows
 
 
@@ -132,23 +158,30 @@ def _document_means(records: list[dict[str, Any]]) -> dict[tuple[str, str], floa
     }
 
 
-def build_comparison(run_dir: Path, common: list[dict[str, Any]]) -> list[dict[str, Any]]:
+def build_comparison(
+    run_dir: Path, common: list[dict[str, Any]]
+) -> list[dict[str, Any]]:
     root = repo_root(run_dir)
     manifest = read_json(run_dir / "input_manifest.json")
-    arm_key = "project_T4" if manifest.get("profile") == "project_t4" else "project_T3"
-    delta_key = "delta_T4_minus_baseline" if arm_key == "project_T4" else "delta_T3_minus_baseline"
+    arm_key = str(manifest["arm_id"])
+    delta_key = f"delta_{run_label(manifest)}_minus_baseline"
     value_key = f"{arm_key}_value"
     comparability = {
         str(value["sample_id"]): value
         for value in read_json(run_dir / "source_comparability.json")["documents"]
     }
-    baseline_layout = read_jsonl(run_dir / "baseline_refresh/layout_reference_free_items.jsonl")
+    baseline_layout = read_jsonl(
+        run_dir / "baseline_refresh/layout_reference_free_items.jsonl"
+    )
     arm_means = _document_means(common)
     baseline_means = _document_means(baseline_layout)
     rows: list[dict[str, Any]] = []
     for document_id, gate in comparability.items():
         comparable = str(gate.get("status", "")).startswith("COMPARABLE")
-        for metric_id in ("layout.reference_free_overlap", "layout.reference_free_alignment"):
+        for metric_id in (
+            "layout.reference_free_overlap",
+            "layout.reference_free_alignment",
+        ):
             baseline_value = baseline_means.get((document_id, metric_id))
             arm_value = arm_means.get((document_id, metric_id))
             rows.append(
@@ -157,10 +190,18 @@ def build_comparison(run_dir: Path, common: list[dict[str, Any]]) -> list[dict[s
                     "metric_id": metric_id,
                     "comparison_type": "STRICT_TARGET_ONLY_REFERENCE_FREE",
                     "source_identity_status": gate.get("status"),
-                    "status": "PAIRED" if comparable and baseline_value is not None and arm_value is not None else "NOT_COMPARABLE_SOURCE_IDENTITY",
+                    "status": "PAIRED"
+                    if comparable
+                    and baseline_value is not None
+                    and arm_value is not None
+                    else "NOT_COMPARABLE_SOURCE_IDENTITY",
                     "baseline_value": baseline_value,
                     value_key: arm_value,
-                    delta_key: arm_value - baseline_value if comparable and baseline_value is not None and arm_value is not None else None,
+                    delta_key: arm_value - baseline_value
+                    if comparable
+                    and baseline_value is not None
+                    and arm_value is not None
+                    else None,
                     "lower_is_better": True,
                 }
             )
@@ -200,8 +241,15 @@ def build_comparison(run_dir: Path, common: list[dict[str, Any]]) -> list[dict[s
         comparison_dir / "paired_descriptive.csv",
         rows,
         (
-            "document_id", "metric_id", "comparison_type", "source_identity_status", "status",
-            "baseline_value", value_key, delta_key, "lower_is_better",
+            "document_id",
+            "metric_id",
+            "comparison_type",
+            "source_identity_status",
+            "status",
+            "baseline_value",
+            value_key,
+            delta_key,
+            "lower_is_better",
         ),
     )
     return rows
@@ -222,7 +270,9 @@ def _metric_table(aggregates: list[dict[str, Any]], metric_ids: list[str]) -> st
         if value["level"] == "document" and value["metric_id"] in metric_ids
     ]
     lines = ["| 文档 | 指标 | 值 | coverage |", "|---|---|---:|---:|"]
-    for row in sorted(rows, key=lambda value: (value["document_id"], value["metric_id"])):
+    for row in sorted(
+        rows, key=lambda value: (value["document_id"], value["metric_id"])
+    ):
         lines.append(
             f"| {row['document_id']} | {row['metric_id']} | {_fmt(row['value'])} | {_fmt(row['coverage'])} |"
         )
@@ -273,8 +323,7 @@ def _automated_mqm_table(aggregates: list[dict[str, Any]]) -> str:
         if value["level"] == "document" and value["metric_id"] in metric_ids
     ]
     index = {
-        (str(value["document_id"]), str(value["metric_id"])): value
-        for value in rows
+        (str(value["document_id"]), str(value["metric_id"])): value for value in rows
     }
     document_ids = sorted({str(value["document_id"]) for value in rows})
     lines = [
@@ -327,8 +376,7 @@ def _baseline_same_seam_tables(run_dir: Path) -> tuple[str, str, str, str]:
         standalone_lines.append(
             f"| {group['document_id']} | {group['chains']} | "
             + " | ".join(
-                _fmt(metrics[name]["baseline_mean"])
-                for name, _ in PAIRED_METRICS
+                _fmt(metrics[name]["baseline_mean"]) for name, _ in PAIRED_METRICS
             )
             + " | 1.000000 |"
         )
@@ -384,7 +432,9 @@ def _all_document_metrics(aggregates: list[dict[str, Any]]) -> str:
         "| 文档 | 指标 | 状态 | 值 | coverage |",
         "|---|---|---|---:|---:|",
     ]
-    for row in sorted(rows, key=lambda value: (value["document_id"], value["metric_id"])):
+    for row in sorted(
+        rows, key=lambda value: (value["document_id"], value["metric_id"])
+    ):
         lines.append(
             f"| {row['document_id']} | {row['metric_id']} | {row.get('status')} | "
             f"{_fmt(row.get('value'))} | {_fmt(row.get('coverage'))} |"
@@ -412,10 +462,13 @@ def _report_t4(
         f"`{value['source_sha256']}` | `{value['target_sha256']}` | `{value['decisions_sha256']}` |"
         for value in manifest["documents"]
     )
-    excluded = "\n".join(
-        f"- {value['sample_id']}: {value['status']}（{value['reason']}）"
-        for value in manifest.get("excluded_documents", [])
-    ) or "- none"
+    excluded = (
+        "\n".join(
+            f"- {value['sample_id']}: {value['status']}（{value['reason']}）"
+            for value in manifest.get("excluded_documents", [])
+        )
+        or "- none"
+    )
     chain_lines = "\n".join(
         f"- {value['document_id']}: chains={value.get('chains')}，members={value.get('members')}，"
         f"completeness={_fmt(value.get('rates', {}).get('completeness'))}，"
@@ -432,7 +485,9 @@ def _report_t4(
             f"| {row['document_id']} | {row['metric_id']} | {_fmt(row['baseline_value'])} | "
             f"{_fmt(row['project_T4_value'])} | {_fmt(row['delta_T4_minus_baseline'])} |"
         )
-    baseline_table, paired_table, mapping_table, conclusion = _baseline_same_seam_tables(run_dir)
+    baseline_table, paired_table, mapping_table, conclusion = (
+        _baseline_same_seam_tables(run_dir)
+    )
     trace_lines = []
     for title, name in (
         ("ArticleIR", "article_ir_metrics.json"),
@@ -446,7 +501,9 @@ def _report_t4(
         docs = _trace_docs(run_dir, name)
         trace_lines.append(
             f"- {title}: "
-            + "; ".join(f"{value.get('document_id')}={value.get('status')}" for value in docs)
+            + "; ".join(
+                f"{value.get('document_id')}={value.get('status')}" for value in docs
+            )
         )
     terminal = Counter(
         str(value["terminal_status"])
@@ -461,7 +518,7 @@ def _report_t4(
 
 ## 1. 范围、身份与可复现配置
 
-本次按用户批准的范围评价 3 份具有实际 `joint_success` 连续链的完成译文；未重新翻译。输入目录共发现 {manifest.get('discovered_documents')} 份文档，以下两份无链语料显式排除：
+本次按用户批准的范围评价 3 份具有实际 `joint_success` 连续链的完成译文；未重新翻译。输入目录共发现 {manifest.get("discovered_documents")} 份文档，以下两份无链语料显式排除：
 
 {excluded}
 
@@ -469,15 +526,15 @@ def _report_t4(
 |---|---|---:|---|---|---|
 {identities}
 
-- prompt v2 SHA-256：`{provenance['prompt_sha256']}`
-- selected model：`{provenance['model']}`
-- model parameters：`{provenance['parameters']}`
+- prompt v2 SHA-256：`{provenance["prompt_sha256"]}`
+- selected model：`{provenance["model"]}`
+- model parameters：`{provenance["parameters"]}`
 - T4/baseline provenance 完全相同：{same_provenance}
 - chains (C)：{chain_count}
 - members (M)：{member_count}
-- T4 scoring coverage：{terminal.get('SCORED', 0)}/{chain_count}
-- baseline mapping coverage：{baseline_summary['mapping']['mapped_members']}/{member_count}
-- baseline scoring coverage：{baseline_terminal.get('SCORED', 0)}/{chain_count}
+- T4 scoring coverage：{terminal.get("SCORED", 0)}/{chain_count}
+- baseline mapping coverage：{baseline_summary["mapping"]["mapped_members"]}/{member_count}
+- baseline scoring coverage：{baseline_terminal.get("SCORED", 0)}/{chain_count}
 
 ## 2. 连续链与 source handling
 
@@ -521,7 +578,7 @@ def _report_t4(
 
 ## 9. Agent proxy
 
-该部分为 `AGENT_PROXY`。tasks={agreement.get('task_count')}，review_failed={agreement.get('review_failed')}；A/B 独立结果及仅分歧项 C 的聚合见 `agent_proxy/agreement.json` 与 `agent_proxy/adjudicated.jsonl`。
+该部分为 `AGENT_PROXY`。tasks={agreement.get("task_count")}，review_failed={agreement.get("review_failed")}；A/B 独立结果及仅分歧项 C 的聚合见 `agent_proxy/agreement.json` 与 `agent_proxy/adjudicated.jsonl`。
 
 ## 10. coverage、typed N/A 与限制
 
@@ -562,7 +619,11 @@ def _report(
         )
     baseline_manifest = read_json(run_dir / "baseline_layout_manifest.json")
     comparability = read_json(run_dir / "source_comparability.json")["documents"]
-    automated = read_jsonl(run_dir / "automated_judge/item_results.jsonl") if (run_dir / "automated_judge/item_results.jsonl").is_file() else []
+    automated = (
+        read_jsonl(run_dir / "automated_judge/item_results.jsonl")
+        if (run_dir / "automated_judge/item_results.jsonl").is_file()
+        else []
+    )
     automatic_counts = Counter(str(value["terminal_status"]) for value in automated)
     agreement = read_json(run_dir / "agent_proxy/agreement.json")
     articles = _trace_docs(run_dir, "article_ir_metrics.json")
@@ -582,10 +643,20 @@ def _report(
     )
     trace_lines = []
     for group, docs in (
-        ("ArticleIR", articles), ("分类", classifications), ("连续链", chains),
-        ("术语决定", decisions), ("排版", typography), ("Drop-cap", dropcaps), ("Repair", repairs),
+        ("ArticleIR", articles),
+        ("分类", classifications),
+        ("连续链", chains),
+        ("术语决定", decisions),
+        ("排版", typography),
+        ("Drop-cap", dropcaps),
+        ("Repair", repairs),
     ):
-        trace_lines.append(f"- {group}: " + "; ".join(f"{value.get('document_id')}={value.get('status')}" for value in docs))
+        trace_lines.append(
+            f"- {group}: "
+            + "; ".join(
+                f"{value.get('document_id')}={value.get('status')}" for value in docs
+            )
+        )
     repair_lines = "\n".join(
         f"- {value['document_id']}: before={value.get('before', {}).get('total')}，after={value.get('after', {}).get('total')}，accepted={value.get('actions', {}).get('accepted')}，termination={value.get('termination_reason')}；{value.get('conclusion')}。"
         for value in repairs
@@ -599,10 +670,17 @@ def _report(
         for value in decisions
     )
     paired = [value for value in comparison if value["status"] == "PAIRED"]
-    paired_lines = ["| 文档 | 指标 | baseline | T3 | Δ |", "|---|---|---:|---:|---:|"]
+    arm_label = run_label(manifest)
+    arm_value_key = f"{manifest['arm_id']}_value"
+    delta_key = f"delta_{arm_label}_minus_baseline"
+    paired_lines = [
+        f"| 文档 | 指标 | baseline | {arm_label} | Δ |",
+        "|---|---|---:|---:|---:|",
+    ]
     for row in paired:
         paired_lines.append(
-            f"| {row['document_id']} | {row['metric_id']} | {_fmt(row['baseline_value'])} | {_fmt(row['project_T3_value'])} | {_fmt(row['delta_T3_minus_baseline'])} |"
+            f"| {row['document_id']} | {row['metric_id']} | {_fmt(row['baseline_value'])} | "
+            f"{_fmt(row[arm_value_key])} | {_fmt(row[delta_key])} |"
         )
     failure_counts = Counter(str(value.get("status")) for value in failures)
     role = agreement.get("element_role", {})
@@ -620,11 +698,11 @@ def _report(
         f"{value['sample_id']} status={value.get('run_status', {}).get('status')}, translation_performed={value.get('run_status', {}).get('translation_performed')}"
         for value in manifest["documents"]
     )
-    return f"""# {manifest['run_id']} 翻译结果测评报告
+    return f"""# {manifest["run_id"]} 翻译结果测评报告
 
 ## 1. 运行与输入身份
 
-本次 standalone 主评价覆盖 2 个文档、{sum(int(value['target_pages']) for value in manifest['documents'])} 个目标页；没有重新翻译。仅每个 sample 根目录的 `*.no_watermark.zh.mono.pdf` 被认作最终译文，临时 subset PDF 未进入结果。
+本次 standalone 主评价覆盖 2 个文档、{sum(int(value["target_pages"]) for value in manifest["documents"])} 个目标页；没有重新翻译。仅每个 sample 根目录的 `*.no_watermark.zh.mono.pdf` 被认作最终译文，临时 subset PDF 未进入结果。
 
 | sample | 页数 | source SHA-256 | target SHA-256 | 本地身份 |
 |---|---:|---|---|---|
@@ -640,17 +718,17 @@ PDF 守恒、文本层、固定资产、缺陷、术语 occurrence/strict/LTCR�
 
 正式新指标为 `layout.reference_free_overlap` 与 `layout.reference_free_alignment`。Overlap 对每个元素累加其相对自身面积的所有有向侵占，再只除以 N；旧 `directed_overlap_mean` 除以 N(N-1)。Alignment 对每个元素分别找六个同类轴的最近成本，再取六者最小值后除以 N；旧实现把六轴全部平均。公式没有改变；文本元素改由 PyMuPDF words 重建视觉行和 canonical 文本块，并与按既有规则去重的可见图像 occurrence 一同计分。旧 `layout.overlap/layout.alignment` 标为 `LEGACY_IMPLEMENTATION`，不进入正式比较。
 
-{_metric_table(aggregates, ['layout.reference_free_overlap', 'layout.reference_free_alignment', 'conservation.source_handling_coverage', 'conservation.page_count', 'conservation.page_dimensions', 'text_layer.searchable', 'text_layer.selectable', 'layout.fixed_image_iou', 'layout.fixed_asset_position'])}
+{_metric_table(aggregates, ["layout.reference_free_overlap", "layout.reference_free_alignment", "conservation.source_handling_coverage", "conservation.page_count", "conservation.page_dimensions", "text_layer.searchable", "text_layer.selectable", "layout.fixed_image_iou", "layout.fixed_asset_position"])}
 
 `conservation.source_handling_coverage` 使用 T3 coverage sidecar 的元素/连续链 universe，不与 E01 段落级 `source_to_translation` 做 paired delta。四类计数如下：
 
 {source_handling_table}
 
-reference-free 指标只评价目标页面自身的设计几何；source→target IoU/position 只评价不应移动的像素一致资产；reflowed text 不做 source 几何 IoU。上游严格补算覆盖 {baseline_manifest.get('ready_documents')} 个成功文档，缺失 PDF={baseline_manifest.get('missing_documents')}。
+reference-free 指标只评价目标页面自身的设计几何；source→target IoU/position 只评价不应移动的像素一致资产；reflowed text 不做 source 几何 IoU。上游严格补算覆盖 {baseline_manifest.get("ready_documents")} 个成功文档，缺失 PDF={baseline_manifest.get("missing_documents")}。
 
 ### 3.1 PDF 对象级诊断信号
 
-{_metric_table(aggregates, ['defects.final_deterministic_census'])}
+{_metric_table(aggregates, ["defects.final_deterministic_census"])}
 
 `defects.final_deterministic_census` 是 PDF 对象级诊断器，会累计文本对象交叠、抽取顺序变化和文字覆盖图片。它只用于定位可疑页面，`diagnostic_only=true`，不进入正式 paired comparison 或可见缺陷排名；最终可见缺陷以已有 `agent_proxy.page_visual.*` 结果为准。
 
@@ -686,7 +764,7 @@ T3 standalone 自动 MQM 仍只评价当前 16 个实际连续链。baseline sam
 
 {baseline_same_seam_coverage}
 
-{_metric_table(aggregates, ['agent_proxy.seam.adequacy', 'agent_proxy.seam.fluency', 'agent_proxy.seam.coherence', 'agent_proxy.seam.omission', 'agent_proxy.seam.duplication', 'agent_proxy.seam.boundary_integrity', 'agent_proxy.seam.mqm', 'agent_proxy.seam.omission_rate', 'agent_proxy.seam.duplication_rate', 'agent_proxy.seam.boundary_break_rate'])}
+{_metric_table(aggregates, ["agent_proxy.seam.adequacy", "agent_proxy.seam.fluency", "agent_proxy.seam.coherence", "agent_proxy.seam.omission", "agent_proxy.seam.duplication", "agent_proxy.seam.boundary_integrity", "agent_proxy.seam.mqm", "agent_proxy.seam.omission_rate", "agent_proxy.seam.duplication_rate", "agent_proxy.seam.boundary_break_rate"])}
 
 ## 6. LTCR 与人工术语逐层遵从
 
@@ -698,21 +776,21 @@ T3 standalone 自动 MQM 仍只评价当前 16 个实际连续链。baseline sam
 
 {trace_table}
 
-元素 role 代理评审覆盖={_fmt(role.get('coverage'))}，macro-F1={_fmt(role.get('macro_f1'))}；per-role precision/recall/F1 见 `agent_proxy/agreement.json`。人工 page-kind 决定与无人工决定时的机器诊断分开处理。keep drop-cap 均按 human→candidate→apply→intent→render→final-visible 六层记录，最终可见层来自 A/B/C 代理。
+元素 role 代理评审覆盖={_fmt(role.get("coverage"))}，macro-F1={_fmt(role.get("macro_f1"))}；per-role precision/recall/F1 见 `agent_proxy/agreement.json`。人工 page-kind 决定与无人工决定时的机器诊断分开处理。keep drop-cap 均按 human→candidate→apply→intent→render→final-visible 六层记录，最终可见层来自 A/B/C 代理。
 
-{_metric_table(aggregates, ['agent_proxy.element_role.accuracy', 'agent_proxy.page_visual.layout_quality', 'agent_proxy.page_visual.abnormal_whitespace_rate', 'agent_proxy.page_visual.fragments_rate', 'agent_proxy.page_visual.overflow_rate', 'agent_proxy.page_visual.overlap_rate', 'agent_proxy.page_kind.compliance', 'agent_proxy.drop_cap.compliance', 'agent_proxy.typography_visual.compliance'])}
+{_metric_table(aggregates, ["agent_proxy.element_role.accuracy", "agent_proxy.page_visual.layout_quality", "agent_proxy.page_visual.abnormal_whitespace_rate", "agent_proxy.page_visual.fragments_rate", "agent_proxy.page_visual.overflow_rate", "agent_proxy.page_visual.overlap_rate", "agent_proxy.page_kind.compliance", "agent_proxy.drop_cap.compliance", "agent_proxy.typography_visual.compliance"])}
 
 ## 8. Detector / Repair 闭环
 
 {repair_lines}
 
-{_metric_table(aggregates, ['agent_proxy.repair_residual.visible_rate'])}
+{_metric_table(aggregates, ["agent_proxy.repair_residual.visible_rate"])}
 
 没有 accepted action 时，accepted-action effectiveness 合法记为 `N_A_NO_CASE`，不把正常终止写成修复成功；before/after 镜像且无 accepted action 时结论明确为“本轮没有产生修复改善”。
 
 ## 9. 自动评分、Agent 代理与一致性
 
-自动 MQM packets={len(automated)}，终态={dict(sorted(automatic_counts.items()))}。Agent tasks={agreement.get('task_count')}，family agreement 见 `agent_proxy/agreement.json`，substantive disagreement 全部交 Reviewer C。代理与自动分数互不提前暴露。
+自动 MQM packets={len(automated)}，终态={dict(sorted(automatic_counts.items()))}。Agent tasks={agreement.get("task_count")}，family agreement 见 `agent_proxy/agreement.json`，substantive disagreement 全部交 Reviewer C。代理与自动分数互不提前暴露。
 
 ## 10. N/A、数据失败、coverage 与限制
 
@@ -754,7 +832,7 @@ def finalize(run_dir: Path) -> dict[str, Any]:
         grouped[(str(row["document_id"]), str(row["metric_id"]))].append(row)
     for (document_id, metric_id), values in sorted(grouped.items()):
         counts = Counter(str(value["status"]) for value in values)
-        eligible = sum(value["status"] != "N_A_NO_CASE" for value in values)
+        eligible = sum(not str(value["status"]).startswith("N_A_") for value in values)
         scored = counts.get("SCORED", 0)
         coverage_rows.append(
             {
@@ -767,28 +845,41 @@ def finalize(run_dir: Path) -> dict[str, Any]:
                 "SCORED": counts.get("SCORED", 0),
                 "N_A_UNSUPPORTED": counts.get("N_A_UNSUPPORTED", 0),
                 "N_A_NO_CASE": counts.get("N_A_NO_CASE", 0),
+                "N_A_NO_CHAIN": counts.get("N_A_NO_CHAIN", 0),
                 "NOT_EVALUABLE": counts.get("NOT_EVALUABLE", 0),
                 "RUNTIME_FAILED": counts.get("RUNTIME_FAILED", 0),
             }
         )
     _write_csv(run_dir / "final/coverage_and_failures.csv", coverage_rows)
-    comparison = build_comparison(run_dir, common)
+    comparison = (
+        []
+        if manifest.get("profile") == "project_t5"
+        else build_comparison(run_dir, common)
+    )
     baseline_same_seam = None
     if (run_dir / "baseline_same_seams/item_results.jsonl").is_file():
         baseline_same_seam = aggregate_baseline_same_seams(run_dir)
     mqm_reports = (
         write_mqm_reports(run_dir)
-        if manifest.get("profile") == "project_t4"
+        if manifest.get("profile") in {"project_t4", "project_t5"}
         else None
     )
     failures = [row for row in ledger if row["status"] != "SCORED"]
-    report = (
-        _report_t4(run_dir, manifest, aggregates, comparison, failures)
-        if manifest.get("profile") == "project_t4"
-        else _report(run_dir, manifest, aggregates, comparison, failures)
+    t5_reports = None
+    if manifest.get("profile") == "project_t5":
+        t5_reports = write_t5_reports(run_dir, ledger)
+    else:
+        report = (
+            _report_t4(run_dir, manifest, aggregates, comparison, failures)
+            if manifest.get("profile") == "project_t4"
+            else _report(run_dir, manifest, aggregates, comparison, failures)
+        )
+        (run_dir / "final/evaluation_report.md").write_text(report, encoding="utf-8")
+    auto_rows = (
+        read_jsonl(run_dir / "automated_judge/item_results.jsonl")
+        if (run_dir / "automated_judge/item_results.jsonl").is_file()
+        else []
     )
-    (run_dir / "final/evaluation_report.md").write_text(report, encoding="utf-8")
-    auto_rows = read_jsonl(run_dir / "automated_judge/item_results.jsonl") if (run_dir / "automated_judge/item_results.jsonl").is_file() else []
     agreement = read_json(run_dir / "agent_proxy/agreement.json")
     data_failures = [
         {
@@ -797,7 +888,8 @@ def finalize(run_dir: Path) -> dict[str, Any]:
             "detail": value.get("run_status"),
         }
         for value in manifest["documents"]
-        if value.get("run_status", {}).get("status") != "complete" or value.get("run_status", {}).get("translation_performed") is not True
+        if value.get("run_status", {}).get("status") != "complete"
+        or value.get("run_status", {}).get("translation_performed") is not True
     ]
     data_failures.extend(
         {
@@ -824,12 +916,23 @@ def finalize(run_dir: Path) -> dict[str, Any]:
         ],
         "ledger_rows": len(ledger),
         "automated_packets": len(auto_rows),
-        "automated_terminal_status_counts": dict(sorted(Counter(value["terminal_status"] for value in auto_rows).items())),
-        "automated_started_calls": sum(value.get("request_id") is not None or value.get("terminal_status") in {"SCORED", "INVALID_RESPONSE", "REQUEST_FAILED", "SUBMISSION_AMBIGUOUS"} for value in auto_rows),
+        "automated_terminal_status_counts": dict(
+            sorted(Counter(value["terminal_status"] for value in auto_rows).items())
+        ),
+        "automated_started_calls": sum(
+            value.get("request_id") is not None
+            or value.get("terminal_status")
+            in {"SCORED", "INVALID_RESPONSE", "REQUEST_FAILED", "SUBMISSION_AMBIGUOUS"}
+            for value in auto_rows
+        ),
         "baseline_same_seam": baseline_same_seam,
         "mqm_reports": mqm_reports,
+        "t5_reports": t5_reports,
         "reviewer_tasks": agreement.get("task_count"),
-        "reviewer_disagreements": sum(value.get("substantive_disagreements", 0) for value in agreement.get("families", {}).values()),
+        "reviewer_disagreements": sum(
+            value.get("substantive_disagreements", 0)
+            for value in agreement.get("families", {}).values()
+        ),
         "review_failed": agreement.get("review_failed"),
         "data_failures": data_failures,
         "non_scored_rows": len(failures),
@@ -844,20 +947,20 @@ def finalize(run_dir: Path) -> dict[str, Any]:
             (
                 f"python -B -m evaluation.harness.cli prepare --profile {manifest['profile']} "
                 f"--input {manifest['protected_input_root']} --run-id {manifest['run_id']} --out {run_ref}"
-                if manifest.get("profile") in {"project_t3", "project_t4"}
+                if manifest.get("profile") in {"project_t3", "project_t4", "project_t5"}
                 else f"python -B -m evaluation.harness.cli prepare --manifest <manifest.json> --out {run_ref}"
             ),
             (
                 f"python -B -m evaluation.harness.cli automated-mqm --run {run_ref} --prompt-version v2 "
                 f"--model-selection evaluation/runs/mqm_v2_calibration/model_selection.json"
-                if manifest.get("profile") == "project_t4"
+                if manifest.get("profile") in {"project_t4", "project_t5"}
                 else f"python -B -m evaluation.harness.cli automated-mqm --run {run_ref} --model gpt-4o --rerun-incomplete"
             ),
             f"python -B -m evaluation.harness.cli baseline-seam-mqm-prepare --run {run_ref} --baseline-manifest .runtime/e01/translation/run_manifest.json",
             (
                 f"python -B -m evaluation.harness.cli baseline-seam-mqm-run --run {run_ref} --prompt-version v2 "
                 f"--model-selection evaluation/runs/mqm_v2_calibration/model_selection.json"
-                if manifest.get("profile") == "project_t4"
+                if manifest.get("profile") in {"project_t4", "project_t5"}
                 else f"python -B -m evaluation.harness.cli baseline-seam-mqm-run --run {run_ref} --model gpt-4o --rerun-incomplete"
             ),
             f"python -B -m evaluation.harness.cli finalize --run {run_ref}",

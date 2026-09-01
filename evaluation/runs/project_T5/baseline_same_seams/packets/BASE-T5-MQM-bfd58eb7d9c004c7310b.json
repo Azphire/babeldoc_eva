@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T5-MQM-bfd58eb7d9c004c7310b",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "For most of human history, interna- tion al law treated such biological resources as the “common heritage of humankind”, meaning that anyone could obtain and use them without needing to obtain permission or to share benefits"
+    },
+    {
+      "role": "member_2",
+      "text": "with resource providers. However, with new developments in the science of genetics starting in the mid-twentieth century, products based on or derived from biodiversity came to be understood as “genetic resources”. This corresponded with new ways of assigning value to the components of biodiversity based on potential, rather than only actual uses."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "在人类历史的大部分时间里，国际法将此类生物资源视为“人类共同遗产”，这意味着任何人都可以获取和使用它们，而无需获得许可或分享利益。"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "与资源提供者合作。然而，随着二十世纪中期遗传学科学的新发展，基于或衍生自生物多样性的产品被理解为“遗传资源”。这与基于潜在用途而非仅实际用途为生物多样性成分赋予价值的新方式相对应。"
+    }
+  ]
+}

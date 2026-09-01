@@ -1,0 +1,35 @@
+{
+  "items": [
+    {
+      "packet_id": "PROJECT-T5-BASEL-PGE-da005e23e381207a64d4",
+      "rationale": "The final remains legible in parts but has conspicuous fragmentation/spacing loss and visible composition defects.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "PROJECT-T5-BASEL-PGE-d44f2729d5405fd58cef",
+      "rationale": "The content is readable, but the final leaves an unusually large unused lower area relative to the source.",
+      "resolution": "adopt_A"
+    },
+    {
+      "answer": {
+        "defects": {
+          "abnormal_whitespace": false,
+          "fragments": true,
+          "overflow": false,
+          "overlap": false
+        },
+        "layout_quality": 3,
+        "packet_id": "ADJUDICATION-b6c984350a193bf19558e345",
+        "rationale": "The final is readable but contains visibly merged or stray text fragments; no clear overflow or text overlap is present.",
+        "status": "SCORED"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-6f695723bfbaf3830377",
+      "rationale": "The final is readable but contains visibly merged or stray text fragments; no clear overflow or text overlap is present.",
+      "resolution": "new_resolution"
+    }
+  ],
+  "locked": true,
+  "review_type": "AGENT_PROXY",
+  "reviewer_role": "C",
+  "schema_version": 1
+}

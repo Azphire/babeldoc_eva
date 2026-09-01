@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "page",
+  "family": "positive_seam_mqm",
+  "packet_id": "T5-MQM-6504bf765b23ff715b5c",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "“‘核安保综合支助计划’的价值 得到了许多国家的认可,无论它们只 是刚刚起步建立适当的核安保立法框 架,还是已经运行核电厂几十年。” 国际原子能机构核安保官员Zéphirin"
+    },
+    {
+      "role": "member_2",
+      "text": "Ouédraogo说。迄今为止,已有114 个 国家起草、定稿或批准了“核安保综 合支助计划”。其中,84个国家已正式 核准“核安保综合支助计划”并已将 其付诸实施。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "The value of the \"Integrated Nuclear Security Support Plan\" has been recognized by many countries, whether they are just beginning to establish an "
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "appropriate legislative framework for nuclear security or have been operating nuclear power plants for decades,\" said Zéphirin Ouédraogo, a nuclear security official from the International Atomic Energy Agency. To date, 114 countries have drafted, finalized, or approved the \"Integrated Nuclear Security Support Plan.\" Among them, 84 countries have officially endorsed the plan and have put it into practice."
+    }
+  ]
+}

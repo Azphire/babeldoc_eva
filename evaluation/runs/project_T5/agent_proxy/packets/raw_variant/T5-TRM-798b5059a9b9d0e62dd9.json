@@ -1,0 +1,13 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T5-TRM-798b5059a9b9d0e62dd9",
+  "prescribed_translation": "Ronald Lee",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_term": "罗纳德·李",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "<style id='1'>7 The Costs of Aging</style> As the population ages, GDP growth in wealthy countries slows, the costs of supporting the elderly rise, and government budgets feel increased pressure <style id='3'>Ronald Lee, Andrew Mason</style>"
+  ],
+  "target_language": "en"
+}

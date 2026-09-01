@@ -1,0 +1,13 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T5-TRM-e731d91d293c717892d9",
+  "prescribed_translation": "Nicholas Crafts",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_term": "尼古拉斯·克拉夫茨",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "Nicholas Crafts"
+  ],
+  "target_language": "en"
+}

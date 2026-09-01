@@ -1,0 +1,20 @@
+{
+  "allowed_roles": [
+    "body",
+    "byline",
+    "caption",
+    "other_display",
+    "pull_quote",
+    "title"
+  ],
+  "bbox": [
+    52.047399999999996,
+    114.13200000000028,
+    183.9995,
+    161.69700000000026
+  ],
+  "family": "element_role",
+  "packet_id": "T5-ROL-e6f93fbd8bbbf7ea5cbe",
+  "schema_version": 1,
+  "source_language": "en"
+}

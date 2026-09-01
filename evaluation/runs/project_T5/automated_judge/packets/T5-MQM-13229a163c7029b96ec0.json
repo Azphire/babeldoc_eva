@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "T5-MQM-13229a163c7029b96ec0",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "然 而, 生 物 探 索 也 因“ 搭 便 车 ” 受到了批评,被指责无偿利用了土著 人民和其他当地族群的知识成果。当 土著知识在科学调研、产品开发或商"
+    },
+    {
+      "role": "member_2",
+      "text": "业化过程中未能获得充分认可,且知 识使用者未与祖传知识持有者合理分 享惠益时,这种行为便可被称为“生 物剽窃”。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "However, biological exploration has also faced criticism for \"free-riding,\" being accused of unilaterally exploiting the knowledge contributions of "
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "indigenous peoples and other local groups. When indigenous knowledge is not adequately recognized in scientific research, product development, or commercialization processes, and when knowledge users do not reasonably share benefits with the holders of ancestral knowledge, such behavior can be termed \"biological plagiarism.\""
+    }
+  ]
+}

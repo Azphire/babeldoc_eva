@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "page",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T5-MQM-17b62d7bae653766563c",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "各国利用这些系统和措施来防止、探知和应对核材料或其他放射性物质的恶 意使用的威胁。它们涵盖的范围从立法和法规到威胁和风险评估,从实物保护到"
+    },
+    {
+      "role": "member_2",
+      "text": "核安保文化。这些系统和措施是一个国家的国家核安保制度的重要组成 部分,在确保和平利用核科学技术的可持续性方面发挥着重要作用。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "Countries use these systems and measures to prevent, detect, and respond to threats of malicious use of nuclear materials or other radioactive substances. They range from legislation and regulations to threat and risk assessments, from physical protection to"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "nuclear security culture. These systems and measures are crucial components of a country's national nuclear security regime, playing an important role in ensuring the sustainability of the peaceful use of nuclear science and technology."
+    }
+  ]
+}

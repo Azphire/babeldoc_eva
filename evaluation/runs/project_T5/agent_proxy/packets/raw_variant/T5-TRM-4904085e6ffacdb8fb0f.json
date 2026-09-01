@@ -1,0 +1,13 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T5-TRM-4904085e6ffacdb8fb0f",
+  "prescribed_translation": "Ruud de Mooij",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_term": "鲁德·德穆伊",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "Ruud de Mooij"
+  ],
+  "target_language": "en"
+}

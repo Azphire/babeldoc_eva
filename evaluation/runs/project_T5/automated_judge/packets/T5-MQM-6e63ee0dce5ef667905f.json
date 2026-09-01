@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "T5-MQM-6e63ee0dce5ef667905f",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "Shifting to the mechanisms of state control, Benjamin Claude Brower’s essay on “name regulation” in Algeria stands out for its chilling analysis of the quieter mechanisms of imperial pow- er. The forced simplification of Muslim"
+    },
+    {
+      "role": "member_2",
+      "text": "names—stripped of familial, tribal and spiritual meaning—appears at first as administrative routine, but Brower re- veals it as identity erasure. The histo- rian contends that colonization begins not with gunfire but the filing cabinet, showing how the archive wounds long after violence subsides, reshaping lives across generations."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "转向国家控制机制，本杰明·克劳德·布劳尔关于阿尔及利亚“姓名管理”的论文因其对帝国权力更隐秘机制的冷酷分析而脱颖而出。穆斯林姓名的强制简"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "化——剥夺了家庭、部落和精神意义——乍看之下似乎只是行政常规，但布劳尔揭示这实际上是身份的抹消。这位历史学家认为，殖民化的开始并非枪火，而是文件柜，展示了档案如何在暴力平息后仍然造成伤害，重塑跨代的生活。"
+    }
+  ]
+}

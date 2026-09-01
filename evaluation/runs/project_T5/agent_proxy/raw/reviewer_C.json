@@ -1,0 +1,2232 @@
+{
+  "items": [
+    {
+      "packet_id": "T5-DCP-eee38ef61a36e5b4ef6a",
+      "rationale": "The final preserves a clear embedded initial spanning about two lines without overlap, displacement, or duplication.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-e713119f1e369dfb0ed0",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-77c07c84ca6475abf7a2",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-0fcbb10f437bb27e1465",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-03ff9aba388a9c55f8b8cf12",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-80517072ceb8483d0fad",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-045693ae22c6f399d4684434",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-ad3bc806981707d2c9e3",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-7b61cd22b4895a077ef0",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-7409606ad4f96d4f0e5a",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-6071b5a394f4530fd983",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-94c2ac195d16875c05e1",
+      "rationale": "The marked short credit/name is positioned with the article heading rather than body prose.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-0b8688dfe0eeba68ac2a",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-e4c2b53a8b6fcb3917c7",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-c7eab59a2d5c59d038ae",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-bd6e175a1a8f2a53c79e",
+      "rationale": "The marked content is continuous prose aligned with the main text column.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-e0160568cb4b8384e31b",
+      "rationale": "The marked content is continuous prose aligned with the main text column.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-f6b92e1d72bc23c30b6d",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-0f1948e3fe9eb05c2b400a3c",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-329c1ceff54b8622b37c",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-1206a6836336d438c428",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-675e2a45d87fbb41ca51",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-1365a37435d05eb79e8fae98",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-970ad3de605f7de00da9",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-157e71ae57f865ea97f7acb7",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-9d8e35d476239cc266b6",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-162c8b5d5fa1e67a013d0319",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-14b4cc9d69a5097fc4a0",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-15b5a13009ddce531a8d",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-f12b1d9a6ad0ff3662bc",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-bd0f749680e33620d18b",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-91518b77203807eb408c",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-210bcc0d37edfb91653d",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-1c630bc3abd281222bd57d04",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-98e773d997938f675b05",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-637ec59125eb6df823ce",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-ebb5a69ed460bcd48abc",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-1ed638787bd0026bf408a6e8",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-f25937c53b52586bd929",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-1fe8ef70981cdbdf0201f818",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-db0eb25da331d05b9f5e",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-2c568888080c51bc700f",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-217d12f0eb1623ae5f15dae0",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-3fc67fa564386fa7c845",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-46c071ae0b560d1baf57",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-6a00ccddefd89b423bb2",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-c299732abdd1b72c0fb2",
+      "rationale": "The highlight labels or credits an adjacent image or figure.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-e8b5bdd780079ec07d73",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-15c0d3a3e75f615699d1",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-93a449583c7f7910e88a",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-52040f0bfe4d08a8f83f",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-108aff958b57327f2b46",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-2b7445877030bb2104750ac3",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-4a54cef4269ad7484f09",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-2b9c1feea52b4d21848459a2",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-26d8c52e93d8498e2844",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "answer": {
+        "decision": "caption",
+        "packet_id": "ADJUDICATION-2bfdb15c6d84e4b2affd143f",
+        "rationale": "The highlighted text directly describes or credits the adjacent image and functions as a caption.",
+        "status": "SCORED"
+      },
+      "packet_id": "T5-ROL-4ea1d229fbe1745b4f8c",
+      "rationale": "The highlighted text directly describes or credits the adjacent image and functions as a caption.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-fc7be77c17ccc13288b8",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-3492ceb668e3ead9ddb4",
+      "rationale": "The highlight labels or credits an adjacent image or figure.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-67403c17198070c7313b",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-48ac827d939a3600db8a",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-2c6a9f1b463a8d2a7dc4",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-ea196acc8afc54fcdfbc",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-335e87a2003a781667efc1dd",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-ba3258b6bd628ddebccf",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "answer": {
+        "decision": "title",
+        "packet_id": "ADJUDICATION-33e17c862508a93331703228",
+        "rationale": "The highlighted text names the article or contents entry and functions as a title.",
+        "status": "SCORED"
+      },
+      "packet_id": "T5-ROL-e187e9a9b0d3b82a0c15",
+      "rationale": "The highlighted text names the article or contents entry and functions as a title.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-378d6d441fd8d125ec76",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-d84ae228b2a9c9ed1c7c",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-35111e245408dbf9a4a03a42",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-2d87d9fede8dafe92693",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-359744ec88d61e2eb9c87f1b",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-2429b9cf4d80ee5e3b5a",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-10ec312b687fab3c7a44",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-36351f551e54733337b0be4f",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-5955a3fbd990ae6fd9de",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-47c0f609bf0e06d31206",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-955f2158e0307df6e6d0",
+      "rationale": "The highlight labels or credits an adjacent image or figure.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-3413b8b1e0f5a95a348c",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-e9e2ca147ebd9cd4bad3",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-a755023ceb2b074ebe9e",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-a77c9ac810f500785e10",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-d64c4b43afc309db2379",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-4e8902e5acff674a989b",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-9831ed9955fb5ffb9a2f",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-35221deefea4282a17f7",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "answer": {
+        "decision": "body",
+        "packet_id": "ADJUDICATION-3f0272c6d9c7b3a0de7a65a5",
+        "rationale": "The highlighted text is continuous expository prose and functions as body text.",
+        "status": "SCORED"
+      },
+      "packet_id": "T5-ROL-f0a37287ba6371c22261",
+      "rationale": "The highlighted text is continuous expository prose and functions as body text.",
+      "resolution": "new_resolution"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-40891326aeab22ee2318c218",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-e7c30630aaa1cff1f39b",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-2e36a292e049dd4be3a8",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-d86d2456ceac8e5b5063",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-00b99260057464eaa0c6",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "answer": {
+        "decision": "body",
+        "packet_id": "ADJUDICATION-43e6a6416fe841fcb0196ff4",
+        "rationale": "The highlighted text is continuous expository prose and functions as body text.",
+        "status": "SCORED"
+      },
+      "packet_id": "T5-ROL-e7cb66d2f2c40442bada",
+      "rationale": "The highlighted text is continuous expository prose and functions as body text.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-e27de9de3688e46447af",
+      "rationale": "The marked small text is visually attached to adjacent imagery as a caption or credit.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-383d5be5c346e0688275",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-4845e503983956e2a302",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-3d681f67834ad0e79069",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-a52f529ebc2ba8ecfd7b",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "answer": {
+        "decision": "title",
+        "packet_id": "ADJUDICATION-45865a6262d4e4af998b97d3",
+        "rationale": "The highlighted text names the article or contents entry and functions as a title.",
+        "status": "SCORED"
+      },
+      "packet_id": "T5-ROL-79b8003a67ed5140b7d5",
+      "rationale": "The highlighted text names the article or contents entry and functions as a title.",
+      "resolution": "new_resolution"
+    },
+    {
+      "answer": {
+        "decision": "body",
+        "packet_id": "ADJUDICATION-45a28d7e8cca2c92f6551d00",
+        "rationale": "The highlighted text is continuous expository prose and functions as body text.",
+        "status": "SCORED"
+      },
+      "packet_id": "T5-ROL-d9bee5f02400887ee430",
+      "rationale": "The highlighted text is continuous expository prose and functions as body text.",
+      "resolution": "new_resolution"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-46f055ce531ed0e9340f2664",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-1abe04779c027e6167c7",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-b546c3db95a67ff37f21",
+      "rationale": "The marked content is continuous prose aligned with the main text column.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-d7b100a53fd263374305",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-617e66f3e015f1bac982",
+      "rationale": "The marked small text is visually attached to adjacent imagery as a caption or credit.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-b563db4f64a055c5e59c",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "answer": {
+        "decision": "byline",
+        "packet_id": "ADJUDICATION-4a1b003cbdba351702a7015f",
+        "rationale": "The highlighted text identifies the author and functions as a byline.",
+        "status": "SCORED"
+      },
+      "packet_id": "T5-ROL-a4f14b78ad5e0e8f8bc3",
+      "rationale": "The highlighted text identifies the author and functions as a byline.",
+      "resolution": "new_resolution"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-4b5619df9fea93a26de1f435",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-24b95cf5865b64036470",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-4faf25d5bf4256ff2bcd",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-641b9abe5c8e1345ec99",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-dd46b4ecb5b2cfcb5d5e",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-4f55d0e44923f40136b4895b",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-7069da636c999636b38c",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "answer": {
+        "decision": "title",
+        "packet_id": "ADJUDICATION-4f9c47644d8d48b61fcb764d",
+        "rationale": "The highlighted text names the article or contents entry and functions as a title.",
+        "status": "SCORED"
+      },
+      "packet_id": "T5-ROL-996e1b8227400e5c98a5",
+      "rationale": "The highlighted text names the article or contents entry and functions as a title.",
+      "resolution": "new_resolution"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-4fa7a6a219722bc1eb7cefbc",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-ec55ad2a9cc7d0bceb37",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-6578a82a6104feb45ea2",
+      "rationale": "The marked item is navigational, running, or decorative display text rather than article prose.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-5a8cca32266280035692",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-c22ce3c0f3410c8f87c9",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-76962884d14c73770450",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-3b673188ca24c1f82f62",
+      "rationale": "The highlight labels or credits an adjacent image or figure.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-98f127f9303d1d53f88c",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-2672541ccb12889ba306",
+      "rationale": "The marked content is continuous prose aligned with the main text column.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-2fa82363425ac525ebc4",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-d418d33edb6ae58dc9de",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "answer": {
+        "decision": "other_display",
+        "packet_id": "ADJUDICATION-5435f36f548ffac14e7e277f",
+        "rationale": "The highlighted text is publication, colophon, or display metadata rather than running prose.",
+        "status": "SCORED"
+      },
+      "packet_id": "T5-ROL-7e30a2f73048befb7605",
+      "rationale": "The highlighted text is publication, colophon, or display metadata rather than running prose.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-df661c3b2d7860a25e1f",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-893e2de15efaf7a83591",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-c41527ac248b9d11bf37",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-580c79cc5c6c672369319fae",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-f42ccdf35fa2755f1d1f",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-58c6d9e98a8ee1f09b482ce1",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-72f6445707f48aca70cb",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-63e9d1d3b9a8e75825a2",
+      "rationale": "The marked item is navigational, running, or decorative display text rather than article prose.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-56fd6b7aed7eff3b0cb0",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "answer": {
+        "decision": "title",
+        "packet_id": "ADJUDICATION-5b24f404c6d88a3afc4ac7fe",
+        "rationale": "The highlighted text names the article or contents entry and functions as a title.",
+        "status": "SCORED"
+      },
+      "packet_id": "T5-ROL-d86c8d639c9dd4822875",
+      "rationale": "The highlighted text names the article or contents entry and functions as a title.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-221c6c35d12af44cc8a6",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-ae1cd00cecda7275e710",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-9d76e00c97cec4dfca7a",
+      "rationale": "The marked content is continuous prose aligned with the main text column.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-ac529411266bc6436840",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-f9a4106b5dc55827264c",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-613962e75c4d98db2bf4a12e",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-3da1857d326aee00ef4a",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-6d126bd54149bb11df77",
+      "rationale": "The highlight is an enlarged callout quotation separated from body flow.",
+      "resolution": "adopt_B"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-61c6e19852715e40f2ade409",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-c311c05a342599e9e123",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-76dbe2c9d8f470fafafa",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-376ae2ed2835cc92911d",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-736829715daa6f8b48e0",
+      "rationale": "The marked item is navigational, running, or decorative display text rather than article prose.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-e249cba9382d848d5d5a",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-65565f2dec20b5bd377e",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-66d69b91f4e2ffb35f6fc9d0",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-879d298fcc0e9d2dc693",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-9f0274b339febce452d0",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-8912e2eb056b48e9d447",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-6880d39a0b6ec09c503f1331",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-92932ea83e99e2ec659d",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-2a837a6fff14516c1262",
+      "rationale": "The highlight is an enlarged callout quotation separated from body flow.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-048ca8428c26fbc66162",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-973f2ba90d00243c6f8b",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-6dbd494368ef7880f684aab1",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-f5dee378a635917041ef",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-6e92a0a5e4f100ef8c1e0ed2",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-11e7628877bc81d0169b",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-02eb307fa34f311f4aa7",
+      "rationale": "The highlighted name/credit sits in the author attribution position.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-4b69b4d443dc98164ef1",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-721296a80ab372278807901d",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-f488fe04a46346341e4e",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-559d0955309c0d5dbb5b",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-72cc4e08456d9b7b2947fd69",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-57d84cf6755cceb8888d",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "answer": {
+        "decision": "NOT_SCORABLE",
+        "packet_id": "ADJUDICATION-72f0b0e8203441d5eed45a9b",
+        "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+        "status": "NOT_SCORABLE"
+      },
+      "packet_id": "T5-ROL-48825e463f3838610303",
+      "rationale": "The highlighted box contains no legible semantic text; it marks whitespace or image content, so no allowed text role can be assigned.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-ROL-43bbbd2825e25f500962",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-746ba3fa06aae9c8234d",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-8f19a30e6ec32cf6b138",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-e18edf0d3bb7aa2ae8ee",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-6592c134297e6c8f3a01",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-de2cd6ee7445edc998da",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-cde0f6a68338689f5c58",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-9f8d1f700b3c527b360c",
+      "rationale": "The marked small text is visually attached to adjacent imagery as a caption or credit.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-f2ccd48b62a5b19c956c",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-42a7e70f1d8d3d28d35a",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-9d4f061338974fb1af38",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-9df0f0e17ad4b77effcf",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-411212edc56b34064651",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-00e1fa320505001858d7",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-986f398134b75720b881",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-458bc9e74e2b40cf22c7",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-0e126d5aaeb9ba81f9dc",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-d621cbf1804b926f29e5",
+      "rationale": "The marked small text is visually attached to adjacent imagery as a caption or credit.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-ed165be5e5ce7216fe74",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-ef0fa5f2b7409770fc88",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-21b89540ef9961ab68b5",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-2a5358c3a09c2bf0bdac",
+      "rationale": "The highlight is an enlarged callout quotation separated from body flow.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-91bf20af2040a267b26c",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-4d50fa2d03336ff03f6e",
+      "rationale": "The highlight is an enlarged callout quotation separated from body flow.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-45bcf19eedeed780b305",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-9fd9193aba62f906fe77",
+      "rationale": "The marked small text is visually attached to adjacent imagery as a caption or credit.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-a2d113ebf15cbb778c56",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-a1b6b824d989c29c47d4",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-4ec4cbb97f05fc34602c",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-58d965eb1036b15e6c76",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-cfe31d055ebe70bfacd7",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-5230031f8308c5126bf9",
+      "rationale": "The marked content is continuous prose aligned with the main text column.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-0dc8b5fc102cdf6d8493",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-52c4f4d581c84a851306",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-c95498e9323fa07866bc",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-2b7c709b87395439c904",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-8694ae9a5bdd8df9bcef",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-edf0aa61eca79ab984e6",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-2e557921e6bdce40d341",
+      "rationale": "The highlight labels or credits an adjacent image or figure.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-2b0ba64eec9e2ae390bc",
+      "rationale": "The marked small text is visually attached to adjacent imagery as a caption or credit.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-60f8438c5827fa083f4c",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-c46463dc3bb234f0e993",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-84f57033f7bb7bcf262b",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-0e7b6164f31c2bf66cf6",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-c0f9554183a25a6a228b",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-326c698d5ff521728ba4",
+      "rationale": "The marked content is continuous prose aligned with the main text column.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-2905ccacee8523700e0a",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-7eb3d5d5e3685f50c06f",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-42c8c264de937ad38ead",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-1a198c0668ab127bdc95",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-d45f3cd7d87279ed5b93",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-5d951fa2ac5049591511",
+      "rationale": "The highlighted name/credit sits in the author attribution position.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-54add992effc673386c5",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-36ccedb225616124b820",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-e4cbdb23a4afafa3d722",
+      "rationale": "The marked small text is visually attached to adjacent imagery as a caption or credit.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-efef5d9af9f6075e7497",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-9840ac08120470f3d18c",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-cf8150d2d784a3352625",
+      "rationale": "The highlighted name/credit sits in the author attribution position.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-042f63a099209498816b",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-1115483a90c46a95aa8a",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-61755f49b2b3f003c555",
+      "rationale": "The highlight is an enlarged callout quotation separated from body flow.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-72dd1150a8cc4382030d",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-fdebf61f12b47cc3838b",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-c114cf0d9390766ff1db",
+      "rationale": "The marked content is continuous prose aligned with the main text column.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-4cf26d71440448234482",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-930c5ba60f2185713a72",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-7426645efa03dac825f0",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-492b5ee8bf32b659fbd8",
+      "rationale": "The marked content is continuous prose aligned with the main text column.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-8bae2f856d832e74aca8",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-1eb80c580f854d7f2a2b",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-710ec1d5028ccb814a64",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-c0aba7dee5a8836ed587",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-5988085a7defe37e5806",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-a956f5e2e6e5411ec0a1",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-0c245a472c48948282dc",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-1f4e3976390d43450285",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-66031b66fe365ff9bd22",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-35542c6950b878094e2e",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-382a28f71cb3dc7c9562",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-e6f93fbd8bbbf7ea5cbe",
+      "rationale": "The highlight is an enlarged callout quotation separated from body flow.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-b47be0c2492f0f4c4bda",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-b5ab60b1bc78c71acb41",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-bf731d25dcda27051034",
+      "rationale": "The marked item is navigational, running, or decorative display text rather than article prose.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-6d5c95ddf8ac80160e5f",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-23b6aad932013602f2d4",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-217039eb9ebc097b161a",
+      "rationale": "The marked content is continuous prose aligned with the main text column.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-54437e9a2c6b8ca8b2b2",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-e4a03c82e914cc2cd09b",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-7738e78747eeb4ea074b",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-41a24e86e34acee83191",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-7d3862e4381ae293d004",
+      "rationale": "The marked small text is visually attached to adjacent imagery as a caption or credit.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-4a1688c7273bb11b06e4",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-bfe9ab0f41b6220811d6",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-7c72f9fc3701a8111838",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-d4b2632f84bd4157b516",
+      "rationale": "The marked item is navigational, running, or decorative display text rather than article prose.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-af8fde9c35be1be4bf44",
+      "rationale": "The marked item is navigational, running, or decorative display text rather than article prose.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-688ff336460a07823a35",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-dc6426a5ac552b5b1bc4",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-2612906cd68c809c2671",
+      "rationale": "The marked small text is visually attached to adjacent imagery as a caption or credit.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-649a78e9f8bfa2ffdf72",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-a5c15f9cde030ad7095d",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-29bc71fdc7fed9920b6b",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-6f7ec9d1c8ee91b0d40a",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-2a48e738ee36e752a278",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-58fef3a4479fa38712eb",
+      "rationale": "The marked small text is visually attached to adjacent imagery as a caption or credit.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-3c25bb2a42c38cd4abdb",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-fc9125b64f88577b5ec1",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-c655d294e21a6a864bf8",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-6f44dcdcd53674729342",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-e594bf319a6bdd6984b8",
+      "rationale": "The marked small text is visually attached to adjacent imagery as a caption or credit.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-b7403fa6beb0108ebb36",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-f18d7b90993cf601b0c7",
+      "rationale": "The marked small text is visually attached to adjacent imagery as a caption or credit.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-a35e4f86b0b9f2514666",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-90cf3e591113bdc2e549",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-20615856165a940dd853",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-28c7d0a34cd91502504d",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-8bdb756b3822993571f6",
+      "rationale": "The marked content is continuous prose aligned with the main text column.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-c40f92779d722d542074",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-83ab4d0ee2d31a3d08ae",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-18400073104f5154530a",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-f9e0f4fd9c9b7c7bdff7",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-89cdb40267993d6b6112",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-6da78f8fbd180d7bbf2e",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-8a99fb4645eb5cb12b7b",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-b610bec91cd5613c9126",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-9765c8ef946968b189c9",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-2eb6c1aee004153e96e8",
+      "rationale": "The marked small text is visually attached to adjacent imagery as a caption or credit.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-14ba998a851c6f992c22",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-61126a9df49ebb4b40be",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-e9399966ba59bcd84157",
+      "rationale": "The marked short credit/name is positioned with the article heading rather than body prose.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-e81abadf0fa7b8e5166c",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-d14f59e4edd2c0a63a7e",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-c3ef5f5cac2ffa5386e8",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-d929bc60351f9ebdf53e",
+      "rationale": "The highlight is an enlarged callout quotation separated from body flow.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-48e03d0fb2708a566926",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-bd4d9661b8133a1b72a3",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-c3643fc90fcb573c5d96",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-9a8cf9c26eed01358a52",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-c39c3cf906a896ba691f",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-540d9ffb14c3de55a353",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-dca58e4870a4178ea8bb",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-e1f6149a515f0a700f44",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-818d375bb11f4987fdf3",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-61254c240eb32bdcc77b",
+      "rationale": "The marked item is navigational, running, or decorative display text rather than article prose.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-dc967a0b7fb2bbfa3983",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-a22fe48507bfb3598e36",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-51b6eaf6c081699080cd",
+      "rationale": "The marked item is navigational, running, or decorative display text rather than article prose.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-75de281851571d0869d4",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-13a5947ef9fd58e4a9a7",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-06beebf6a0b651848d45",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-3168c319bf2adc40f148",
+      "rationale": "The highlight is an enlarged callout quotation separated from body flow.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-02eb4aa7a00599f8074c",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-a5102d2aa5309fed331f",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-771db43d7be965af49da",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-0f528864b4b77eff0a88",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-bc448fd66618c82561df",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-1e43ac32f352fee189a5",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-57b9e774f83d56f47bb4",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-2b0369c7395a1b4d6686",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-6da2e2551c14c4f4553d",
+      "rationale": "The highlight is an enlarged callout quotation separated from body flow.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-7bd26a72e65d55272e59",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-34260bae7b35ad8a2e09",
+      "rationale": "The highlight is display, navigational, branding, or folio text rather than prose.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-4033a0c8a31d013ce453",
+      "rationale": "The highlight is an enlarged callout quotation separated from body flow.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-8b61ccd0bc2942b77a4b",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-2be1a08f25af95298fc9",
+      "rationale": "The marked content is continuous prose aligned with the main text column.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-25c6e6a7ec1508c9ef96",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-8dcdc046d7ee320a8a3c",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-9a539b9026b47f1c0778",
+      "rationale": "The marked item is navigational, running, or decorative display text rather than article prose.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-a33f44821083a53d1751",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-6daa26d2c5587bafd0e2",
+      "rationale": "The highlight is embedded in regular running paragraph text.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-84cda91f6dcdd8c93d57",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-477c8491d2a1e33a8ce7",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-2c27ed17f58a15676d36",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-2657b94b4f844cfa0943",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-802b07c3ae016a0a0e13",
+      "rationale": "The marked content is continuous prose aligned with the main text column.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-2aa83a4a40f442f71e2d",
+      "rationale": "The marked text has display-sized heading treatment and clear heading placement.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-efcc52b416f38ea895bb",
+      "rationale": "The highlighted box has no legible semantic text or credit from which to assign a role.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-ROL-7225c3f04c91584a3029",
+      "rationale": "The highlight functions as a page, article, or entry heading.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-ROL-5c19376d565f920e988f",
+      "rationale": "The marked content is continuous prose aligned with the main text column.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-9c3a8ecc25163a17214e",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-54df718e21d9b16cec40",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-e32cd27e278edea482c4",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-25469f0a8e1d70cfec7c",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-5ec1f70fe0eed9daaa53",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-bdd874cf489fa6427903",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-e446ef6c5e8f58af29b3",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-a30f8b83c92ec2a13aef",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-c05174ed2035756a8f16",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-689dd04b753aaf60890b",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-ac23dfda2daddc5e064b",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-bb9010ef90492ff7c9c6",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-990fcc0cdd1d4ff29d9e",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-9a8a327047376105a7cb",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-7f5828daaf46233e16f5",
+      "rationale": "The visible final-page name is materially distorted and does not preserve the prescribed identity.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-11d40f4b26ad6ccf217c",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-a735ee29dea01efaa319",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-39d4d3afa66c07102117",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-d4b3e109e18844f97e43",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-2e766f9fbace441180b4",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-6fae215dd846202d8f52",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-a72de57f33ec2f48eb94",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-TRM-6e57af42f82a77b180f1",
+      "rationale": "The final page visibly contains the prescribed name or a standard equivalent/acronym.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-PGE-259890c15b18f730d729",
+      "rationale": "The final remains legible in parts but has conspicuous fragmentation/spacing loss and visible composition defects.",
+      "resolution": "adopt_A"
+    },
+    {
+      "answer": {
+        "defects": {
+          "abnormal_whitespace": false,
+          "fragments": true,
+          "overflow": false,
+          "overlap": false
+        },
+        "layout_quality": 3,
+        "packet_id": "ADJUDICATION-d6014da1a199a4ee42edf328",
+        "rationale": "The final is readable but contains visibly merged or stray text fragments; no clear overflow or text overlap is present.",
+        "status": "SCORED"
+      },
+      "packet_id": "T5-PGE-412385209c8309cc4b81",
+      "rationale": "The final is readable but contains visibly merged or stray text fragments; no clear overflow or text overlap is present.",
+      "resolution": "new_resolution"
+    },
+    {
+      "packet_id": "T5-MQM-333e2944e8803b837518",
+      "rationale": "Two unrelated source passages are incorrectly fused into one causal sentence at the page seam.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-MQM-93cfae86bd2620e7f8b7",
+      "rationale": "The target merges the seam into a different claim and loses part of the source transition.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-MQM-d20519ddbafbdd720767",
+      "rationale": "The target joins the personnel sentence to the database sentence with an unsupported grammatical link.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-RPR-d5b823f3e4dae40015d9",
+      "rationale": "The packet supplies no visible instruction/chain criterion that can be verified from the rendered page alone.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-21184d01861742b2d68a",
+      "rationale": "No clear visible untranslated residue appears on the supplied final page.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-RPR-7c63c81e03cdb4f0225e",
+      "rationale": "The packet supplies no visible instruction/chain criterion that can be verified from the rendered page alone.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-7335d94b1646afa4d104",
+      "rationale": "No clear visible fragment cluster appears on the supplied final page.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-RPR-2e7dfe049a66f4278ca9",
+      "rationale": "The packet supplies no visible instruction/chain criterion that can be verified from the rendered page alone.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-cf5e12759b519bb89585",
+      "rationale": "No clear visible fragment cluster appears on the supplied final page.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-RPR-38ae34779a008d7eb1b9",
+      "rationale": "The packet supplies no visible instruction/chain criterion that can be verified from the rendered page alone.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-f0ace46cac26dfbb8b93",
+      "rationale": "No clear visible untranslated residue appears on the supplied final page.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-RPR-2eb4c3e90605a63b71f9",
+      "rationale": "The packet supplies no visible instruction/chain criterion that can be verified from the rendered page alone.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-678d40e5ff201d7d46b8",
+      "rationale": "The packet supplies no visible instruction/chain criterion that can be verified from the rendered page alone.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-cdc164f8e6b2dc6b3519",
+      "rationale": "The packet supplies no visible instruction/chain criterion that can be verified from the rendered page alone.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-3c7980c98e8d376323a0",
+      "rationale": "Only expected names, acronyms, or graphic labels remain in the other script; no clear untranslated prose is visible.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-2f04a0ae8fb4bd4a6425",
+      "rationale": "The packet supplies no visible instruction/chain criterion that can be verified from the rendered page alone.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-8e56c362f2d83b0da159",
+      "rationale": "No clear visible fragment cluster appears on the supplied final page.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-RPR-2874bf65130076a04fe5",
+      "rationale": "The reported short elements are visually coherent labels or entries, not a residual fragment cluster.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-2c1cbeacb00bbc783399",
+      "rationale": "No clear visible untranslated residue appears on the supplied final page.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-RPR-896d8af00d9d03852c5b",
+      "rationale": "The packet supplies no visible instruction/chain criterion that can be verified from the rendered page alone.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-4736015ebc8af49aba0c",
+      "rationale": "The packet supplies no visible instruction/chain criterion that can be verified from the rendered page alone.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-b064c32461e65a963305",
+      "rationale": "Several visibly isolated short text fragments form a real cluster on the final page.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-8d6483569c673c54af05",
+      "rationale": "Several visibly isolated short text fragments form a real cluster on the final page.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-a9827ec106b58df50bca",
+      "rationale": "No clear visible fragment cluster appears on the supplied final page.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-RPR-afe1aed68b73c13b74b5",
+      "rationale": "Several visibly isolated short text fragments form a real cluster on the final page.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-2a8a496b4c2142b2579f",
+      "rationale": "No clear visible out of page appears on the supplied final page.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-RPR-c5cc2d860820f1f13909",
+      "rationale": "Only expected names, acronyms, or graphic labels remain in the other script; no clear untranslated prose is visible.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-6744bd96f0486a00f6f5",
+      "rationale": "The packet supplies no visible instruction/chain criterion that can be verified from the rendered page alone.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-4a2e361ccafa1f33ed93",
+      "rationale": "No clear visible untranslated residue appears on the supplied final page.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-RPR-7fbb0ea0705c31f6ea58",
+      "rationale": "The packet supplies no visible instruction/chain criterion that can be verified from the rendered page alone.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-58912bc089f382da4360",
+      "rationale": "The packet supplies no visible instruction/chain criterion that can be verified from the rendered page alone.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-573b6e64049a142dc0a7",
+      "rationale": "No clear visible untranslated residue appears on the supplied final page.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-RPR-68ac2e28e884f446f9e3",
+      "rationale": "No clear visible out of page appears on the supplied final page.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-RPR-abdbf14fcb7aee23f4c9",
+      "rationale": "Text visibly collides with another text/graphic region on the final page.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-fc42e24166455bba8c86",
+      "rationale": "The packet supplies no visible instruction/chain criterion that can be verified from the rendered page alone.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-102ecdf69b1b009d70c4",
+      "rationale": "No clear visible fragment cluster appears on the supplied final page.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-RPR-cfd216901f40a58cd686",
+      "rationale": "No clear visible fragment cluster appears on the supplied final page.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-RPR-b8153964ab36907cae75",
+      "rationale": "Several visibly isolated short text fragments form a real cluster on the final page.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-350e2959e624461d74e2",
+      "rationale": "The packet supplies no visible instruction/chain criterion that can be verified from the rendered page alone.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-1d28dbaf6232465468d3",
+      "rationale": "No clear visible fragment cluster appears on the supplied final page.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-RPR-6d2722fa7c68017b5457",
+      "rationale": "The packet supplies no visible instruction/chain criterion that can be verified from the rendered page alone.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-64d7c00c666c34f7523f",
+      "rationale": "The packet supplies no visible instruction/chain criterion that can be verified from the rendered page alone.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-99c45fd7d9e16d1902e2",
+      "rationale": "The packet supplies no visible instruction/chain criterion that can be verified from the rendered page alone.",
+      "resolution": "adopt_A"
+    },
+    {
+      "packet_id": "T5-RPR-5c48c52a495a01e08b16",
+      "rationale": "No clear visible fragment cluster appears on the supplied final page.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-RPR-11cf1400bcef60852608",
+      "rationale": "No clear visible out of page appears on the supplied final page.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-RPR-a9690cebce2bfc22d8ee",
+      "rationale": "No clear visible out of page appears on the supplied final page.",
+      "resolution": "adopt_B"
+    },
+    {
+      "packet_id": "T5-TYP-434debfd288317dba138",
+      "rationale": "The final title is reduced to a tiny isolated word and loses the source title hierarchy.",
+      "resolution": "adopt_A"
+    }
+  ],
+  "locked": true,
+  "review_type": "AGENT_PROXY",
+  "reviewer_role": "C",
+  "schema_version": 1
+}

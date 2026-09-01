@@ -1,0 +1,13 @@
+{
+  "detector_evidence": {
+    "paragraph_refs": [
+      "p1#0"
+    ]
+  },
+  "family": "repair_residual",
+  "issue_kind": "out_of_page",
+  "packet_id": "T5-RPR-78d5acd5f83f6130fe23",
+  "schema_version": 1,
+  "severity": "high",
+  "target_language": "en"
+}

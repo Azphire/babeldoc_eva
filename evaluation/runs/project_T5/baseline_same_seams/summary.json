@@ -1,0 +1,1904 @@
+{
+  "arm_item_results_sha256": "a2959829fb73e00b7adbac6a1da405ebb8d3e1fb0a031265f91c4ee8eed7db37",
+  "arm_key": "t5",
+  "arm_provenance_sha256": "a2b9d4b148dd63957610d3ea39271a7644438faac73f5fd02bfc0c488a0df58e",
+  "baseline_identities": {
+    "ABB-zh": {
+      "output_pdf": "examples/ci/output_gpt4o_terms_once_v1/ABB-zh/ABB-zh.en.mono.pdf",
+      "output_pdf_sha256": "e86d99f7b218a8b3d6ff164aa56f9c3014886ac90064098d5cd58c5421576940",
+      "tracking_sidecar": ".runtime/e01/translation/working/ABB-zh/ABB-zh/translate_tracking.json",
+      "tracking_sidecar_sha256": "ca6ab939197abd2eccd9bb1a33d3ba93d113070b07823eab96ddc77015418e72"
+    },
+    "AramcoWorld-en-v2": {
+      "output_pdf": "examples/ci/output_gpt4o_terms_once_v1/AramcoWorld-en-v2/AramcoWorld-en-v2.zh.mono.pdf",
+      "output_pdf_sha256": "9ec36b0c2df194e4e79809a5fa3635657df5735fff7f66541fafda704e073353",
+      "tracking_sidecar": ".runtime/e01/translation/working/AramcoWorld-en-v2/AramcoWorld-en-v2/translate_tracking.json",
+      "tracking_sidecar_sha256": "97376b5af29a4ee4c2da284576bf36b70f3af0031f0745740d37430cd578cc10"
+    },
+    "CERNCourier-en": {
+      "output_pdf": "examples/ci/output_gpt4o_terms_once_v1/CERNCourier-en/CERNCourier-en.zh.mono.pdf",
+      "output_pdf_sha256": "abd2fb4575da037ab45cd84ce6627fe26d45fcdc57647a7b524ef2c5fe4ad7a7",
+      "tracking_sidecar": ".runtime/e01/translation/working/CERNCourier-en/CERNCourier-en/translate_tracking.json",
+      "tracking_sidecar_sha256": "58e6752545f6a66beb64b04f2ab3187cb73a04346fcbf24f49c812a111e8b762"
+    },
+    "Courier-en": {
+      "output_pdf": "examples/ci/output_gpt4o_terms_once_v1/Courier-en/Courier-en.zh.mono.pdf",
+      "output_pdf_sha256": "73510874607285233db0fc58b9a4025507dde8fee64fcfa7a6d82df7286e2e74",
+      "tracking_sidecar": ".runtime/e01/translation/working/Courier-en/Courier-en/translate_tracking.json",
+      "tracking_sidecar_sha256": "b0ab2a50392d196bf331b31f1fa440e62399f4025fbed9a4fe79fc7d746dc5d4"
+    },
+    "Courier-zh": {
+      "output_pdf": "examples/ci/output_gpt4o_terms_once_v1/Courier-zh/Courier-zh.en.mono.pdf",
+      "output_pdf_sha256": "c04c782baa1e3694ccc082dde26336febc0cec41c17df89b44a7af170d9416d4",
+      "tracking_sidecar": ".runtime/e01/translation/working/Courier-zh/Courier-zh/translate_tracking.json",
+      "tracking_sidecar_sha256": "0fd6a9f8fe71922bab8c77fde79650e9415c39545efd36b52d1e9bb4403d5c3c"
+    },
+    "FD-en-v2": {
+      "output_pdf": "examples/ci/output_gpt4o_terms_once_v1/FD-en-v2/FD-en-v2.zh.mono.pdf",
+      "output_pdf_sha256": "8d1e792e4ad19900478ad983db4f3ea0d877b8ec3a5d3e83f48996ad5ad70558",
+      "tracking_sidecar": ".runtime/e01/translation/working/FD-en-v2/FD-en-v2/translate_tracking.json",
+      "tracking_sidecar_sha256": "30f720d023b0af83dd4aaef76fd9b9c9177e806fd7f29b4191a64fcdbce297b4"
+    },
+    "HuaweiTech-zh": {
+      "output_pdf": "examples/ci/output_gpt4o_terms_once_v1/HuaweiTech-zh/HuaweiTech-zh.en.mono.pdf",
+      "output_pdf_sha256": "9b54d0b80d47a6582fb88f1838c330ac9cc25324529c0cd496baf0fd41505d63",
+      "tracking_sidecar": ".runtime/e01/translation/working/HuaweiTech-zh/HuaweiTech-zh/translate_tracking.json",
+      "tracking_sidecar_sha256": "63bb049456467f9b692c62b0a6e190bb6158e0956a4264d346a84d534ad4daf7"
+    },
+    "ITU-zh": {
+      "output_pdf": "examples/ci/output_gpt4o_terms_once_v1/ITU-zh/ITU-zh.en.mono.pdf",
+      "output_pdf_sha256": "f5da95bd9b9e091d452062bce7d17f0992d9aeb306329ac9536695270e4c21f2",
+      "tracking_sidecar": ".runtime/e01/translation/working/ITU-zh/ITU-zh/translate_tracking.json",
+      "tracking_sidecar_sha256": "662cfbedbaee0a830c73dfbf4725cff82b61afc57f5c24bbf54b62d8fbe2f314"
+    },
+    "Vogue-en": {
+      "output_pdf": "examples/ci/output_gpt4o_terms_once_v1/Vogue-en/Vogue-en.zh.mono.pdf",
+      "output_pdf_sha256": "f1754d937c219dc0fbee94e67256c59410108e426b50c27333548a377bfe0675",
+      "tracking_sidecar": ".runtime/e01/translation/working/Vogue-en/Vogue-en/translate_tracking.json",
+      "tracking_sidecar_sha256": "8a390f35c7f62525de15ad0235213221150141519141832d56cd917e52cae8d2"
+    },
+    "WIPO-zh": {
+      "output_pdf": "examples/ci/output_gpt4o_terms_once_v1/WIPO-zh/WIPO-zh.en.mono.pdf",
+      "output_pdf_sha256": "88a597c5b05f81e73b2c5a44b473becd4ee842d68f60d95ab900973c1b1ed080",
+      "tracking_sidecar": ".runtime/e01/translation/working/WIPO-zh/WIPO-zh/translate_tracking.json",
+      "tracking_sidecar_sha256": "b0004ddabd4ffa5f689d4e840123e54adf73c20c7399bebb235e686d13d8c60c"
+    },
+    "bull-zh": {
+      "output_pdf": "examples/ci/output_gpt4o_terms_once_v1/bull-zh/bull-zh.en.mono.pdf",
+      "output_pdf_sha256": "f41b8719b0ad43480dabf642d2b921ee3c2ab47d46156faec6eac5f03ce459a5",
+      "tracking_sidecar": ".runtime/e01/translation/working/bull-zh/bull-zh/translate_tracking.json",
+      "tracking_sidecar_sha256": "a4850828c528889898372c2f8f9eedbd9acb70ec8a2ce407bb01976a88faba7e"
+    },
+    "fd-zh": {
+      "output_pdf": "examples/ci/output_gpt4o_terms_once_v1/fd-zh/fd-zh.en.mono.pdf",
+      "output_pdf_sha256": "8e177cd0c29662c6ef4a536d66315521212195ab0ec9636c4f534d3e2756c4ed",
+      "tracking_sidecar": ".runtime/e01/translation/working/fd-zh/fd-zh/translate_tracking.json",
+      "tracking_sidecar_sha256": "8389064ba402a0dd778bc746ee87ba29fa2fd7999bba261e281e20dbfd80b5a5"
+    }
+  },
+  "baseline_manifest": ".runtime/e01/translation/run_manifest.json",
+  "chain_bindings": [
+    {
+      "baseline_joined_target_hash": "be63c4d7ec8bd3b419ac4584c6cd348ecceaf80c792fce069d4faf3dddea6c93",
+      "baseline_packet_id": "BASE-T5-MQM-79e01c8f50407acd2865",
+      "baseline_packet_sha256": "9adb939d68fb7ccdb5bb8162950866934e55e47b68db90e8e70fd8e800ad6be1",
+      "boundary_kind": "column",
+      "chain_fingerprint": "6d5d3564032616456acc690e55975ecc60c87653609ac75131f0ab55deb501f3",
+      "chain_id": "chain-095b1aa7f1e19057e3dc9db59c95b21fd134530429301de9843d698a485b612e",
+      "change_status": "NEW",
+      "document_id": "ABB-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p8#6",
+        "p8#8"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-0d1e3e33d442dc277ea2",
+      "t5_packet_sha256": "e4a770a18b972657dabe96ae6fc79464f663974fe9293967ee31b4a6e25d69fb"
+    },
+    {
+      "baseline_joined_target_hash": "92be6c9e61a83d1276bb4b01175a532514f0afa93b0562a722d24cb3f6b579cd",
+      "baseline_packet_id": "BASE-T5-MQM-d4b90339e8905e372cc2",
+      "baseline_packet_sha256": "1aaecde8c7e457cadd75b207593fc5e482cab756373c30056c3586b5eb8c3f34",
+      "boundary_kind": "column",
+      "chain_fingerprint": "b8431e4d4ca7809a9ca34a622dc7bef453d071b10bfdd0dff9bfcd8b90a16f72",
+      "chain_id": "chain-49a472b4f3e376de3009143504fc3b308a521d3ade4242b1289a2664b5d4efbe",
+      "change_status": "NEW",
+      "document_id": "ABB-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p9#10",
+        "p9#11"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-04a4c4856c3d5cbcd0c6",
+      "t5_packet_sha256": "9eb2a6b1f56834b3f2cbfefefbafbc8e9b286bd3e513b4524d185f1c254a5bae"
+    },
+    {
+      "baseline_joined_target_hash": "e1431d7d55ce20f1769a8fff9aaf2155bdb4d2617c69b86baa5640c48a46e05e",
+      "baseline_packet_id": "BASE-T5-MQM-73fb91d49c586640841a",
+      "baseline_packet_sha256": "aa1d1d6bba74bcb7952d7691a4104fbff156373e66b9b682368009404181eff9",
+      "boundary_kind": "column",
+      "chain_fingerprint": "a809ef3f9b82e4dd09098f08d942d5badabbe0525740e37f8b78ce1458f2eac0",
+      "chain_id": "chain-2fdc629098b368a5549ad774712af197e48445ad1aaf933d2d06a399b54bbbed",
+      "change_status": "NEW",
+      "document_id": "AramcoWorld-en-v2",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p5#7",
+        "p5#8"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-a932687130a848096033",
+      "t5_packet_sha256": "61a745556bdd696c60286980a035ba3c75d5fbaa65dcedc488836e48eea3f18f"
+    },
+    {
+      "baseline_joined_target_hash": "9d1f0eaaac9df1aa281711a8075740d7d790ad030f3c831eba195ff82a7601b3",
+      "baseline_packet_id": "BASE-T5-MQM-4a556db24737eaba04a4",
+      "baseline_packet_sha256": "619ba9c7142c889b5c30c9bfa9bcca21d015528696cb715cb57f234f2c508ce1",
+      "boundary_kind": "page",
+      "chain_fingerprint": "7e4f1ba89099e78ef6b688a12737b4c2113f03d7f0b79ed5b9046341589404d1",
+      "chain_id": "chain-ced962d095728c72f1495e9dfc8b3a16ba4691653a9ea410de936dd5571597ed",
+      "change_status": "NEW",
+      "document_id": "AramcoWorld-en-v2",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p6#10",
+        "p7#1"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-1461e7f0bb0c2ae92c25",
+      "t5_packet_sha256": "347335348fadcd35a1b0ff16f4e38f06ace47c0ebb4a955db8fe262c643f7277"
+    },
+    {
+      "baseline_joined_target_hash": "bbd05c2d2b302dd8ce4ab560de8998453231c0b92560e70ff149eb453a86b1f2",
+      "baseline_packet_id": "BASE-T5-MQM-069c5598ba900816d5dc",
+      "baseline_packet_sha256": "078736ec20e9f3265020e2b17da542bf4b5110d9c499aad1db821935d12d20c5",
+      "boundary_kind": "column",
+      "chain_fingerprint": "cfea63c5ef81c4bb641ab1f464031ae469742af4490510d227f8100704cab096",
+      "chain_id": "chain-0e9e454369face054c25b0b46a56c580e23b4fbf7d6fff9fcb672fa91a11eeb2",
+      "change_status": "NEW",
+      "document_id": "AramcoWorld-en-v2",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p6#3",
+        "p6#4"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-e8e9804acb6cb31b9e0b",
+      "t5_packet_sha256": "75d76a01becff56a177d78b1a6e899c87522483ec195a5b277cd4d225cefeedc"
+    },
+    {
+      "baseline_joined_target_hash": "f9fb213d8a1fd3c76e69517b092f0c9dac16c4d3d90b0a9ae08d579eec133fcd",
+      "baseline_packet_id": "BASE-T5-MQM-2037660e4330d7ab2ac1",
+      "baseline_packet_sha256": "fcc9ee4ac46cf7f1758bc61ce4183272eb59675bf1aa59f5918a5881e923fef9",
+      "boundary_kind": "column",
+      "chain_fingerprint": "784877396f685b5f01ee5bbeb3d9f3595596ddceda8922bd2caa655f07a64bb1",
+      "chain_id": "chain-c5ab439211e30c132149720a26b2d73967812e1f7fc8b9912798303fb4322465",
+      "change_status": "NEW",
+      "document_id": "AramcoWorld-en-v2",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p9#4",
+        "p9#5"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-6e63ee0dce5ef667905f",
+      "t5_packet_sha256": "d7a2ac8b972ea4cff90962ad44f11c4d3dc555a57fb0a5ae9e854dfa4046de58"
+    },
+    {
+      "baseline_joined_target_hash": "2081c5d5da0270aa86683572c893755d8f6b60c2ad1810db584b69682dabf60f",
+      "baseline_packet_id": "BASE-T5-MQM-397ed1668f4ee053b91f",
+      "baseline_packet_sha256": "c1d1cc3856420500d53b006346905750dd0fa7878a19b6bf6b866e0842512bce",
+      "boundary_kind": "page",
+      "chain_fingerprint": "67d237591fd54eb80b254f529746eb64aa1cffb67aec51ab64fdad980010a4c7",
+      "chain_id": "chain-bb259157de175710158b83efc171f4c1cc3bd849f9e5f6bb5a32da3dc02b9749",
+      "change_status": "REUSED_IDENTICAL",
+      "document_id": "Courier-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p2#3",
+        "p3#1"
+      ],
+      "reused_from": "project_T4/baseline_same_seams",
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-7e3f21e0a2765391ac76",
+      "t5_packet_sha256": "40a167c0b3acbea8d9c950230a5427fb6797b691e469c9536585bbe23d20b26d"
+    },
+    {
+      "baseline_joined_target_hash": "68ff46782bb5a4fc950184b5d33197a57f35e1a02fee63d848487256048ea0e7",
+      "baseline_packet_id": "BASE-T5-MQM-c3552207d2fb1e98b2c0",
+      "baseline_packet_sha256": "3c22415e15f4bab35c7264451c5bfcb735fd9d82c9a286dc98dc880908cd97d6",
+      "boundary_kind": "column",
+      "chain_fingerprint": "52ceb2f87da00e937ecbe15a8f3a6428acd0a2f94f9a7ea929ba5c9a28c6f308",
+      "chain_id": "chain-b9d3ae9ef10504164762b0f0f795d83b8c39ae51734775e60e2ef3ad80e22637",
+      "change_status": "REUSED_IDENTICAL",
+      "document_id": "Courier-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p4#9",
+        "p4#10"
+      ],
+      "reused_from": "project_T4/baseline_same_seams",
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-d83e70e023c435c08143",
+      "t5_packet_sha256": "9d055dee3ccd07dab121b266f7e9e7bb37e7a7ad1a5b2a2c04a5ba7e965128ef"
+    },
+    {
+      "baseline_joined_target_hash": "48f2a861f595bee5583910d13c94436f228e6fa93853f9813c1b95b729a3691d",
+      "baseline_packet_id": "BASE-T5-MQM-93f81e7d55c4a376d846",
+      "baseline_packet_sha256": "fb8991bcc49b75a5d49d2641d6d4d5efb4758bbe40b541c3c83aed7b79e18559",
+      "boundary_kind": "column",
+      "chain_fingerprint": "0cc4f79219ac6c1dbf8a85f6713a06f66dda5239c4cf7e371c6c9bdda066c960",
+      "chain_id": "chain-4edcd9c0b6db258e2b89c0f08b68f783d2eb7175d8cd00527e39c85cd3d6f017",
+      "change_status": "REUSED_IDENTICAL",
+      "document_id": "Courier-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p4#11",
+        "p4#12"
+      ],
+      "reused_from": "project_T4/baseline_same_seams",
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-068bfe5a9a390f0c9059",
+      "t5_packet_sha256": "ec6ca30b9b49e49a327b9af3fe83e5695a9ee5a6616032af301836775256be99"
+    },
+    {
+      "baseline_joined_target_hash": "06c79beec3f385ef2b2965309afda095c180932a0ccd47e8bbea1cbf5926d0d0",
+      "baseline_packet_id": "BASE-T5-MQM-3645d2d9d14a194394e8",
+      "baseline_packet_sha256": "e435848adab2225eecc283b72d15a09f5eb2a163a9d1e5ad30480563bf2130ac",
+      "boundary_kind": "column",
+      "chain_fingerprint": "179ec600162b4d8d7e38006197231f26ed7bccbdcf9b76fc8966263a6295e544",
+      "chain_id": "chain-08dfd19892f672418cfe178b1afd6904ba332acbafa924d494885dcd1a78369e",
+      "change_status": "REUSED_IDENTICAL",
+      "document_id": "Courier-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p4#22",
+        "p4#23"
+      ],
+      "reused_from": "project_T4/baseline_same_seams",
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-2655b617c6cfe219cbfd",
+      "t5_packet_sha256": "9f7fad4471126ad0460b8400c9031a0a2475867e04a64d884ec57bf0650b0758"
+    },
+    {
+      "baseline_joined_target_hash": "4f50995d0b665b445bd9cb09289804b2900d18c96fc1c444e160b46c2cd91cfa",
+      "baseline_packet_id": "BASE-T5-MQM-cbff35b6b44d9db0d432",
+      "baseline_packet_sha256": "0637adb35b1d5df0d78c419885129c21bbf2e1986a895c55d458abd5e4c80e26",
+      "boundary_kind": "column",
+      "chain_fingerprint": "03ef0680969bbcb2143dae0c3a9ac7d810c97863a03e120c89ebfcdbed9d8e3d",
+      "chain_id": "chain-2094799736f4f390079e131da83f043e569d62fb85fe41ef6157afb43cdf3ebc",
+      "change_status": "REUSED_IDENTICAL",
+      "document_id": "Courier-en",
+      "mapping_status": "MAPPED",
+      "member_count": 3,
+      "ordered_source_refs": [
+        "p4#4",
+        "p4#6",
+        "p4#8"
+      ],
+      "reused_from": "project_T4/baseline_same_seams",
+      "roles": [
+        "member_1",
+        "member_2",
+        "member_3"
+      ],
+      "t5_packet_id": "T5-MQM-6ad3a63ee1cb226333bb",
+      "t5_packet_sha256": "d75ac638f59b77b52a1a22ec81390228a9ba1d655f569ef142f641e584a48283"
+    },
+    {
+      "baseline_joined_target_hash": "8c9fc22d876056be24692d80548b660d31f882bb489a5e80ad05cecf9ac0dbc5",
+      "baseline_packet_id": "BASE-T5-MQM-d7d87d0284ed07660736",
+      "baseline_packet_sha256": "7c5a4d8da770b73dc55793cdeba8b29d4e505a7bc31cb175994ca3772ca684e1",
+      "boundary_kind": "column",
+      "chain_fingerprint": "7e2bdddf5e25f32c5f8bd01072781aa2619328d08eaa48bf7ff08e712d4fa544",
+      "chain_id": "chain-2a195b6b201c13fa3be4edc23e3fa9e0bb165e4b7714ef116010f779917c1d1c",
+      "change_status": "REUSED_IDENTICAL",
+      "document_id": "Courier-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p4#20",
+        "p4#21"
+      ],
+      "reused_from": "project_T4/baseline_same_seams",
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-917a31ac44bdfbc1df38",
+      "t5_packet_sha256": "f2e39af69fa9503c39a421eced544b1e68776c406a5c093ec8b8681b3aa10b41"
+    },
+    {
+      "baseline_joined_target_hash": "041091b1e8f3058cb208414206fbdfa56ba89769d81f78f3f0b39299ac35f522",
+      "baseline_packet_id": "BASE-T5-MQM-49381b6518be4847782c",
+      "baseline_packet_sha256": "ba81e9a9e17751fbb9cf05ae3c5e25bbfc0e16ca7db0018d286d73e40872ff62",
+      "boundary_kind": "column",
+      "chain_fingerprint": "b4ee57e161bd9bf05ea744e7db513a32695b403adab7fa756230e292b948f84e",
+      "chain_id": "chain-7dc6fa7387ff19729850e8bef93e1749f2f675125c1ee407b351b1be39dcb3ec",
+      "change_status": "REUSED_IDENTICAL",
+      "document_id": "Courier-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p5#5",
+        "p5#3"
+      ],
+      "reused_from": "project_T4/baseline_same_seams",
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-6dc730405dc9c1d4301d",
+      "t5_packet_sha256": "c31c069d3ddf1d87a8aa824d584623d780863a9da342282ec0e1cdf3a1eabb22"
+    },
+    {
+      "baseline_joined_target_hash": "db5d87152a1bb7a824b6db13974c428f1b80074beb7562b2ceab36d838bfc6ae",
+      "baseline_packet_id": "BASE-T5-MQM-5c4c20d0b339a8d987e8",
+      "baseline_packet_sha256": "b2bb81ac178e5a0f5d296b586032f8c596a0a5d72d850ef98370e838798c9d33",
+      "boundary_kind": "column",
+      "chain_fingerprint": "7f3a75f99732222aa0fb3251977e19a84e35aa9a6212b3add0488e99063e903d",
+      "chain_id": "chain-bd3b8f5e21564575d76a923e2a3ea7214473fd6637fc1e84e9f46ccd08a3d3ec",
+      "change_status": "REUSED_IDENTICAL",
+      "document_id": "Courier-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p5#4",
+        "p5#1"
+      ],
+      "reused_from": "project_T4/baseline_same_seams",
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-3c12b09c5fdc2a46f194",
+      "t5_packet_sha256": "d5d788b2528a02fea7b88394fa7d1f5f72a65d1436eef807cf9176481554c45c"
+    },
+    {
+      "baseline_joined_target_hash": "b94359b2072b4a8bc2fa190ccfd04a966e65413b7675022deb6b2a7f71626e67",
+      "baseline_packet_id": "BASE-T5-MQM-284b46eb76e567395b85",
+      "baseline_packet_sha256": "37928ca2b13971c7c9ca70b76c06667558edb1a9642410b7822bb9d5aa66dca4",
+      "boundary_kind": "column",
+      "chain_fingerprint": "78d8cea1dcb7e5d1155280896bd673323880ae12ab1918bac9baf58e0063de69",
+      "chain_id": "chain-b2c73d0ead297bfaf32caf70e05f5e2d5044849984352f96268aaf11af70ab6f",
+      "change_status": "REUSED_IDENTICAL",
+      "document_id": "Courier-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p6#8",
+        "p6#3"
+      ],
+      "reused_from": "project_T4/baseline_same_seams",
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-8bcee2a6e3f2d0d7379d",
+      "t5_packet_sha256": "771d2ca265a662ec08f95b9e7d6bd69dcc0d23f442d329741e87c879280a9725"
+    },
+    {
+      "baseline_joined_target_hash": "8e8a950623ff11fd93f967c1ab3bf1446285a141f19d128c980cfc07b3501ead",
+      "baseline_packet_id": "BASE-T5-MQM-49f0fbae36fca7fa0c1b",
+      "baseline_packet_sha256": "802dc2e6ee94861323bdaea38d7c7d4b44498423ca9c076b5131a4ec63e47912",
+      "boundary_kind": "column",
+      "chain_fingerprint": "4e57ff19c8eae5b27edfd3c62f1c28bf8ec281be604703b35d66f8fc1bbd43f7",
+      "chain_id": "chain-d21292f34c5f76002141470ce06de542343e85cf22456f65854c1a7b5beab10b",
+      "change_status": "REUSED_IDENTICAL",
+      "document_id": "Courier-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p6#10",
+        "p6#5"
+      ],
+      "reused_from": "project_T4/baseline_same_seams",
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-f832b8d53dd5aac0449c",
+      "t5_packet_sha256": "42b6ff6effbaed59a12086e1659f36dfbf50da15dd80c963f565401cef327824"
+    },
+    {
+      "baseline_joined_target_hash": "db08bc7ef392f5a0a9d8e240ab48b569089da0d7972840e09ff1908206dd585b",
+      "baseline_packet_id": "BASE-T5-MQM-9d3352b804477f4cb03b",
+      "baseline_packet_sha256": "2bba205d8b8682435f2688ed09c7487ba0b80f65f3806a63305f24a942a2b848",
+      "boundary_kind": "page",
+      "chain_fingerprint": "b7df6bfb5f39abd550f15e2ba8e1dabf43d5bb9ec9ad7d454ec1f1030d7721ee",
+      "chain_id": "chain-f437e8c32f8a034f0d3b2771bc25f8c7dd4ad804435735c25d936a546c76d099",
+      "change_status": "REUSED_IDENTICAL",
+      "document_id": "Courier-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p7#4",
+        "p8#8"
+      ],
+      "reused_from": "project_T4/baseline_same_seams",
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-f4a6d681a992574749a4",
+      "t5_packet_sha256": "fa75bdfa59f6c4bec136141ccc6d9a3b42997a561ec8895973ec493485bb63b4"
+    },
+    {
+      "baseline_joined_target_hash": "e997708b0f709a77a4eb300007bb8157cf5b5f04ce02db78f36bf09418947eb0",
+      "baseline_packet_id": "BASE-T5-MQM-bfd58eb7d9c004c7310b",
+      "baseline_packet_sha256": "555de2fc377e41f964a1d8538ffd991ee20f586c49dc85fe057293c4df92c841",
+      "boundary_kind": "column",
+      "chain_fingerprint": "c5543a126f7ac22bbe9024b215716615ca5af3e88cf7e2b5485cbe24edcbd632",
+      "chain_id": "chain-04ed20197273619151b4bbaf98a6e6b9d467e331b634a1bed2355ebc01bada18",
+      "change_status": "REUSED_IDENTICAL",
+      "document_id": "Courier-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p8#12",
+        "p8#4"
+      ],
+      "reused_from": "project_T4/baseline_same_seams",
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-2f38bb14371cb12b27ce",
+      "t5_packet_sha256": "ca598735c0f3aa3c7905fdb435cdfe4e9076549841494272b88e29bf67ec9730"
+    },
+    {
+      "baseline_joined_target_hash": "a9fb6d9d2482cd6fc32948e4665328d6047dbab47548f6f31c386b0d6e159c87",
+      "baseline_packet_id": "BASE-T5-MQM-3344792494fe3bedd48f",
+      "baseline_packet_sha256": "bad13a31faa0e9d682ca3049ddf4b28bb563d0a44c5b182ff638567a8d72fc7b",
+      "boundary_kind": "column",
+      "chain_fingerprint": "2d41ebf3c8f289462f66a7bbf355f1004095cd952ff99736ce6f5d324448e4a1",
+      "chain_id": "chain-2e23feadc924099b9aa1920421ddf3a98f1e51996f91b9291555a23e4f4f5530",
+      "change_status": "REUSED_IDENTICAL",
+      "document_id": "Courier-en",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p8#7",
+        "p8#1"
+      ],
+      "reused_from": "project_T4/baseline_same_seams",
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-1bdca4f4fb6d054e863d",
+      "t5_packet_sha256": "45b473b152ef6af76cda65f6ce5542db861a29de75533a7b0cdd87cbd29eea8b"
+    },
+    {
+      "baseline_joined_target_hash": "55bcef5bbe2baa75154c212e75e0dd47ab4fb91867358e653d4229b3d2ce8593",
+      "baseline_packet_id": "BASE-T5-MQM-91baf1b1bd41e11a7d78",
+      "baseline_packet_sha256": "dbeb3b5e3fd2b3c4c5e60ff410c6a2473ee2cb4722316f81990aadd5130db4e3",
+      "boundary_kind": "page",
+      "chain_fingerprint": "f49be52e4d6e2818c5c3729026b35a5e8209705aeb38c44acdc38ef33c273929",
+      "chain_id": "chain-bb259157de175710158b83efc171f4c1cc3bd849f9e5f6bb5a32da3dc02b9749",
+      "change_status": "NEW",
+      "document_id": "Courier-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p2#3",
+        "p3#1"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-c87dfdb939f0bbf2db3f",
+      "t5_packet_sha256": "c96ed4136e4ee7d9628f81256894afb242486499248b1609b6e7a82c5deb68ae"
+    },
+    {
+      "baseline_joined_target_hash": "6200c496a53699e7e6cf983b53fa7c634e932e6465d3019333c6f5fe18164abf",
+      "baseline_packet_id": "BASE-T5-MQM-a7eeead18f6b622f0585",
+      "baseline_packet_sha256": "6b7cc08d94f9ebfe5ac0227bcf8b801cee9463220935452547d03c802e22885e",
+      "boundary_kind": "column",
+      "chain_fingerprint": "f192aefc03cc75ce966a912776108a98c455312afc20f7682476aa70367bca19",
+      "chain_id": "chain-7716fe0cbd8126d668825a53fed8baeb311f2ce47f6e633448824c4a3ede63d9",
+      "change_status": "NEW",
+      "document_id": "Courier-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p4#7",
+        "p4#14"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-93cfae86bd2620e7f8b7",
+      "t5_packet_sha256": "5a8545df07ba64590b7217f573710a3ba370cc6ee591aac64d7a6d07a3094dfd"
+    },
+    {
+      "baseline_joined_target_hash": "c68082871760d36ae2b869d5002dcafdfbd55fbeb1b4703fc5c942b1ed3839f8",
+      "baseline_packet_id": "BASE-T5-MQM-0733b820e86cf320c141",
+      "baseline_packet_sha256": "7f884aa95ef6f6e7ceee16421515b579b448523f7944e3bdc4d328c58a7a9682",
+      "boundary_kind": "column",
+      "chain_fingerprint": "f4fc62978e6960b58419539f72c522875019950d2cb6b99b760f56a990335bde",
+      "chain_id": "chain-2a195b6b201c13fa3be4edc23e3fa9e0bb165e4b7714ef116010f779917c1d1c",
+      "change_status": "NEW",
+      "document_id": "Courier-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p4#20",
+        "p4#21"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-6b9833a87ab368e059a8",
+      "t5_packet_sha256": "50aeebd5435c649b41b0c7a9ee6712f4b3e42c16c175bfdb8b09cb220ea953e8"
+    },
+    {
+      "baseline_joined_target_hash": "cb2f6380ddb5476a9dad8eab5bff8d7371a2ab8ba2dccfc11ba2d7594f88f88d",
+      "baseline_packet_id": "BASE-T5-MQM-7571dd54399544568104",
+      "baseline_packet_sha256": "1fc7a59c5ab355ed1a453b1fadf67b8afe0c52be557451edb1dca6b03c0f2cab",
+      "boundary_kind": "column",
+      "chain_fingerprint": "db176cfd4acaab461953ef41d3027f5c72515037940d473c44cfbad90c64e153",
+      "chain_id": "chain-7dc6fa7387ff19729850e8bef93e1749f2f675125c1ee407b351b1be39dcb3ec",
+      "change_status": "NEW",
+      "document_id": "Courier-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p5#5",
+        "p5#3"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-b8345050d7eb543d4fad",
+      "t5_packet_sha256": "287cf19c80614f352c07d8578dcb263b6b0acb599b5748c0d5efe64e56d3ecd2"
+    },
+    {
+      "baseline_joined_target_hash": "0c2e1485215e8111ada0a9ec5c9bc3f0b18452654c425eb04e89e9c314a2a5aa",
+      "baseline_packet_id": "BASE-T5-MQM-99776bc9991d63e5b1e2",
+      "baseline_packet_sha256": "8051f678164da1b5fdcdef1f1131e3410423e4ea6e8d6ed6b32c210a529fb6a4",
+      "boundary_kind": "page",
+      "chain_fingerprint": "ceadff66df8a434a37fb225b9e3769499873ce403f3b7e0ae36f2ad007d8292c",
+      "chain_id": "chain-e6d0216792c96b8e3784898c236dd4e2c9302916bd6dd7b4cec3c418e56cbb87",
+      "change_status": "NEW",
+      "document_id": "Courier-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p5#2",
+        "p6#11"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-333e2944e8803b837518",
+      "t5_packet_sha256": "534e40332a1b8778253af8cc76f162a902ef31179907e7347bef4da8c1375173"
+    },
+    {
+      "baseline_joined_target_hash": "db60093bd994528db7cffe283e130ab9391ef480103cc8229607f4a68ccc8d6d",
+      "baseline_packet_id": "BASE-T5-MQM-4d1ece962c5a2716f2bc",
+      "baseline_packet_sha256": "71a103ed31f60dcf80d8acba56e001b3fd2586fbebca587fcfa3ffbeb09b3e0a",
+      "boundary_kind": "column",
+      "chain_fingerprint": "e8526c6343d2d8f79ddc72da47d7d14a9ede78deef8a6de6f0ec71173a16e391",
+      "chain_id": "chain-bd3b8f5e21564575d76a923e2a3ea7214473fd6637fc1e84e9f46ccd08a3d3ec",
+      "change_status": "NEW",
+      "document_id": "Courier-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p5#4",
+        "p5#1"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-9d50fcb7a2103999584d",
+      "t5_packet_sha256": "45ac54f97a893ec75379ba416845506735ffa2c12234b89a8978004041d7527c"
+    },
+    {
+      "baseline_joined_target_hash": "4ac854d71713ae4ddfacfcf0ed4b2e8f471e42ea9d9c664ae8c79a8b8b6eded1",
+      "baseline_packet_id": "BASE-T5-MQM-38cb27ba77046e1a4a47",
+      "baseline_packet_sha256": "a2de5124b917dd2a06c99fe079cffb200352de08a1fa37f585a37d2a7eed3a01",
+      "boundary_kind": "column",
+      "chain_fingerprint": "6f9dceeb8b7552574b30a94fafe6d5e6f739a0afcd75ba574dc795c3d3b78afc",
+      "chain_id": "chain-300805450f245c38d6cecdd52a35704ab4acb6aad6a3902ca7814cb0f0962f2e",
+      "change_status": "NEW",
+      "document_id": "Courier-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p6#8",
+        "p6#5"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-5abf92e20bf657ca6a4b",
+      "t5_packet_sha256": "4c414024c5bcd0ee966ef53cf0b189a291d416a1558e292f2c57864eb36bb314"
+    },
+    {
+      "baseline_joined_target_hash": "e28ced370686a73cf60a7b07e63b4789d32aefb7b6d40ef1aeb61606ada46a5d",
+      "baseline_packet_id": "BASE-T5-MQM-dd381a4e1301ea4ca2b1",
+      "baseline_packet_sha256": "b4c0ddb7b0df75e390b2e4c7326762274d8cc2ca98f86b3fa9ccb9bd0dc90f26",
+      "boundary_kind": "column",
+      "chain_fingerprint": "3fa340c3a8ea43c0899506f3651924c7c66f4652c29869d056f7288abf8a8301",
+      "chain_id": "chain-c6db3e8d4d3c2cb49d131dc9a918e447a124746e565bb83b9cc3a23be9817775",
+      "change_status": "NEW",
+      "document_id": "Courier-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p6#7",
+        "p6#3"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-5a0c3675355fb56b82af",
+      "t5_packet_sha256": "fe9169e157dcf2992d1cc6e33e2fe83914d83eb66a2e63cec6982b841fdae9a7"
+    },
+    {
+      "baseline_joined_target_hash": "2a136963521c0a0130774c52ae7d2f4012b9cefc57c0d37daccf59933a625034",
+      "baseline_packet_id": "BASE-T5-MQM-6dacbbccbeac67bb0b25",
+      "baseline_packet_sha256": "6a37d6469e4ef32afbae2b64485036da0b932da7ec9ab2c54a33d6fd1ad01c15",
+      "boundary_kind": "column",
+      "chain_fingerprint": "267a8d835aebc3ae6231a5d3f015b6c96c837f40b5adedf7f37e90b03b71deff",
+      "chain_id": "chain-3ffb19d62f1b0abd5a9c01c092276bd413f6e9e57eb0e01d9f3908ce252c68fa",
+      "change_status": "NEW",
+      "document_id": "Courier-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p7#12",
+        "p7#5"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-13229a163c7029b96ec0",
+      "t5_packet_sha256": "4280bceeccbf3db87f21edd4963858b44438488ffb302d0045b68bf4a2c17f71"
+    },
+    {
+      "baseline_joined_target_hash": "bd5507abe6c5fc03b0e05e2a312ad19b6bbd61584a207e6ecfdfa3eaa3a36a5b",
+      "baseline_packet_id": "BASE-T5-MQM-ee714eb08b618c54c45e",
+      "baseline_packet_sha256": "4d5e975194ee0a37b39ab3ebe9e77da6483713751360c9af868fcba0985553bc",
+      "boundary_kind": "page",
+      "chain_fingerprint": "7a55e7507e6811e4e0ff50967adadec3f3d2adbf3fbb5427b2ab673aebafe0ef",
+      "chain_id": "chain-f437e8c32f8a034f0d3b2771bc25f8c7dd4ad804435735c25d936a546c76d099",
+      "change_status": "NEW",
+      "document_id": "Courier-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p7#4",
+        "p8#8"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-89f4057dbac2df993bdd",
+      "t5_packet_sha256": "75cd3422e87733ce69d066c18f5472e91ab7954fdb4a959034c6227a9428a271"
+    },
+    {
+      "baseline_joined_target_hash": "7de717552b50aaac5255a2bcc3788fe0c7d90e0f840e9e87c7b86ab79565bd71",
+      "baseline_packet_id": "BASE-T5-MQM-fcf6e7052b4f8e5091d7",
+      "baseline_packet_sha256": "62d4d2cbb64e172a2e1be4001fd5283e786f229cc64aae947d69831d5dfdf9b7",
+      "boundary_kind": "column",
+      "chain_fingerprint": "1e041b485db067a09bbe3e525303b79eae972a7bd90d6685795c48054500c679",
+      "chain_id": "chain-5e580a82aedb412d7d1a025650b16f4a307fda12edc0a4d1ab9d88a74a1765b0",
+      "change_status": "NEW",
+      "document_id": "Courier-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p7#8",
+        "p7#3"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-84f2fd8dee36facec2aa",
+      "t5_packet_sha256": "fc0a6714f911334936b88acf69267c10db99821a6ac637ce990129e2ca0553dd"
+    },
+    {
+      "baseline_joined_target_hash": "2bc48c3b791b8600a27e5c0e26c77148955130fa1334d359ddac937c699fb798",
+      "baseline_packet_id": "BASE-T5-MQM-508fc1338e894ab2d92f",
+      "baseline_packet_sha256": "812a29d6165f897ae283f27a7875471d1bca03358594f367490a7c5119dcf3c7",
+      "boundary_kind": "column",
+      "chain_fingerprint": "be7dd5628e26ed25ebf33eb5523d460687e63abd74d653bec2cdf25e19c9ad0b",
+      "chain_id": "chain-2e23feadc924099b9aa1920421ddf3a98f1e51996f91b9291555a23e4f4f5530",
+      "change_status": "NEW",
+      "document_id": "Courier-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p8#7",
+        "p8#1"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-9a9a00e648745cff2f9f",
+      "t5_packet_sha256": "272619b9f602cd608586ab5a9a503d4f00499528f29ef44c539aa86398a65001"
+    },
+    {
+      "baseline_joined_target_hash": "29145615be0baa887533ca071be58f0e2216e92e6849f1beaca97a3ef7a09aa4",
+      "baseline_packet_id": "BASE-T5-MQM-b005edb55e61345db663",
+      "baseline_packet_sha256": "9ab908c2a337aec83e55f21a8aeff001c62352445186ef2e73f03c00402659ec",
+      "boundary_kind": "column",
+      "chain_fingerprint": "e446b45b2c76c0e4776b4f90718ccac6cb212ad7e31f14036e3ad494bd9a7e51",
+      "chain_id": "chain-04ed20197273619151b4bbaf98a6e6b9d467e331b634a1bed2355ebc01bada18",
+      "change_status": "NEW",
+      "document_id": "Courier-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p8#12",
+        "p8#4"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-dc707175daa8ef604a6d",
+      "t5_packet_sha256": "c722bb46bbc8c4e23279356dd14d30f13272f84c913dd03217ec34ce9aec600e"
+    },
+    {
+      "baseline_joined_target_hash": "868176850840c6de6c3a54886d3d252242d2099c7c5320c6f09781bf766026c9",
+      "baseline_packet_id": "BASE-T5-MQM-89345e5b6583bb637a88",
+      "baseline_packet_sha256": "b462d270ac28f8b1f5f8ad0435a56eec5bb69edc7b3d52a8b42083dee8a3599f",
+      "boundary_kind": "column",
+      "chain_fingerprint": "c03812be19b7cd1e0ff94b613fb1d4cf4d9502b5e293921b3d597ee6fcbe266f",
+      "chain_id": "chain-b91d9aaaac7b915d5bea39be2764dca9d5f576f8127f0f8bd8dd7cbf1593311d",
+      "change_status": "REUSED_IDENTICAL",
+      "document_id": "FD-en-v2",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p6#6",
+        "p6#7"
+      ],
+      "reused_from": "project_T4/baseline_same_seams",
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-2ddc31a6e38dfd71c761",
+      "t5_packet_sha256": "48288adaeca8aec5db7ccaf2c781ff0fcb12c3d7e8b6edd1ef1d5227e1c69b05"
+    },
+    {
+      "baseline_joined_target_hash": "0c088790cb51f9e6a75c1b49d4f0b3e57e141fc6bb3a33fcf9622fad59134ebe",
+      "baseline_packet_id": "BASE-T5-MQM-485a1ff5d41297897cee",
+      "baseline_packet_sha256": "f64d33db9126393e12f82f71977f70e345c26995b943759d175e5e37d9a79041",
+      "boundary_kind": "column",
+      "chain_fingerprint": "91d592603277fe55f1db99e14422a26947459eff17c58148d5ed95b9b7510a99",
+      "chain_id": "chain-9d60894dc6a4bee26149b84f9a068833bfa3f8238b318a733ea6d051bcb93832",
+      "change_status": "REUSED_IDENTICAL",
+      "document_id": "FD-en-v2",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p6#9",
+        "p6#12"
+      ],
+      "reused_from": "project_T4/baseline_same_seams",
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-f6d0ead431345a5aab15",
+      "t5_packet_sha256": "f429921be3c6f0d37f9786127c42db3837cd82aa73c12733438869bb1a6ce9ee"
+    },
+    {
+      "baseline_joined_target_hash": "6fc44148f6469644d61ec89df90bb4a68b0ef6122eff271bef247310757bcab1",
+      "baseline_packet_id": "BASE-T5-MQM-6adc291ab987dba5191c",
+      "baseline_packet_sha256": "4cef33fff98651f007e6dad5de36b94613063496d581c866c3d7c0967afcd802",
+      "boundary_kind": "column",
+      "chain_fingerprint": "3b603cd4fc95c3da56740dacf41721f313fe507c54b203d807794dfce5496adb",
+      "chain_id": "chain-1a3e54fe322e416620c71a2d924d95aadf11bc690d0ea542d6b5ae3964fdc854",
+      "change_status": "REUSED_IDENTICAL",
+      "document_id": "FD-en-v2",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p9#18",
+        "p9#20"
+      ],
+      "reused_from": "project_T4/baseline_same_seams",
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-05ba48aa441e72e19910",
+      "t5_packet_sha256": "00e6699e20f26d22157156e7b0833304535e510654060d2c76c3517fe661a2d5"
+    },
+    {
+      "baseline_joined_target_hash": "c1e1477d03b5e4a1be225c5d3bfd9d4c9cf050f37426a471c060c23017721fd2",
+      "baseline_packet_id": "BASE-T5-MQM-938acd638b407539e6a5",
+      "baseline_packet_sha256": "1428e2897ef058eef3d4dc7f9e4e29a055aab605806f2e81f8eb534b9298f0a9",
+      "boundary_kind": "column",
+      "chain_fingerprint": "77fc9e924cd27df6eeefdc4fc6b08925c64a9472365f8237bafad2d05e7b9510",
+      "chain_id": "chain-197c96fd45bfa933e3ebfef82333ae807e5d9e3306fc9cd719de18e20048d152",
+      "change_status": "REUSED_IDENTICAL",
+      "document_id": "ITU-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p7#4",
+        "p7#5"
+      ],
+      "reused_from": "project_T4/baseline_same_seams",
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-d446b00b2cf9204b7be6",
+      "t5_packet_sha256": "13f9fabc1a5f0ffac3f6449c37a6419e3b0a5c54249a946ec24a2591ef9850e7"
+    },
+    {
+      "baseline_joined_target_hash": "376faa5c445e6b66471685a84f1d22495ca4309b5f9adefccd88beebbcb2bf80",
+      "baseline_packet_id": "BASE-T5-MQM-d9aa13aa3f5298c3e46a",
+      "baseline_packet_sha256": "6389d2a6207c597cca247b37c45f99db153d827023e434c83bf20dce08e52d33",
+      "boundary_kind": "page",
+      "chain_fingerprint": "21e3fab6db73b22bf431f98ef9ddd81c35d90eb97d13da8aa9ebe853135fff50",
+      "chain_id": "chain-94f066e6e393e182ddd342f5ac2b500e910c10a2750a178115d2768073b6d865",
+      "change_status": "NEW",
+      "document_id": "WIPO-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p2#9",
+        "p3#5"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-f4be6810aecc8525f39c",
+      "t5_packet_sha256": "d2aeec03f6c5439de3d913caeb46ba153687ff9b4a05e14b2c97895b743ceaa9"
+    },
+    {
+      "baseline_joined_target_hash": "3803322bad629b23c8cc7cb5221b9a093f2086c45210729f7d14955f739c2298",
+      "baseline_packet_id": "BASE-T5-MQM-bbd8b7d231c198be217e",
+      "baseline_packet_sha256": "6362eca5abc94a6b74c950433f7d28c387df9f5b5a7912f800a2a8a0dbb516ea",
+      "boundary_kind": "column",
+      "chain_fingerprint": "1f50cd0c4aca4bfc830016eacf8f70a529d52b42888fc77a140c82cd9b15e913",
+      "chain_id": "chain-be1f3a3da24baa49b26d5b37bda40919d32af8dcbbdb0ac1e6181149b2be1226",
+      "change_status": "NEW",
+      "document_id": "WIPO-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p2#4",
+        "p2#5"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-60b4623ef011481902af",
+      "t5_packet_sha256": "cbe020d83a62a4733e88c5b6d24edd07461936b053c0cbd4e68ed51bfa16bbad"
+    },
+    {
+      "baseline_joined_target_hash": "682e916c6954dc06f8b0ffb13fd50961013f67914131893c71ccbc9967bfaf64",
+      "baseline_packet_id": "BASE-T5-MQM-19f1b3c7ae4a66f100e9",
+      "baseline_packet_sha256": "aaf11a6387c4b4217b7b9bf00a3e7bbc0a22af6db7730e64f797d1063b8eab3f",
+      "boundary_kind": "column",
+      "chain_fingerprint": "425d85ded70eeba873218c92c5125fbd18501cfca83e00cfb00d287aaaa94365",
+      "chain_id": "chain-db99e3f0b8af51486ffcc6a567182de88654146aefa9991358255cae2795ee26",
+      "change_status": "NEW",
+      "document_id": "bull-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p3#4",
+        "p3#8"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-d20519ddbafbdd720767",
+      "t5_packet_sha256": "10bf9fcf122f722f1c3658babeafc687ca0803b7765b92c84aab36d5b4dd422e"
+    },
+    {
+      "baseline_joined_target_hash": "ae1193187f56683a9ef4b2fbb6f901ed5f6675a82857ae9b174373a36a93c457",
+      "baseline_packet_id": "BASE-T5-MQM-17b62d7bae653766563c",
+      "baseline_packet_sha256": "811f985c13d7d7e36d1b6c1b8b99193fbb8b8ebac56007fe69eba17dd74b0f21",
+      "boundary_kind": "page",
+      "chain_fingerprint": "b0aaf442dc6c5a453325347291a9940669a253f8b9a853edfc24fb47348ec94c",
+      "chain_id": "chain-7c5f771e9396f9e9b266a707c314e81f2539fba7852a5dd1918151739af2e4f0",
+      "change_status": "NEW",
+      "document_id": "bull-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p6#15",
+        "p7#14"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-75785fd150ac2fb188bd",
+      "t5_packet_sha256": "4079a155d24e065a8f0c6f20443ee4b4d785d935bad43a931ae3941effc6d821"
+    },
+    {
+      "baseline_joined_target_hash": "87699af69a249d7a66cdd26d3e2425e3bf0fcbaa09e4c84238c6cb125cdb2427",
+      "baseline_packet_id": "BASE-T5-MQM-fae9595712871e32614f",
+      "baseline_packet_sha256": "6cd57f99a181c174b03cf57e3ec4a53e9ca58397860093f5e650739f8c144158",
+      "boundary_kind": "page",
+      "chain_fingerprint": "a4d8d0818c00c7eb8713cff3daa3c99761808c03b2a76c21edf8b0e4037ccaf8",
+      "chain_id": "chain-a3398704152e142e7a1f5f9156b82fd41ace1f3572a07e913ced7494e5977a0b",
+      "change_status": "NEW",
+      "document_id": "bull-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p8#8",
+        "p9#0"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-6504bf765b23ff715b5c",
+      "t5_packet_sha256": "bc725c6f580a542ccb686c430048ddd8ab9c8b4e44a29eba5f09c9545b8843ca"
+    },
+    {
+      "baseline_joined_target_hash": "9e7ebe9f5681e990aeeb510f075d46c265a5ca6ea1daf8829c7fdd5d0466043d",
+      "baseline_packet_id": "BASE-T5-MQM-16b7cc4d4249c0fdfbbc",
+      "baseline_packet_sha256": "8519c71748560cabaac8a17f46e8667248483542ca25eadfc143558ff50957f1",
+      "boundary_kind": "column",
+      "chain_fingerprint": "711f61f74f4af83cc2bcb8a100398dbf6dad4c5e92417eff52f453e0b43e21ef",
+      "chain_id": "chain-28452af1f71422e247b664fd6f60ff514e7d9ff5db2508b2b782d95eea229206",
+      "change_status": "NEW",
+      "document_id": "bull-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p8#3",
+        "p8#7"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-2ba55f47aeeecd79e8c8",
+      "t5_packet_sha256": "3b2a4b45252aa502ecda77963d2f67bbb81ed67227f47b12d753e64ce0d87188"
+    },
+    {
+      "baseline_joined_target_hash": "749e624f8ead7cd4d8a940407a92f9d825359abb136472b46ccdb75a4222bd6f",
+      "baseline_packet_id": "BASE-T5-MQM-a3cab987fb870cd73af2",
+      "baseline_packet_sha256": "3a07bf32850ce732fcede38cdcabada4cb6f0bd0cd1077209ce4a0da1ef603d9",
+      "boundary_kind": "column",
+      "chain_fingerprint": "45b259e1bc14746e1afe650ad1788b59b66c5caad3a66261a0d452d4d8351e03",
+      "chain_id": "chain-300c072e1a7fda9ef8d8a142d2482c30348bacff4063c6a8306f0301a5baab61",
+      "change_status": "NEW",
+      "document_id": "bull-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p9#6",
+        "p9#7"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-92c362774381855ddf93",
+      "t5_packet_sha256": "7075923fdafc85a9fc82a860d418c1993bab47fa15c43a67be82ba46967c1fb1"
+    },
+    {
+      "baseline_joined_target_hash": "f38c9893042a79d8b761589cfbb57d03697dcf081f64e4e3cd526989294e90be",
+      "baseline_packet_id": "BASE-T5-MQM-d742d961e56335419caa",
+      "baseline_packet_sha256": "9968bd82e54804b11a624dbca8ef9db9f9e6ee2368b9a74764ebb4e7e03362c9",
+      "boundary_kind": "column",
+      "chain_fingerprint": "d8138c5b38a2496a59b27898220a61ac3e8544f3b8bb53187aba6b9ae4fd7381",
+      "chain_id": "chain-8177231a444316d63a6efd53ad88295f156416676984e5791a760fe81b191073",
+      "change_status": "NEW",
+      "document_id": "fd-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p4#2",
+        "p4#3"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-07fe4f223eb6c39e50e7",
+      "t5_packet_sha256": "b82e94c452b49f0a31da481e5df0d90d429624bcb347dd6c4536c7f1e5702b24"
+    },
+    {
+      "baseline_joined_target_hash": "56f9493340cceb9fdf3d5129ad9a02509cb6cdee50be026accbfbd8dd9b31aa4",
+      "baseline_packet_id": "BASE-T5-MQM-9ca4e1b7da800f58b079",
+      "baseline_packet_sha256": "7da96c2ffbf2e9953da79a7fa7497ef1e459db17d0eb5e294e1c8bc760098520",
+      "boundary_kind": "column",
+      "chain_fingerprint": "d6c4e27cd1afcc497b0affda6fbe685a3c23a9987d3b1eaca80c2958ddf71be9",
+      "chain_id": "chain-da1e462ccbace9551ce6651f6fd7202e8d3feafc5f625a1805fa1030ea7af3a4",
+      "change_status": "NEW",
+      "document_id": "fd-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p5#6",
+        "p5#7"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-433beb7569a0a8df5913",
+      "t5_packet_sha256": "6d3c82b05ee6664f4148f4044e083cd4876588ad868cbf613b4d758440bc810d"
+    },
+    {
+      "baseline_joined_target_hash": "2204cb3acd8efbac8f0b9f147ac743007bca2ffd0ef4ae61972543fc37bbe7a4",
+      "baseline_packet_id": "BASE-T5-MQM-b5c8a6fa1240ea2d3689",
+      "baseline_packet_sha256": "2b9dd90703d345c176174ca2cc6d514c4173f18b04b89a991b1f45c54e0b46ea",
+      "boundary_kind": "column",
+      "chain_fingerprint": "d07bdb2ae14b06dd93a66983f3944a24fb6fdd2fe864674910df6ed77c48e94d",
+      "chain_id": "chain-95d57700e10103257abdfe8393675a32e74423a6fdbc2ca01bd9c3caff21af7c",
+      "change_status": "NEW",
+      "document_id": "fd-zh",
+      "mapping_status": "MAPPED",
+      "member_count": 2,
+      "ordered_source_refs": [
+        "p5#3",
+        "p5#8"
+      ],
+      "roles": [
+        "member_1",
+        "member_2"
+      ],
+      "t5_packet_id": "T5-MQM-c2aa038f0d8b23876434",
+      "t5_packet_sha256": "9ebfd8512e4a0a5cdd02004d5bcfbd65f35aae48f1e184965f35870d95915837"
+    }
+  ],
+  "chain_metrics_sha256": "4b4da80afa7477104e320dc72bf24952742a3b7f18b487855892ca1c11edf35c",
+  "mapping": {
+    "failed_members": 0,
+    "failure_items": [],
+    "mapped_members": 93
+  },
+  "packets": {
+    "expected": 46,
+    "generated": 46,
+    "pending_scoring": 29,
+    "resumable_scored": 29,
+    "reused_identical": 17,
+    "unmapped": 0
+  },
+  "paired": {
+    "coverage": [
+      {
+        "document_id": "ABB-zh",
+        "mapped_members": 4,
+        "scored_chains": 2,
+        "total_chains": 2,
+        "total_members": 4
+      },
+      {
+        "document_id": "AramcoWorld-en-v2",
+        "mapped_members": 8,
+        "scored_chains": 4,
+        "total_chains": 4,
+        "total_members": 8
+      },
+      {
+        "document_id": "CERNCourier-en",
+        "mapped_members": 0,
+        "scored_chains": 0,
+        "total_chains": 0,
+        "total_members": 0
+      },
+      {
+        "document_id": "Courier-en",
+        "mapped_members": 27,
+        "scored_chains": 13,
+        "total_chains": 13,
+        "total_members": 27
+      },
+      {
+        "document_id": "Courier-zh",
+        "mapped_members": 26,
+        "scored_chains": 12,
+        "total_chains": 13,
+        "total_members": 26
+      },
+      {
+        "document_id": "FD-en-v2",
+        "mapped_members": 6,
+        "scored_chains": 3,
+        "total_chains": 3,
+        "total_members": 6
+      },
+      {
+        "document_id": "HuaweiTech-zh",
+        "mapped_members": 0,
+        "scored_chains": 0,
+        "total_chains": 0,
+        "total_members": 0
+      },
+      {
+        "document_id": "ITU-zh",
+        "mapped_members": 2,
+        "scored_chains": 1,
+        "total_chains": 1,
+        "total_members": 2
+      },
+      {
+        "document_id": "Vogue-en",
+        "mapped_members": 0,
+        "scored_chains": 0,
+        "total_chains": 0,
+        "total_members": 0
+      },
+      {
+        "document_id": "WIPO-zh",
+        "mapped_members": 4,
+        "scored_chains": 2,
+        "total_chains": 2,
+        "total_members": 4
+      },
+      {
+        "document_id": "bull-zh",
+        "mapped_members": 10,
+        "scored_chains": 5,
+        "total_chains": 5,
+        "total_members": 10
+      },
+      {
+        "document_id": "fd-zh",
+        "mapped_members": 6,
+        "scored_chains": 3,
+        "total_chains": 3,
+        "total_members": 6
+      },
+      {
+        "document_id": "ALL",
+        "mapped_members": 93,
+        "scored_chains": 45,
+        "total_chains": 46,
+        "total_members": 93
+      }
+    ],
+    "groups": [
+      {
+        "chains": 2,
+        "directional_metric_counts": {
+          "BASELINE": 2,
+          "T5": 1,
+          "TIE": 4
+        },
+        "document_id": "ABB-zh",
+        "metrics": {
+          "adequacy": {
+            "baseline_mean": 3.0,
+            "delta_t5_minus_baseline": -0.5,
+            "higher_is_better": true,
+            "t5_mean": 2.5,
+            "winner": "BASELINE"
+          },
+          "boundary_break": {
+            "baseline_mean": 0.5,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t5_mean": 0.5,
+            "winner": "TIE"
+          },
+          "coherence": {
+            "baseline_mean": 3.0,
+            "delta_t5_minus_baseline": 0.5,
+            "higher_is_better": true,
+            "t5_mean": 3.5,
+            "winner": "T5"
+          },
+          "duplication": {
+            "baseline_mean": 0.0,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "TIE"
+          },
+          "fluency": {
+            "baseline_mean": 3.5,
+            "delta_t5_minus_baseline": -0.5,
+            "higher_is_better": true,
+            "t5_mean": 3.0,
+            "winner": "BASELINE"
+          },
+          "omission": {
+            "baseline_mean": 0.0,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "TIE"
+          },
+          "penalty": {
+            "baseline_mean": 3.5,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t5_mean": 3.5,
+            "winner": "TIE"
+          }
+        },
+        "verdict": "BASELINE_BETTER"
+      },
+      {
+        "chains": 4,
+        "directional_metric_counts": {
+          "T5": 6,
+          "TIE": 1
+        },
+        "document_id": "AramcoWorld-en-v2",
+        "metrics": {
+          "adequacy": {
+            "baseline_mean": 3.0,
+            "delta_t5_minus_baseline": 0.75,
+            "higher_is_better": true,
+            "t5_mean": 3.75,
+            "winner": "T5"
+          },
+          "boundary_break": {
+            "baseline_mean": 0.25,
+            "delta_t5_minus_baseline": -0.25,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "T5"
+          },
+          "coherence": {
+            "baseline_mean": 3.5,
+            "delta_t5_minus_baseline": 0.5,
+            "higher_is_better": true,
+            "t5_mean": 4.0,
+            "winner": "T5"
+          },
+          "duplication": {
+            "baseline_mean": 0.0,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "TIE"
+          },
+          "fluency": {
+            "baseline_mean": 3.25,
+            "delta_t5_minus_baseline": 0.25,
+            "higher_is_better": true,
+            "t5_mean": 3.5,
+            "winner": "T5"
+          },
+          "omission": {
+            "baseline_mean": 0.25,
+            "delta_t5_minus_baseline": -0.25,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "T5"
+          },
+          "penalty": {
+            "baseline_mean": 2.0,
+            "delta_t5_minus_baseline": -1.25,
+            "higher_is_better": false,
+            "t5_mean": 0.75,
+            "winner": "T5"
+          }
+        },
+        "verdict": "T5_BETTER"
+      },
+      {
+        "chains": 13,
+        "directional_metric_counts": {
+          "T5": 6,
+          "TIE": 1
+        },
+        "document_id": "Courier-en",
+        "metrics": {
+          "adequacy": {
+            "baseline_mean": 2.923076923076923,
+            "delta_t5_minus_baseline": 0.8461538461538463,
+            "higher_is_better": true,
+            "t5_mean": 3.769230769230769,
+            "winner": "T5"
+          },
+          "boundary_break": {
+            "baseline_mean": 0.38461538461538464,
+            "delta_t5_minus_baseline": -0.38461538461538464,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "T5"
+          },
+          "coherence": {
+            "baseline_mean": 3.3076923076923075,
+            "delta_t5_minus_baseline": 0.6923076923076925,
+            "higher_is_better": true,
+            "t5_mean": 4.0,
+            "winner": "T5"
+          },
+          "duplication": {
+            "baseline_mean": 0.0,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "TIE"
+          },
+          "fluency": {
+            "baseline_mean": 2.8461538461538463,
+            "delta_t5_minus_baseline": 0.5384615384615383,
+            "higher_is_better": true,
+            "t5_mean": 3.3846153846153846,
+            "winner": "T5"
+          },
+          "omission": {
+            "baseline_mean": 0.15384615384615385,
+            "delta_t5_minus_baseline": -0.15384615384615385,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "T5"
+          },
+          "penalty": {
+            "baseline_mean": 3.1538461538461537,
+            "delta_t5_minus_baseline": -2.230769230769231,
+            "higher_is_better": false,
+            "t5_mean": 0.9230769230769231,
+            "winner": "T5"
+          }
+        },
+        "verdict": "T5_BETTER"
+      },
+      {
+        "chains": 12,
+        "directional_metric_counts": {
+          "BASELINE": 1,
+          "T5": 6
+        },
+        "document_id": "Courier-zh",
+        "metrics": {
+          "adequacy": {
+            "baseline_mean": 3.0833333333333335,
+            "delta_t5_minus_baseline": 0.16666666666666652,
+            "higher_is_better": true,
+            "t5_mean": 3.25,
+            "winner": "T5"
+          },
+          "boundary_break": {
+            "baseline_mean": 0.5833333333333334,
+            "delta_t5_minus_baseline": -0.41666666666666674,
+            "higher_is_better": false,
+            "t5_mean": 0.16666666666666666,
+            "winner": "T5"
+          },
+          "coherence": {
+            "baseline_mean": 2.8333333333333335,
+            "delta_t5_minus_baseline": 1.0,
+            "higher_is_better": true,
+            "t5_mean": 3.8333333333333335,
+            "winner": "T5"
+          },
+          "duplication": {
+            "baseline_mean": 0.4166666666666667,
+            "delta_t5_minus_baseline": -0.4166666666666667,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "T5"
+          },
+          "fluency": {
+            "baseline_mean": 2.5,
+            "delta_t5_minus_baseline": 1.0,
+            "higher_is_better": true,
+            "t5_mean": 3.5,
+            "winner": "T5"
+          },
+          "omission": {
+            "baseline_mean": 0.0,
+            "delta_t5_minus_baseline": 0.4166666666666667,
+            "higher_is_better": false,
+            "t5_mean": 0.4166666666666667,
+            "winner": "BASELINE"
+          },
+          "penalty": {
+            "baseline_mean": 3.5833333333333335,
+            "delta_t5_minus_baseline": -1.0,
+            "higher_is_better": false,
+            "t5_mean": 2.5833333333333335,
+            "winner": "T5"
+          }
+        },
+        "verdict": "T5_BETTER"
+      },
+      {
+        "chains": 3,
+        "directional_metric_counts": {
+          "BASELINE": 2,
+          "TIE": 5
+        },
+        "document_id": "FD-en-v2",
+        "metrics": {
+          "adequacy": {
+            "baseline_mean": 3.6666666666666665,
+            "delta_t5_minus_baseline": -0.33333333333333304,
+            "higher_is_better": true,
+            "t5_mean": 3.3333333333333335,
+            "winner": "BASELINE"
+          },
+          "boundary_break": {
+            "baseline_mean": 0.0,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "TIE"
+          },
+          "coherence": {
+            "baseline_mean": 4.0,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": true,
+            "t5_mean": 4.0,
+            "winner": "TIE"
+          },
+          "duplication": {
+            "baseline_mean": 0.0,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "TIE"
+          },
+          "fluency": {
+            "baseline_mean": 3.3333333333333335,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": true,
+            "t5_mean": 3.3333333333333335,
+            "winner": "TIE"
+          },
+          "omission": {
+            "baseline_mean": 0.0,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "TIE"
+          },
+          "penalty": {
+            "baseline_mean": 0.6666666666666666,
+            "delta_t5_minus_baseline": 0.33333333333333337,
+            "higher_is_better": false,
+            "t5_mean": 1.0,
+            "winner": "BASELINE"
+          }
+        },
+        "verdict": "BASELINE_BETTER"
+      },
+      {
+        "chains": 1,
+        "directional_metric_counts": {
+          "BASELINE": 3,
+          "TIE": 4
+        },
+        "document_id": "ITU-zh",
+        "metrics": {
+          "adequacy": {
+            "baseline_mean": 4.0,
+            "delta_t5_minus_baseline": -1.0,
+            "higher_is_better": true,
+            "t5_mean": 3.0,
+            "winner": "BASELINE"
+          },
+          "boundary_break": {
+            "baseline_mean": 0.0,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "TIE"
+          },
+          "coherence": {
+            "baseline_mean": 4.0,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": true,
+            "t5_mean": 4.0,
+            "winner": "TIE"
+          },
+          "duplication": {
+            "baseline_mean": 0.0,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "TIE"
+          },
+          "fluency": {
+            "baseline_mean": 4.0,
+            "delta_t5_minus_baseline": -1.0,
+            "higher_is_better": true,
+            "t5_mean": 3.0,
+            "winner": "BASELINE"
+          },
+          "omission": {
+            "baseline_mean": 0.0,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "TIE"
+          },
+          "penalty": {
+            "baseline_mean": 0.0,
+            "delta_t5_minus_baseline": 2.0,
+            "higher_is_better": false,
+            "t5_mean": 2.0,
+            "winner": "BASELINE"
+          }
+        },
+        "verdict": "BASELINE_BETTER"
+      },
+      {
+        "chains": 2,
+        "directional_metric_counts": {
+          "T5": 3,
+          "TIE": 4
+        },
+        "document_id": "WIPO-zh",
+        "metrics": {
+          "adequacy": {
+            "baseline_mean": 3.0,
+            "delta_t5_minus_baseline": 0.5,
+            "higher_is_better": true,
+            "t5_mean": 3.5,
+            "winner": "T5"
+          },
+          "boundary_break": {
+            "baseline_mean": 0.5,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t5_mean": 0.5,
+            "winner": "TIE"
+          },
+          "coherence": {
+            "baseline_mean": 3.0,
+            "delta_t5_minus_baseline": 1.0,
+            "higher_is_better": true,
+            "t5_mean": 4.0,
+            "winner": "T5"
+          },
+          "duplication": {
+            "baseline_mean": 0.0,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "TIE"
+          },
+          "fluency": {
+            "baseline_mean": 3.0,
+            "delta_t5_minus_baseline": 0.5,
+            "higher_is_better": true,
+            "t5_mean": 3.5,
+            "winner": "T5"
+          },
+          "omission": {
+            "baseline_mean": 0.0,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "TIE"
+          },
+          "penalty": {
+            "baseline_mean": 2.5,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t5_mean": 2.5,
+            "winner": "TIE"
+          }
+        },
+        "verdict": "T5_BETTER"
+      },
+      {
+        "chains": 5,
+        "directional_metric_counts": {
+          "BASELINE": 2,
+          "T5": 5
+        },
+        "document_id": "bull-zh",
+        "metrics": {
+          "adequacy": {
+            "baseline_mean": 3.6,
+            "delta_t5_minus_baseline": -0.3999999999999999,
+            "higher_is_better": true,
+            "t5_mean": 3.2,
+            "winner": "BASELINE"
+          },
+          "boundary_break": {
+            "baseline_mean": 0.4,
+            "delta_t5_minus_baseline": -0.2,
+            "higher_is_better": false,
+            "t5_mean": 0.2,
+            "winner": "T5"
+          },
+          "coherence": {
+            "baseline_mean": 3.2,
+            "delta_t5_minus_baseline": 0.3999999999999999,
+            "higher_is_better": true,
+            "t5_mean": 3.6,
+            "winner": "T5"
+          },
+          "duplication": {
+            "baseline_mean": 0.4,
+            "delta_t5_minus_baseline": -0.4,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "T5"
+          },
+          "fluency": {
+            "baseline_mean": 3.0,
+            "delta_t5_minus_baseline": 0.20000000000000018,
+            "higher_is_better": true,
+            "t5_mean": 3.2,
+            "winner": "T5"
+          },
+          "omission": {
+            "baseline_mean": 0.0,
+            "delta_t5_minus_baseline": 0.2,
+            "higher_is_better": false,
+            "t5_mean": 0.2,
+            "winner": "BASELINE"
+          },
+          "penalty": {
+            "baseline_mean": 2.2,
+            "delta_t5_minus_baseline": -0.6000000000000001,
+            "higher_is_better": false,
+            "t5_mean": 1.6,
+            "winner": "T5"
+          }
+        },
+        "verdict": "T5_BETTER"
+      },
+      {
+        "chains": 3,
+        "directional_metric_counts": {
+          "BASELINE": 3,
+          "T5": 3,
+          "TIE": 1
+        },
+        "document_id": "fd-zh",
+        "metrics": {
+          "adequacy": {
+            "baseline_mean": 3.6666666666666665,
+            "delta_t5_minus_baseline": -0.6666666666666665,
+            "higher_is_better": true,
+            "t5_mean": 3.0,
+            "winner": "BASELINE"
+          },
+          "boundary_break": {
+            "baseline_mean": 0.0,
+            "delta_t5_minus_baseline": 0.0,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "TIE"
+          },
+          "coherence": {
+            "baseline_mean": 3.6666666666666665,
+            "delta_t5_minus_baseline": 0.3333333333333335,
+            "higher_is_better": true,
+            "t5_mean": 4.0,
+            "winner": "T5"
+          },
+          "duplication": {
+            "baseline_mean": 0.3333333333333333,
+            "delta_t5_minus_baseline": -0.3333333333333333,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "T5"
+          },
+          "fluency": {
+            "baseline_mean": 3.3333333333333335,
+            "delta_t5_minus_baseline": 0.33333333333333304,
+            "higher_is_better": true,
+            "t5_mean": 3.6666666666666665,
+            "winner": "T5"
+          },
+          "omission": {
+            "baseline_mean": 0.0,
+            "delta_t5_minus_baseline": 0.3333333333333333,
+            "higher_is_better": false,
+            "t5_mean": 0.3333333333333333,
+            "winner": "BASELINE"
+          },
+          "penalty": {
+            "baseline_mean": 0.3333333333333333,
+            "delta_t5_minus_baseline": 2.0,
+            "higher_is_better": false,
+            "t5_mean": 2.3333333333333335,
+            "winner": "BASELINE"
+          }
+        },
+        "verdict": "MIXED"
+      },
+      {
+        "chains": 45,
+        "directional_metric_counts": {
+          "BASELINE": 1,
+          "T5": 6
+        },
+        "document_id": "ALL",
+        "metrics": {
+          "adequacy": {
+            "baseline_mean": 3.1777777777777776,
+            "delta_t5_minus_baseline": 0.22222222222222232,
+            "higher_is_better": true,
+            "t5_mean": 3.4,
+            "winner": "T5"
+          },
+          "boundary_break": {
+            "baseline_mean": 0.37777777777777777,
+            "delta_t5_minus_baseline": -0.26666666666666666,
+            "higher_is_better": false,
+            "t5_mean": 0.1111111111111111,
+            "winner": "T5"
+          },
+          "coherence": {
+            "baseline_mean": 3.2444444444444445,
+            "delta_t5_minus_baseline": 0.6444444444444444,
+            "higher_is_better": true,
+            "t5_mean": 3.888888888888889,
+            "winner": "T5"
+          },
+          "duplication": {
+            "baseline_mean": 0.17777777777777778,
+            "delta_t5_minus_baseline": -0.17777777777777778,
+            "higher_is_better": false,
+            "t5_mean": 0.0,
+            "winner": "T5"
+          },
+          "fluency": {
+            "baseline_mean": 2.933333333333333,
+            "delta_t5_minus_baseline": 0.4666666666666668,
+            "higher_is_better": true,
+            "t5_mean": 3.4,
+            "winner": "T5"
+          },
+          "omission": {
+            "baseline_mean": 0.06666666666666667,
+            "delta_t5_minus_baseline": 0.08888888888888889,
+            "higher_is_better": false,
+            "t5_mean": 0.15555555555555556,
+            "winner": "BASELINE"
+          },
+          "penalty": {
+            "baseline_mean": 2.6222222222222222,
+            "delta_t5_minus_baseline": -0.8888888888888888,
+            "higher_is_better": false,
+            "t5_mean": 1.7333333333333334,
+            "winner": "T5"
+          }
+        },
+        "verdict": "T5_BETTER"
+      }
+    ],
+    "rows": 45
+  },
+  "reuse_root": "evaluation/runs",
+  "run_id": "project_T5",
+  "schema_version": 1,
+  "scoring": {
+    "baseline_terminal_status_counts": {
+      "SCORED": 46
+    },
+    "t5_terminal_status_counts": {
+      "INVALID_RESPONSE": 1,
+      "SCORED": 45
+    }
+  },
+  "scoring_account": {
+    "new_or_changed_scored": 29,
+    "reused_identical": 17,
+    "t5_chains": 46,
+    "terminal_status_counts": {
+      "SCORED": 46
+    },
+    "unmapped": 0
+  },
+  "source_comparability_sha256": "214f81a9d989b1044cd4946ebc552fc804767d68a5aa7eb93f9c4ecc15526342",
+  "status": "COMPLETE",
+  "universe": {
+    "chains": 46,
+    "documents": {
+      "ABB-zh": {
+        "chains": 2,
+        "members": 4
+      },
+      "AramcoWorld-en-v2": {
+        "chains": 4,
+        "members": 8
+      },
+      "CERNCourier-en": {
+        "chains": 0,
+        "members": 0
+      },
+      "Courier-en": {
+        "chains": 13,
+        "members": 27
+      },
+      "Courier-zh": {
+        "chains": 13,
+        "members": 26
+      },
+      "FD-en-v2": {
+        "chains": 3,
+        "members": 6
+      },
+      "HuaweiTech-zh": {
+        "chains": 0,
+        "members": 0
+      },
+      "ITU-zh": {
+        "chains": 1,
+        "members": 2
+      },
+      "Vogue-en": {
+        "chains": 0,
+        "members": 0
+      },
+      "WIPO-zh": {
+        "chains": 2,
+        "members": 4
+      },
+      "bull-zh": {
+        "chains": 5,
+        "members": 10
+      },
+      "fd-zh": {
+        "chains": 3,
+        "members": 6
+      }
+    },
+    "members": 93
+  }
+}

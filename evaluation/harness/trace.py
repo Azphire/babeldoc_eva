@@ -15,6 +15,7 @@ from . import atomic_result
 from . import read_json
 from . import read_jsonl
 from . import write_json
+from .e01_bridge import decision_term_pairs
 from .manifest import repo_root
 
 
@@ -57,7 +58,14 @@ def evaluate_article(
     document: dict[str, Any], root: Path, arm: str
 ) -> tuple[dict[str, Any], list[dict[str, Any]]]:
     document_id = str(document["sample_id"])
-    names = ("article_ir", "article_map", "article_context", "demo_coverage", "article_flow", "minimal_run")
+    names = (
+        "article_ir",
+        "article_map",
+        "article_context",
+        "demo_coverage",
+        "article_flow",
+        "minimal_run",
+    )
     values = {name: _sidecar(document, name, root) for name in names}
     missing = [name for name, value in values.items() if value is None]
     if missing:
@@ -77,15 +85,17 @@ def evaluate_article(
     context = values["article_context"]
     coverage = values["demo_coverage"]
     flow = values["article_flow"]
-    articles = [value for value in article_ir.get("articles", []) if isinstance(value, dict)]
+    articles = [
+        value for value in article_ir.get("articles", []) if isinstance(value, dict)
+    ]
     article_ids = {str(value.get("article_id")) for value in articles}
     article_elements = {
-        str(item)
-        for article in articles
-        for item in article.get("elements", [])
+        str(item) for article in articles for item in article.get("elements", [])
     }
     items = [value for value in coverage.get("items", []) if isinstance(value, dict)]
-    owner_counts = Counter(str(value.get("translation_owner", "none")) for value in items)
+    owner_counts = Counter(
+        str(value.get("translation_owner", "none")) for value in items
+    )
     refs = [str(value.get("source_ref")) for value in items if value.get("source_ref")]
     duplicate_refs = len(refs) - len(set(refs))
     map_paragraphs = {
@@ -104,7 +114,8 @@ def evaluate_article(
         and article_elements <= set(refs)
         and context_refs_valid
         and duplicate_refs == 0
-        and sum(owner_counts.values()) == int(coverage.get("totals", {}).get("sources", len(items)))
+        and sum(owner_counts.values())
+        == int(coverage.get("totals", {}).get("sources", len(items)))
     )
     flow_totals = flow.get("totals", {})
     segments = int(flow_totals.get("segments_considered", 0))
@@ -129,7 +140,9 @@ def evaluate_article(
             "segments_applied": int(flow_totals.get("segments_applied", 0)),
             "placements": placements,
             "pages_rolled_back": int(flow_totals.get("pages_rolled_back", 0)),
-            "target_conservation_holds": values["minimal_run"].get("flow", {}).get("target_conservation_holds"),
+            "target_conservation_holds": values["minimal_run"]
+            .get("flow", {})
+            .get("target_conservation_holds"),
         },
     }
     atomic = [
@@ -160,9 +173,16 @@ def evaluate_article(
             document_id,
             "document",
             flow_status,
-            int(flow_totals.get("segments_applied", 0)) / segments if segments else None,
-            reason="no article-flow segment or placement was present" if flow_status == "N_A_NO_CASE" else None,
-            evidence={"numerator": int(flow_totals.get("segments_applied", 0)), "denominator": segments},
+            int(flow_totals.get("segments_applied", 0)) / segments
+            if segments
+            else None,
+            reason="no article-flow segment or placement was present"
+            if flow_status == "N_A_NO_CASE"
+            else None,
+            evidence={
+                "numerator": int(flow_totals.get("segments_applied", 0)),
+                "denominator": segments,
+            },
         ),
     ]
     return summary, atomic
@@ -174,9 +194,24 @@ def evaluate_classification(
     document_id = str(document["sample_id"])
     page = _sidecar(document, "page_classify", root)
     elements = _sidecar(document, "element_classification", root)
-    decisions = read_json(_root_path(str(document.get("decisions_path", document.get("decisions"))), root)) if document.get("decisions_path", document.get("decisions")) else {}
+    decisions = (
+        read_json(
+            _root_path(
+                str(document.get("decisions_path", document.get("decisions"))), root
+            )
+        )
+        if document.get("decisions_path", document.get("decisions"))
+        else {}
+    )
     if page is None or elements is None:
-        missing = [name for name, value in (("page_classify", page), ("element_classification", elements)) if value is None]
+        missing = [
+            name
+            for name, value in (
+                ("page_classify", page),
+                ("element_classification", elements),
+            )
+            if value is None
+        ]
         row = _missing_summary(document_id, missing)
         return row, [
             atomic_result(
@@ -189,7 +224,14 @@ def evaluate_classification(
             )
         ]
     page_rows = [value for value in page.get("pages", []) if isinstance(value, dict)]
-    page_distribution = Counter(str(value.get("effective_kind", value.get("final_kind", value.get("kind", "unknown")))) for value in page_rows)
+    page_distribution = Counter(
+        str(
+            value.get(
+                "effective_kind", value.get("final_kind", value.get("kind", "unknown"))
+            )
+        )
+        for value in page_rows
+    )
     page_by_number = {str(value.get("page_number")): value for value in page_rows}
     decision_rows: list[dict[str, Any]] = []
     for page_number, expected in decisions.get("page_kinds", {}).items():
@@ -206,7 +248,9 @@ def evaluate_classification(
                 "confidence": observed.get("final_conf", observed.get("conf")),
             }
         )
-    element_rows = [value for value in elements.get("elements", []) if isinstance(value, dict)]
+    element_rows = [
+        value for value in elements.get("elements", []) if isinstance(value, dict)
+    ]
     actual_labels = [value for value in element_rows if value.get("final_role")]
     roles = Counter(str(value.get("final_role")) for value in actual_labels)
     referenced: set[str] = set()
@@ -218,7 +262,9 @@ def evaluate_classification(
         referenced.add(str(value.get("source_ref")))
         referenced.update(str(item) for item in value.get("member_refs", []))
     dropcap = _sidecar(document, "drop_cap", root) or {}
-    referenced.update(str(value.get("paragraph")) for value in dropcap.get("candidates", []))
+    referenced.update(
+        str(value.get("paragraph")) for value in dropcap.get("candidates", [])
+    )
     issues = _sidecar(document, "issues_after", root) or {}
     for issue in issues.get("issues", []):
         for key in ("source_refs", "paragraph_refs", "fragment_refs"):
@@ -233,7 +279,9 @@ def evaluate_classification(
     review_set = [
         {
             "source_ref": ref,
-            "page": int(ref.split("#")[0].removeprefix("p")) if ref.startswith("p") else None,
+            "page": int(ref.split("#")[0].removeprefix("p"))
+            if ref.startswith("p")
+            else None,
             "predicted_role": by_ref.get(ref, {}).get("final_role"),
             "bbox": by_ref.get(ref, {}).get("bbox"),
             "source_label": by_ref.get(ref, {}).get("source_label"),
@@ -253,7 +301,10 @@ def evaluate_classification(
             "distribution": dict(sorted(page_distribution.items())),
             "vlm_enabled": page.get("vlm_enabled"),
             "human_decisions": decision_rows,
-            "decision_agreement": sum(value["agreement"] for value in decision_rows) / len(decision_rows) if decision_rows else None,
+            "decision_agreement": sum(value["agreement"] for value in decision_rows)
+            / len(decision_rows)
+            if decision_rows
+            else None,
         },
         "element_classification": {
             "reported_counts": elements.get("counts", {}),
@@ -262,7 +313,10 @@ def evaluate_classification(
             "actual_role_distribution": dict(sorted(roles.items())),
             "coverage": classified / total if total else None,
             "referenced_elements": len(referenced),
-            "referenced_with_labels": sum(ref in by_ref and bool(by_ref[ref].get("final_role")) for ref in referenced),
+            "referenced_with_labels": sum(
+                ref in by_ref and bool(by_ref[ref].get("final_role"))
+                for ref in referenced
+            ),
         },
         "review_set": review_set,
     }
@@ -282,9 +336,16 @@ def evaluate_classification(
             document_id,
             "document",
             "SCORED" if decision_rows else "N_A_NO_CASE",
-            sum(value["agreement"] for value in decision_rows) / len(decision_rows) if decision_rows else None,
-            reason="document has no human page-kind decision" if not decision_rows else None,
-            evidence={"numerator": sum(value["agreement"] for value in decision_rows), "denominator": len(decision_rows)},
+            sum(value["agreement"] for value in decision_rows) / len(decision_rows)
+            if decision_rows
+            else None,
+            reason="document has no human page-kind decision"
+            if not decision_rows
+            else None,
+            evidence={
+                "numerator": sum(value["agreement"] for value in decision_rows),
+                "denominator": len(decision_rows),
+            },
         ),
     ]
     return summary, atomic
@@ -300,10 +361,21 @@ def evaluate_chains(
     coverage = _sidecar(document, "demo_coverage", root)
     minimal = _sidecar(document, "minimal_run", root)
     if report is None or translation is None:
-        missing = [name for name, value in (("chain", report), ("chain_translation", translation)) if value is None]
+        missing = [
+            name
+            for name, value in (("chain", report), ("chain_translation", translation))
+            if value is None
+        ]
         row = _missing_summary(document_id, missing)
         return row, [
-            atomic_result("project_trace.chain.completeness", arm, document_id, "document", "N_A_UNSUPPORTED", reason=f"missing sidecars: {', '.join(missing)}")
+            atomic_result(
+                "project_trace.chain.completeness",
+                arm,
+                document_id,
+                "document",
+                "N_A_UNSUPPORTED",
+                reason=f"missing sidecars: {', '.join(missing)}",
+            )
         ]
     tracking_by_ref = {
         str(value.get("source_ref")): value for value in _tracking_records(tracking)
@@ -316,9 +388,10 @@ def evaluate_chains(
     chain_rows: list[dict[str, Any]] = []
     atomic: list[dict[str, Any]] = []
     for index, chain in enumerate(translation.get("chains", []), 1):
-        if document.get("joint_success_only") and chain.get(
-            "outcome", chain.get("result_state")
-        ) != "joint_success":
+        if (
+            document.get("joint_success_only")
+            and chain.get("outcome", chain.get("result_state")) != "joint_success"
+        ):
             continue
         refs = [str(value) for value in chain.get("ordered_source_refs", [])]
         fragments = [str(value) for value in chain.get("ordered_fragments", [])]
@@ -330,15 +403,28 @@ def evaluate_chains(
             and int(value.get("chars", 0)) >= 0
             for value in allocation
         )
-        completeness = int(member_count > 0 and len(fragments) == member_count and refill_count == member_count)
-        single_request = int(chain.get("joint_call_count") == 1 and chain.get("translator_call_count") == 1)
-        ordinary_exclusion = int(all(owner_by_ref.get(ref) == "joint" for ref in refs)) if refs and owner_by_ref else None
+        completeness = int(
+            member_count > 0
+            and len(fragments) == member_count
+            and refill_count == member_count
+        )
+        single_request = int(
+            chain.get("joint_call_count") == 1
+            and chain.get("translator_call_count") == 1
+        )
+        ordinary_exclusion = (
+            int(all(owner_by_ref.get(ref) == "joint" for ref in refs))
+            if refs and owner_by_ref
+            else None
+        )
         chain_id = str(chain.get("canonical_chain_id", chain.get("chain_id", index)))
         source_members = [
             {
                 "role": f"member_{member_index + 1}",
                 "source_ref": ref,
-                "text": tracking_by_ref.get(ref, {}).get("input", tracking_by_ref.get(ref, {}).get("pdf_unicode")),
+                "text": tracking_by_ref.get(ref, {}).get(
+                    "input", tracking_by_ref.get(ref, {}).get("pdf_unicode")
+                ),
             }
             for member_index, ref in enumerate(refs)
         ]
@@ -367,7 +453,10 @@ def evaluate_chains(
         for metric_id, value in (
             ("project_trace.chain.completeness", completeness),
             ("project_trace.chain.single_request", single_request),
-            ("project_trace.chain.refill_coverage", refill_count / member_count if member_count else None),
+            (
+                "project_trace.chain.refill_coverage",
+                refill_count / member_count if member_count else None,
+            ),
         ):
             atomic.append(
                 atomic_result(
@@ -377,7 +466,14 @@ def evaluate_chains(
                     chain_id,
                     "SCORED" if value is not None else "NOT_EVALUABLE",
                     value,
-                    evidence={"numerator": refill_count if metric_id.endswith("refill_coverage") else value, "denominator": member_count if metric_id.endswith("refill_coverage") else 1},
+                    evidence={
+                        "numerator": refill_count
+                        if metric_id.endswith("refill_coverage")
+                        else value,
+                        "denominator": member_count
+                        if metric_id.endswith("refill_coverage")
+                        else 1,
+                    },
                 )
             )
         atomic.append(
@@ -388,8 +484,12 @@ def evaluate_chains(
                 chain_id,
                 "SCORED" if ordinary_exclusion is not None else "NOT_EVALUABLE",
                 ordinary_exclusion,
-                reason="demo coverage owner map is unavailable" if ordinary_exclusion is None else None,
-                evidence={"numerator": ordinary_exclusion, "denominator": 1} if ordinary_exclusion is not None else {},
+                reason="demo coverage owner map is unavailable"
+                if ordinary_exclusion is None
+                else None,
+                evidence={"numerator": ordinary_exclusion, "denominator": 1}
+                if ordinary_exclusion is not None
+                else {},
             )
         )
     summary = {
@@ -404,9 +504,22 @@ def evaluate_chains(
         "minimal_run": (minimal or {}).get("chain", {}),
         "items": chain_rows,
         "rates": {
-            "completeness": sum(value["completeness"] for value in chain_rows) / len(chain_rows) if chain_rows else None,
-            "single_request": sum(value["single_request"] for value in chain_rows) / len(chain_rows) if chain_rows else None,
-            "ordinary_exclusion": sum(value["ordinary_exclusion"] for value in chain_rows if value["ordinary_exclusion"] is not None) / sum(value["ordinary_exclusion"] is not None for value in chain_rows) if any(value["ordinary_exclusion"] is not None for value in chain_rows) else None,
+            "completeness": sum(value["completeness"] for value in chain_rows)
+            / len(chain_rows)
+            if chain_rows
+            else None,
+            "single_request": sum(value["single_request"] for value in chain_rows)
+            / len(chain_rows)
+            if chain_rows
+            else None,
+            "ordinary_exclusion": sum(
+                value["ordinary_exclusion"]
+                for value in chain_rows
+                if value["ordinary_exclusion"] is not None
+            )
+            / sum(value["ordinary_exclusion"] is not None for value in chain_rows)
+            if any(value["ordinary_exclusion"] is not None for value in chain_rows)
+            else None,
         },
     }
     return summary, atomic
@@ -414,7 +527,11 @@ def evaluate_chains(
 
 def _term_count(text: str, term: str, english: bool = False) -> int:
     normalized_term = normalize_term_text(term, english=english)
-    return normalize_term_text(text, english=english).count(normalized_term) if normalized_term else 0
+    return (
+        normalize_term_text(text, english=english).count(normalized_term)
+        if normalized_term
+        else 0
+    )
 
 
 def evaluate_decisions(
@@ -424,16 +541,27 @@ def evaluate_decisions(
     decision_value = document.get("decisions_path", document.get("decisions"))
     if not decision_value:
         row = _missing_summary(document_id, ["decisions"])
-        return row, [atomic_result("project_trace.terms.decision_delivery", arm, document_id, "document", "N_A_UNSUPPORTED", reason="manifest has no decisions input")]
+        return row, [
+            atomic_result(
+                "project_trace.terms.decision_delivery",
+                arm,
+                document_id,
+                "document",
+                "N_A_UNSUPPORTED",
+                reason="manifest has no decisions input",
+            )
+        ]
     decisions = read_json(_root_path(str(decision_value), root))
     hitl = _sidecar(document, "hitl_apply", root) or {}
     tracking = _sidecar(document, "translate_tracking", root) or {}
     source_pages = extract_pdf_text_pages(_root_path(str(document["source_pdf"]), root))
     target_pages = extract_pdf_text_pages(_root_path(str(document["target_pdf"]), root))
     records = _tracking_records(tracking)
+    applied = hitl.get("applied") or {}
+    applied_terms = applied.get("terms") or {}
     applied_entries = {
         str(value.get("source")): str(value.get("target"))
-        for value in hitl.get("applied", {}).get("terms", {}).get("entries", [])
+        for value in applied_terms.get("entries", [])
         if isinstance(value, dict)
     }
     skipped = {
@@ -446,11 +574,13 @@ def evaluate_decisions(
     atomic: list[dict[str, Any]] = []
     terms = [
         {"term_id": f"term:{index:03d}", "source": source, "target": target}
-        for index, (source, target) in enumerate(decisions.get("terms", {}).items(), 1)
+        for index, (source, target) in enumerate(decision_term_pairs(decisions), 1)
     ]
     occurrences_by_term: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for page_number, text in enumerate(source_pages, 1):
-        for occurrence in leftmost_longest_occurrences(text, terms, page=page_number, english=True):
+        for occurrence in leftmost_longest_occurrences(
+            text, terms, page=page_number, english=True
+        ):
             occurrences_by_term[str(occurrence["term_id"])].append(occurrence)
     for term in terms:
         source = term["source"]
@@ -462,54 +592,83 @@ def evaluate_decisions(
             value
             for value in records
             if normalize_term_text(source, english=True)
-            in normalize_term_text(value.get("input", value.get("pdf_unicode", "")), english=True)
+            in normalize_term_text(
+                value.get("input", value.get("pdf_unicode", "")), english=True
+            )
         ]
         prompt_hits = sum(
             any(
-                normalize_term_text(source, english=True) in normalize_term_text(str(tracker.get("input", "")), english=True)
-                and normalize_term_text(actual_target) in normalize_term_text(str(tracker.get("input", "")))
+                normalize_term_text(source, english=True)
+                in normalize_term_text(str(tracker.get("input", "")), english=True)
+                and normalize_term_text(actual_target)
+                in normalize_term_text(str(tracker.get("input", "")))
                 for tracker in value.get("llm_translate_trackers", [])
                 if isinstance(tracker, dict)
             )
             for value in candidates
         )
-        raw_candidates = [str(value.get("output", "")) for value in candidates if str(value.get("output", "")).strip()]
+        raw_candidates = [
+            str(value.get("output", ""))
+            for value in candidates
+            if str(value.get("output", "")).strip()
+        ]
         raw_count = sum(_term_count(value, actual_target) for value in raw_candidates)
         final_count = sum(_term_count(value, actual_target) for value in target_pages)
         denominator = len(occurrences)
         raw_strict = int(raw_count >= denominator) if denominator else None
         final_strict = int(final_count >= denominator) if denominator else None
-        accepted = applied_target == current_target if applied_target is not None else False
+        accepted = (
+            applied_target == current_target if applied_target is not None else False
+        )
         row = {
             "term_id": term["term_id"],
             "source": source,
             "current_expected_target": current_target,
             "actual_applied_target": applied_target,
-            "authority": "hitl_apply.applied" if document.get("decision_match_status") == "DECISION_DRIFT" else "root_decisions",
+            "authority": "hitl_apply.applied"
+            if document.get("decision_match_status") == "DECISION_DRIFT"
+            else "root_decisions",
             "decision_present": True,
             "source_occurrences": denominator,
-            "source_pages": sorted({int(value.get("page", 1)) for value in occurrences}),
+            "source_pages": sorted(
+                {int(value.get("page", 1)) for value in occurrences}
+            ),
             "source_status": "PRESENT" if denominator else "ABSENT_FROM_SOURCE",
-            "hitl_status": "ACCEPTED" if accepted else "SKIPPED" if source in skipped else "NOT_APPLIED",
+            "hitl_status": "ACCEPTED"
+            if accepted
+            else "SKIPPED"
+            if source in skipped
+            else "NOT_APPLIED",
             "hitl_skip_reason": skipped.get(source),
-            "glossary_freeze_contains": accepted and "hitl_decisions" in freeze.get("names", []),
+            "glossary_freeze_contains": accepted
+            and "hitl_decisions" in freeze.get("names", []),
             "prompt_delivery_hits": prompt_hits,
             "raw_strict": raw_strict,
             "raw_match_count": raw_count,
             "raw_candidates": raw_candidates,
             "final_strict": final_strict,
             "final_match_count": final_count,
-            "variant_review_required": bool(denominator and (raw_strict == 0 or final_strict == 0)),
+            "variant_review_required": bool(
+                denominator and (raw_strict == 0 or final_strict == 0)
+            ),
         }
         rows.append(row)
         status = "SCORED" if denominator else "N_A_NO_CASE"
         for metric_id, value in (
             ("project_trace.terms.decision_delivery", int(accepted)),
-            ("project_trace.terms.occurrence_prompt_delivery", prompt_hits / denominator if denominator else None),
+            (
+                "project_trace.terms.occurrence_prompt_delivery",
+                prompt_hits / denominator if denominator else None,
+            ),
             ("project_trace.terms.raw_strict", raw_strict),
             ("project_trace.terms.final_strict", final_strict),
         ):
-            row_status = "SCORED" if metric_id.endswith("decision_delivery") and not metric_id.endswith("occurrence_prompt_delivery") else status
+            row_status = (
+                "SCORED"
+                if metric_id.endswith("decision_delivery")
+                and not metric_id.endswith("occurrence_prompt_delivery")
+                else status
+            )
             atomic.append(
                 atomic_result(
                     metric_id,
@@ -518,8 +677,21 @@ def evaluate_decisions(
                     term["term_id"],
                     row_status,
                     value,
-                    reason="decision source term is absent from the source" if row_status == "N_A_NO_CASE" else None,
-                    evidence={"numerator": value if metric_id.endswith("decision_delivery") and not metric_id.endswith("occurrence_prompt_delivery") else prompt_hits if metric_id.endswith("occurrence_prompt_delivery") else value, "denominator": 1 if metric_id.endswith("decision_delivery") and not metric_id.endswith("occurrence_prompt_delivery") else denominator},
+                    reason="decision source term is absent from the source"
+                    if row_status == "N_A_NO_CASE"
+                    else None,
+                    evidence={
+                        "numerator": value
+                        if metric_id.endswith("decision_delivery")
+                        and not metric_id.endswith("occurrence_prompt_delivery")
+                        else prompt_hits
+                        if metric_id.endswith("occurrence_prompt_delivery")
+                        else value,
+                        "denominator": 1
+                        if metric_id.endswith("decision_delivery")
+                        and not metric_id.endswith("occurrence_prompt_delivery")
+                        else denominator,
+                    },
                 )
             )
     eligible = [value for value in rows if value["source_occurrences"] > 0]
@@ -533,9 +705,20 @@ def evaluate_decisions(
         "eligible_occurrence_decisions": len(eligible),
         "rows": rows,
         "rates": {
-            "decision_delivery": sum(value["hitl_status"] == "ACCEPTED" for value in rows) / len(rows) if rows else None,
-            "raw_strict": sum(value["raw_strict"] == 1 for value in eligible) / len(eligible) if eligible else None,
-            "final_strict": sum(value["final_strict"] == 1 for value in eligible) / len(eligible) if eligible else None,
+            "decision_delivery": sum(
+                value["hitl_status"] == "ACCEPTED" for value in rows
+            )
+            / len(rows)
+            if rows
+            else None,
+            "raw_strict": sum(value["raw_strict"] == 1 for value in eligible)
+            / len(eligible)
+            if eligible
+            else None,
+            "final_strict": sum(value["final_strict"] == 1 for value in eligible)
+            / len(eligible)
+            if eligible
+            else None,
         },
     }
     return summary, atomic
@@ -546,12 +729,18 @@ def evaluate_typography(
 ) -> tuple[dict[str, Any], list[dict[str, Any]]]:
     document_id = str(document["sample_id"])
     decision_value = document.get("decisions_path", document.get("decisions"))
-    decisions = read_json(_root_path(str(decision_value), root)) if decision_value else {}
+    decisions = (
+        read_json(_root_path(str(decision_value), root)) if decision_value else {}
+    )
     page = _sidecar(document, "page_classify", root) or {}
     title = _sidecar(document, "title_typeset", root) or {}
     indent = _sidecar(document, "indent_policy", root) or {}
     layout = _sidecar(document, "layout", root) or {}
-    pages = {str(value.get("page_number")): value for value in page.get("pages", []) if isinstance(value, dict)}
+    pages = {
+        str(value.get("page_number")): value
+        for value in page.get("pages", [])
+        if isinstance(value, dict)
+    }
     page_decisions = [
         {
             "page": int(page_number),
@@ -562,7 +751,11 @@ def evaluate_typography(
         }
         for page_number, kind in decisions.get("page_kinds", {}).items()
     ]
-    layout_by_ref = {str(value.get("source_ref")): value for value in layout.get("elements", []) if isinstance(value, dict)}
+    layout_by_ref = {
+        str(value.get("source_ref")): value
+        for value in layout.get("elements", [])
+        if isinstance(value, dict)
+    }
     titles: list[dict[str, Any]] = []
     for value in title.get("titles", []):
         ref = str(value.get("source_ref"))
@@ -570,7 +763,11 @@ def evaluate_typography(
         holder = geometry.get("final_holder_box")
         text = geometry.get("final_text_box")
         zero_indent = None
-        if isinstance(holder, list) and isinstance(text, list) and len(holder) == len(text) == 4:
+        if (
+            isinstance(holder, list)
+            and isinstance(text, list)
+            and len(holder) == len(text) == 4
+        ):
             zero_indent = abs(float(text[0]) - float(holder[0])) <= 2.0
         titles.append(
             {
@@ -599,7 +796,8 @@ def evaluate_typography(
             "final_text_box": value.get("final_text_box"),
         }
         for ref, value in layout_by_ref.items()
-        if ref.startswith("p1#") and any(row["human_kind"] == "toc" for row in page_decisions)
+        if ref.startswith("p1#")
+        and any(row["human_kind"] == "toc" for row in page_decisions)
     ]
     summary = {
         "document_id": document_id,
@@ -611,7 +809,9 @@ def evaluate_typography(
         "body_elements": len(body),
         "body_decided": len(decided),
         "body_indent_applied": len(applied),
-        "body_indent_application_rate": len(applied) / len(decided) if decided else None,
+        "body_indent_application_rate": len(applied) / len(decided)
+        if decided
+        else None,
         "toc_elements": toc_elements,
     }
     atomic = [
@@ -622,7 +822,9 @@ def evaluate_typography(
             "document",
             "SCORED" if decided else "N_A_NO_CASE",
             len(applied) / len(decided) if decided else None,
-            reason="no BODY element was eligible for an indent decision" if not decided else None,
+            reason="no BODY element was eligible for an indent decision"
+            if not decided
+            else None,
             evidence={"numerator": len(applied), "denominator": len(decided)},
         ),
         atomic_result(
@@ -631,9 +833,14 @@ def evaluate_typography(
             document_id,
             "document",
             "SCORED" if titles else "N_A_NO_CASE",
-            sum(value["status"] == "success" for value in titles) / len(titles) if titles else None,
+            sum(value["status"] == "success" for value in titles) / len(titles)
+            if titles
+            else None,
             reason="no title/heading typeset case" if not titles else None,
-            evidence={"numerator": sum(value["status"] == "success" for value in titles), "denominator": len(titles)},
+            evidence={
+                "numerator": sum(value["status"] == "success" for value in titles),
+                "denominator": len(titles),
+            },
         ),
     ]
     return summary, atomic
@@ -644,15 +851,33 @@ def evaluate_drop_caps(
 ) -> tuple[dict[str, Any], list[dict[str, Any]]]:
     document_id = str(document["sample_id"])
     decision_value = document.get("decisions_path", document.get("decisions"))
-    decisions = read_json(_root_path(str(decision_value), root)) if decision_value else {}
+    decisions = (
+        read_json(_root_path(str(decision_value), root)) if decision_value else {}
+    )
     candidates = _sidecar(document, "drop_cap", root) or {}
     apply = _sidecar(document, "drop_cap_apply", root) or {}
     intent = _sidecar(document, "drop_cap_intent", root) or {}
     render = _sidecar(document, "drop_cap_render", root) or {}
-    candidates_by_ref = {str(value.get("paragraph")): value for value in candidates.get("candidates", []) if isinstance(value, dict)}
-    apply_by_ref = {str(value.get("paragraph")): value for value in apply.get("decisions", []) if isinstance(value, dict)}
-    intent_by_ref = {str(value.get("source_ref")): value for value in intent.get("intents", []) if isinstance(value, dict)}
-    render_by_ref = {str(value.get("source_ref")): value for value in render.get("paragraphs", []) if isinstance(value, dict)}
+    candidates_by_ref = {
+        str(value.get("paragraph")): value
+        for value in candidates.get("candidates", [])
+        if isinstance(value, dict)
+    }
+    apply_by_ref = {
+        str(value.get("paragraph")): value
+        for value in apply.get("decisions", [])
+        if isinstance(value, dict)
+    }
+    intent_by_ref = {
+        str(value.get("source_ref")): value
+        for value in intent.get("intents", [])
+        if isinstance(value, dict)
+    }
+    render_by_ref = {
+        str(value.get("source_ref")): value
+        for value in render.get("paragraphs", [])
+        if isinstance(value, dict)
+    }
     rows: list[dict[str, Any]] = []
     atomic: list[dict[str, Any]] = []
     for ref, decision in decisions.get("drop_caps", {}).items():
@@ -695,7 +920,9 @@ def evaluate_drop_caps(
         "items": rows,
         "totals": {
             "decisions": len(rows),
-            "structurally_compliant": sum(value["structural_compliance"] for value in rows),
+            "structurally_compliant": sum(
+                value["structural_compliance"] for value in rows
+            ),
             "render_report": render.get("totals", {}),
         },
     }, atomic
@@ -711,13 +938,38 @@ def evaluate_repair(
     termination = _sidecar(document, "termination", root)
     minimal = _sidecar(document, "minimal_run", root)
     if before is None or after is None or termination is None:
-        missing = [name for name, value in (("issues_before", before), ("issues_after", after), ("termination", termination)) if value is None]
+        missing = [
+            name
+            for name, value in (
+                ("issues_before", before),
+                ("issues_after", after),
+                ("termination", termination),
+            )
+            if value is None
+        ]
         row = _missing_summary(document_id, missing)
-        return row, [atomic_result("project_trace.repair.issue_reduction", arm, document_id, "document", "N_A_UNSUPPORTED", reason=f"missing sidecars: {', '.join(missing)}")]
-    before_count = int(before.get("counts", {}).get("issues", len(before.get("issues", []))))
-    after_count = int(after.get("counts", {}).get("issues", len(after.get("issues", []))))
+        return row, [
+            atomic_result(
+                "project_trace.repair.issue_reduction",
+                arm,
+                document_id,
+                "document",
+                "N_A_UNSUPPORTED",
+                reason=f"missing sidecars: {', '.join(missing)}",
+            )
+        ]
+    before_count = int(
+        before.get("counts", {}).get("issues", len(before.get("issues", [])))
+    )
+    after_count = int(
+        after.get("counts", {}).get("issues", len(after.get("issues", [])))
+    )
     accepted = len(termination.get("accepted_actions", []))
-    issue_ids = {str(value.get("id")) for value in before.get("issues", []) if isinstance(value, dict)}
+    issue_ids = {
+        str(value.get("id"))
+        for value in before.get("issues", [])
+        if isinstance(value, dict)
+    }
     decision_refs = {
         str(issue_id)
         for value in termination.get("decisions", [])
@@ -725,10 +977,20 @@ def evaluate_repair(
         for issue_id in value.get("issue_ids", [])
     }
     reference_integrity = decision_refs <= issue_ids
-    residual = [value for value in termination.get("residual_issues", []) if isinstance(value, dict)]
-    high = [value for value in residual if str(value.get("severity", "")).lower() == "high"]
+    residual = [
+        value
+        for value in termination.get("residual_issues", [])
+        if isinstance(value, dict)
+    ]
+    high = [
+        value for value in residual if str(value.get("severity", "")).lower() == "high"
+    ]
     low = sorted(
-        [value for value in residual if str(value.get("severity", "")).lower() != "high"],
+        [
+            value
+            for value in residual
+            if str(value.get("severity", "")).lower() != "high"
+        ],
         key=lambda value: str(value.get("id")),
     )[:5]
     review_set = high + low
@@ -736,8 +998,14 @@ def evaluate_repair(
     summary = {
         "document_id": document_id,
         "status": "SCORED",
-        "before": {"total": before_count, "by_kind": before.get("counts", {}).get("by_kind", {})},
-        "after": {"total": after_count, "by_kind": after.get("counts", {}).get("by_kind", {})},
+        "before": {
+            "total": before_count,
+            "by_kind": before.get("counts", {}).get("by_kind", {}),
+        },
+        "after": {
+            "total": after_count,
+            "by_kind": after.get("counts", {}).get("by_kind", {}),
+        },
         "actions": {
             "proposed": len(decisions or []),
             "accepted": accepted,
@@ -748,14 +1016,18 @@ def evaluate_repair(
         },
         "issue_reduction": reduction,
         "accepted_action_effectiveness": None if accepted == 0 else reduction,
-        "accepted_action_effectiveness_status": "N_A_NO_APPLIED_ACTION" if accepted == 0 else "SCORED",
+        "accepted_action_effectiveness_status": "N_A_NO_APPLIED_ACTION"
+        if accepted == 0
+        else "SCORED",
         "termination_reason": termination.get("termination"),
         "residual_high": len(high),
         "residual_low": len(residual) - len(high),
         "decision_reference_integrity": reference_integrity,
         "review_set": review_set,
         "minimal_run": (minimal or {}).get("repair", {}),
-        "conclusion": "本轮没有产生修复改善" if accepted == 0 and before_count == after_count else "repair actions changed detector output",
+        "conclusion": "本轮没有产生修复改善"
+        if accepted == 0 and before_count == after_count
+        else "repair actions changed detector output",
     }
     atomic = [
         atomic_result(

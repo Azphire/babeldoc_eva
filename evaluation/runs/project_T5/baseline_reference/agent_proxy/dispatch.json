@@ -1,0 +1,2339 @@
+{
+  "blindness": "Packets omit arm/model/document/file identity, automated scores, and peer answers.",
+  "items": [
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-014feb6d6e8eff4d6c20",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-014feb6d6e8eff4d6c20",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-08248e1690a4d32937a0.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-597925a6b37f9c9d38a3.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-064564a178fda4dd620a",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-064564a178fda4dd620a",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-29f32eb1435bc7d4e55b.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-2bcba7e44079d49ecc08.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-06b0bd3744c5fe0ad2e1",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-06b0bd3744c5fe0ad2e1",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-ea02448294af4d3e6843.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-d0f81acf7646281799dc.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-0882f25eb146b4379b65",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-0882f25eb146b4379b65",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-7fb2ba50a2df84a9e96b.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-bb4572ea43aced82775d.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-0a383a977c724d9cd9c2",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-0a383a977c724d9cd9c2",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-f02d6f717bf15fd3ac21.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-d61a7b2519626dc52099.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-0d4a51374a93a7580629",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-0d4a51374a93a7580629",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-89be6f47e858874ee231.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-11f99b2a76d832cbfa9e.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-0f231bf429f5856ff3b3",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-0f231bf429f5856ff3b3",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-fa798d2a0ec040e05255.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-d292b7178cc6419cb24a.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-15008170e242e04d49d1",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-15008170e242e04d49d1",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-e9ca17b7eb903fe49139.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-afb36fa5b03270451b24.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-1920e13603ad645de452",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-1920e13603ad645de452",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-a7b4ecd1094c52392613.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-54a9846ef10c057d6f95.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-1e77089e8ce490c32165",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-1e77089e8ce490c32165",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-1b97765b64a304be0e0f.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-c31fc18eb254447b7a4b.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-2278b726c66479d1265d",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-2278b726c66479d1265d",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-93f723884a563894d6a5.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-48d3e3ce20386e992fa9.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-25739575bbb69a61481c",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-25739575bbb69a61481c",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-bfbbb421423e38d35f7b.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-033a1cf36b29e448b4b5.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-27d2fd5bd1e8ecf4a8ac",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-27d2fd5bd1e8ecf4a8ac",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-19584b0828ef207e5803.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-d7658c6451475f2a591b.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-2a2a4ad2899483fb859e",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-2a2a4ad2899483fb859e",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-7949222f327a8c27dc3d.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-b81791cf7c542f02c7d1.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-2b3db467a45429c12c96",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-2b3db467a45429c12c96",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-6ee29189acf70751ef5d.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-5b1f8ee292f4a17da4b2.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-2c378882ae83360b5476",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-2c378882ae83360b5476",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-d43275af1ac90ed270b8.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-eeab42d427506accaa0e.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-37a576a84933d1e92a5f",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-37a576a84933d1e92a5f",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-ab64105dfdde51ee1a74.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-fa5dd39a0c4f7f831ffa.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-387883772eda0065c287",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-387883772eda0065c287",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-604768a6866d7f6f7df9.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-9749a281365a18e48741.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-3bfa321cd24c05ed8138",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-3bfa321cd24c05ed8138",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-7b935cfd0f2ca910b5a0.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-a1a66efbb0d21820a9da.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-3e533b94084100cd5eb0",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-3e533b94084100cd5eb0",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-c8048473b51bf72ed348.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-7e9ab528bb571e1a9798.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-3f3d7b7029481c5a2c34",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-3f3d7b7029481c5a2c34",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-5468c39aba231c7fee59.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-34c0034c99f8d2209c19.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-3f9ce06f2944cd2b3055",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-3f9ce06f2944cd2b3055",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-d84ae8551b57bbb06579.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-4bd9e9bec852bcc3199f.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-41cefbce82fb13f09cef",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-41cefbce82fb13f09cef",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-fdca8d5d17ebf63fdb8f.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-d60b546381c47f7014f7.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-421106b2565f971f88d8",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-421106b2565f971f88d8",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-21d421a337e9578dd30e.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-d847c632c913f94b3245.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-4642b280a3654fc38416",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-4642b280a3654fc38416",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-3fa16b76b81d94079c25.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-f2387a7d75dedf361816.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-4d13353f10ba76283983",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-4d13353f10ba76283983",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-749f14a8cacd19589f7a.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-11c5dea5a8f955f2970e.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-53718bc5baf62affea20",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-53718bc5baf62affea20",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-716c9c1de91da8c5acbd.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-4d385460dc5bf9e05775.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-5476216bc6c57240bbca",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-5476216bc6c57240bbca",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-8101a5c8ee60a71ed0d9.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-59b9be3cf9c3825df8bc.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-54b5c1cba0880e8b9da1",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-54b5c1cba0880e8b9da1",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-d944ae76ec25e4276873.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-996d4db48acd807498eb.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-54e86f07169e0afb6a13",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-54e86f07169e0afb6a13",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-d7ec9733fee4ed77d646.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-43cdc2024e873f18057a.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-572fe7e00c4c06b5e296",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-572fe7e00c4c06b5e296",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-34ebc0a13308ce9117bf.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-fbaa863cbb00c37bae4b.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-58cb66ca38313d6a57b6",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-58cb66ca38313d6a57b6",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-e0fa34abd48ae0819b2b.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-dc609ca596005176f765.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-60ff6356e763add099d6",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-60ff6356e763add099d6",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-ac1854f8baa4805e14ea.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-7ecfe31e5a45582ce853.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-6108897755ee382b9435",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-6108897755ee382b9435",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-649866c1f23615515f97.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-faf2e500ba0942815fe7.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-6341b443099cc06f953f",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-6341b443099cc06f953f",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-f3361939967ed858b579.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-2a3fe690f2d8ef143058.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-64cffd90ba82649bde9b",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-64cffd90ba82649bde9b",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-1eeced7705635a96dc46.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-1240ee86a395fe3ec7ec.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-6830f937c78d58108599",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-6830f937c78d58108599",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-0a7c1a6dd78df80b007f.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-d1cf4a92743aefd9bade.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-6915c4dd60b00f630822",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-6915c4dd60b00f630822",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-be8369e77cab0ac112d1.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-d0df5ec06a5f41be4212.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-6cddd57c02828a5bef81",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-6cddd57c02828a5bef81",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-c4e8b62d7514a855ca39.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-949a6071ddd860a49a20.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-6f695723bfbaf3830377",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-6f695723bfbaf3830377",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-fa55aed7de1328a4f88c.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-a045a5b32e413ce8f251.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-70de0f236ceb328accd0",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-70de0f236ceb328accd0",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-b6a5317c098380e14bdb.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-16aa788710e9b820c6cd.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-734ef36d546692be395a",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-734ef36d546692be395a",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-f3750a72156cd08ff54c.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-f7cd7e42fb3b68027969.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-776aa2221921c35c25ae",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-776aa2221921c35c25ae",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-698bb8b2801fdabbf137.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-1d429c92b274febdcc86.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-77b82da18efffba34751",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-77b82da18efffba34751",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-f5134c6e89e848cc4f65.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-af374c4d427a39b18632.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-788aaf93c98c4dce9f83",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-788aaf93c98c4dce9f83",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-96a3eb5b57ef38ac0087.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-88ae3740223a57df5784.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-7dcdf26266a49c3fae7f",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-7dcdf26266a49c3fae7f",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-457ff44cf23dfb492e02.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-b407716a5d696fa7c220.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-80c583384049d9b6ebf4",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-80c583384049d9b6ebf4",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-1cfaaf992be0422c63f8.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-77c3122fddf184707e50.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-8160f8d314bcde64e597",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-8160f8d314bcde64e597",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-a18f97ac6b54662ae5c6.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-14071f7f39cf1eebdb0e.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-8266622ca8dab568d921",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-8266622ca8dab568d921",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-6459d17b3a972cfaef1e.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-909984cc65a6f41b78a3.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-8891091b295d83e7ffb0",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-8891091b295d83e7ffb0",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-430eca92248d5535f59b.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-f42d573f00a53508dcaa.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-88ccef4169d030e5fc78",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-88ccef4169d030e5fc78",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-1843d11c2e78ace00ed4.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-a30d6467d9eb66d0a53c.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-8a83db9ee945b62681a2",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-8a83db9ee945b62681a2",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-fe3a3929e39dc600bb5f.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-2397a8b360e2e217f55f.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-8b0bfafc980acaf44b33",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-8b0bfafc980acaf44b33",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-b91d5e2e88928f0868b0.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-5944d2a392e1b39a6ce2.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-91dbf3383ff9072e756e",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-91dbf3383ff9072e756e",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-a4696120dc7bc491adeb.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-b5b7760944d7b25aecf2.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-92fe6da383ddb64162cf",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-92fe6da383ddb64162cf",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-ff60159f746edb537bab.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-633d0e19c99a02b44b98.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-93eb1f3348ce8b6834c0",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-93eb1f3348ce8b6834c0",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-8e7b5ee67520490a5d94.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-ab30f9d2fa423b65a7f3.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-9429c3120644a3e3425a",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-9429c3120644a3e3425a",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-669e4aa50778d69eedea.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-1c9a156b29f07cf62ceb.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-98bb78819ac8cb8b2fba",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-98bb78819ac8cb8b2fba",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-46273561765db911249d.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-a773344074ff82593f31.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-9a16cf789fdee9fef2f7",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-9a16cf789fdee9fef2f7",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-116739ed6220ddf035ce.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-cf1ff8be746f9d15ca67.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-9b9804eb02572aabe4ec",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-9b9804eb02572aabe4ec",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-b2bf21efb199b1e0ca87.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-ee11f4747fead3a19112.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-a083e7a7ef2e79606b57",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-a083e7a7ef2e79606b57",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-66892651eab5156e2cfe.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-1f3133f458a8c47bd9ea.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-a1c4d794929e772b6a5c",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-a1c4d794929e772b6a5c",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-377387abbc1a4218a561.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-38c7e602d04b7aba4fce.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-a1edbaaaed218c58b730",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-a1edbaaaed218c58b730",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-64b38d9bc38468f7cbe7.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-44576624a088e50fa7a7.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-a59b5ede53e4b16d9221",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-a59b5ede53e4b16d9221",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-4ba3718df8cd7ce87f3c.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-b9ae591dcffbc7dc1189.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-abb4f078bf9fa46beaae",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-abb4f078bf9fa46beaae",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-8df4cf281ad623abe633.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-5e3ea84a632e64881490.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-ae72a8c000871f666b89",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-ae72a8c000871f666b89",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-6484ef55d1d3f3fed8b5.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-63fb9610f2d405aa0b8a.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-b1c0ade42b07cefd56d3",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-b1c0ade42b07cefd56d3",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-e45d6e0047f55e551b44.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-8b60690134e3cb6186fd.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-b2b707c974c641d8e98a",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-b2b707c974c641d8e98a",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-554b24a6e558a16adc47.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-8c0f4ae4cd0a0aa53e8a.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-b4e703dd23b3301c3a83",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-b4e703dd23b3301c3a83",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-6325be673f01c5b61f79.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-02ce2163c73e8e313b8c.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-bb703155c43ea99da4fe",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-bb703155c43ea99da4fe",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-719fc2c19aedf5a42624.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-e7cbeacb131d36fc217c.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-bd29141a71e49724c39b",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-bd29141a71e49724c39b",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-86245a4f0a4ed2885143.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-0483db013ff92703161a.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-be5438c1b2bfad04fcc5",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-be5438c1b2bfad04fcc5",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-d60d1880b06f3418aac0.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-568caf2ff59c6879ccdc.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-c85a41163d6ca9014b1b",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-c85a41163d6ca9014b1b",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-458c23743888d9db9e52.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-1bdf369e27472ba9218d.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-cd1d0ab9c03923796c41",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-cd1d0ab9c03923796c41",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-f413461b49ffde517efb.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-398aff91b1f49cc8bb27.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-d06f8107a0148d06e507",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-d06f8107a0148d06e507",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-c4113b654018f2a59ed6.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-3fc90e24c4a445ce35aa.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-d44f2729d5405fd58cef",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-d44f2729d5405fd58cef",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-406ab62ae1d2f4ca14ec.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-2a3864c8ef0a16df4af5.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-da005e23e381207a64d4",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-da005e23e381207a64d4",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-51dcdc6db8460b8773a1.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-c5a8fffbd55858bd505e.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-dae7bd19112f200ec20a",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-dae7bd19112f200ec20a",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-c06620c00d2ceaa7e75d.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-318aa553f495f0fa3d55.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-e545a38d5f97946b0f28",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-e545a38d5f97946b0f28",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-503644f2df240ce2b912.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-57b9677ea1c3672a681e.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-eb2c1aab0a0a7cfd9fd1",
+        "schema_version": 1,
+        "source_language": "en",
+        "target_language": "zh"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-eb2c1aab0a0a7cfd9fd1",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-ebac23e1720d6b0d8875.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-e5e8f5b60448eb412872.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-eb657ad09544aa22ec4d",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-eb657ad09544aa22ec4d",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-f330627dac101adcb206.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-962d779f55059d7ae486.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-f08b3ca878b55cb90da5",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-f08b3ca878b55cb90da5",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-3e99d0f3afe3f52ed699.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-7d797e44ab41f51ca3ee.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-f3292bc69feef7a69715",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-f3292bc69feef7a69715",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-41b4a47647153ab3aa7e.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-6b308efa47981b6a3203.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-f9ec4d25addf0b774eba",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-f9ec4d25addf0b774eba",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-d3ad1afd31a9ce4f07aa.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-d7296fcaf52c0a7b5f3f.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-fe9b9bccd053b22deaac",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-fe9b9bccd053b22deaac",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-d7904403f8fde42de2c4.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-5d6cca42857feade874d.png"
+      ],
+      "reviewers_required": [
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "review_type": "AGENT_PROXY",
+  "rubrics": {
+    "boundary_alignment": {
+      "answer_schema": {
+        "decision": "CAPTURED|OMITTED|DUPLICATED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE",
+        "target_span": "string|null"
+      },
+      "instruction": "Decide whether the source boundary content is captured once in the target candidates. Select CAPTURED, OMITTED, DUPLICATED, or NOT_SCORABLE and quote the best target span when present."
+    },
+    "drop_cap": {
+      "answer_schema": {
+        "decision": "COMPLIANT|NON_COMPLIANT|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "The source decision is keep. Inspect the anonymous source/final pages. Decide whether the Chinese target has a reasonable two-line embedded initial, with no overlap or displacement and no duplicated initial character."
+    },
+    "element_role": {
+      "answer_schema": {
+        "decision": "one allowed role or NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the highlighted element in the anonymous source page. Decide its semantic layout role using the supplied allowed_roles, judging title/body/byline/caption/display context from visible evidence."
+    },
+    "final_variant": {
+      "answer_schema": {
+        "decision": "COMPLIANT|NON_COMPLIANT|OMITTED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE",
+        "target_span": "string|null"
+      },
+      "instruction": "Judge the final PDF independently from the raw output. Use only the supplied anonymous rendered pages/text and decide COMPLIANT, NON_COMPLIANT, OMITTED, or NOT_SCORABLE for the prescribed meaning."
+    },
+    "mid_unit_boundary": {
+      "answer_schema": {
+        "decision": "SEVERED|NOT_SEVERED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Decide whether the final target visibly/linguistically breaks the continuing semantic unit at this page or column boundary."
+    },
+    "page_kind": {
+      "answer_schema": {
+        "decision": "PRESERVED|NOT_PRESERVED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Compare the anonymous source/final PNGs and decide whether the declared source page kind is visibly and reasonably preserved."
+    },
+    "page_visual": {
+      "answer_schema": {
+        "defects": {
+          "abnormal_whitespace": "boolean",
+          "fragments": "boolean",
+          "overflow": "boolean",
+          "overlap": "boolean"
+        },
+        "layout_quality": "integer 1..5|null",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the anonymous source and final-page PNGs. Rate final layout quality 1 (broken) to 5 (excellent) and mark only clearly visible defects."
+    },
+    "positive_seam_mqm": {
+      "answer_schema": {
+        "categories": {
+          "boundary_break": "boolean",
+          "duplication": "boolean",
+          "omission": "boolean"
+        },
+        "mqm_errors": "array of {category,severity,description}",
+        "rationale": "short string",
+        "scores": {
+          "adequacy": "integer 0..100",
+          "boundary_integrity": "integer 0..100",
+          "coherence": "integer 0..100",
+          "duplication": "integer 0..100; 100 means no duplication",
+          "fluency": "integer 0..100",
+          "mqm": "integer 0..100",
+          "omission": "integer 0..100; 100 means no omission"
+        },
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Judge the joined meaning of the two source members against all visible target members. Score adequacy, fluency, coherence, omission, duplication, boundary integrity, and overall MQM quality from 0 (unusable) to 100 (excellent). Also make the three categorical defect decisions."
+    },
+    "raw_variant": {
+      "answer_schema": {
+        "decision": "COMPLIANT|NON_COMPLIANT|OMITTED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE",
+        "target_span": "string|null"
+      },
+      "instruction": "Independently judge whether the raw target expresses the prescribed meaning, even when it is not a strict literal match. Return COMPLIANT, NON_COMPLIANT, OMITTED, or NOT_SCORABLE."
+    },
+    "repair_residual": {
+      "answer_schema": {
+        "decision": "VISIBLE|NOT_VISIBLE|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the anonymous final page and detector evidence. Decide whether the reported residual issue is visibly real. Do not infer internal state."
+    },
+    "term_alignment": {
+      "answer_schema": {
+        "decision": "TARGET_SPAN|OMITTED|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE",
+        "target_span": "string|null"
+      },
+      "instruction": "Align this source occurrence to exactly one target span. Return TARGET_SPAN, OMITTED, or NOT_SCORABLE. A paraphrase or transliteration can be a target span."
+    },
+    "typography_visual": {
+      "answer_schema": {
+        "decision": "COMPLIANT|NON_COMPLIANT|NOT_SCORABLE",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the anonymous source/final pages and the stated case. Decide whether the final title, TOC, or body typography is visibly compliant: readable, appropriately wrapped, and without inappropriate first-line indent."
+    }
+  },
+  "schema_version": 1
+}

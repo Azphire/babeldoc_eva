@@ -1,0 +1,11 @@
+{
+  "family": "final_variant",
+  "packet_id": "T5-TRM-df39f9583cf134182c2f",
+  "prescribed_translation": "International Atomic Energy Agency",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_term": "国际原子能机构",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "en"
+}

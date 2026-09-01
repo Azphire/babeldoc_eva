@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T5-MQM-0733b820e86cf320c141",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "该计划旨在促进土著和地方"
+    },
+    {
+      "role": "member_2",
+      "text": "知识掌握者、自然和社会科学家、 资 源 管 理 者 和 决 策 者 进 行 对 话, 确保地方社区在治理领域发挥积 极且公平的作用;同时着力于加强 长者知识传承,并在正规科学体 系中寻求社区本土知识与全球知 识之间的平衡。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "The plan aims to promote dialogue among indigenous and local knowledge holders,"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "natural and social scientists, resource managers, and decision-makers, ensuring that local communities play an active and equitable role in governance. It also focuses on strengthening the transmission of elders' knowledge and seeking a balance between community indigenous knowledge and global knowledge within formal scientific systems."
+    }
+  ]
+}

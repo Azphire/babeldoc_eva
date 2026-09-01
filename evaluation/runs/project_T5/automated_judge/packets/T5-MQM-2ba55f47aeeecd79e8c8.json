@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "T5-MQM-2ba55f47aeeecd79e8c8",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "“核安保综合支助计划”帮助一个 国家确定并优先考虑其核安保需求,并"
+    },
+    {
+      "role": "member_2",
+      "text": "“核安保综合支助计划”是针对一 个国家的需求而量身定做的,无论是 涉及保护少量放射性物质还是与核电 计划有关的大量放射性物质。这些计 划帮助每个国家,无论其核安保制度 成熟与否。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "The \"Integrated Nuclear Security Support Plan\" helps a "
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "country identify and prioritize its nuclear security needs, and the \"Integrated Nuclear Security Support Plan\" is tailored to the needs of a country, whether it involves protecting a small amount of radioactive substances or a large quantity related to a nuclear power program. These plans assist each country, regardless of the maturity of its nuclear security system."
+    }
+  ]
+}

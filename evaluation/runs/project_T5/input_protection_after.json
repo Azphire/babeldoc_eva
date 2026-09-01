@@ -1,0 +1,53 @@
+{
+  "roots": {
+    ".runtime/e01": {
+      "bytes": 526549305,
+      "exists": true,
+      "files": 116,
+      "inventory_sha256": "c4846830c254cd5c959baa3edca2e05c4327baf7f0c9961bd21c058cd73696f4"
+    },
+    "babeldoc": {
+      "bytes": 11731166,
+      "exists": true,
+      "files": 506,
+      "inventory_sha256": "9182fb15ed8429c5f5e75c024f03014fbe58c7e7af045c96bbf9472b0ba58781"
+    },
+    "evaluation/e01/final": {
+      "bytes": 37528470,
+      "exists": true,
+      "files": 10,
+      "inventory_sha256": "6767c2aaef4b9da7cffde854f964ec4b7cb4f8eaaf185305fcc5bb7292081cb1"
+    },
+    "evaluation/e01/frozen": {
+      "bytes": 6536546,
+      "exists": true,
+      "files": 22,
+      "inventory_sha256": "3fe27061b2c3ca0829677a8da66216e7485a62c102314fac53d4cd7123010e38"
+    },
+    "evaluation/e01/results": {
+      "bytes": 90962267,
+      "exists": true,
+      "files": 1046,
+      "inventory_sha256": "8f4a3158b3e9e970f0d5a879169f3f4a3588cefa647111a701bc346530ba81cd"
+    },
+    "evaluation/runs/project_T3": {
+      "bytes": 64423970,
+      "exists": true,
+      "files": 457,
+      "inventory_sha256": "4ee98eafe2e75014a90bfbcf22ec908c066927a7a166c632649559931858f755"
+    },
+    "evaluation/runs/project_T4": {
+      "bytes": 88698576,
+      "exists": true,
+      "files": 576,
+      "inventory_sha256": "d7853a8fd172df54a0c9206e1b534b26e22d2010b1c0cf5f001fdedd53ec4069"
+    },
+    "examples/ci/output_T5": {
+      "bytes": 486283567,
+      "exists": true,
+      "files": 543,
+      "inventory_sha256": "619838f4679c610a51530f2083cbc4af665b8269efd418bb855f4d108074216e"
+    }
+  },
+  "schema_version": 1
+}

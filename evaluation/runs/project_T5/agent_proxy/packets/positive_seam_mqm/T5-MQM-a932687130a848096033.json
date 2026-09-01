@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "T5-MQM-a932687130a848096033",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "Since opening fully in 2018, Saudi Arabia’s Haramain high-speed railway has achieved what the Ottoman-era Hijaz Railway never did: a direct rail connection between Makkah and Madinah,"
+    },
+    {
+      "role": "member_2",
+      "text": "dramatically reducing journey times for millions of Hajj pilgrims. In a very different technological and political era, it nevertheless echoes one of the central ambitions behind the original project: shrinking distance across the Hijaz."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "自2018年全面开通以来，沙特阿拉伯的哈拉曼高速铁路实现了奥斯曼时代希贾兹铁路从"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "未做到的事情：在麦加和麦地那之间建立了直接的铁路连接，极大地缩短了数百万朝觐者的旅程时间。在一个截然不同的技术和政治时代，它仍然呼应了原始项目背后的一个核心目标：缩短希贾兹地区的距离。"
+    }
+  ]
+}

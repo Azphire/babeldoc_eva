@@ -1,0 +1,430 @@
+{
+  "documents": [
+    {
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        },
+        {
+          "arm_page": 7,
+          "upstream_page": 7
+        },
+        {
+          "arm_page": 8,
+          "upstream_page": 8
+        },
+        {
+          "arm_page": 9,
+          "upstream_page": 9
+        }
+      ],
+      "reason": "T5 and authoritative baseline manifest source SHA-256 are identical",
+      "sample_id": "ABB-zh",
+      "status": "COMPARABLE_EXACT_SHA256"
+    },
+    {
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        },
+        {
+          "arm_page": 7,
+          "upstream_page": 7
+        },
+        {
+          "arm_page": 8,
+          "upstream_page": 8
+        },
+        {
+          "arm_page": 9,
+          "upstream_page": 9
+        }
+      ],
+      "reason": "T5 and authoritative baseline manifest source SHA-256 are identical",
+      "sample_id": "AramcoWorld-en-v2",
+      "status": "COMPARABLE_EXACT_SHA256"
+    },
+    {
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        }
+      ],
+      "reason": "T5 and authoritative baseline manifest source SHA-256 are identical",
+      "sample_id": "CERNCourier-en",
+      "status": "COMPARABLE_EXACT_SHA256"
+    },
+    {
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        },
+        {
+          "arm_page": 7,
+          "upstream_page": 7
+        },
+        {
+          "arm_page": 8,
+          "upstream_page": 8
+        }
+      ],
+      "reason": "T5 and authoritative baseline manifest source SHA-256 are identical",
+      "sample_id": "Courier-en",
+      "status": "COMPARABLE_EXACT_SHA256"
+    },
+    {
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        },
+        {
+          "arm_page": 7,
+          "upstream_page": 7
+        },
+        {
+          "arm_page": 8,
+          "upstream_page": 8
+        }
+      ],
+      "reason": "T5 and authoritative baseline manifest source SHA-256 are identical",
+      "sample_id": "Courier-zh",
+      "status": "COMPARABLE_EXACT_SHA256"
+    },
+    {
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        },
+        {
+          "arm_page": 7,
+          "upstream_page": 7
+        },
+        {
+          "arm_page": 8,
+          "upstream_page": 8
+        },
+        {
+          "arm_page": 9,
+          "upstream_page": 9
+        }
+      ],
+      "reason": "T5 and authoritative baseline manifest source SHA-256 are identical",
+      "sample_id": "FD-en-v2",
+      "status": "COMPARABLE_EXACT_SHA256"
+    },
+    {
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        }
+      ],
+      "reason": "T5 and authoritative baseline manifest source SHA-256 are identical",
+      "sample_id": "HuaweiTech-zh",
+      "status": "COMPARABLE_EXACT_SHA256"
+    },
+    {
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        },
+        {
+          "arm_page": 7,
+          "upstream_page": 7
+        },
+        {
+          "arm_page": 8,
+          "upstream_page": 8
+        }
+      ],
+      "reason": "T5 and authoritative baseline manifest source SHA-256 are identical",
+      "sample_id": "ITU-zh",
+      "status": "COMPARABLE_EXACT_SHA256"
+    },
+    {
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        }
+      ],
+      "reason": "T5 and authoritative baseline manifest source SHA-256 are identical",
+      "sample_id": "Vogue-en",
+      "status": "COMPARABLE_EXACT_SHA256"
+    },
+    {
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        }
+      ],
+      "reason": "T5 and authoritative baseline manifest source SHA-256 are identical",
+      "sample_id": "WIPO-zh",
+      "status": "COMPARABLE_EXACT_SHA256"
+    },
+    {
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        },
+        {
+          "arm_page": 7,
+          "upstream_page": 7
+        },
+        {
+          "arm_page": 8,
+          "upstream_page": 8
+        },
+        {
+          "arm_page": 9,
+          "upstream_page": 9
+        }
+      ],
+      "reason": "T5 and authoritative baseline manifest source SHA-256 are identical",
+      "sample_id": "bull-zh",
+      "status": "COMPARABLE_EXACT_SHA256"
+    },
+    {
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        }
+      ],
+      "reason": "T5 and authoritative baseline manifest source SHA-256 are identical",
+      "sample_id": "fd-zh",
+      "status": "COMPARABLE_EXACT_SHA256"
+    }
+  ],
+  "identity_gate": "exact SHA-256",
+  "schema_version": 1
+}

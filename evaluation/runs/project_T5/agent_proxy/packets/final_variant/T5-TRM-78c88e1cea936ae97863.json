@@ -1,0 +1,11 @@
+{
+  "family": "final_variant",
+  "packet_id": "T5-TRM-78c88e1cea936ae97863",
+  "prescribed_translation": "HuaweiTech",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_term": "HuaweiTech",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "en"
+}

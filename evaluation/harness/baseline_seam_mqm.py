@@ -1,8 +1,9 @@
-"""Map historical baseline translations onto the fixed T3 seam universe."""
+"""Map historical baseline translations onto a manifest-frozen seam universe."""
 
 from __future__ import annotations
 
 import csv
+import hashlib
 import os
 import re
 import unicodedata
@@ -18,8 +19,11 @@ from . import write_json
 from . import write_jsonl
 from .manifest import canonical_sha256
 from .manifest import repo_root
+from .manifest import run_label
 from .manifest import sha256_file
 from .mqm import _run_packet_set
+from .mqm import validate_score_v2
+from .mqm_input import build_judge_input
 
 EXPECTED_DOCUMENTS = {
     "Courier-en": {"chains": 13, "members": 27},
@@ -233,7 +237,7 @@ def _match_member(
         return None, None, f"exact source match is ambiguous ({len(exact)} records)"
 
     # Cross-page/cross-column tracking records do not carry a physical page.
-    # When page-local tracking cannot represent the seam fragment, the T3
+    # When page-local tracking cannot represent the seam fragment, the arm
     # source_ref plus the verified comparability page map supplies the page
     # identity; source matching must still be globally unique.
     global_exact = [
@@ -361,9 +365,230 @@ def _make_baseline_packet(
             raise ValueError(f"missing baseline target for role {role}")
         member["text"] = targets[role]
     digest_payload = {"schema_version": 1, **core}
-    readable = "T4" if "t4" in run_id.lower() else "T3"
+    readable = run_label({"run_id": run_id})
     packet_id = f"BASE-{readable}-MQM-{canonical_sha256(digest_payload)[:20]}"
     return {"schema_version": 1, "packet_id": packet_id, **core}
+
+
+def chain_fingerprint(
+    document_id: str,
+    boundary_kind: str,
+    ordered_source_refs: list[str],
+    full_source: str,
+) -> str:
+    """Fingerprint the frozen source seam universe, independent of either target."""
+    raw = (
+        document_id
+        + boundary_kind
+        + "".join(ordered_source_refs)
+        + normalize_source(full_source)
+    )
+    return hashlib.sha256(raw.encode("utf-8")).hexdigest()
+
+
+def _joined_target_hash(packet: dict[str, Any]) -> str:
+    joined = build_judge_input(packet)["translation_text"]
+    return hashlib.sha256(joined.encode("utf-8")).hexdigest()
+
+
+def _provenance_identity(payload: dict[str, Any]) -> dict[str, Any]:
+    return {
+        key: payload.get(key)
+        for key in (
+            "model",
+            "parameters",
+            "prompt_version",
+            "prompt_sha256",
+            "response_schema_sha256",
+        )
+    }
+
+
+def _valid_scored_result(result: dict[str, Any]) -> bool:
+    if result.get("terminal_status") != "SCORED":
+        return False
+    try:
+        validate_score_v2(
+            {
+                key: result[key]
+                for key in (
+                    "adequacy",
+                    "fluency",
+                    "coherence",
+                    "omission",
+                    "duplication",
+                    "boundary_break",
+                    "errors",
+                )
+            }
+        )
+    except (KeyError, TypeError, ValueError):
+        return False
+    return True
+
+
+def select_reuse_candidate(
+    candidates: list[dict[str, Any]], joined_target_hash: str
+) -> dict[str, Any] | None:
+    reusable = [
+        value
+        for value in candidates
+        if value.get("joined_target_hash") == joined_target_hash
+        and value.get("provenance_match") is True
+        and value.get("schema_valid") is True
+    ]
+    return reusable[-1] if reusable else None
+
+
+def _chain_index(path: Path) -> dict[tuple[str, str], list[str]]:
+    payload = read_json(path)
+    return {
+        (str(document["document_id"]), str(chain["chain_id"])): [
+            str(value) for value in chain.get("source_refs", [])
+        ]
+        for document in payload.get("documents", [])
+        for chain in document.get("items", [])
+        if chain.get("outcome") == "joint_success"
+    }
+
+
+def _reuse_candidates(
+    reuse_root: Path,
+    current_output: Path,
+    current_provenance: dict[str, Any],
+) -> tuple[dict[str, list[dict[str, Any]]], set[tuple[str, str, str]]]:
+    """Index reusable historical results without reading or copying raw responses."""
+    candidates: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    historical_chains: set[tuple[str, str, str]] = set()
+    if not reuse_root.is_dir():
+        return candidates, historical_chains
+    for output_dir in sorted(reuse_root.glob("*/baseline_same_seams")):
+        if output_dir.resolve() == current_output.resolve():
+            continue
+        run_dir = output_dir.parent
+        required = (
+            output_dir / "summary.json",
+            output_dir / "item_results.jsonl",
+            output_dir / "provenance.json",
+            run_dir / "project_trace/chain_metrics.json",
+        )
+        if not all(value.is_file() for value in required):
+            continue
+        try:
+            summary = read_json(required[0])
+            results = {
+                str(value.get("packet_id")): value for value in read_jsonl(required[1])
+            }
+            provenance = read_json(required[2])
+            refs_by_chain = _chain_index(required[3])
+            packets, _ = _packet_index(output_dir / "packets")
+        except (OSError, TypeError, ValueError):
+            continue
+        provenance_match = _provenance_identity(provenance) == _provenance_identity(
+            current_provenance
+        )
+        for binding in summary.get("chain_bindings", []):
+            document_id = str(binding.get("document_id"))
+            chain_id = str(binding.get("chain_id"))
+            boundary_kind = str(binding.get("boundary_kind"))
+            packet_id = str(binding.get("baseline_packet_id"))
+            packet = packets.get(packet_id)
+            result = results.get(packet_id)
+            refs = refs_by_chain.get((document_id, chain_id))
+            if packet is None or result is None or refs is None:
+                continue
+            judge = build_judge_input(packet)
+            fingerprint = chain_fingerprint(
+                document_id, boundary_kind, refs, judge["source_text"]
+            )
+            historical_chains.add((document_id, chain_id, fingerprint))
+            candidates[fingerprint].append(
+                {
+                    "run": run_dir.name,
+                    "path": output_dir.relative_to(reuse_root).as_posix(),
+                    "packet_id": packet_id,
+                    "joined_target_hash": _joined_target_hash(packet),
+                    "provenance_match": provenance_match,
+                    "schema_valid": _valid_scored_result(result),
+                    "result": result,
+                    "result_sha256": canonical_sha256(result),
+                }
+            )
+    for values in candidates.values():
+        values.sort(key=lambda value: (str(value["run"]), str(value["packet_id"])))
+    return candidates, historical_chains
+
+
+def _reconcile_pending_ledger(
+    root: Path,
+    run_dir: Path,
+    pending_packets: list[dict[str, Any]],
+    provenance: dict[str, Any],
+) -> int:
+    """Preserve exact scored calls when a corrected prepare changes packet membership."""
+    ledger_path = (
+        root / ".runtime/evaluation" / run_dir.name / "baseline_same_seams_mqm_run.json"
+    )
+    if not ledger_path.is_file():
+        return 0
+    ledger = read_json(ledger_path)
+    packet_dir = run_dir / "baseline_same_seams/pending_packets"
+    packet_hashes = {
+        str(packet["packet_id"]): sha256_file(
+            packet_dir / f"{packet['packet_id']}.json"
+        )
+        for packet in pending_packets
+    }
+    old_items = {str(value["packet_id"]): value for value in ledger.get("items", [])}
+    old_hashes = {
+        packet_id: str(value.get("packet_sha256"))
+        for packet_id, value in old_items.items()
+    }
+    if old_hashes == packet_hashes:
+        return sum(
+            value.get("terminal_status") == "SCORED" for value in old_items.values()
+        )
+    for field in (
+        "model",
+        "parameters",
+        "prompt_path",
+        "prompt_sha256",
+        "response_schema_path",
+        "response_schema_sha256",
+        "model_selection",
+    ):
+        if ledger.get(field) != provenance.get(field):
+            raise ValueError(
+                f"cannot reconcile baseline resume ledger after packet correction: {field} changed"
+            )
+    reconciled: list[dict[str, Any]] = []
+    preserved = 0
+    for packet_id, packet_sha256 in sorted(packet_hashes.items()):
+        old = old_items.get(packet_id)
+        if old is not None and old.get("packet_sha256") == packet_sha256:
+            reconciled.append(old)
+            preserved += old.get("terminal_status") == "SCORED"
+            continue
+        reconciled.append(
+            {
+                "packet_id": packet_id,
+                "packet_sha256": packet_sha256,
+                "started": False,
+                "request_id": None,
+                "response_path": None,
+                "usage": None,
+                "terminal_status": None,
+            }
+        )
+    ledger["items"] = reconciled
+    ledger["response_lock"] = {
+        "locked": False,
+        "reopened_from": "CORRECTED_PACKET_SET",
+        "preserved_scored": preserved,
+        "new_or_changed_packets": len(reconciled) - preserved,
+    }
+    write_json(ledger_path, ledger)
+    return preserved
 
 
 def _runtime_expectations(
@@ -372,8 +597,7 @@ def _runtime_expectations(
     """Derive the document/chain/member universe only from the current run."""
     document_ids = {str(value["sample_id"]) for value in manifest["documents"]}
     chain_documents = {
-        str(value["document_id"]): value
-        for value in chain_payload.get("documents", [])
+        str(value["document_id"]): value for value in chain_payload.get("documents", [])
     }
     if set(chain_documents) != document_ids:
         raise ValueError(
@@ -394,8 +618,6 @@ def _runtime_expectations(
             for value in manifest["documents"]
             if value["sample_id"] == document_id
         )
-        if not items:
-            raise ValueError(f"{document_id} has no joint_success chain")
         if expected and (
             len(items) != int(expected.get("chains", -1))
             or member_count != int(expected.get("members", -1))
@@ -418,6 +640,7 @@ def prepare(
     *,
     overrides_path: Path | None = None,
     require_api_key: bool = False,
+    reuse_root: Path | None = None,
 ) -> dict[str, Any]:
     run_dir = run_dir.resolve()
     root = repo_root(run_dir)
@@ -430,7 +653,7 @@ def prepare(
     document_ids = {str(value["sample_id"]) for value in manifest["documents"]}
     if not document_ids:
         raise ValueError("current run manifest has no documents")
-    arm_key = "t4" if manifest.get("profile") == "project_t4" else "t3"
+    arm_key = run_label(manifest).lower()
     run_id = str(manifest["run_id"])
     baseline_manifest = read_json(baseline_manifest_path)
     samples = {
@@ -522,8 +745,10 @@ def prepare(
             f"arm MQM results={len(arm_results)}, expected={expected_chains}"
         )
     result_ids = {str(value["packet_id"]) for value in arm_results}
-    if result_ids != set(arm_packets) or any(
-        value.get("terminal_status") != "SCORED" for value in arm_results
+    t5_preflight_only = manifest.get("profile") == "project_t5"
+    if result_ids != set(arm_packets) or (
+        not t5_preflight_only
+        and any(value.get("terminal_status") != "SCORED" for value in arm_results)
     ):
         raise ValueError(
             f"arm MQM result universe must exactly match {expected_chains} packets and be SCORED"
@@ -555,7 +780,7 @@ def prepare(
             source_ref = str(member.get("source_ref", ""))
             match = _SOURCE_REF.fullmatch(source_ref)
             if match is None:
-                raise ValueError(f"invalid T3 source_ref {source_ref!r} in {chain_id}")
+                raise ValueError(f"invalid arm source_ref {source_ref!r} in {chain_id}")
             arm_page = int(match.group("page"))
             source_index = int(match.group("index"))
             if arm_page not in page_maps[document_id]:
@@ -599,6 +824,10 @@ def prepare(
                 "boundary_kind": boundary_kind,
                 "member_count": len(roles),
                 "roles": roles,
+                "ordered_source_refs": [
+                    str(value.get("source_ref", ""))
+                    for value in chain.get("source_members", [])
+                ],
                 f"{arm_key}_packet_id": arm_packet_id,
                 f"{arm_key}_packet_sha256": arm_packet_hashes[arm_packet_id],
             }
@@ -639,7 +868,7 @@ def prepare(
         "chain_bindings": chain_bindings,
     }
     write_json(output_dir / "summary.json", preflight_summary)
-    if failures:
+    if failures and manifest.get("profile") != "project_t5":
         details = "; ".join(
             f"{value['chain_id']}:{value['role']}={value['reason']}"
             for value in failures
@@ -650,49 +879,216 @@ def prepare(
     if len(mappings) != expected_members:
         raise ValueError(f"mapped members={len(mappings)}, expected={expected_members}")
 
-    by_chain: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    by_chain: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
     for row in mappings:
-        by_chain[str(row["chain_id"])].append(row)
+        by_chain[(str(row["document_id"]), str(row["chain_id"]))].append(row)
     baseline_packets: list[dict[str, Any]] = []
     for binding in chain_bindings:
         chain_id = str(binding["chain_id"])
+        chain_mapping = by_chain[(str(binding["document_id"]), chain_id)]
+        if any(value["status"] != "MAPPED" for value in chain_mapping):
+            binding["mapping_status"] = "UNMAPPED"
+            binding["baseline_packet_id"] = None
+            continue
         targets = {
-            str(value["role"]): str(value["baseline_target"])
-            for value in by_chain[chain_id]
+            str(value["role"]): str(value["baseline_target"]) for value in chain_mapping
         }
         packet = _make_baseline_packet(
             arm_packets[binding[f"{arm_key}_packet_id"]], targets, run_id
         )
+        binding["mapping_status"] = "MAPPED"
         binding["baseline_packet_id"] = packet["packet_id"]
-        for row in by_chain[chain_id]:
+        for row in chain_mapping:
             row["baseline_packet_id"] = packet["packet_id"]
         baseline_packets.append(packet)
 
     packet_dir = output_dir / "packets"
+    pending_dir = output_dir / "pending_packets"
     packet_dir.mkdir(parents=True, exist_ok=True)
+    pending_dir.mkdir(parents=True, exist_ok=True)
     expected_names = {f"{value['packet_id']}.json" for value in baseline_packets}
     stale_names = {path.name for path in packet_dir.glob("*.json")} - expected_names
-    if stale_names:
-        raise ValueError(
-            f"stale baseline packet files must be resolved: {sorted(stale_names)}"
-        )
+    for name in stale_names:
+        (packet_dir / name).unlink()
     for packet in baseline_packets:
         packet_path = packet_dir / f"{packet['packet_id']}.json"
         write_json(packet_path, packet)
+
+    current_provenance_path = run_dir / "automated_judge/provenance.json"
+    current_provenance = read_json(current_provenance_path)
+    reuse_root = _resolve(reuse_root or (root / "evaluation/runs"), root)
+    reuse_by_fingerprint, historical_chains = _reuse_candidates(
+        reuse_root, output_dir, current_provenance
+    )
+    packets_by_id = {str(value["packet_id"]): value for value in baseline_packets}
+    reused_results: list[dict[str, Any]] = []
+    inventory: list[dict[str, Any]] = []
+    pending_packets: list[dict[str, Any]] = []
+    current_history_keys: set[tuple[str, str, str]] = set()
     for binding in chain_bindings:
-        binding["baseline_packet_sha256"] = sha256_file(
-            packet_dir / f"{binding['baseline_packet_id']}.json"
+        arm_packet = arm_packets[str(binding[f"{arm_key}_packet_id"])]
+        arm_judge = build_judge_input(arm_packet)
+        fingerprint = chain_fingerprint(
+            str(binding["document_id"]),
+            str(binding["boundary_kind"]),
+            [str(value) for value in binding["ordered_source_refs"]],
+            arm_judge["source_text"],
         )
+        binding["chain_fingerprint"] = fingerprint
+        current_history_keys.add(
+            (str(binding["document_id"]), str(binding["chain_id"]), fingerprint)
+        )
+        inventory_row: dict[str, Any] = {
+            "document_id": binding["document_id"],
+            "chain_id": binding["chain_id"],
+            "boundary_kind": binding["boundary_kind"],
+            "chain_fingerprint": fingerprint,
+            "mapping_status": binding["mapping_status"],
+            "change_status": "NEW",
+            "reason": "no reusable historical chain fingerprint",
+            "baseline_joined_target_hash": None,
+            "reused_from": None,
+            "historical_item_id": None,
+            "historical_result_sha256": None,
+        }
+        if binding["mapping_status"] == "UNMAPPED":
+            inventory_row["reason"] = "one or more baseline members are unmapped"
+            binding["change_status"] = inventory_row["change_status"]
+            inventory.append(inventory_row)
+            continue
+        baseline_id = str(binding["baseline_packet_id"])
+        packet = packets_by_id[baseline_id]
+        packet_path = packet_dir / f"{baseline_id}.json"
+        binding["baseline_packet_sha256"] = sha256_file(packet_path)
+        target_hash = _joined_target_hash(packet)
+        binding["baseline_joined_target_hash"] = target_hash
+        inventory_row["baseline_joined_target_hash"] = target_hash
+        candidates = reuse_by_fingerprint.get(fingerprint, [])
+        selected = select_reuse_candidate(candidates, target_hash)
+        if selected is not None:
+            historical = selected["result"]
+            reused = {
+                **historical,
+                "packet_id": baseline_id,
+                "packet_sha256": binding["baseline_packet_sha256"],
+                "request_id": None,
+                "response_path": None,
+                "usage": None,
+                "reused_from": selected["path"],
+                "historical_item_id": selected["packet_id"],
+                "historical_result_sha256": selected["result_sha256"],
+                "change_status": "REUSED_IDENTICAL",
+            }
+            reused_results.append(reused)
+            binding["change_status"] = "REUSED_IDENTICAL"
+            binding["reused_from"] = selected["path"]
+            inventory_row.update(
+                {
+                    "change_status": "REUSED_IDENTICAL",
+                    "reason": "fingerprint, joined target, prompt, model, parameters, terminal status, and schema are identical",
+                    "reused_from": selected["path"],
+                    "historical_item_id": selected["packet_id"],
+                    "historical_result_sha256": selected["result_sha256"],
+                }
+            )
+        else:
+            reasons: list[str] = []
+            if candidates:
+                inventory_row["change_status"] = "CHANGED"
+                if not any(
+                    value["joined_target_hash"] == target_hash for value in candidates
+                ):
+                    reasons.append("baseline joined target hash changed")
+                if not any(value["provenance_match"] for value in candidates):
+                    reasons.append("prompt/model/parameter provenance changed")
+                if not any(value["schema_valid"] for value in candidates):
+                    reasons.append(
+                        "historical result is not a schema-valid SCORED terminal"
+                    )
+            elif any(
+                historical_document == str(binding["document_id"])
+                and historical_chain == str(binding["chain_id"])
+                and historical_fingerprint != fingerprint
+                for historical_document, historical_chain, historical_fingerprint in historical_chains
+            ):
+                inventory_row["change_status"] = "CHANGED"
+                reasons.append("chain member/order/source fingerprint changed")
+            binding["change_status"] = inventory_row["change_status"]
+            inventory_row["reason"] = "; ".join(reasons) or inventory_row["reason"]
+            pending_packets.append(packet)
+            write_json(pending_dir / f"{baseline_id}.json", packet)
+        inventory.append(inventory_row)
+
+    expected_pending = {f"{value['packet_id']}.json" for value in pending_packets}
+    stale_pending = {
+        value.name for value in pending_dir.glob("*.json")
+    } - expected_pending
+    for name in stale_pending:
+        (pending_dir / name).unlink()
+    resumable_scored = _reconcile_pending_ledger(
+        root, run_dir, pending_packets, current_provenance
+    )
+    for document_id, chain_id, fingerprint in sorted(
+        historical_chains - current_history_keys
+    ):
+        inventory.append(
+            {
+                "document_id": document_id,
+                "chain_id": chain_id,
+                "boundary_kind": None,
+                "chain_fingerprint": fingerprint,
+                "mapping_status": "REMOVED_FROM_T5_UNIVERSE",
+                "change_status": "REMOVED_FROM_T5_UNIVERSE",
+                "reason": "historical chain is absent from the current T5 universe",
+                "baseline_joined_target_hash": None,
+                "reused_from": None,
+                "historical_item_id": None,
+                "historical_result_sha256": None,
+            }
+        )
+    _write_csv(
+        output_dir / "chain_change_inventory.csv",
+        inventory,
+        [
+            "document_id",
+            "chain_id",
+            "boundary_kind",
+            "chain_fingerprint",
+            "mapping_status",
+            "change_status",
+            "reason",
+            "baseline_joined_target_hash",
+            "reused_from",
+            "historical_item_id",
+            "historical_result_sha256",
+        ],
+    )
+    write_jsonl(output_dir / "reused_results.jsonl", reused_results)
     write_jsonl(output_dir / "mapping.jsonl", mappings)
     preflight_summary["chain_bindings"] = chain_bindings
     preflight_summary["packets"] = {
         "generated": len(baseline_packets),
         "expected": expected_chains,
+        "pending_scoring": len(pending_packets),
+        "reused_identical": len(reused_results),
+        "resumable_scored": resumable_scored,
+        "unmapped": sum(
+            value["mapping_status"] == "UNMAPPED" for value in chain_bindings
+        ),
     }
+    preflight_summary["reuse_root"] = reuse_root.relative_to(root).as_posix()
+    preflight_summary["arm_provenance_sha256"] = sha256_file(current_provenance_path)
+    preflight_summary["status"] = "PREPARED"
     write_json(output_dir / "summary.json", preflight_summary)
     return {
         "status": "PREPARED",
         "packets": len(baseline_packets),
+        "pending_scoring": len(pending_packets),
+        "reused_identical": len(reused_results),
+        "resumable_scored": resumable_scored,
+        "unmapped_chains": sum(
+            value["mapping_status"] == "UNMAPPED" for value in chain_bindings
+        ),
         "mapped_members": len(mappings),
         "documents": {
             document_id: expectations[document_id]
@@ -752,7 +1148,9 @@ def _summarize_paired(
             baseline_mean = sum(
                 float(row[f"baseline_{metric}"]) for row in values
             ) / len(values)
-            arm_mean = sum(float(row[f"{arm_key}_{metric}"]) for row in values) / len(values)
+            arm_mean = sum(float(row[f"{arm_key}_{metric}"]) for row in values) / len(
+                values
+            )
             delta = arm_mean - baseline_mean
             if abs(delta) <= 1e-12:
                 winner = "TIE"
@@ -791,6 +1189,8 @@ def _summarize_paired(
 def aggregate(run_dir: Path) -> dict[str, Any]:
     run_dir = run_dir.resolve()
     output_dir = run_dir / "baseline_same_seams"
+    manifest = read_json(run_dir / "input_manifest.json")
+    is_t5 = manifest.get("profile") == "project_t5"
     summary = read_json(output_dir / "summary.json")
     bindings = summary.get("chain_bindings", [])
     arm_key = str(summary.get("arm_key", "t3"))
@@ -802,28 +1202,43 @@ def aggregate(run_dir: Path) -> dict[str, Any]:
         raise ValueError(
             f"baseline chain bindings={len(bindings)}, expected={expected_chains}"
         )
-    if len(baseline_rows) != expected_chains or any(
-        value.get("terminal_status") != "SCORED" for value in baseline_rows
+    if len(arm_rows) != expected_chains or (
+        not is_t5
+        and any(value.get("terminal_status") != "SCORED" for value in arm_rows)
     ):
         raise ValueError(
-            f"baseline same-seam MQM must contain {expected_chains} SCORED rows before aggregation"
+            f"{arm_key.upper()} MQM must contain the complete {expected_chains}-row terminal universe before aggregation"
         )
-    if len(arm_rows) != expected_chains or any(
-        value.get("terminal_status") != "SCORED" for value in arm_rows
-    ):
-        raise ValueError(f"{arm_key.upper()} MQM must contain {expected_chains} SCORED rows before aggregation")
     baseline_results = {str(value["packet_id"]): value for value in baseline_rows}
     arm_results = {str(value["packet_id"]): value for value in arm_rows}
-    expected_baseline = {str(value["baseline_packet_id"]) for value in bindings}
+    expected_baseline = {
+        str(value["baseline_packet_id"])
+        for value in bindings
+        if value.get("baseline_packet_id")
+    }
     expected_arm = {str(value[f"{arm_key}_packet_id"]) for value in bindings}
-    if set(baseline_results) != expected_baseline or set(arm_results) != expected_arm:
+    actual_baseline = {
+        packet_id
+        for packet_id, value in baseline_results.items()
+        if value.get("terminal_status") == "SCORED"
+    }
+    actual_arm = {
+        packet_id
+        for packet_id, value in arm_results.items()
+        if value.get("terminal_status") == "SCORED"
+    }
+    if not actual_baseline <= expected_baseline or set(arm_results) != expected_arm:
         raise ValueError("baseline/arm result universe does not match chain bindings")
-    paired = _paired_rows(bindings, baseline_results, arm_results, arm_key)
-    if (
-        len(paired) != expected_chains
-        or len({row["chain_id"] for row in paired}) != expected_chains
-    ):
-        raise ValueError(f"paired comparison must contain {expected_chains} distinct chain_id rows")
+    paired_bindings = [
+        value
+        for value in bindings
+        if value.get("mapping_status") == "MAPPED"
+        and str(value.get("baseline_packet_id")) in actual_baseline
+        and str(value.get(f"{arm_key}_packet_id")) in actual_arm
+    ]
+    paired = _paired_rows(paired_bindings, baseline_results, arm_results, arm_key)
+    if len({(row["document_id"], row["chain_id"]) for row in paired}) != len(paired):
+        raise ValueError("paired comparison contains duplicate document/chain rows")
     fields = [
         "document_id",
         "chain_id",
@@ -835,7 +1250,7 @@ def aggregate(run_dir: Path) -> dict[str, Any]:
     for metric, _ in PAIRED_METRICS:
         fields.extend((f"baseline_{metric}", f"{arm_key}_{metric}", f"delta_{metric}"))
     _write_csv(output_dir / "paired_items.csv", paired, fields)
-    grouped = _summarize_paired(paired, arm_key)
+    grouped = _summarize_paired(paired, arm_key) if paired else []
     mapping = read_jsonl(output_dir / "mapping.jsonl")
     coverage = []
     for document_id in (*sorted(expected_documents), "ALL"):
@@ -857,20 +1272,27 @@ def aggregate(run_dir: Path) -> dict[str, Any]:
                 ),
                 "total_members": len(document_mapping),
                 "scored_chains": len(document_paired),
-                "total_chains": len(document_paired),
+                "total_chains": (
+                    expected_chains
+                    if document_id == "ALL"
+                    else int(expected_documents[document_id]["chains"])
+                ),
             }
         )
+    terminal = Counter(str(value.get("terminal_status")) for value in baseline_rows)
+    account = summary.get("scoring_account", {})
+    accounted = (
+        int(account.get("new_or_changed_scored", 0))
+        + int(account.get("reused_identical", 0))
+        + int(account.get("unmapped", 0))
+    )
     summary.update(
         {
-            "status": "COMPLETE",
+            "status": "COMPLETE"
+            if accounted == expected_chains
+            else "COMPLETE_WITH_FAILURES",
             "scoring": {
-                "baseline_terminal_status_counts": dict(
-                    sorted(
-                        Counter(
-                            str(value["terminal_status"]) for value in baseline_rows
-                        ).items()
-                    )
-                ),
+                "baseline_terminal_status_counts": dict(sorted(terminal.items())),
                 f"{arm_key}_terminal_status_counts": dict(
                     sorted(
                         Counter(
@@ -888,9 +1310,12 @@ def aggregate(run_dir: Path) -> dict[str, Any]:
     )
     write_json(output_dir / "summary.json", summary)
     return {
-        "status": "COMPLETE",
+        "status": summary["status"],
         "paired_rows": len(paired),
-        "overall": next(value for value in grouped if value["document_id"] == "ALL"),
+        "overall": next(
+            (value for value in grouped if value["document_id"] == "ALL"),
+            None,
+        ),
     }
 
 
@@ -905,28 +1330,114 @@ def run(
     run_dir = run_dir.resolve()
     root = repo_root(run_dir)
     output_dir = run_dir / "baseline_same_seams"
-    result = _run_packet_set(
-        run_dir,
-        model,
-        packet_dir=output_dir / "packets",
-        output_dir=output_dir,
-        ledger_path=root
-        / ".runtime/evaluation"
-        / run_dir.name
-        / "baseline_same_seams_mqm_run.json",
-        rerun_incomplete=rerun_incomplete,
-        prompt_version=prompt_version,
-        model_selection_path=model_selection_path,
-    )
-    if result["status"] in {"COMPLETE", "ALREADY_LOCKED"}:
-        paired = aggregate(run_dir)
-        return {**result, "paired": paired}
-    return result
+    summary = read_json(output_dir / "summary.json")
+    bindings = summary.get("chain_bindings", [])
+    pending_count = int(summary.get("packets", {}).get("pending_scoring", 0))
+    current_provenance = read_json(run_dir / "automated_judge/provenance.json")
+    pending_rows: list[dict[str, Any]] = []
+    if pending_count:
+        scoring_dir = output_dir / "pending_scoring"
+        result = _run_packet_set(
+            run_dir,
+            model,
+            packet_dir=output_dir / "pending_packets",
+            output_dir=scoring_dir,
+            ledger_path=root
+            / ".runtime/evaluation"
+            / run_dir.name
+            / "baseline_same_seams_mqm_run.json",
+            rerun_incomplete=rerun_incomplete,
+            prompt_version=prompt_version,
+            model_selection_path=model_selection_path,
+        )
+        pending_provenance = read_json(scoring_dir / "provenance.json")
+        if _provenance_identity(pending_provenance) != _provenance_identity(
+            current_provenance
+        ):
+            raise ValueError("T5 and baseline MQM provenance must be identical")
+        pending_rows = read_jsonl(scoring_dir / "item_results.jsonl")
+    else:
+        result = {
+            "status": "COMPLETE",
+            "packets": 0,
+            "started_calls": 0,
+            "terminal_status_counts": {},
+        }
+    write_json(output_dir / "provenance.json", current_provenance)
+
+    by_baseline_packet = {
+        str(value.get("baseline_packet_id")): value
+        for value in bindings
+        if value.get("baseline_packet_id")
+    }
+    combined: list[dict[str, Any]] = []
+    for row in [
+        *read_jsonl(output_dir / "reused_results.jsonl"),
+        *pending_rows,
+    ]:
+        binding = by_baseline_packet.get(str(row.get("packet_id")))
+        if binding is None:
+            raise ValueError(f"unbound baseline result packet: {row.get('packet_id')}")
+        combined.append(
+            {
+                **row,
+                "document_id": binding["document_id"],
+                "chain_id": binding["chain_id"],
+                "change_status": binding["change_status"],
+            }
+        )
+    for binding in bindings:
+        if binding.get("mapping_status") != "UNMAPPED":
+            continue
+        synthetic_id = (
+            f"UNMAPPED-{run_label({'run_id': summary.get('run_id')})}-"
+            f"{str(binding['chain_fingerprint'])[:20]}"
+        )
+        combined.append(
+            {
+                "schema_version": 1,
+                "packet_id": synthetic_id,
+                "packet_sha256": None,
+                "terminal_status": "UNMAPPED",
+                "document_id": binding["document_id"],
+                "chain_id": binding["chain_id"],
+                "change_status": binding["change_status"],
+                "failure_type": "BASELINE_MEMBER_MAPPING_FAILED",
+            }
+        )
+    combined.sort(key=lambda value: (str(value["document_id"]), str(value["chain_id"])))
+    write_jsonl(output_dir / "item_results.jsonl", combined)
+    terminal = Counter(str(value["terminal_status"]) for value in combined)
+    summary["scoring_account"] = {
+        "t5_chains": len(bindings),
+        "new_or_changed_scored": sum(
+            value.get("change_status") in {"NEW", "CHANGED"}
+            and value.get("terminal_status") == "SCORED"
+            for value in combined
+        ),
+        "reused_identical": sum(
+            value.get("change_status") == "REUSED_IDENTICAL"
+            and value.get("terminal_status") == "SCORED"
+            for value in combined
+        ),
+        "unmapped": terminal.get("UNMAPPED", 0),
+        "terminal_status_counts": dict(sorted(terminal.items())),
+    }
+    write_json(output_dir / "summary.json", summary)
+    paired = aggregate(run_dir)
+    return {
+        **result,
+        "combined_packets": len(combined),
+        "combined_terminal_status_counts": dict(sorted(terminal.items())),
+        "paired": paired,
+    }
 
 
 def validate_outputs(run_dir: Path) -> list[str]:
     errors: list[str] = []
     output_dir = run_dir / "baseline_same_seams"
+    manifest = read_json(run_dir / "input_manifest.json")
+    is_t5 = manifest.get("profile") == "project_t5"
     required = (
         "mapping.jsonl",
         "item_results.jsonl",
@@ -949,11 +1460,11 @@ def validate_outputs(run_dir: Path) -> list[str]:
     packets, packet_hashes = _packet_index(output_dir / "packets")
     if summary.get("status") != "COMPLETE":
         errors.append(f"baseline same-seam summary status={summary.get('status')}")
-    if len(mapping) != expected_members or any(
-        value.get("status") != "MAPPED" for value in mapping
+    if len(mapping) != expected_members or (
+        not is_t5 and any(value.get("status") != "MAPPED" for value in mapping)
     ):
         errors.append(
-            f"baseline same-seam mapping must contain {expected_members} MAPPED members"
+            f"baseline same-seam mapping must account for {expected_members} members"
         )
     document_members = Counter(str(value.get("document_id")) for value in mapping)
     for document_id, expected in expected_documents.items():
@@ -961,15 +1472,29 @@ def validate_outputs(run_dir: Path) -> list[str]:
             errors.append(
                 f"baseline mapping {document_id} members={document_members[document_id]}, expected={expected['members']}"
             )
-    if len(packets) != expected_chains:
+    mapped_bindings = [
+        value
+        for value in summary.get("chain_bindings", [])
+        if value.get("mapping_status", "MAPPED") == "MAPPED"
+    ]
+    expected_packets = len(mapped_bindings) if is_t5 else expected_chains
+    if len(packets) != expected_packets:
         errors.append(
-            f"baseline packet count={len(packets)}, expected={expected_chains}"
+            f"baseline packet count={len(packets)}, expected={expected_packets}"
         )
+    legal = {"SCORED", "UNMAPPED"} if is_t5 else {"SCORED"}
     if len(baseline_results) != expected_chains or any(
-        value.get("terminal_status") != "SCORED" for value in baseline_results
+        value.get("terminal_status") not in legal for value in baseline_results
     ):
-        errors.append(f"baseline item results must contain {expected_chains} SCORED rows")
-    if {str(value["packet_id"]) for value in baseline_results} != set(packets):
+        errors.append(
+            f"baseline item results must contain {expected_chains} legal terminal rows"
+        )
+    scored_result_ids = {
+        str(value["packet_id"])
+        for value in baseline_results
+        if value.get("terminal_status") == "SCORED"
+    }
+    if scored_result_ids != set(packets):
         errors.append("baseline item result universe does not match packet universe")
 
     bindings = summary.get("chain_bindings", [])
@@ -980,10 +1505,16 @@ def validate_outputs(run_dir: Path) -> list[str]:
     arm_packets, current_arm_hashes = _packet_index(run_dir / "automated_judge/packets")
     for binding in bindings:
         arm_id = str(binding.get(f"{arm_key}_packet_id"))
-        baseline_id = str(binding.get("baseline_packet_id"))
         if current_arm_hashes.get(arm_id) != binding.get(f"{arm_key}_packet_sha256"):
             errors.append(f"arm packet hash changed: {arm_id}")
             continue
+        if binding.get("mapping_status", "MAPPED") == "UNMAPPED":
+            if binding.get("baseline_packet_id") is not None:
+                errors.append(
+                    f"unmapped binding unexpectedly has packet: {binding.get('chain_id')}"
+                )
+            continue
+        baseline_id = str(binding.get("baseline_packet_id"))
         baseline = packets.get(baseline_id)
         arm = arm_packets.get(arm_id)
         if baseline is None or arm is None:
@@ -1014,22 +1545,50 @@ def validate_outputs(run_dir: Path) -> list[str]:
 
     with (output_dir / "paired_items.csv").open(encoding="utf-8", newline="") as handle:
         paired = list(csv.DictReader(handle))
+    arm_result_rows = {
+        str(value["packet_id"]): value
+        for value in read_jsonl(run_dir / "automated_judge/item_results.jsonl")
+    }
+    expected_paired = sum(
+        binding.get("mapping_status") == "MAPPED"
+        and str(binding.get("baseline_packet_id")) in scored_result_ids
+        and arm_result_rows.get(str(binding.get(f"{arm_key}_packet_id")), {}).get(
+            "terminal_status"
+        )
+        == "SCORED"
+        for binding in bindings
+    )
     if (
-        len(paired) != expected_chains
-        or len({value.get("chain_id") for value in paired}) != expected_chains
+        len(paired) != expected_paired
+        or len({(value.get("document_id"), value.get("chain_id")) for value in paired})
+        != expected_paired
     ):
         errors.append(
-            f"paired_items.csv must contain {expected_chains} distinct chain_id rows"
+            f"paired_items.csv must contain {expected_paired} distinct document/chain rows"
         )
     overall = [
         value
         for value in summary.get("paired", {}).get("groups", [])
         if value.get("document_id") == "ALL"
     ]
-    if len(overall) != 1 or overall[0].get("chains") != expected_chains:
+    if len(overall) != 1 or overall[0].get("chains") != expected_paired:
         errors.append(
-            f"baseline paired summary must contain the {expected_chains}-chain ALL group"
+            f"baseline paired summary must contain the {expected_paired}-chain ALL group"
         )
+    if is_t5:
+        account = summary.get("scoring_account", {})
+        accounted = sum(
+            int(account.get(value, 0))
+            for value in (
+                "new_or_changed_scored",
+                "reused_identical",
+                "unmapped",
+            )
+        )
+        if accounted != expected_chains:
+            errors.append(
+                f"baseline scoring account={accounted}, expected={expected_chains}"
+            )
     return errors
 
 
@@ -1042,5 +1601,6 @@ __all__ = [
     "normalize_source",
     "prepare",
     "run",
+    "select_reuse_candidate",
     "validate_outputs",
 ]

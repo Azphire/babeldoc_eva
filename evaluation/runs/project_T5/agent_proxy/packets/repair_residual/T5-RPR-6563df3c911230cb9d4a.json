@@ -1,0 +1,13 @@
+{
+  "detector_evidence": {
+    "paragraph_refs": [
+      "p5#3"
+    ]
+  },
+  "family": "repair_residual",
+  "issue_kind": "abnormal_blank",
+  "packet_id": "T5-RPR-6563df3c911230cb9d4a",
+  "schema_version": 1,
+  "severity": "low",
+  "target_language": "en"
+}

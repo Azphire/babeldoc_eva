@@ -9,9 +9,11 @@ from typing import Any
 
 from evaluation.profiles.project_t3 import discover as discover_project_t3
 from evaluation.profiles.project_t4 import discover as discover_project_t4
+from evaluation.profiles.project_t5 import discover as discover_project_t5
 
 from . import read_json
 from . import write_json
+from .baseline_reference import prepare as prepare_baseline_reference
 from .baseline_seam_mqm import prepare as prepare_baseline_seam_mqm
 from .baseline_seam_mqm import run as run_baseline_seam_mqm
 from .deterministic import prepare as prepare_run
@@ -25,18 +27,24 @@ from .verify import verify as verify_run
 
 
 def _parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(description="Manifest-driven translation evaluation harness")
+    parser = argparse.ArgumentParser(
+        description="Manifest-driven translation evaluation harness"
+    )
     subparsers = parser.add_subparsers(dest="command", required=True)
 
-    prepare = subparsers.add_parser("prepare", help="inventory inputs and run deterministic evaluation")
+    prepare = subparsers.add_parser(
+        "prepare", help="inventory inputs and run deterministic evaluation"
+    )
     source = prepare.add_mutually_exclusive_group(required=True)
-    source.add_argument("--profile", choices=("project_t3", "project_t4"))
+    source.add_argument("--profile", choices=("project_t3", "project_t4", "project_t5"))
     source.add_argument("--manifest", type=Path)
     prepare.add_argument("--input", type=Path)
     prepare.add_argument("--run-id")
     prepare.add_argument("--out", type=Path, required=True)
 
-    automated = subparsers.add_parser("automated-mqm", help="run frozen E01 automated MQM over dynamic packets")
+    automated = subparsers.add_parser(
+        "automated-mqm", help="run frozen E01 automated MQM over dynamic packets"
+    )
     automated.add_argument("--run", type=Path, required=True)
     automated_model = automated.add_mutually_exclusive_group(required=True)
     automated_model.add_argument("--model")
@@ -53,14 +61,22 @@ def _parser() -> argparse.ArgumentParser:
 
     baseline_prepare = subparsers.add_parser(
         "baseline-seam-mqm-prepare",
-        help="map historical baseline targets onto the fixed T3 seam universe",
+        help="map historical baseline targets onto the current arm seam universe",
     )
     baseline_prepare.add_argument("--run", type=Path, required=True)
     baseline_prepare.add_argument("--baseline-manifest", type=Path, required=True)
+    baseline_prepare.add_argument("--reuse-root", type=Path)
+
+    baseline_reference = subparsers.add_parser(
+        "baseline-reference-prepare",
+        help="prepare the T5 historical baseline common-evaluation arm",
+    )
+    baseline_reference.add_argument("--run", type=Path, required=True)
+    baseline_reference.add_argument("--baseline-manifest", type=Path, required=True)
 
     baseline_run = subparsers.add_parser(
         "baseline-seam-mqm-run",
-        help="run frozen E01 MQM over baseline targets on the T3 seam universe",
+        help="run frozen E01 MQM over baseline targets on the current seam universe",
     )
     baseline_run.add_argument("--run", type=Path, required=True)
     baseline_model = baseline_run.add_mutually_exclusive_group(required=True)
@@ -69,7 +85,9 @@ def _parser() -> argparse.ArgumentParser:
     baseline_run.add_argument("--prompt-version", choices=("v1", "v2"), default="v1")
     baseline_run.add_argument("--rerun-incomplete", action="store_true")
 
-    finalize = subparsers.add_parser("finalize", help="merge proxy reviews and build final outputs")
+    finalize = subparsers.add_parser(
+        "finalize", help="merge proxy reviews and build final outputs"
+    )
     finalize.add_argument("--run", type=Path, required=True)
 
     verify = subparsers.add_parser("verify", help="verify manifest-derived accounting")
@@ -83,17 +101,40 @@ def _prepare(args: argparse.Namespace) -> dict[str, Any]:
     if args.profile == "project_t3":
         if args.input is None:
             raise ValueError("--profile project_t3 requires --input")
-        input_dir = args.input.resolve() if args.input.is_absolute() else (root / args.input).resolve()
+        input_dir = (
+            args.input.resolve()
+            if args.input.is_absolute()
+            else (root / args.input).resolve()
+        )
         manifest = discover_project_t3(input_dir, root, args.run_id or "project_T3")
     elif args.profile == "project_t4":
         if args.input is None:
             raise ValueError("--profile project_t4 requires --input")
-        input_dir = args.input.resolve() if args.input.is_absolute() else (root / args.input).resolve()
+        input_dir = (
+            args.input.resolve()
+            if args.input.is_absolute()
+            else (root / args.input).resolve()
+        )
         manifest = discover_project_t4(input_dir, root, args.run_id or "project_T4")
+    elif args.profile == "project_t5":
+        if args.input is None:
+            raise ValueError("--profile project_t5 requires --input")
+        input_dir = (
+            args.input.resolve()
+            if args.input.is_absolute()
+            else (root / args.input).resolve()
+        )
+        manifest = discover_project_t5(input_dir, root, args.run_id or "project_T5")
     else:
         if args.input is not None or args.run_id is not None:
-            raise ValueError("--manifest takes run_id and paths from the manifest; omit --input/--run-id")
-        manifest_path = args.manifest.resolve() if args.manifest.is_absolute() else (root / args.manifest).resolve()
+            raise ValueError(
+                "--manifest takes run_id and paths from the manifest; omit --input/--run-id"
+            )
+        manifest_path = (
+            args.manifest.resolve()
+            if args.manifest.is_absolute()
+            else (root / args.manifest).resolve()
+        )
         manifest = load_and_enrich(manifest_path, root=root)
     out.mkdir(parents=True, exist_ok=True)
     write_json(out / "input_manifest.json", manifest)
@@ -114,13 +155,20 @@ def main(argv: list[str] | None = None) -> int:
         )
     elif args.command == "mqm-calibrate":
         root = repo_root()
-        output = args.out.resolve() if args.out.is_absolute() else (root / args.out).resolve()
+        output = (
+            args.out.resolve()
+            if args.out.is_absolute()
+            else (root / args.out).resolve()
+        )
         result = run_mqm_calibration(output, args.prompt_version, args.models)
     elif args.command == "baseline-seam-mqm-prepare":
         result = prepare_baseline_seam_mqm(
             args.run.resolve(),
             args.baseline_manifest,
+            reuse_root=args.reuse_root,
         )
+    elif args.command == "baseline-reference-prepare":
+        result = prepare_baseline_reference(args.run.resolve(), args.baseline_manifest)
     elif args.command == "baseline-seam-mqm-run":
         result = run_baseline_seam_mqm(
             args.run.resolve(),
@@ -133,14 +181,35 @@ def main(argv: list[str] | None = None) -> int:
         run_dir = args.run.resolve()
         manifest = read_json(run_dir / "input_manifest.json")
         proxy = aggregate_reviews(run_dir, str(manifest["arm_id"]))
-        result = {"proxy": {"adjudicated": proxy["adjudicated"]}, "final": finalize_run(run_dir)}
+        baseline_proxy = None
+        if manifest.get("profile") == "project_t5":
+            baseline_proxy = aggregate_reviews(
+                run_dir / "baseline_reference", "baseline_reference"
+            )
+        result = {
+            "proxy": {"adjudicated": proxy["adjudicated"]},
+            "baseline_proxy": (
+                {"adjudicated": baseline_proxy["adjudicated"]}
+                if baseline_proxy is not None
+                else None
+            ),
+            "final": finalize_run(run_dir),
+        }
     elif args.command == "verify":
         errors = verify_run(args.run.resolve())
         result = {"status": "PASS" if not errors else "FAIL", "errors": errors}
     else:
         raise AssertionError(args.command)
     print(json.dumps(result, ensure_ascii=False, indent=2, sort_keys=True))
-    return 0 if result.get("status", result.get("final", {}).get("verification", {}).get("status", "PASS")) != "FAIL" else 1
+    return (
+        0
+        if result.get(
+            "status",
+            result.get("final", {}).get("verification", {}).get("status", "PASS"),
+        )
+        != "FAIL"
+        else 1
+    )
 
 
 if __name__ == "__main__":

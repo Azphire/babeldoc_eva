@@ -2,13 +2,13 @@
 
 from __future__ import annotations
 
-from collections import Counter, defaultdict
+from collections import Counter
+from collections import defaultdict
 from pathlib import Path
 from typing import Any
 
 from . import atomic_result
 from . import read_json
-from . import read_jsonl
 from . import write_json
 from . import write_jsonl
 
@@ -31,23 +31,47 @@ def _answer_errors(
     errors: list[str] = []
     if answer.get("status") not in {"SCORED", "NOT_SCORABLE"}:
         return ["status must be SCORED or NOT_SCORABLE"]
+    rationale = answer.get("rationale")
+    if not isinstance(rationale, str) or not rationale.strip():
+        errors.append("review answer requires a non-empty rationale")
     if answer["status"] == "NOT_SCORABLE":
         return errors
     if family == "positive_seam_mqm":
         scores = answer.get("scores")
         categories = answer.get("categories")
-        required_scores = {"adequacy", "fluency", "coherence", "omission", "duplication", "boundary_integrity", "mqm"}
+        required_scores = {
+            "adequacy",
+            "fluency",
+            "coherence",
+            "omission",
+            "duplication",
+            "boundary_integrity",
+            "mqm",
+        }
         if not isinstance(scores, dict) or set(scores) != required_scores:
             errors.append("positive_seam_mqm scores are incomplete")
-        elif any(not isinstance(value, (int, float)) or isinstance(value, bool) or not 0 <= value <= 100 for value in scores.values()):
+        elif any(
+            not isinstance(value, (int, float))
+            or isinstance(value, bool)
+            or not 0 <= value <= 100
+            for value in scores.values()
+        ):
             errors.append("positive_seam_mqm scores must be numeric 0..100")
-        if not isinstance(categories, dict) or set(categories) != {"omission", "duplication", "boundary_break"}:
+        if not isinstance(categories, dict) or set(categories) != {
+            "omission",
+            "duplication",
+            "boundary_break",
+        }:
             errors.append("positive_seam_mqm categories are incomplete")
         elif any(not isinstance(value, bool) for value in categories.values()):
             errors.append("positive_seam_mqm categories must be boolean")
     elif family == "page_visual":
         quality = answer.get("layout_quality")
-        if not isinstance(quality, int) or isinstance(quality, bool) or not 1 <= quality <= 5:
+        if (
+            not isinstance(quality, int)
+            or isinstance(quality, bool)
+            or not 1 <= quality <= 5
+        ):
             errors.append("page_visual layout_quality must be an integer 1..5")
         defects = answer.get("defects")
         defect_keys = {"abnormal_whitespace", "fragments", "overflow", "overlap"}
@@ -66,9 +90,7 @@ def _answer_errors(
             "repair_residual": {"VISIBLE", "NOT_VISIBLE"},
         }.get(family)
         if family == "element_role":
-            allowed = {
-                str(value) for value in (packet or {}).get("allowed_roles", [])
-            }
+            allowed = {str(value) for value in (packet or {}).get("allowed_roles", [])}
         if not isinstance(decision, str):
             errors.append(f"{family} requires a categorical decision")
         elif allowed is not None and decision not in allowed:
@@ -76,10 +98,14 @@ def _answer_errors(
     return errors
 
 
-def validate_reviewer_payload(run_dir: Path, payload: dict[str, Any], role: str) -> list[str]:
+def validate_reviewer_payload(
+    run_dir: Path, payload: dict[str, Any], role: str
+) -> list[str]:
     errors: list[str] = []
     tasks = read_json(run_dir / "agent_proxy/tasks.json")
-    family_by_id = {str(value["packet_id"]): str(value["family"]) for value in tasks["tasks"]}
+    family_by_id = {
+        str(value["packet_id"]): str(value["family"]) for value in tasks["tasks"]
+    }
     dispatch = read_json(run_dir / "agent_proxy/dispatch.json")
     packet_by_id = {
         str(value["packet_id"]): value.get("packet", {})
@@ -115,8 +141,15 @@ def validate_reviewer_payload(run_dir: Path, payload: dict[str, Any], role: str)
                 family_by_id[packet_id], row, packet_by_id.get(packet_id)
             ):
                 errors.append(f"{packet_id}: {error}")
-        elif row.get("resolution") not in {"adopt_A", "adopt_B", "new_resolution", "unresolved"}:
+        elif row.get("resolution") not in {
+            "adopt_A",
+            "adopt_B",
+            "new_resolution",
+            "unresolved",
+        }:
             errors.append(f"{packet_id}: invalid C resolution")
+        elif not isinstance(row.get("rationale"), str) or not row["rationale"].strip():
+            errors.append(f"{packet_id}: C resolution requires a non-empty rationale")
         elif row.get("resolution") == "new_resolution":
             answer = row.get("answer")
             if not isinstance(answer, dict):
@@ -139,8 +172,14 @@ def write_reviewer_payload(run_dir: Path, payload: dict[str, Any], role: str) ->
 def build_disagreement_bundle(run_dir: Path) -> dict[str, Any]:
     dispatch = read_json(run_dir / "agent_proxy/dispatch.json")
     by_id = {str(value["packet_id"]): value for value in dispatch["items"]}
-    left = {str(value["packet_id"]): value for value in read_json(run_dir / "agent_proxy/raw/reviewer_A.json")["items"]}
-    right = {str(value["packet_id"]): value for value in read_json(run_dir / "agent_proxy/raw/reviewer_B.json")["items"]}
+    left = {
+        str(value["packet_id"]): value
+        for value in read_json(run_dir / "agent_proxy/raw/reviewer_A.json")["items"]
+    }
+    right = {
+        str(value["packet_id"]): value
+        for value in read_json(run_dir / "agent_proxy/raw/reviewer_B.json")["items"]
+    }
     items: list[dict[str, Any]] = []
     for packet_id, task in sorted(by_id.items()):
         family = str(task["family"])
@@ -190,26 +229,43 @@ def _proxy_atomic(
         answer = row.get("answer", {})
         if row["status"] != "SCORED" or answer.get("status") != "SCORED":
             result_status = (
-                "RUNTIME_FAILED"
-                if row["status"] != "SCORED"
-                else "NOT_EVALUABLE"
+                "RUNTIME_FAILED" if row["status"] != "SCORED" else "NOT_EVALUABLE"
             )
             if family == "positive_seam_mqm":
                 metric_ids = [
-                    *(f"agent_proxy.seam.{key}" for key in (
-                        "adequacy", "fluency", "coherence", "omission",
-                        "duplication", "boundary_integrity", "mqm",
-                    )),
-                    *(f"agent_proxy.seam.{key}_rate" for key in (
-                        "omission", "duplication", "boundary_break",
-                    )),
+                    *(
+                        f"agent_proxy.seam.{key}"
+                        for key in (
+                            "adequacy",
+                            "fluency",
+                            "coherence",
+                            "omission",
+                            "duplication",
+                            "boundary_integrity",
+                            "mqm",
+                        )
+                    ),
+                    *(
+                        f"agent_proxy.seam.{key}_rate"
+                        for key in (
+                            "omission",
+                            "duplication",
+                            "boundary_break",
+                        )
+                    ),
                 ]
             elif family == "page_visual":
                 metric_ids = [
                     "agent_proxy.page_visual.layout_quality",
-                    *(f"agent_proxy.page_visual.{key}_rate" for key in (
-                        "abnormal_whitespace", "fragments", "overflow", "overlap",
-                    )),
+                    *(
+                        f"agent_proxy.page_visual.{key}_rate"
+                        for key in (
+                            "abnormal_whitespace",
+                            "fragments",
+                            "overflow",
+                            "overlap",
+                        )
+                    ),
                 ]
             elif family == "element_role":
                 metric_ids = ["agent_proxy.element_role.accuracy"]
@@ -218,26 +274,84 @@ def _proxy_atomic(
             else:
                 metric_ids = [f"agent_proxy.{family}.compliance"]
             for metric_id in metric_ids:
-                atomic.append(atomic_result(
-                    metric_id, arm, document_id, item_id, result_status,
-                    reason=(
-                        "proxy review was unresolved"
-                        if result_status == "RUNTIME_FAILED"
-                        else "both-category resolution was not scorable from the supplied evidence"
-                    ),
-                    evidence={"review_type": REVIEW_TYPE, "packet_id": packet_id},
-                ))
+                atomic.append(
+                    atomic_result(
+                        metric_id,
+                        arm,
+                        document_id,
+                        item_id,
+                        result_status,
+                        reason=(
+                            "proxy review was unresolved"
+                            if result_status == "RUNTIME_FAILED"
+                            else "both-category resolution was not scorable from the supplied evidence"
+                        ),
+                        evidence={"review_type": REVIEW_TYPE, "packet_id": packet_id},
+                    )
+                )
             continue
-        evidence = {"review_type": REVIEW_TYPE, "packet_id": packet_id, "resolution": row.get("resolution")}
+        evidence = {
+            "review_type": REVIEW_TYPE,
+            "packet_id": packet_id,
+            "resolution": row.get("resolution"),
+        }
         if family == "positive_seam_mqm":
             for key, value in answer.get("scores", {}).items():
-                atomic.append(atomic_result(f"agent_proxy.seam.{key}", arm, document_id, item_id, "SCORED", value, evidence=evidence))
+                atomic.append(
+                    atomic_result(
+                        f"agent_proxy.seam.{key}",
+                        arm,
+                        document_id,
+                        item_id,
+                        "SCORED",
+                        value,
+                        evidence=evidence,
+                    )
+                )
             for key, value in answer.get("categories", {}).items():
-                atomic.append(atomic_result(f"agent_proxy.seam.{key}_rate", arm, document_id, item_id, "SCORED", int(bool(value)), evidence={**evidence, "numerator": int(bool(value)), "denominator": 1}))
+                atomic.append(
+                    atomic_result(
+                        f"agent_proxy.seam.{key}_rate",
+                        arm,
+                        document_id,
+                        item_id,
+                        "SCORED",
+                        int(bool(value)),
+                        evidence={
+                            **evidence,
+                            "numerator": int(bool(value)),
+                            "denominator": 1,
+                        },
+                    )
+                )
         elif family == "page_visual":
-            atomic.append(atomic_result("agent_proxy.page_visual.layout_quality", arm, document_id, item_id, "SCORED", answer["layout_quality"], evidence=evidence))
+            atomic.append(
+                atomic_result(
+                    "agent_proxy.page_visual.layout_quality",
+                    arm,
+                    document_id,
+                    item_id,
+                    "SCORED",
+                    answer["layout_quality"],
+                    evidence=evidence,
+                )
+            )
             for key, value in answer.get("defects", {}).items():
-                atomic.append(atomic_result(f"agent_proxy.page_visual.{key}_rate", arm, document_id, item_id, "SCORED", int(bool(value)), evidence={**evidence, "numerator": int(bool(value)), "denominator": 1}))
+                atomic.append(
+                    atomic_result(
+                        f"agent_proxy.page_visual.{key}_rate",
+                        arm,
+                        document_id,
+                        item_id,
+                        "SCORED",
+                        int(bool(value)),
+                        evidence={
+                            **evidence,
+                            "numerator": int(bool(value)),
+                            "denominator": 1,
+                        },
+                    )
+                )
         else:
             decision = str(answer.get("decision"))
             positive = {
@@ -260,7 +374,22 @@ def _proxy_atomic(
                     if family == "repair_residual"
                     else f"agent_proxy.{family}.compliance"
                 )
-            atomic.append(atomic_result(metric_id, arm, document_id, item_id, "SCORED", value, evidence={**evidence, "decision": decision, "numerator": value, "denominator": 1}))
+            atomic.append(
+                atomic_result(
+                    metric_id,
+                    arm,
+                    document_id,
+                    item_id,
+                    "SCORED",
+                    value,
+                    evidence={
+                        **evidence,
+                        "decision": decision,
+                        "numerator": value,
+                        "denominator": 1,
+                    },
+                )
+            )
     labels = sorted({value for pair in role_pairs for value in pair})
     per_role: dict[str, Any] = {}
     f1_values: list[float] = []
@@ -270,22 +399,40 @@ def _proxy_atomic(
         fn = sum(left != label and right == label for left, right in role_pairs)
         precision = tp / (tp + fp) if tp + fp else None
         recall = tp / (tp + fn) if tp + fn else None
-        f1 = 2 * precision * recall / (precision + recall) if precision is not None and recall is not None and precision + recall else 0.0 if precision is not None and recall is not None else None
+        f1 = (
+            2 * precision * recall / (precision + recall)
+            if precision is not None and recall is not None and precision + recall
+            else 0.0
+            if precision is not None and recall is not None
+            else None
+        )
         if f1 is not None:
             f1_values.append(f1)
-        per_role[label] = {"tp": tp, "fp": fp, "fn": fn, "precision": precision, "recall": recall, "f1": f1}
+        per_role[label] = {
+            "tp": tp,
+            "fp": fp,
+            "fn": fn,
+            "precision": precision,
+            "recall": recall,
+            "f1": f1,
+        }
     role_metrics = {
         "items": len(role_pairs),
         "macro_f1": sum(f1_values) / len(f1_values) if f1_values else None,
         "per_role": per_role,
-        "coverage": len(role_pairs) / len([row for row in rows if row["family"] == "element_role"]) if any(row["family"] == "element_role" for row in rows) else None,
+        "coverage": len(role_pairs)
+        / len([row for row in rows if row["family"] == "element_role"])
+        if any(row["family"] == "element_role" for row in rows)
+        else None,
     }
     return atomic, role_metrics
 
 
 def aggregate(run_dir: Path, arm: str) -> dict[str, Any]:
     tasks = read_json(run_dir / "agent_proxy/tasks.json")
-    family_by_id = {str(value["packet_id"]): str(value["family"]) for value in tasks["tasks"]}
+    family_by_id = {
+        str(value["packet_id"]): str(value["family"]) for value in tasks["tasks"]
+    }
     left_payload = read_json(run_dir / "agent_proxy/raw/reviewer_A.json")
     right_payload = read_json(run_dir / "agent_proxy/raw/reviewer_B.json")
     left = {str(value["packet_id"]): value for value in left_payload["items"]}
@@ -295,7 +442,9 @@ def aggregate(run_dir: Path, arm: str) -> dict[str, Any]:
     c_by_id = {str(value["packet_id"]): value for value in c_rows}
     rows: list[dict[str, Any]] = []
     family_stats: dict[str, Counter[str]] = defaultdict(Counter)
-    for packet_id, family in sorted(family_by_id.items(), key=lambda value: (value[1], value[0])):
+    for packet_id, family in sorted(
+        family_by_id.items(), key=lambda value: (value[1], value[0])
+    ):
         a = left[packet_id]
         b = right[packet_id]
         substantive = _category(family, a) != _category(family, b)
@@ -321,12 +470,23 @@ def aggregate(run_dir: Path, arm: str) -> dict[str, Any]:
         else:
             family_stats[family]["agreement"] += 1
         numeric_mean: dict[str, float] = {}
-        if family == "positive_seam_mqm" and isinstance(a.get("scores"), dict) and isinstance(b.get("scores"), dict):
-            numeric_mean = {key: (float(a["scores"][key]) + float(b["scores"][key])) / 2 for key in sorted(set(a["scores"]) & set(b["scores"]))}
+        if (
+            family == "positive_seam_mqm"
+            and isinstance(a.get("scores"), dict)
+            and isinstance(b.get("scores"), dict)
+        ):
+            numeric_mean = {
+                key: (float(a["scores"][key]) + float(b["scores"][key])) / 2
+                for key in sorted(set(a["scores"]) & set(b["scores"]))
+            }
             if resolved:
                 resolved["scores"] = numeric_mean
-        elif family == "page_visual" and all(isinstance(value.get("layout_quality"), (int, float)) for value in (a, b)):
-            numeric_mean["layout_quality"] = (float(a["layout_quality"]) + float(b["layout_quality"])) / 2
+        elif family == "page_visual" and all(
+            isinstance(value.get("layout_quality"), (int, float)) for value in (a, b)
+        ):
+            numeric_mean["layout_quality"] = (
+                float(a["layout_quality"]) + float(b["layout_quality"])
+            ) / 2
             if resolved:
                 resolved["layout_quality"] = numeric_mean["layout_quality"]
         rows.append(
@@ -355,7 +515,10 @@ def aggregate(run_dir: Path, arm: str) -> dict[str, Any]:
                 "items": counts["agreement"] + counts["disagreement"],
                 "categorical_agreement": counts["agreement"],
                 "substantive_disagreements": counts["disagreement"],
-                "observed_agreement": counts["agreement"] / (counts["agreement"] + counts["disagreement"]) if counts["agreement"] + counts["disagreement"] else None,
+                "observed_agreement": counts["agreement"]
+                / (counts["agreement"] + counts["disagreement"])
+                if counts["agreement"] + counts["disagreement"]
+                else None,
             }
             for family, counts in sorted(family_stats.items())
         },
@@ -363,7 +526,15 @@ def aggregate(run_dir: Path, arm: str) -> dict[str, Any]:
         "review_failed": sum(value["status"] == "REVIEW_FAILED" for value in rows),
     }
     write_json(run_dir / "agent_proxy/agreement.json", agreement)
-    write_json(run_dir / "agent_proxy/metric_rows.json", {"schema_version": 1, "review_type": REVIEW_TYPE, "atomic_results": atomic, "element_role": role_metrics})
+    write_json(
+        run_dir / "agent_proxy/metric_rows.json",
+        {
+            "schema_version": 1,
+            "review_type": REVIEW_TYPE,
+            "atomic_results": atomic,
+            "element_role": role_metrics,
+        },
+    )
     return {"adjudicated": len(rows), "agreement": agreement, "atomic_results": atomic}
 
 

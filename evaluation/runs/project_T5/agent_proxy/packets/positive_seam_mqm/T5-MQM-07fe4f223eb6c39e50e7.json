@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "T5-MQM-07fe4f223eb6c39e50e7",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "令人烦恼的事实是,在过去十年中, 尤其是在 2008—2009 年全球金融危机之"
+    },
+    {
+      "role": "member_2",
+      "text": "后,劳动者平均产出和全要素生产力(用 于测量包括资本和劳动在内的总体生产力, 也反映了技术等因素的作用)已经急剧减 速。这种现象在发达经济体表现得非常明 显,而且似乎也延伸到了发展中国家(见图 1)。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "The troubling fact is that, over the past decade, especially after the "
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "2008-2009 global financial crisis, the average output of workers and total factor productivity (which measures overall productivity including capital and labor, and also reflects the impact of factors such as technology) have sharply slowed down. This phenomenon is particularly evident in developed economies and seems to have extended to developing countries as well (see Figure 1)."
+    }
+  ]
+}

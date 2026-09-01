@@ -1,0 +1,2226 @@
+{
+  "documents": [
+    {
+      "arm_page_signatures": [
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "4b8bcfcd0b2e2ec82a6cba090d61d954d1644eafd42acd1763c971e181901d4e",
+          "normalized_text_sha256": "7a5636a70eb17b3ed1be1881c27c50a20bfbe77c8a0f5d622e495cdf1ca7d41d",
+          "page": 1,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "b69422b1552ca919706b72ca09d926f09e45b5501704dc952e77d003ffa79e5f",
+          "normalized_text_sha256": "406fa492f7589ddc2f9b8dd6f4574c8e5f4c2ab41a923424dca4ff8e3a23e815",
+          "page": 2,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "259d76530620d5651e466ed6f000ee6cd77d511a3c02f65e6982aeb334bc7c3e",
+          "page": 3,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "5df165d69dc08f0754c38c499b529c15e45ad345427625809782489414c10959",
+          "normalized_text_sha256": "8c0c2e96748ccce1b99272d42e40ffb42ab84d8d1559850bc01b4bd639d57454",
+          "page": 4,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "3dd108e905958799563ff8a05784451bce905d7cc2dac89f6154934d6271262c",
+          "normalized_text_sha256": "b8bb02c4074583d3f08ad0ace9323bbe7ec7951fae8a5b080808794ce0009cab",
+          "page": 5,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "a50cd05f4f02ac4f8697805f4b7b54e6b84241d9bc71754fa6566260eaa0f661",
+          "normalized_text_sha256": "110f9cea744070694b188355ca2623cf8d25f1a467ae2344d26b44abeb6a4dd0",
+          "page": 6,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "ce7cce05a4b548821f72f60aadd7e3bd7e692a66d28c0b566913e6abb0a43e2b",
+          "normalized_text_sha256": "4080c4e0cd88399bf553f8f26ce4ff81bdfb28f915318b4113bf6a046dedd8e5",
+          "page": 7,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "a6d6fcbb6af24db5e67f4da1b5acdd2bb5ec1be78ebc5adc3e5e9b2f1e250660",
+          "normalized_text_sha256": "73998d6f80611ba01f9e96853cf65449cb85f04f16908e954c00425e053fca94",
+          "page": 8,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "9cbf52851848e466b363d866050ac1899ddf444bb5a4ed44e732cc860f789703",
+          "page": 9,
+          "size": [
+            595.276,
+            841.89
+          ]
+        }
+      ],
+      "arm_source_pdf": "examples/ci/ABB-zh.pdf",
+      "arm_source_sha256": "e8249e884bea2f35239f708247367105aac029e1b758d1905eda6d5f90802f97",
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        },
+        {
+          "arm_page": 7,
+          "upstream_page": 7
+        },
+        {
+          "arm_page": 8,
+          "upstream_page": 8
+        },
+        {
+          "arm_page": 9,
+          "upstream_page": 9
+        }
+      ],
+      "reason": "source SHA-256 is identical",
+      "sample_id": "ABB-zh",
+      "status": "COMPARABLE_EXACT_SHA256",
+      "upstream_page_signatures": [
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "4b8bcfcd0b2e2ec82a6cba090d61d954d1644eafd42acd1763c971e181901d4e",
+          "normalized_text_sha256": "7a5636a70eb17b3ed1be1881c27c50a20bfbe77c8a0f5d622e495cdf1ca7d41d",
+          "page": 1,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "b69422b1552ca919706b72ca09d926f09e45b5501704dc952e77d003ffa79e5f",
+          "normalized_text_sha256": "406fa492f7589ddc2f9b8dd6f4574c8e5f4c2ab41a923424dca4ff8e3a23e815",
+          "page": 2,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "259d76530620d5651e466ed6f000ee6cd77d511a3c02f65e6982aeb334bc7c3e",
+          "page": 3,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "5df165d69dc08f0754c38c499b529c15e45ad345427625809782489414c10959",
+          "normalized_text_sha256": "8c0c2e96748ccce1b99272d42e40ffb42ab84d8d1559850bc01b4bd639d57454",
+          "page": 4,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "3dd108e905958799563ff8a05784451bce905d7cc2dac89f6154934d6271262c",
+          "normalized_text_sha256": "b8bb02c4074583d3f08ad0ace9323bbe7ec7951fae8a5b080808794ce0009cab",
+          "page": 5,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "a50cd05f4f02ac4f8697805f4b7b54e6b84241d9bc71754fa6566260eaa0f661",
+          "normalized_text_sha256": "110f9cea744070694b188355ca2623cf8d25f1a467ae2344d26b44abeb6a4dd0",
+          "page": 6,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "ce7cce05a4b548821f72f60aadd7e3bd7e692a66d28c0b566913e6abb0a43e2b",
+          "normalized_text_sha256": "4080c4e0cd88399bf553f8f26ce4ff81bdfb28f915318b4113bf6a046dedd8e5",
+          "page": 7,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "a6d6fcbb6af24db5e67f4da1b5acdd2bb5ec1be78ebc5adc3e5e9b2f1e250660",
+          "normalized_text_sha256": "73998d6f80611ba01f9e96853cf65449cb85f04f16908e954c00425e053fca94",
+          "page": 8,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "9cbf52851848e466b363d866050ac1899ddf444bb5a4ed44e732cc860f789703",
+          "page": 9,
+          "size": [
+            595.276,
+            841.89
+          ]
+        }
+      ],
+      "upstream_source_pdf": "examples/ci/ABB-zh.pdf",
+      "upstream_source_sha256": "e8249e884bea2f35239f708247367105aac029e1b758d1905eda6d5f90802f97"
+    },
+    {
+      "arm_page_signatures": [
+        {
+          "major_image_count": 12,
+          "major_images_sha256": "543c53a6e85f6c2cbb1faebec33a23fe10f87049a175f1f2bda8385be1ea1d8e",
+          "normalized_text_sha256": "bc268ebc22800f4de4bf7c2d3d47b0492a12423f5501280442bf8ec41eb0d560",
+          "page": 1,
+          "size": [
+            607.46,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 6,
+          "major_images_sha256": "eb48c3ba36ebd1be47d66da8ab575e746546ce499a79438e92c56990a4f9b90a",
+          "normalized_text_sha256": "9fb97728a06ea06477ef19cef4b7c8eaeabbca00d3ce1ae9439a7cc81764e48a",
+          "page": 2,
+          "size": [
+            599.54,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "9e8fd367ec8d356b1b4ee8915e02d3a2446b861d1926167a3a86afbb61995078",
+          "normalized_text_sha256": "e54a70fbc1a4366709290d8ccae35afc12fd85cf08d2913192c5c9bcd5a69805",
+          "page": 3,
+          "size": [
+            607.5,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "4826923a41405d51f044173939cbf9c3f873370f9368f6045b3b38892d867e76",
+          "normalized_text_sha256": "e3fe50ea217d4c07aed7d349b6402980fb6df085b0c976d4ef37826584bef461",
+          "page": 4,
+          "size": [
+            607.5,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 6,
+          "major_images_sha256": "c37a5ddbad768a2220705fa6888689e50265a88ba12c90a8828e518802243cb2",
+          "normalized_text_sha256": "a26cb3c3920546696816cc44c7124014159abc4644eed5c2ec99ce510763b249",
+          "page": 5,
+          "size": [
+            607.5,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "97dfbe49678f0489715739a48f15f557cd7f431e9e6cec7a3823cf5160d0a1da",
+          "normalized_text_sha256": "dd6534568d097410c0286f69dcf4ccab6a3a61ca35b43ba1d57e0b15a8889bfa",
+          "page": 6,
+          "size": [
+            607.5,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "7ccaf872a65272659938506ee5e8f42a1f63c3cc8d02afa207da659419505f27",
+          "normalized_text_sha256": "460397a081a0e9589d69b796be0a326dd4e2684551ca03c8e7d37f3d33da41d3",
+          "page": 7,
+          "size": [
+            607.5,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "dbdfa9c00fc2c7c3f3c29abf2695e8cc9eef8ee0e00b2bddbcbdaa2030411a21",
+          "normalized_text_sha256": "d6c5c9cbb5e53f867c1d2b634eaee239f65f3362bba27b5a3bd3943e3c72056e",
+          "page": 8,
+          "size": [
+            607.5,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "2b04fdab3809c40b89d1698c29b21467a946a54c9a5d4917607711a16b897269",
+          "normalized_text_sha256": "67d2216e6d87760fcca81d6d95c967e77e9e6ba7cf7687a4d166c4ec1f29f044",
+          "page": 9,
+          "size": [
+            607.5,
+            783.0
+          ]
+        }
+      ],
+      "arm_source_pdf": "examples/ci/AramcoWorld-en-v2.pdf",
+      "arm_source_sha256": "174cf0480ded6fb10bbbaa6368dc6b578bfd54835e2d2ff886073a23ae873663",
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        },
+        {
+          "arm_page": 7,
+          "upstream_page": 7
+        },
+        {
+          "arm_page": 8,
+          "upstream_page": 8
+        },
+        {
+          "arm_page": 9,
+          "upstream_page": 9
+        }
+      ],
+      "reason": "source SHA-256 is identical",
+      "sample_id": "AramcoWorld-en-v2",
+      "status": "COMPARABLE_EXACT_SHA256",
+      "upstream_page_signatures": [
+        {
+          "major_image_count": 12,
+          "major_images_sha256": "543c53a6e85f6c2cbb1faebec33a23fe10f87049a175f1f2bda8385be1ea1d8e",
+          "normalized_text_sha256": "bc268ebc22800f4de4bf7c2d3d47b0492a12423f5501280442bf8ec41eb0d560",
+          "page": 1,
+          "size": [
+            607.46,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 6,
+          "major_images_sha256": "eb48c3ba36ebd1be47d66da8ab575e746546ce499a79438e92c56990a4f9b90a",
+          "normalized_text_sha256": "9fb97728a06ea06477ef19cef4b7c8eaeabbca00d3ce1ae9439a7cc81764e48a",
+          "page": 2,
+          "size": [
+            599.54,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "9e8fd367ec8d356b1b4ee8915e02d3a2446b861d1926167a3a86afbb61995078",
+          "normalized_text_sha256": "e54a70fbc1a4366709290d8ccae35afc12fd85cf08d2913192c5c9bcd5a69805",
+          "page": 3,
+          "size": [
+            607.5,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "4826923a41405d51f044173939cbf9c3f873370f9368f6045b3b38892d867e76",
+          "normalized_text_sha256": "e3fe50ea217d4c07aed7d349b6402980fb6df085b0c976d4ef37826584bef461",
+          "page": 4,
+          "size": [
+            607.5,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 6,
+          "major_images_sha256": "c37a5ddbad768a2220705fa6888689e50265a88ba12c90a8828e518802243cb2",
+          "normalized_text_sha256": "a26cb3c3920546696816cc44c7124014159abc4644eed5c2ec99ce510763b249",
+          "page": 5,
+          "size": [
+            607.5,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "97dfbe49678f0489715739a48f15f557cd7f431e9e6cec7a3823cf5160d0a1da",
+          "normalized_text_sha256": "dd6534568d097410c0286f69dcf4ccab6a3a61ca35b43ba1d57e0b15a8889bfa",
+          "page": 6,
+          "size": [
+            607.5,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "7ccaf872a65272659938506ee5e8f42a1f63c3cc8d02afa207da659419505f27",
+          "normalized_text_sha256": "460397a081a0e9589d69b796be0a326dd4e2684551ca03c8e7d37f3d33da41d3",
+          "page": 7,
+          "size": [
+            607.5,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "dbdfa9c00fc2c7c3f3c29abf2695e8cc9eef8ee0e00b2bddbcbdaa2030411a21",
+          "normalized_text_sha256": "d6c5c9cbb5e53f867c1d2b634eaee239f65f3362bba27b5a3bd3943e3c72056e",
+          "page": 8,
+          "size": [
+            607.5,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "2b04fdab3809c40b89d1698c29b21467a946a54c9a5d4917607711a16b897269",
+          "normalized_text_sha256": "67d2216e6d87760fcca81d6d95c967e77e9e6ba7cf7687a4d166c4ec1f29f044",
+          "page": 9,
+          "size": [
+            607.5,
+            783.0
+          ]
+        }
+      ],
+      "upstream_source_pdf": "examples/ci/AramcoWorld-en-v2.pdf",
+      "upstream_source_sha256": "174cf0480ded6fb10bbbaa6368dc6b578bfd54835e2d2ff886073a23ae873663"
+    },
+    {
+      "arm_page_signatures": [
+        {
+          "major_image_count": 17,
+          "major_images_sha256": "6a1f971692c52c88f0a38b5d05bd5b0fdff3f145bf6a86e733ccfc14abea76c6",
+          "normalized_text_sha256": "e9247853ed0ec0cc53eee87c7a2da59e55d40c19a373695bda4f4c87210560b9",
+          "page": 1,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 7,
+          "major_images_sha256": "30680fac7be9fc7c4660386f7a5788a08543f4ad33d8dfa8c7aecd5d43b1e3d1",
+          "normalized_text_sha256": "56c28a1c957c2d9f47b2496fa97289375878c62556848cbb14886cdb968fdbca",
+          "page": 2,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 4,
+          "major_images_sha256": "a95fa10df3cab77026a811542355083ea70c1c4b5920108039f20cd82738edbd",
+          "normalized_text_sha256": "53cf1025d11b374da9ea989a486ff349b0cf1de5ac16a6610e168cf0f22179d5",
+          "page": 3,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 9,
+          "major_images_sha256": "a00bf41f81b758132b1317b67a4273a76e8e26aefdfb86140214e52b797eb602",
+          "normalized_text_sha256": "9b7ab9addd546285809484e9745dbe860b9f86aea00575ff9a4ca8a3c0606651",
+          "page": 4,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "a2f8efa6ca4a1d70ad4a208c8b95f27e4ef33091759bb0093d074e0513bade96",
+          "normalized_text_sha256": "d94771adcd583de497cd66dfa2e43f08a44a5cd9aad4f526a8d1cde891dd01a9",
+          "page": 5,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "73cbffc47e74fcbf25a6a7f4eba00cd4c059e15ad339d67fb5185ddfa13deb8d",
+          "normalized_text_sha256": "177d6ba01cc1acf4829ccd678d09c6f3f8426e556c9efbf4d20a25af78818261",
+          "page": 6,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "22127fffd2315a195aa463f936bf236c3357710ea6a9655a4043d8cd5ffd2d3c",
+          "normalized_text_sha256": "30fe41bb216702836365edbc8ef55c0e1656cbdab550b611f1831cc3af081f32",
+          "page": 7,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "a4fcc150621478252a4f9d66e8c927261700f6f20fcf959315ae57f8c1341aaa",
+          "normalized_text_sha256": "508df9343b8fca82e426edd685c3955708c89f9606876cc3213782cc78a37f27",
+          "page": 8,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "d68d081f17d836ee4285f28a7e50b470a1ec01ffdafa0760fb8f174d54df3dfe",
+          "page": 9,
+          "size": [
+            595.276,
+            841.89
+          ]
+        }
+      ],
+      "arm_source_pdf": "examples/ci/bull-zh.pdf",
+      "arm_source_sha256": "c558d56210f59d35ef6ab52a7ae8e995ba7e7c82c2e400ecbf64033fe7970ce5",
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        },
+        {
+          "arm_page": 7,
+          "upstream_page": 7
+        },
+        {
+          "arm_page": 8,
+          "upstream_page": 8
+        },
+        {
+          "arm_page": 9,
+          "upstream_page": 9
+        }
+      ],
+      "reason": "source SHA-256 is identical",
+      "sample_id": "bull-zh",
+      "status": "COMPARABLE_EXACT_SHA256",
+      "upstream_page_signatures": [
+        {
+          "major_image_count": 17,
+          "major_images_sha256": "6a1f971692c52c88f0a38b5d05bd5b0fdff3f145bf6a86e733ccfc14abea76c6",
+          "normalized_text_sha256": "e9247853ed0ec0cc53eee87c7a2da59e55d40c19a373695bda4f4c87210560b9",
+          "page": 1,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 7,
+          "major_images_sha256": "30680fac7be9fc7c4660386f7a5788a08543f4ad33d8dfa8c7aecd5d43b1e3d1",
+          "normalized_text_sha256": "56c28a1c957c2d9f47b2496fa97289375878c62556848cbb14886cdb968fdbca",
+          "page": 2,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 4,
+          "major_images_sha256": "a95fa10df3cab77026a811542355083ea70c1c4b5920108039f20cd82738edbd",
+          "normalized_text_sha256": "53cf1025d11b374da9ea989a486ff349b0cf1de5ac16a6610e168cf0f22179d5",
+          "page": 3,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 9,
+          "major_images_sha256": "a00bf41f81b758132b1317b67a4273a76e8e26aefdfb86140214e52b797eb602",
+          "normalized_text_sha256": "9b7ab9addd546285809484e9745dbe860b9f86aea00575ff9a4ca8a3c0606651",
+          "page": 4,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "a2f8efa6ca4a1d70ad4a208c8b95f27e4ef33091759bb0093d074e0513bade96",
+          "normalized_text_sha256": "d94771adcd583de497cd66dfa2e43f08a44a5cd9aad4f526a8d1cde891dd01a9",
+          "page": 5,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "73cbffc47e74fcbf25a6a7f4eba00cd4c059e15ad339d67fb5185ddfa13deb8d",
+          "normalized_text_sha256": "177d6ba01cc1acf4829ccd678d09c6f3f8426e556c9efbf4d20a25af78818261",
+          "page": 6,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "22127fffd2315a195aa463f936bf236c3357710ea6a9655a4043d8cd5ffd2d3c",
+          "normalized_text_sha256": "30fe41bb216702836365edbc8ef55c0e1656cbdab550b611f1831cc3af081f32",
+          "page": 7,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "a4fcc150621478252a4f9d66e8c927261700f6f20fcf959315ae57f8c1341aaa",
+          "normalized_text_sha256": "508df9343b8fca82e426edd685c3955708c89f9606876cc3213782cc78a37f27",
+          "page": 8,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "d68d081f17d836ee4285f28a7e50b470a1ec01ffdafa0760fb8f174d54df3dfe",
+          "page": 9,
+          "size": [
+            595.276,
+            841.89
+          ]
+        }
+      ],
+      "upstream_source_pdf": "examples/ci/bull-zh.pdf",
+      "upstream_source_sha256": "c558d56210f59d35ef6ab52a7ae8e995ba7e7c82c2e400ecbf64033fe7970ce5"
+    },
+    {
+      "arm_page_signatures": [
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "0c515378b76e95f5aa2566aa0737e7193cce6ecd2156f9bce2079fe46146e2b4",
+          "normalized_text_sha256": "c5f250b239e3ca6c6373d3f79ec3597aa2da622ed3f65e4487f86322d5282899",
+          "page": 1,
+          "size": [
+            1024.0,
+            768.0
+          ]
+        },
+        {
+          "major_image_count": 13,
+          "major_images_sha256": "05c6f85c5ec4b254a0c0294c296977a1e486648e2a4eae0628a2aa6f18936bb6",
+          "normalized_text_sha256": "ba5df2a772df5d60084560e189b323e1d39786737e93e028e978a11744f2ccb9",
+          "page": 2,
+          "size": [
+            1024.0,
+            768.0
+          ]
+        },
+        {
+          "major_image_count": 5,
+          "major_images_sha256": "fbdfaa5a046e7a063fb4ddaefb3431414bc7af42d312d6c3bcf8e0f97b5c8162",
+          "normalized_text_sha256": "a84a1c194b6037e95d7abb787b239aa572b00d72af2737091f86c87c7fb375ee",
+          "page": 3,
+          "size": [
+            1024.0,
+            768.0
+          ]
+        },
+        {
+          "major_image_count": 5,
+          "major_images_sha256": "ce647a21b6384a5be4a8fdf1189c7a9425f1833df0dad51265d24017b52aedac",
+          "normalized_text_sha256": "b56ff80e399fe9e7276236030a140de325d6f89dc47b1bbfbf1a56d529bbd22c",
+          "page": 4,
+          "size": [
+            1024.0,
+            768.0
+          ]
+        }
+      ],
+      "arm_source_pdf": "examples/ci/CERNCourier-en.pdf",
+      "arm_source_sha256": "c099e0094adf0782bd45746860c95cef6934e919f4cc7c527f48bd01a4eb0929",
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        }
+      ],
+      "reason": "source SHA-256 is identical",
+      "sample_id": "CERNCourier-en",
+      "status": "COMPARABLE_EXACT_SHA256",
+      "upstream_page_signatures": [
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "0c515378b76e95f5aa2566aa0737e7193cce6ecd2156f9bce2079fe46146e2b4",
+          "normalized_text_sha256": "c5f250b239e3ca6c6373d3f79ec3597aa2da622ed3f65e4487f86322d5282899",
+          "page": 1,
+          "size": [
+            1024.0,
+            768.0
+          ]
+        },
+        {
+          "major_image_count": 13,
+          "major_images_sha256": "05c6f85c5ec4b254a0c0294c296977a1e486648e2a4eae0628a2aa6f18936bb6",
+          "normalized_text_sha256": "ba5df2a772df5d60084560e189b323e1d39786737e93e028e978a11744f2ccb9",
+          "page": 2,
+          "size": [
+            1024.0,
+            768.0
+          ]
+        },
+        {
+          "major_image_count": 5,
+          "major_images_sha256": "fbdfaa5a046e7a063fb4ddaefb3431414bc7af42d312d6c3bcf8e0f97b5c8162",
+          "normalized_text_sha256": "a84a1c194b6037e95d7abb787b239aa572b00d72af2737091f86c87c7fb375ee",
+          "page": 3,
+          "size": [
+            1024.0,
+            768.0
+          ]
+        },
+        {
+          "major_image_count": 5,
+          "major_images_sha256": "ce647a21b6384a5be4a8fdf1189c7a9425f1833df0dad51265d24017b52aedac",
+          "normalized_text_sha256": "b56ff80e399fe9e7276236030a140de325d6f89dc47b1bbfbf1a56d529bbd22c",
+          "page": 4,
+          "size": [
+            1024.0,
+            768.0
+          ]
+        }
+      ],
+      "upstream_source_pdf": "examples/ci/CERNCourier-en.pdf",
+      "upstream_source_sha256": "c099e0094adf0782bd45746860c95cef6934e919f4cc7c527f48bd01a4eb0929"
+    },
+    {
+      "arm_page_signatures": [
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "6729af59623c104aa6cf9c56d952630a067b78f4e511bf73feecec019e3dd894",
+          "page": 1,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "5ae6a9f2e0915758dbb3bf293f04dff01b8815f589cdfb7de0f9f63b4803c600",
+          "normalized_text_sha256": "10f914a8941d65a70b32ffb41a1bdb8766b7568f5b4c4f7a80d38276de357599",
+          "page": 2,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "a994292a70c59e2eb00fe3bd0ee6e8f804fc3fc8c4c514f3b4c33cd40f7db816",
+          "normalized_text_sha256": "b91424f231101c6eeea2d14294e5ccd551de837e47de5337985ec76f7a9324b0",
+          "page": 3,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "ade531d8f5db4d74398f9a7b60e980f115896dc1d4561f197309f49dda980a3a",
+          "page": 4,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "a44073fedca182f9fd8982a0632a2f3e74246ac9114d40cafe1625fcda0ace75",
+          "normalized_text_sha256": "30d627ab8ecb0531b567b0ae122c1f65b88e5d36d969a0b0cbed1caaaf8de1ae",
+          "page": 5,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "fbeb3620e2ed8a74cb274f38b197d686e973394d22fa4eebeff68a46e82fba90",
+          "normalized_text_sha256": "f53f560fbff96ec2f91e67592a940960df591b7825368ef8e1aff368bd97ed4e",
+          "page": 6,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "0a837fa3c687305e10b9c19265f968df018c74a8018959f4a8a890c7c035058b",
+          "page": 7,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "35d008e993b44b0aaeed94e0df7060e1acc6f990aaa0272e11ff708257e64bd2",
+          "normalized_text_sha256": "653a7a47778f5e6e6620888d51bb0c1ccd957e450bac18e9365525fb82f7b66f",
+          "page": 8,
+          "size": [
+            595.276,
+            841.89
+          ]
+        }
+      ],
+      "arm_source_pdf": "examples/ci/Courier-en.pdf",
+      "arm_source_sha256": "9fcb6b5e7d5a51972d766b98518554c64ef39080371ec98b4d04570402ea275a",
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        },
+        {
+          "arm_page": 7,
+          "upstream_page": 7
+        },
+        {
+          "arm_page": 8,
+          "upstream_page": 8
+        }
+      ],
+      "reason": "source SHA-256 is identical",
+      "sample_id": "Courier-en",
+      "status": "COMPARABLE_EXACT_SHA256",
+      "upstream_page_signatures": [
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "6729af59623c104aa6cf9c56d952630a067b78f4e511bf73feecec019e3dd894",
+          "page": 1,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "5ae6a9f2e0915758dbb3bf293f04dff01b8815f589cdfb7de0f9f63b4803c600",
+          "normalized_text_sha256": "10f914a8941d65a70b32ffb41a1bdb8766b7568f5b4c4f7a80d38276de357599",
+          "page": 2,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "a994292a70c59e2eb00fe3bd0ee6e8f804fc3fc8c4c514f3b4c33cd40f7db816",
+          "normalized_text_sha256": "b91424f231101c6eeea2d14294e5ccd551de837e47de5337985ec76f7a9324b0",
+          "page": 3,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "ade531d8f5db4d74398f9a7b60e980f115896dc1d4561f197309f49dda980a3a",
+          "page": 4,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "a44073fedca182f9fd8982a0632a2f3e74246ac9114d40cafe1625fcda0ace75",
+          "normalized_text_sha256": "30d627ab8ecb0531b567b0ae122c1f65b88e5d36d969a0b0cbed1caaaf8de1ae",
+          "page": 5,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "fbeb3620e2ed8a74cb274f38b197d686e973394d22fa4eebeff68a46e82fba90",
+          "normalized_text_sha256": "f53f560fbff96ec2f91e67592a940960df591b7825368ef8e1aff368bd97ed4e",
+          "page": 6,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "0a837fa3c687305e10b9c19265f968df018c74a8018959f4a8a890c7c035058b",
+          "page": 7,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "35d008e993b44b0aaeed94e0df7060e1acc6f990aaa0272e11ff708257e64bd2",
+          "normalized_text_sha256": "653a7a47778f5e6e6620888d51bb0c1ccd957e450bac18e9365525fb82f7b66f",
+          "page": 8,
+          "size": [
+            595.276,
+            841.89
+          ]
+        }
+      ],
+      "upstream_source_pdf": "examples/ci/Courier-en.pdf",
+      "upstream_source_sha256": "9fcb6b5e7d5a51972d766b98518554c64ef39080371ec98b4d04570402ea275a"
+    },
+    {
+      "arm_page_signatures": [
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "1d9a4106c0543006c0f1beafca7f1ea4200b73f23d7f5f2b24c88c0d69db8404",
+          "page": 1,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "407ffd7f9eb77c3e2786c90bf90a7d9829705369db03f197856a32325cfe2c99",
+          "normalized_text_sha256": "aa53de1593ff12a6cb1672ddbd1c10b9f722d5283fd50913fc5828685d636b72",
+          "page": 2,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "f700bf17cd02bdfad368d6498d8d7841a9369c6c69b9c4bc1bff1cbeb0b4bc41",
+          "normalized_text_sha256": "1fa1d9b57126eb612a9abec2af89ac23fc8baa00694ff1a93999a65a907b28e1",
+          "page": 3,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "7d94e8456bf1c3b1905ec02f0a4a3b0afaa1eebb6444dc61b8b6598c2a3076be",
+          "page": 4,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "59d07341405563efd93714b1e05ccb4a7a884f14a7a4aa47c7101dbab12169af",
+          "normalized_text_sha256": "08418f9501943d88cd338c98c85e5e372bc4ed41cabcbce12cbfd9943b75988d",
+          "page": 5,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "2b0763d33c025d29fa20142d05fe665c1bbd7fc67919bc54dd446cdd35927871",
+          "normalized_text_sha256": "b53de6f5738db625df73d47c9393c3ceb23942648225a0d7aa227c1d039a5aba",
+          "page": 6,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "132ee388b8fb47fa30c3cb8c3847e3955e562d1371dd4e81a613730caaf4c93a",
+          "page": 7,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "1900b1e9d1ad9b986741d08864a269425b9d3eb520d11b1dbae3a7adb9f3edb7",
+          "normalized_text_sha256": "e43addd2470b8d0fc9f72715009a70d366e3ba8535d74c5ecdfed6f9ffa6075e",
+          "page": 8,
+          "size": [
+            595.276,
+            841.89
+          ]
+        }
+      ],
+      "arm_source_pdf": "examples/ci/Courier-zh.pdf",
+      "arm_source_sha256": "2975c623b0bc604a4deb15f36229de512d295f69e171462f083b3c7d494bbaf1",
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        },
+        {
+          "arm_page": 7,
+          "upstream_page": 7
+        },
+        {
+          "arm_page": 8,
+          "upstream_page": 8
+        }
+      ],
+      "reason": "source SHA-256 is identical",
+      "sample_id": "Courier-zh",
+      "status": "COMPARABLE_EXACT_SHA256",
+      "upstream_page_signatures": [
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "1d9a4106c0543006c0f1beafca7f1ea4200b73f23d7f5f2b24c88c0d69db8404",
+          "page": 1,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "407ffd7f9eb77c3e2786c90bf90a7d9829705369db03f197856a32325cfe2c99",
+          "normalized_text_sha256": "aa53de1593ff12a6cb1672ddbd1c10b9f722d5283fd50913fc5828685d636b72",
+          "page": 2,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "f700bf17cd02bdfad368d6498d8d7841a9369c6c69b9c4bc1bff1cbeb0b4bc41",
+          "normalized_text_sha256": "1fa1d9b57126eb612a9abec2af89ac23fc8baa00694ff1a93999a65a907b28e1",
+          "page": 3,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "7d94e8456bf1c3b1905ec02f0a4a3b0afaa1eebb6444dc61b8b6598c2a3076be",
+          "page": 4,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "59d07341405563efd93714b1e05ccb4a7a884f14a7a4aa47c7101dbab12169af",
+          "normalized_text_sha256": "08418f9501943d88cd338c98c85e5e372bc4ed41cabcbce12cbfd9943b75988d",
+          "page": 5,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "2b0763d33c025d29fa20142d05fe665c1bbd7fc67919bc54dd446cdd35927871",
+          "normalized_text_sha256": "b53de6f5738db625df73d47c9393c3ceb23942648225a0d7aa227c1d039a5aba",
+          "page": 6,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "132ee388b8fb47fa30c3cb8c3847e3955e562d1371dd4e81a613730caaf4c93a",
+          "page": 7,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "1900b1e9d1ad9b986741d08864a269425b9d3eb520d11b1dbae3a7adb9f3edb7",
+          "normalized_text_sha256": "e43addd2470b8d0fc9f72715009a70d366e3ba8535d74c5ecdfed6f9ffa6075e",
+          "page": 8,
+          "size": [
+            595.276,
+            841.89
+          ]
+        }
+      ],
+      "upstream_source_pdf": "examples/ci/Courier-zh.pdf",
+      "upstream_source_sha256": "2975c623b0bc604a4deb15f36229de512d295f69e171462f083b3c7d494bbaf1"
+    },
+    {
+      "arm_page_signatures": [
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "a482158269b3b2e1863f3679a19109f41f9fba11eab2b858cce70fe2623fd9e7",
+          "normalized_text_sha256": "493b9e9f7f9b05b2307a7477da9db97c4891f1ffa48209cf5cf9f0d716cee65c",
+          "page": 1,
+          "size": [
+            576.0,
+            774.0
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "7da19b79a389cebe23e69137dfc773fe1b0a87ebbb41d33ea5b8aa4e087fef04",
+          "normalized_text_sha256": "5615e8f1648140f7ea547fb86c44189d20581220524b280d743473b0403b806a",
+          "page": 2,
+          "size": [
+            576.0,
+            774.0
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "88bf833a773fd0a42b1ae57d9d607521aabc9ae3f404b27f9f4aba829f445de8",
+          "normalized_text_sha256": "cc9ac4936443228bbb9379c189349f246f5d7d79e5c15448f8a2a77e6bb03b2b",
+          "page": 3,
+          "size": [
+            576.0,
+            774.0
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "97b8a19edcd36e07c5e8f07c0dbe0253d694d4de952f81b66104aafd8eba90f5",
+          "normalized_text_sha256": "b2b8377ee97c9606b5fd906d753f6adb5ad5b67362572ebef0138ca54d9905d3",
+          "page": 4,
+          "size": [
+            576.0,
+            774.0
+          ]
+        },
+        {
+          "major_image_count": 13,
+          "major_images_sha256": "78f900fdd685fc9d8df64184cb0c10ee49b01fa8414d64067d0c927be8e993b6",
+          "normalized_text_sha256": "7806fed3cf7e58a017d1959aa74055f6ccc18890ba1d732ab9ae5c508f38e214",
+          "page": 5,
+          "size": [
+            576.0,
+            774.0
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "de503eed54779f1f80fad2a50ead1c398a2830b56f18ebf0c0aae548a68cb42d",
+          "normalized_text_sha256": "03e3cc6b99c00b272ddc794e1846490c248ca49207b79c85a65e9bfda08f307b",
+          "page": 6,
+          "size": [
+            576.0,
+            774.0
+          ]
+        },
+        {
+          "major_image_count": 4,
+          "major_images_sha256": "dd9fd148f1e5d28001d7eae09b7ede561e287c18bc320d5f907d69c3267f39a4",
+          "normalized_text_sha256": "d67845a65bf793c18b12e604994ef56d164423a608079f7f3061ce81904ee12a",
+          "page": 7,
+          "size": [
+            576.0,
+            774.0
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "9405e7cff3285aa50904db6f1d00029879b6e880393fae82d08cf923f43a1b0b",
+          "normalized_text_sha256": "5ac6a7a098a907eda95b3f07d0afd73df05346c744fa64e121d5dca914758e4b",
+          "page": 8,
+          "size": [
+            576.0,
+            774.0
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "05ed5404e5767e7e135dc16241d339d5422c3e034287d7d3de014b0e9e91b0c3",
+          "normalized_text_sha256": "465c7025bd82fc94c686b3fe6f9ba9f6859a18abaddf770cb5d3749d26f65dcb",
+          "page": 9,
+          "size": [
+            576.0,
+            774.0
+          ]
+        }
+      ],
+      "arm_source_pdf": "examples/ci/FD-en-v2.pdf",
+      "arm_source_sha256": "15e00ca85f0ee3ad9e3ae7a71af8808b57da6bb57f63708943b2a6b9dad4d622",
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        },
+        {
+          "arm_page": 7,
+          "upstream_page": 7
+        },
+        {
+          "arm_page": 8,
+          "upstream_page": 8
+        },
+        {
+          "arm_page": 9,
+          "upstream_page": 9
+        }
+      ],
+      "reason": "source SHA-256 is identical",
+      "sample_id": "FD-en-v2",
+      "status": "COMPARABLE_EXACT_SHA256",
+      "upstream_page_signatures": [
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "a482158269b3b2e1863f3679a19109f41f9fba11eab2b858cce70fe2623fd9e7",
+          "normalized_text_sha256": "493b9e9f7f9b05b2307a7477da9db97c4891f1ffa48209cf5cf9f0d716cee65c",
+          "page": 1,
+          "size": [
+            576.0,
+            774.0
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "7da19b79a389cebe23e69137dfc773fe1b0a87ebbb41d33ea5b8aa4e087fef04",
+          "normalized_text_sha256": "5615e8f1648140f7ea547fb86c44189d20581220524b280d743473b0403b806a",
+          "page": 2,
+          "size": [
+            576.0,
+            774.0
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "88bf833a773fd0a42b1ae57d9d607521aabc9ae3f404b27f9f4aba829f445de8",
+          "normalized_text_sha256": "cc9ac4936443228bbb9379c189349f246f5d7d79e5c15448f8a2a77e6bb03b2b",
+          "page": 3,
+          "size": [
+            576.0,
+            774.0
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "97b8a19edcd36e07c5e8f07c0dbe0253d694d4de952f81b66104aafd8eba90f5",
+          "normalized_text_sha256": "b2b8377ee97c9606b5fd906d753f6adb5ad5b67362572ebef0138ca54d9905d3",
+          "page": 4,
+          "size": [
+            576.0,
+            774.0
+          ]
+        },
+        {
+          "major_image_count": 13,
+          "major_images_sha256": "78f900fdd685fc9d8df64184cb0c10ee49b01fa8414d64067d0c927be8e993b6",
+          "normalized_text_sha256": "7806fed3cf7e58a017d1959aa74055f6ccc18890ba1d732ab9ae5c508f38e214",
+          "page": 5,
+          "size": [
+            576.0,
+            774.0
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "de503eed54779f1f80fad2a50ead1c398a2830b56f18ebf0c0aae548a68cb42d",
+          "normalized_text_sha256": "03e3cc6b99c00b272ddc794e1846490c248ca49207b79c85a65e9bfda08f307b",
+          "page": 6,
+          "size": [
+            576.0,
+            774.0
+          ]
+        },
+        {
+          "major_image_count": 4,
+          "major_images_sha256": "dd9fd148f1e5d28001d7eae09b7ede561e287c18bc320d5f907d69c3267f39a4",
+          "normalized_text_sha256": "d67845a65bf793c18b12e604994ef56d164423a608079f7f3061ce81904ee12a",
+          "page": 7,
+          "size": [
+            576.0,
+            774.0
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "9405e7cff3285aa50904db6f1d00029879b6e880393fae82d08cf923f43a1b0b",
+          "normalized_text_sha256": "5ac6a7a098a907eda95b3f07d0afd73df05346c744fa64e121d5dca914758e4b",
+          "page": 8,
+          "size": [
+            576.0,
+            774.0
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "05ed5404e5767e7e135dc16241d339d5422c3e034287d7d3de014b0e9e91b0c3",
+          "normalized_text_sha256": "465c7025bd82fc94c686b3fe6f9ba9f6859a18abaddf770cb5d3749d26f65dcb",
+          "page": 9,
+          "size": [
+            576.0,
+            774.0
+          ]
+        }
+      ],
+      "upstream_source_pdf": "examples/ci/FD-en-v2.pdf",
+      "upstream_source_sha256": "15e00ca85f0ee3ad9e3ae7a71af8808b57da6bb57f63708943b2a6b9dad4d622"
+    },
+    {
+      "arm_page_signatures": [
+        {
+          "major_image_count": 5,
+          "major_images_sha256": "1f1fd2e14ce217d3ff1305af6b57e971c7d872c57c5c4fcb75ddc53bb9104c32",
+          "normalized_text_sha256": "06c6518e770ca98708d0882ec26c6f0b03a406399734c5170f176976f90380e6",
+          "page": 1,
+          "size": [
+            581.102,
+            779.528
+          ]
+        },
+        {
+          "major_image_count": 4,
+          "major_images_sha256": "eecd996c831c8094207fbeaaabc0de6fb14eab23c3a1ed933864869f395d1bdf",
+          "normalized_text_sha256": "6a60b945b461ab73d988c7aa9bd2ee3ca74f1c34177900a04f742703136a38b5",
+          "page": 2,
+          "size": [
+            581.102,
+            779.528
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "fcfceb128a0977cb13f244abdd1ee10065dc6d65544862ef209c0fb453fc9c55",
+          "normalized_text_sha256": "ab360c4ff9c5ad73f4194e43e74264e9597de28054031597706c07111e900579",
+          "page": 3,
+          "size": [
+            581.102,
+            779.528
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "5c49f20e88d59b534ad4705f808378c10098d3377bda1a029791c47e4b834495",
+          "normalized_text_sha256": "1373e3c8ed71ad0693d0ca758d0bf11b433830f8f9e8bb406a531c18d5bcfec7",
+          "page": 4,
+          "size": [
+            581.102,
+            779.528
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "c9b9fe70d2dc4108980bd655bd71695b837c6bf7463fb32983f83f3428d54f11",
+          "normalized_text_sha256": "34444f699c0977e0ee2e83270ddc86a6f029fc2fdd6a3e0fe02eebb11374de97",
+          "page": 5,
+          "size": [
+            581.102,
+            779.528
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "e52dd06ca1b23cf6ed5961e8272c0971515d561e4348995f7623e353422a47c6",
+          "page": 6,
+          "size": [
+            581.102,
+            779.528
+          ]
+        }
+      ],
+      "arm_source_pdf": "examples/ci/fd-zh.pdf",
+      "arm_source_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        }
+      ],
+      "reason": "source SHA-256 is identical",
+      "sample_id": "fd-zh",
+      "status": "COMPARABLE_EXACT_SHA256",
+      "upstream_page_signatures": [
+        {
+          "major_image_count": 5,
+          "major_images_sha256": "1f1fd2e14ce217d3ff1305af6b57e971c7d872c57c5c4fcb75ddc53bb9104c32",
+          "normalized_text_sha256": "06c6518e770ca98708d0882ec26c6f0b03a406399734c5170f176976f90380e6",
+          "page": 1,
+          "size": [
+            581.102,
+            779.528
+          ]
+        },
+        {
+          "major_image_count": 4,
+          "major_images_sha256": "eecd996c831c8094207fbeaaabc0de6fb14eab23c3a1ed933864869f395d1bdf",
+          "normalized_text_sha256": "6a60b945b461ab73d988c7aa9bd2ee3ca74f1c34177900a04f742703136a38b5",
+          "page": 2,
+          "size": [
+            581.102,
+            779.528
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "fcfceb128a0977cb13f244abdd1ee10065dc6d65544862ef209c0fb453fc9c55",
+          "normalized_text_sha256": "ab360c4ff9c5ad73f4194e43e74264e9597de28054031597706c07111e900579",
+          "page": 3,
+          "size": [
+            581.102,
+            779.528
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "5c49f20e88d59b534ad4705f808378c10098d3377bda1a029791c47e4b834495",
+          "normalized_text_sha256": "1373e3c8ed71ad0693d0ca758d0bf11b433830f8f9e8bb406a531c18d5bcfec7",
+          "page": 4,
+          "size": [
+            581.102,
+            779.528
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "c9b9fe70d2dc4108980bd655bd71695b837c6bf7463fb32983f83f3428d54f11",
+          "normalized_text_sha256": "34444f699c0977e0ee2e83270ddc86a6f029fc2fdd6a3e0fe02eebb11374de97",
+          "page": 5,
+          "size": [
+            581.102,
+            779.528
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "e52dd06ca1b23cf6ed5961e8272c0971515d561e4348995f7623e353422a47c6",
+          "page": 6,
+          "size": [
+            581.102,
+            779.528
+          ]
+        }
+      ],
+      "upstream_source_pdf": "examples/ci/fd-zh.pdf",
+      "upstream_source_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d"
+    },
+    {
+      "arm_page_signatures": [
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "0b33f20f3d98861fdd21198f4bd742f233e06932a4e42d0522c52d06351a651d",
+          "normalized_text_sha256": "cfc5a9df6a6827eae1d2120da308add4718c2daf018f03f0a9060333c05a5851",
+          "page": 1,
+          "size": [
+            1031.81,
+            728.504
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "d8baec242340733ebe78e08f2315275baa80ecebbb96ec4d4d914e490e3e1439",
+          "page": 2,
+          "size": [
+            1031.81,
+            728.504
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "414472a83235eef519c7f5850b3e9b78e70a698b96022528b84a9be5e5395e14",
+          "normalized_text_sha256": "a8fa6432cca43fcb34a820570850b302c795e4054e577e2f0ce12f35ac494ceb",
+          "page": 3,
+          "size": [
+            1031.81,
+            728.504
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "b1bb3fe26828df23bfa12467934c250df45bfde8b31f6cc5215246da55112c56",
+          "normalized_text_sha256": "ad96a09ece9b1b43c614c34ed8e30fa9d2b36b6ca5561a36bd85598b92240ef7",
+          "page": 4,
+          "size": [
+            1031.81,
+            728.504
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "44d70d55bebc55c4948d4a45b015e2e03ad0631439bcfdd08225fd076ff62dae",
+          "normalized_text_sha256": "972f07bffca48c5bcd884713438b3e2fb2eeff90b2c918e03c86cec41ae054db",
+          "page": 5,
+          "size": [
+            1031.81,
+            728.504
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "fa86d39d56762ebe86caf80140796693a27830235b07daf5e5ab140208808fea",
+          "page": 6,
+          "size": [
+            1031.81,
+            728.504
+          ]
+        }
+      ],
+      "arm_source_pdf": "examples/ci/HuaweiTech-zh.pdf",
+      "arm_source_sha256": "2b94ce0595b233eefe12b3baa2dbcee83ae18843ace427bcd6e70cdbe6876633",
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        }
+      ],
+      "reason": "source SHA-256 is identical",
+      "sample_id": "HuaweiTech-zh",
+      "status": "COMPARABLE_EXACT_SHA256",
+      "upstream_page_signatures": [
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "0b33f20f3d98861fdd21198f4bd742f233e06932a4e42d0522c52d06351a651d",
+          "normalized_text_sha256": "cfc5a9df6a6827eae1d2120da308add4718c2daf018f03f0a9060333c05a5851",
+          "page": 1,
+          "size": [
+            1031.81,
+            728.504
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "d8baec242340733ebe78e08f2315275baa80ecebbb96ec4d4d914e490e3e1439",
+          "page": 2,
+          "size": [
+            1031.81,
+            728.504
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "414472a83235eef519c7f5850b3e9b78e70a698b96022528b84a9be5e5395e14",
+          "normalized_text_sha256": "a8fa6432cca43fcb34a820570850b302c795e4054e577e2f0ce12f35ac494ceb",
+          "page": 3,
+          "size": [
+            1031.81,
+            728.504
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "b1bb3fe26828df23bfa12467934c250df45bfde8b31f6cc5215246da55112c56",
+          "normalized_text_sha256": "ad96a09ece9b1b43c614c34ed8e30fa9d2b36b6ca5561a36bd85598b92240ef7",
+          "page": 4,
+          "size": [
+            1031.81,
+            728.504
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "44d70d55bebc55c4948d4a45b015e2e03ad0631439bcfdd08225fd076ff62dae",
+          "normalized_text_sha256": "972f07bffca48c5bcd884713438b3e2fb2eeff90b2c918e03c86cec41ae054db",
+          "page": 5,
+          "size": [
+            1031.81,
+            728.504
+          ]
+        },
+        {
+          "major_image_count": 0,
+          "major_images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "normalized_text_sha256": "fa86d39d56762ebe86caf80140796693a27830235b07daf5e5ab140208808fea",
+          "page": 6,
+          "size": [
+            1031.81,
+            728.504
+          ]
+        }
+      ],
+      "upstream_source_pdf": "examples/ci/HuaweiTech-zh.pdf",
+      "upstream_source_sha256": "2b94ce0595b233eefe12b3baa2dbcee83ae18843ace427bcd6e70cdbe6876633"
+    },
+    {
+      "arm_page_signatures": [
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "c3fcf811ea973c0bb761dd54f4b0f721aac4dcfaffe32b7e1588894400223837",
+          "normalized_text_sha256": "ab578d38cf785cb776803f1e60b97d7528801e1734df9c276462aeb9f52cf135",
+          "page": 1,
+          "size": [
+            609.449,
+            790.866
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "bb6c0dcc3c60b732510f27bebecc2d8fa32ddd8400202a0565409d58af5e9b52",
+          "normalized_text_sha256": "e199ceb21a503608f9e806111d62354d378361ffa3635d8f0d2e14a084a1d35a",
+          "page": 2,
+          "size": [
+            609.449,
+            790.866
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "0381534f14aa60abd7db828604dddf7f12b8f2d674aac05a697fcd6a1031c6c6",
+          "normalized_text_sha256": "54ca8887801033f08fe160771213541654db95d8fd91b164033c8608f61a6d81",
+          "page": 3,
+          "size": [
+            609.449,
+            790.866
+          ]
+        },
+        {
+          "major_image_count": 4,
+          "major_images_sha256": "379c6872f40b0b46db837bbf7aa62dd0cbfe7884cd8319a0d681f63c215336cc",
+          "normalized_text_sha256": "7bef87c9db5a711339e5ec66aa082411518ee288d1bb54938556a08d2c252ad0",
+          "page": 4,
+          "size": [
+            609.449,
+            790.866
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "12aaaf2771ae6a5faa8068e2b3e1bda89e102966560b6b7f0db8063fba7ad19b",
+          "normalized_text_sha256": "7332a726cad9c9599d98bf05d29464d7b5c6120a2977c7e678435f50131015f3",
+          "page": 5,
+          "size": [
+            609.449,
+            790.866
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "deb81b4aa129bbb57ba7b4a7cc48683a697d3c3d33ba3d3e378184739b7f31de",
+          "normalized_text_sha256": "a57b1be855d5f56a16198b616616424f7b6749de7bf8b9bcf6ac52f4642ce3d5",
+          "page": 6,
+          "size": [
+            609.449,
+            790.866
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "04b5efe916d9ba67c3b23c5ccedd161ee0d38028893ef775b875f7a96b1daeb1",
+          "normalized_text_sha256": "97dd28a689783a40dacd4f751effabe44f28a50e7fb870ec5abc63b2ee5d0ba7",
+          "page": 7,
+          "size": [
+            609.449,
+            790.866
+          ]
+        },
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "fe86be48ee8ab066f6e0ce72fce4da7c83ce9b01888d333b9244bc9fbb44cc8c",
+          "normalized_text_sha256": "9fc2204e87bde071db8c0470b86fc5216222fbff2634eb723b139bd3f007b9cc",
+          "page": 8,
+          "size": [
+            609.449,
+            790.866
+          ]
+        }
+      ],
+      "arm_source_pdf": "examples/ci/ITU-zh.pdf",
+      "arm_source_sha256": "7439fda916c675e26b57b11fdcf66b4aa8f15324bf48f8cc980afa66a75c25f3",
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        },
+        {
+          "arm_page": 7,
+          "upstream_page": 7
+        },
+        {
+          "arm_page": 8,
+          "upstream_page": 8
+        }
+      ],
+      "reason": "source SHA-256 is identical",
+      "sample_id": "ITU-zh",
+      "status": "COMPARABLE_EXACT_SHA256",
+      "upstream_page_signatures": [
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "c3fcf811ea973c0bb761dd54f4b0f721aac4dcfaffe32b7e1588894400223837",
+          "normalized_text_sha256": "ab578d38cf785cb776803f1e60b97d7528801e1734df9c276462aeb9f52cf135",
+          "page": 1,
+          "size": [
+            609.449,
+            790.866
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "bb6c0dcc3c60b732510f27bebecc2d8fa32ddd8400202a0565409d58af5e9b52",
+          "normalized_text_sha256": "e199ceb21a503608f9e806111d62354d378361ffa3635d8f0d2e14a084a1d35a",
+          "page": 2,
+          "size": [
+            609.449,
+            790.866
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "0381534f14aa60abd7db828604dddf7f12b8f2d674aac05a697fcd6a1031c6c6",
+          "normalized_text_sha256": "54ca8887801033f08fe160771213541654db95d8fd91b164033c8608f61a6d81",
+          "page": 3,
+          "size": [
+            609.449,
+            790.866
+          ]
+        },
+        {
+          "major_image_count": 4,
+          "major_images_sha256": "379c6872f40b0b46db837bbf7aa62dd0cbfe7884cd8319a0d681f63c215336cc",
+          "normalized_text_sha256": "7bef87c9db5a711339e5ec66aa082411518ee288d1bb54938556a08d2c252ad0",
+          "page": 4,
+          "size": [
+            609.449,
+            790.866
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "12aaaf2771ae6a5faa8068e2b3e1bda89e102966560b6b7f0db8063fba7ad19b",
+          "normalized_text_sha256": "7332a726cad9c9599d98bf05d29464d7b5c6120a2977c7e678435f50131015f3",
+          "page": 5,
+          "size": [
+            609.449,
+            790.866
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "deb81b4aa129bbb57ba7b4a7cc48683a697d3c3d33ba3d3e378184739b7f31de",
+          "normalized_text_sha256": "a57b1be855d5f56a16198b616616424f7b6749de7bf8b9bcf6ac52f4642ce3d5",
+          "page": 6,
+          "size": [
+            609.449,
+            790.866
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "04b5efe916d9ba67c3b23c5ccedd161ee0d38028893ef775b875f7a96b1daeb1",
+          "normalized_text_sha256": "97dd28a689783a40dacd4f751effabe44f28a50e7fb870ec5abc63b2ee5d0ba7",
+          "page": 7,
+          "size": [
+            609.449,
+            790.866
+          ]
+        },
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "fe86be48ee8ab066f6e0ce72fce4da7c83ce9b01888d333b9244bc9fbb44cc8c",
+          "normalized_text_sha256": "9fc2204e87bde071db8c0470b86fc5216222fbff2634eb723b139bd3f007b9cc",
+          "page": 8,
+          "size": [
+            609.449,
+            790.866
+          ]
+        }
+      ],
+      "upstream_source_pdf": "examples/ci/ITU-zh.pdf",
+      "upstream_source_sha256": "7439fda916c675e26b57b11fdcf66b4aa8f15324bf48f8cc980afa66a75c25f3"
+    },
+    {
+      "arm_page_signatures": [
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "b93991185ddda171af20fb6ff898c91e7019480f2b14a64bd895fe577542053f",
+          "normalized_text_sha256": "e95a00a4f6df0a612ea81e3c21b1f50fa2136ded612624c4810ab5673af2ef9b",
+          "page": 1,
+          "size": [
+            576.0,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "d282603883945a4e1e61c6094bc3577e685a1e6fc39f08c2feb9ed8c6f14c307",
+          "normalized_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "page": 2,
+          "size": [
+            576.0,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "1681f4add5dac33ddcf9b3f3a46c7477ce61a6b2f5365beb71a71f5e3d884caf",
+          "normalized_text_sha256": "d170de12e2a3c724fb89a0d58953e8be1e8452e29686c98051a566d2704eb2d6",
+          "page": 3,
+          "size": [
+            576.0,
+            783.0
+          ]
+        }
+      ],
+      "arm_source_pdf": "examples/ci/Vogue-en.pdf",
+      "arm_source_sha256": "d1bfee53834180de22e3c890a08a7f7fc7cc708024189a7df265248a4f9024d9",
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        }
+      ],
+      "reason": "source SHA-256 is identical",
+      "sample_id": "Vogue-en",
+      "status": "COMPARABLE_EXACT_SHA256",
+      "upstream_page_signatures": [
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "b93991185ddda171af20fb6ff898c91e7019480f2b14a64bd895fe577542053f",
+          "normalized_text_sha256": "e95a00a4f6df0a612ea81e3c21b1f50fa2136ded612624c4810ab5673af2ef9b",
+          "page": 1,
+          "size": [
+            576.0,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "d282603883945a4e1e61c6094bc3577e685a1e6fc39f08c2feb9ed8c6f14c307",
+          "normalized_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "page": 2,
+          "size": [
+            576.0,
+            783.0
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "1681f4add5dac33ddcf9b3f3a46c7477ce61a6b2f5365beb71a71f5e3d884caf",
+          "normalized_text_sha256": "d170de12e2a3c724fb89a0d58953e8be1e8452e29686c98051a566d2704eb2d6",
+          "page": 3,
+          "size": [
+            576.0,
+            783.0
+          ]
+        }
+      ],
+      "upstream_source_pdf": "examples/ci/Vogue-en.pdf",
+      "upstream_source_sha256": "d1bfee53834180de22e3c890a08a7f7fc7cc708024189a7df265248a4f9024d9"
+    },
+    {
+      "arm_page_signatures": [
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "845f33d068189bb332a14906350e1fc492177d636940e086845049c441eed58f",
+          "normalized_text_sha256": "f0fb63d3867604bd6753d572fa9b799db9063334a27d1c1e8da4659e776470b3",
+          "page": 1,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "8a4942dd9edeba0a25c6e5722b844f7a4f70551708983bb9f3fd5b40d0fb7de8",
+          "normalized_text_sha256": "5e80c230630ad4b7cd30d98bedac6e91d9cd1826dd947ecb858dfda4c0481391",
+          "page": 2,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "8a11659f73bcae7c43b724cb7c02a51de57b08f05b12e4b198e6dca8c239b282",
+          "normalized_text_sha256": "1b56397f024aac1c0d65b1eeb42293f441149aaccbe6f1418023a6aaa14ed515",
+          "page": 3,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "03e5c05f39397a7098e5105200422a68f8fc49371e4c23fd0086cfe10073df7d",
+          "normalized_text_sha256": "91e5e5d6abeb798d1da42c85bc787d1fa4f949a989af0e036275798980cfbf10",
+          "page": 4,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "5580316a6f7d932e56d48e379eda939a11899234fa028ad238660e504421aa96",
+          "normalized_text_sha256": "93d1102717ab4371aec7dd76a8c423f0b2d8afce40c704e5a46747b461452afd",
+          "page": 5,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "333b4d74cc1f873485256bce89380b4db8cdd9bb86b40e54a96731338cf56c50",
+          "normalized_text_sha256": "fe93580dce50b4c2edc41f79fccae02b1ef664619edb13f3f9d8a2d8f2e29048",
+          "page": 6,
+          "size": [
+            595.276,
+            841.89
+          ]
+        }
+      ],
+      "arm_source_pdf": "examples/ci/WIPO-zh.pdf",
+      "arm_source_sha256": "7f3d8f31f17aab47464690c7d1c4aaaa3970525ed006ffaeec579214e3562800",
+      "page_mapping": [
+        {
+          "arm_page": 1,
+          "upstream_page": 1
+        },
+        {
+          "arm_page": 2,
+          "upstream_page": 2
+        },
+        {
+          "arm_page": 3,
+          "upstream_page": 3
+        },
+        {
+          "arm_page": 4,
+          "upstream_page": 4
+        },
+        {
+          "arm_page": 5,
+          "upstream_page": 5
+        },
+        {
+          "arm_page": 6,
+          "upstream_page": 6
+        }
+      ],
+      "reason": "source SHA-256 is identical",
+      "sample_id": "WIPO-zh",
+      "status": "COMPARABLE_EXACT_SHA256",
+      "upstream_page_signatures": [
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "845f33d068189bb332a14906350e1fc492177d636940e086845049c441eed58f",
+          "normalized_text_sha256": "f0fb63d3867604bd6753d572fa9b799db9063334a27d1c1e8da4659e776470b3",
+          "page": 1,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "8a4942dd9edeba0a25c6e5722b844f7a4f70551708983bb9f3fd5b40d0fb7de8",
+          "normalized_text_sha256": "5e80c230630ad4b7cd30d98bedac6e91d9cd1826dd947ecb858dfda4c0481391",
+          "page": 2,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 3,
+          "major_images_sha256": "8a11659f73bcae7c43b724cb7c02a51de57b08f05b12e4b198e6dca8c239b282",
+          "normalized_text_sha256": "1b56397f024aac1c0d65b1eeb42293f441149aaccbe6f1418023a6aaa14ed515",
+          "page": 3,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "03e5c05f39397a7098e5105200422a68f8fc49371e4c23fd0086cfe10073df7d",
+          "normalized_text_sha256": "91e5e5d6abeb798d1da42c85bc787d1fa4f949a989af0e036275798980cfbf10",
+          "page": 4,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 1,
+          "major_images_sha256": "5580316a6f7d932e56d48e379eda939a11899234fa028ad238660e504421aa96",
+          "normalized_text_sha256": "93d1102717ab4371aec7dd76a8c423f0b2d8afce40c704e5a46747b461452afd",
+          "page": 5,
+          "size": [
+            595.276,
+            841.89
+          ]
+        },
+        {
+          "major_image_count": 2,
+          "major_images_sha256": "333b4d74cc1f873485256bce89380b4db8cdd9bb86b40e54a96731338cf56c50",
+          "normalized_text_sha256": "fe93580dce50b4c2edc41f79fccae02b1ef664619edb13f3f9d8a2d8f2e29048",
+          "page": 6,
+          "size": [
+            595.276,
+            841.89
+          ]
+        }
+      ],
+      "upstream_source_pdf": "examples/ci/WIPO-zh.pdf",
+      "upstream_source_sha256": "7f3d8f31f17aab47464690c7d1c4aaaa3970525ed006ffaeec579214e3562800"
+    }
+  ],
+  "identity_gate": "exact SHA-256, else unique page-size/text/major-image mapping",
+  "schema_version": 1
+}

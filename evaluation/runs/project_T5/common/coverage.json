@@ -1,0 +1,479 @@
+{
+  "metrics": [
+    {
+      "coverage": 1.0,
+      "eligible": 12353,
+      "items": 12363,
+      "metric_id": "conservation.fixed_asset_presence",
+      "scored": 12353,
+      "status_counts": {
+        "N_A_NO_CASE": 10,
+        "SCORED": 12353
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 6,
+      "items": 15,
+      "metric_id": "conservation.formula_placeholder",
+      "scored": 6,
+      "status_counts": {
+        "N_A_NO_CASE": 9,
+        "SCORED": 6
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 12,
+      "items": 12,
+      "metric_id": "conservation.page_count",
+      "scored": 12,
+      "status_counts": {
+        "SCORED": 12
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 85,
+      "items": 85,
+      "metric_id": "conservation.page_dimensions",
+      "scored": 85,
+      "status_counts": {
+        "SCORED": 85
+      }
+    },
+    {
+      "coverage": 0.0027347310847766638,
+      "eligible": 2194,
+      "items": 2194,
+      "metric_id": "conservation.reading_order",
+      "scored": 6,
+      "status_counts": {
+        "NOT_EVALUABLE": 2188,
+        "SCORED": 6
+      }
+    },
+    {
+      "coverage": 0.9962506695232994,
+      "eligible": 1867,
+      "items": 1867,
+      "metric_id": "conservation.source_handling_coverage",
+      "scored": 1860,
+      "status_counts": {
+        "NOT_EVALUABLE": 7,
+        "SCORED": 1860
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 85,
+      "items": 85,
+      "metric_id": "defects.final_deterministic_census",
+      "scored": 85,
+      "status_counts": {
+        "SCORED": 85
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 347,
+      "items": 348,
+      "metric_id": "glossary.final_pdf_strict_compliance",
+      "scored": 347,
+      "status_counts": {
+        "N_A_NO_CASE": 1,
+        "SCORED": 347
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 137,
+      "items": 138,
+      "metric_id": "glossary.loader_delivery",
+      "scored": 137,
+      "status_counts": {
+        "N_A_NO_CASE": 1,
+        "SCORED": 137
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 347,
+      "items": 348,
+      "metric_id": "glossary.prompt_delivery",
+      "scored": 347,
+      "status_counts": {
+        "N_A_NO_CASE": 1,
+        "SCORED": 347
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 347,
+      "items": 348,
+      "metric_id": "glossary.raw_strict_compliance",
+      "scored": 347,
+      "status_counts": {
+        "N_A_NO_CASE": 1,
+        "SCORED": 347
+      }
+    },
+    {
+      "coverage": 0.9647058823529412,
+      "eligible": 85,
+      "items": 85,
+      "metric_id": "layout.alignment",
+      "scored": 82,
+      "status_counts": {
+        "NOT_EVALUABLE": 3,
+        "SCORED": 82
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 12353,
+      "items": 12363,
+      "metric_id": "layout.fixed_asset_position",
+      "scored": 12353,
+      "status_counts": {
+        "N_A_NO_CASE": 10,
+        "SCORED": 12353
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 12353,
+      "items": 12363,
+      "metric_id": "layout.fixed_image_iou",
+      "scored": 12353,
+      "status_counts": {
+        "N_A_NO_CASE": 10,
+        "SCORED": 12353
+      }
+    },
+    {
+      "coverage": 0.9882352941176471,
+      "eligible": 85,
+      "items": 85,
+      "metric_id": "layout.overlap",
+      "scored": 84,
+      "status_counts": {
+        "NOT_EVALUABLE": 1,
+        "SCORED": 84
+      }
+    },
+    {
+      "coverage": 0.0,
+      "eligible": 85,
+      "items": 85,
+      "metric_id": "layout.primary_grid_preservation",
+      "scored": 0,
+      "status_counts": {
+        "NOT_EVALUABLE": 85
+      }
+    },
+    {
+      "coverage": 0.9882352941176471,
+      "eligible": 85,
+      "items": 85,
+      "metric_id": "layout.reference_free_alignment",
+      "scored": 84,
+      "status_counts": {
+        "NOT_EVALUABLE": 1,
+        "SCORED": 84
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 85,
+      "items": 85,
+      "metric_id": "layout.reference_free_overlap",
+      "scored": 85,
+      "status_counts": {
+        "SCORED": 85
+      }
+    },
+    {
+      "coverage": 0.515625,
+      "eligible": 64,
+      "items": 138,
+      "metric_id": "ltcr.cross_page",
+      "scored": 33,
+      "status_counts": {
+        "NOT_EVALUABLE": 31,
+        "N_A_NO_CASE": 74,
+        "SCORED": 33
+      }
+    },
+    {
+      "coverage": 0.5974025974025974,
+      "eligible": 77,
+      "items": 138,
+      "metric_id": "ltcr.document",
+      "scored": 46,
+      "status_counts": {
+        "NOT_EVALUABLE": 31,
+        "N_A_NO_CASE": 61,
+        "SCORED": 46
+      }
+    },
+    {
+      "coverage": 0.0,
+      "eligible": 37,
+      "items": 37,
+      "metric_id": "mid_unit_column_break_rate",
+      "scored": 0,
+      "status_counts": {
+        "NOT_EVALUABLE": 37
+      }
+    },
+    {
+      "coverage": 0.0,
+      "eligible": 9,
+      "items": 9,
+      "metric_id": "mid_unit_page_break_rate",
+      "scored": 0,
+      "status_counts": {
+        "NOT_EVALUABLE": 9
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 12,
+      "metric_id": "project_trace.article_flow.placement_success",
+      "scored": 0,
+      "status_counts": {
+        "N_A_NO_CASE": 12
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 12,
+      "items": 12,
+      "metric_id": "project_trace.article_ir.owner_coverage",
+      "scored": 12,
+      "status_counts": {
+        "SCORED": 12
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 12,
+      "items": 12,
+      "metric_id": "project_trace.article_ir.reference_integrity",
+      "scored": 12,
+      "status_counts": {
+        "SCORED": 12
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 46,
+      "items": 46,
+      "metric_id": "project_trace.chain.completeness",
+      "scored": 46,
+      "status_counts": {
+        "SCORED": 46
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 46,
+      "items": 46,
+      "metric_id": "project_trace.chain.ordinary_exclusion",
+      "scored": 46,
+      "status_counts": {
+        "SCORED": 46
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 46,
+      "items": 46,
+      "metric_id": "project_trace.chain.refill_coverage",
+      "scored": 46,
+      "status_counts": {
+        "SCORED": 46
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 46,
+      "items": 46,
+      "metric_id": "project_trace.chain.single_request",
+      "scored": 46,
+      "status_counts": {
+        "SCORED": 46
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 12,
+      "items": 12,
+      "metric_id": "project_trace.classification.element_coverage",
+      "scored": 12,
+      "status_counts": {
+        "SCORED": 12
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 10,
+      "items": 12,
+      "metric_id": "project_trace.classification.page_kind_decision_agreement",
+      "scored": 10,
+      "status_counts": {
+        "N_A_NO_CASE": 2,
+        "SCORED": 10
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 6,
+      "items": 6,
+      "metric_id": "project_trace.drop_cap.structural_compliance",
+      "scored": 6,
+      "status_counts": {
+        "SCORED": 6
+      }
+    },
+    {
+      "coverage": null,
+      "eligible": 0,
+      "items": 12,
+      "metric_id": "project_trace.repair.accepted_action_effectiveness",
+      "scored": 0,
+      "status_counts": {
+        "N_A_NO_CASE": 12
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 12,
+      "items": 12,
+      "metric_id": "project_trace.repair.issue_reduction",
+      "scored": 12,
+      "status_counts": {
+        "SCORED": 12
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 12,
+      "items": 12,
+      "metric_id": "project_trace.repair.reference_integrity",
+      "scored": 12,
+      "status_counts": {
+        "SCORED": 12
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 137,
+      "items": 137,
+      "metric_id": "project_trace.terms.decision_delivery",
+      "scored": 137,
+      "status_counts": {
+        "SCORED": 137
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 123,
+      "items": 137,
+      "metric_id": "project_trace.terms.final_strict",
+      "scored": 123,
+      "status_counts": {
+        "N_A_NO_CASE": 14,
+        "SCORED": 123
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 123,
+      "items": 137,
+      "metric_id": "project_trace.terms.occurrence_prompt_delivery",
+      "scored": 123,
+      "status_counts": {
+        "N_A_NO_CASE": 14,
+        "SCORED": 123
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 123,
+      "items": 137,
+      "metric_id": "project_trace.terms.raw_strict",
+      "scored": 123,
+      "status_counts": {
+        "N_A_NO_CASE": 14,
+        "SCORED": 123
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 8,
+      "items": 12,
+      "metric_id": "project_trace.typography.body_indent_application",
+      "scored": 8,
+      "status_counts": {
+        "N_A_NO_CASE": 4,
+        "SCORED": 8
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 11,
+      "items": 12,
+      "metric_id": "project_trace.typography.title_typeset_success",
+      "scored": 11,
+      "status_counts": {
+        "N_A_NO_CASE": 1,
+        "SCORED": 11
+      }
+    },
+    {
+      "coverage": 0.0,
+      "eligible": 46,
+      "items": 46,
+      "metric_id": "seam.capture",
+      "scored": 0,
+      "status_counts": {
+        "NOT_EVALUABLE": 46
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 46,
+      "items": 46,
+      "metric_id": "seam.output_completeness",
+      "scored": 46,
+      "status_counts": {
+        "SCORED": 46
+      }
+    },
+    {
+      "coverage": 1.0,
+      "eligible": 85,
+      "items": 85,
+      "metric_id": "text_layer.searchable",
+      "scored": 85,
+      "status_counts": {
+        "SCORED": 85
+      }
+    },
+    {
+      "coverage": 0.9882352941176471,
+      "eligible": 85,
+      "items": 85,
+      "metric_id": "text_layer.selectable",
+      "scored": 84,
+      "status_counts": {
+        "NOT_EVALUABLE": 1,
+        "SCORED": 84
+      }
+    }
+  ],
+  "schema_version": 1
+}

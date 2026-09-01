@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T5-MQM-19f1b3c7ae4a66f100e9",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "强大的国家核安保制度需要受过 良好训练和教育的专业人员。参加意"
+    },
+    {
+      "role": "member_2",
+      "text": "原子能机构的“事件和贩卖数据 库”记录丢失或被盗的材料,从而减 少材料落入坏人手中的风险,并提高 材料被追回的机会(第24页)。如辐射 探测背包等创新技术(第22页)在探 测可能被用于恶意目的的材料方面发 挥着关键作用。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "A strong national nuclear security system requires well-trained and educated professionals."
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "The IAEA's 'Incident and Trafficking Database' records lost or stolen materials, reducing the risk of them falling into the wrong hands and increasing the chances of recovery (page 24). Innovative technologies, such as radiation detection backpacks (page 22), play a crucial role in detecting materials that could be used for malicious purposes."
+    }
+  ]
+}

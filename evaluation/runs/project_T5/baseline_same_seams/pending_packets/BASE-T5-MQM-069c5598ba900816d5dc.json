@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T5-MQM-069c5598ba900816d5dc",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "The railway was expected to serve three functions. Politically, Abdul Hamid wanted to connect the pe- riphery of Ottoman territory back to the center, where"
+    },
+    {
+      "role": "member_2",
+      "text": "his control was strongest. Militarily, the railway would act as a bulwark against European imperial- ism, allowing for reinforcement of defensive positions on the Mediterranean and Red seas. Religiously, it would replace the traditional Hajj camel caravan to Makkah and Madinah. By reducing the pilgrim- age from 40 days—one way—to as few as three in a carriage, the sultan stood to gain much-needed legitimacy in trying times."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "这条铁路预计将发挥三个功能。从政治上讲，阿卜杜勒·哈米德希望将奥斯曼帝国领土的边缘重新连接到他控制最强的中心。"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "从军事上讲，这条铁路将作为对抗欧洲帝国主义的堡垒，使地中海和红海的防御阵地能够得到加强。从宗教上讲，它将取代传统的前往麦加和麦地那的朝觐骆驼商队。通过将朝觐时间从单程40天缩短到仅需三天，苏丹在艰难时期可以获得急需的合法性。"
+    }
+  ]
+}

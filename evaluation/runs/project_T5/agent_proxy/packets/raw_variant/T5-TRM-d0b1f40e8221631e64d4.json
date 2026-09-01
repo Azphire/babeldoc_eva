@@ -1,0 +1,13 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T5-TRM-d0b1f40e8221631e64d4",
+  "prescribed_translation": "朱莉娅·萨尔-雅莫瓦",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "Julia Sarr-Jamois",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "WNBA明星芝加哥天空的安吉尔·里斯（左上穿着范思哲裙子）和美国奥运冠军短跑运动员加比·托马斯（右上穿着Sportmax上衣）拥有技能、速度和独特风格。由<style id='1'>诺曼·让·罗伊</style>拍摄，他<style id='3'> </style>与时尚编辑<style id='5'>朱莉娅·萨尔-雅莫瓦</style>合作为安吉尔·里斯的拍摄，以及<style id='7'>约哈娜·勒巴西</style>为加比·托马斯的拍摄。详情请参见本期内容。"
+  ],
+  "target_language": "zh"
+}

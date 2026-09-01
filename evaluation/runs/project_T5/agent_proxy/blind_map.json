@@ -1,0 +1,6392 @@
+{
+  "items": {
+    "T5-DCP-3c2bd1eb7207a460f89d": {
+      "document_id": "bull-zh",
+      "family": "drop_cap",
+      "item_id": "p3#0",
+      "page": 3,
+      "source_ref": "p3#0"
+    },
+    "T5-DCP-3d819907f3335705f837": {
+      "document_id": "FD-en-v2",
+      "family": "drop_cap",
+      "item_id": "p8#9",
+      "page": 8,
+      "source_ref": "p8#9"
+    },
+    "T5-DCP-9170a62da5a12c610644": {
+      "document_id": "Courier-en",
+      "family": "drop_cap",
+      "item_id": "p5#5",
+      "page": 5,
+      "source_ref": "p5#5"
+    },
+    "T5-DCP-a689eccd09b39e0b6d7f": {
+      "document_id": "Courier-en",
+      "family": "drop_cap",
+      "item_id": "p7#8",
+      "page": 7,
+      "source_ref": "p7#8"
+    },
+    "T5-DCP-c757facd8abef7cb439d": {
+      "document_id": "bull-zh",
+      "family": "drop_cap",
+      "item_id": "p8#0",
+      "page": 8,
+      "source_ref": "p8#0"
+    },
+    "T5-DCP-eee38ef61a36e5b4ef6a": {
+      "document_id": "Courier-en",
+      "family": "drop_cap",
+      "item_id": "p4#3",
+      "page": 4,
+      "source_ref": "p4#3"
+    },
+    "T5-MQM-04a4c4856c3d5cbcd0c6": {
+      "document_id": "ABB-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-49a472b4f3e376de3009143504fc3b308a521d3ade4242b1289a2664b5d4efbe",
+      "page": null
+    },
+    "T5-MQM-05ba48aa441e72e19910": {
+      "document_id": "FD-en-v2",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-1a3e54fe322e416620c71a2d924d95aadf11bc690d0ea542d6b5ae3964fdc854",
+      "page": null
+    },
+    "T5-MQM-068bfe5a9a390f0c9059": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-4edcd9c0b6db258e2b89c0f08b68f783d2eb7175d8cd00527e39c85cd3d6f017",
+      "page": null
+    },
+    "T5-MQM-07fe4f223eb6c39e50e7": {
+      "document_id": "fd-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-8177231a444316d63a6efd53ad88295f156416676984e5791a760fe81b191073",
+      "page": null
+    },
+    "T5-MQM-0d1e3e33d442dc277ea2": {
+      "document_id": "ABB-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-095b1aa7f1e19057e3dc9db59c95b21fd134530429301de9843d698a485b612e",
+      "page": null
+    },
+    "T5-MQM-13229a163c7029b96ec0": {
+      "document_id": "Courier-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-3ffb19d62f1b0abd5a9c01c092276bd413f6e9e57eb0e01d9f3908ce252c68fa",
+      "page": null
+    },
+    "T5-MQM-1461e7f0bb0c2ae92c25": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-ced962d095728c72f1495e9dfc8b3a16ba4691653a9ea410de936dd5571597ed",
+      "page": null
+    },
+    "T5-MQM-1bdca4f4fb6d054e863d": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-2e23feadc924099b9aa1920421ddf3a98f1e51996f91b9291555a23e4f4f5530",
+      "page": null
+    },
+    "T5-MQM-2655b617c6cfe219cbfd": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-08dfd19892f672418cfe178b1afd6904ba332acbafa924d494885dcd1a78369e",
+      "page": null
+    },
+    "T5-MQM-2ba55f47aeeecd79e8c8": {
+      "document_id": "bull-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-28452af1f71422e247b664fd6f60ff514e7d9ff5db2508b2b782d95eea229206",
+      "page": null
+    },
+    "T5-MQM-2ddc31a6e38dfd71c761": {
+      "document_id": "FD-en-v2",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-b91d9aaaac7b915d5bea39be2764dca9d5f576f8127f0f8bd8dd7cbf1593311d",
+      "page": null
+    },
+    "T5-MQM-2f38bb14371cb12b27ce": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-04ed20197273619151b4bbaf98a6e6b9d467e331b634a1bed2355ebc01bada18",
+      "page": null
+    },
+    "T5-MQM-333e2944e8803b837518": {
+      "document_id": "Courier-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-e6d0216792c96b8e3784898c236dd4e2c9302916bd6dd7b4cec3c418e56cbb87",
+      "page": null
+    },
+    "T5-MQM-3c12b09c5fdc2a46f194": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-bd3b8f5e21564575d76a923e2a3ea7214473fd6637fc1e84e9f46ccd08a3d3ec",
+      "page": null
+    },
+    "T5-MQM-433beb7569a0a8df5913": {
+      "document_id": "fd-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-da1e462ccbace9551ce6651f6fd7202e8d3feafc5f625a1805fa1030ea7af3a4",
+      "page": null
+    },
+    "T5-MQM-5a0c3675355fb56b82af": {
+      "document_id": "Courier-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-c6db3e8d4d3c2cb49d131dc9a918e447a124746e565bb83b9cc3a23be9817775",
+      "page": null
+    },
+    "T5-MQM-5abf92e20bf657ca6a4b": {
+      "document_id": "Courier-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-300805450f245c38d6cecdd52a35704ab4acb6aad6a3902ca7814cb0f0962f2e",
+      "page": null
+    },
+    "T5-MQM-60b4623ef011481902af": {
+      "document_id": "WIPO-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-be1f3a3da24baa49b26d5b37bda40919d32af8dcbbdb0ac1e6181149b2be1226",
+      "page": null
+    },
+    "T5-MQM-6504bf765b23ff715b5c": {
+      "document_id": "bull-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-a3398704152e142e7a1f5f9156b82fd41ace1f3572a07e913ced7494e5977a0b",
+      "page": null
+    },
+    "T5-MQM-6ad3a63ee1cb226333bb": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-2094799736f4f390079e131da83f043e569d62fb85fe41ef6157afb43cdf3ebc",
+      "page": null
+    },
+    "T5-MQM-6b9833a87ab368e059a8": {
+      "document_id": "Courier-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-2a195b6b201c13fa3be4edc23e3fa9e0bb165e4b7714ef116010f779917c1d1c",
+      "page": null
+    },
+    "T5-MQM-6dc730405dc9c1d4301d": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-7dc6fa7387ff19729850e8bef93e1749f2f675125c1ee407b351b1be39dcb3ec",
+      "page": null
+    },
+    "T5-MQM-6e63ee0dce5ef667905f": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-c5ab439211e30c132149720a26b2d73967812e1f7fc8b9912798303fb4322465",
+      "page": null
+    },
+    "T5-MQM-75785fd150ac2fb188bd": {
+      "document_id": "bull-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-7c5f771e9396f9e9b266a707c314e81f2539fba7852a5dd1918151739af2e4f0",
+      "page": null
+    },
+    "T5-MQM-7e3f21e0a2765391ac76": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-bb259157de175710158b83efc171f4c1cc3bd849f9e5f6bb5a32da3dc02b9749",
+      "page": null
+    },
+    "T5-MQM-84f2fd8dee36facec2aa": {
+      "document_id": "Courier-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-5e580a82aedb412d7d1a025650b16f4a307fda12edc0a4d1ab9d88a74a1765b0",
+      "page": null
+    },
+    "T5-MQM-89f4057dbac2df993bdd": {
+      "document_id": "Courier-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-f437e8c32f8a034f0d3b2771bc25f8c7dd4ad804435735c25d936a546c76d099",
+      "page": null
+    },
+    "T5-MQM-8bcee2a6e3f2d0d7379d": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-b2c73d0ead297bfaf32caf70e05f5e2d5044849984352f96268aaf11af70ab6f",
+      "page": null
+    },
+    "T5-MQM-917a31ac44bdfbc1df38": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-2a195b6b201c13fa3be4edc23e3fa9e0bb165e4b7714ef116010f779917c1d1c",
+      "page": null
+    },
+    "T5-MQM-92c362774381855ddf93": {
+      "document_id": "bull-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-300c072e1a7fda9ef8d8a142d2482c30348bacff4063c6a8306f0301a5baab61",
+      "page": null
+    },
+    "T5-MQM-93cfae86bd2620e7f8b7": {
+      "document_id": "Courier-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-7716fe0cbd8126d668825a53fed8baeb311f2ce47f6e633448824c4a3ede63d9",
+      "page": null
+    },
+    "T5-MQM-9a9a00e648745cff2f9f": {
+      "document_id": "Courier-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-2e23feadc924099b9aa1920421ddf3a98f1e51996f91b9291555a23e4f4f5530",
+      "page": null
+    },
+    "T5-MQM-9d50fcb7a2103999584d": {
+      "document_id": "Courier-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-bd3b8f5e21564575d76a923e2a3ea7214473fd6637fc1e84e9f46ccd08a3d3ec",
+      "page": null
+    },
+    "T5-MQM-a932687130a848096033": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-2fdc629098b368a5549ad774712af197e48445ad1aaf933d2d06a399b54bbbed",
+      "page": null
+    },
+    "T5-MQM-b8345050d7eb543d4fad": {
+      "document_id": "Courier-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-7dc6fa7387ff19729850e8bef93e1749f2f675125c1ee407b351b1be39dcb3ec",
+      "page": null
+    },
+    "T5-MQM-c2aa038f0d8b23876434": {
+      "document_id": "fd-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-95d57700e10103257abdfe8393675a32e74423a6fdbc2ca01bd9c3caff21af7c",
+      "page": null
+    },
+    "T5-MQM-c87dfdb939f0bbf2db3f": {
+      "document_id": "Courier-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-bb259157de175710158b83efc171f4c1cc3bd849f9e5f6bb5a32da3dc02b9749",
+      "page": null
+    },
+    "T5-MQM-d20519ddbafbdd720767": {
+      "document_id": "bull-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-db99e3f0b8af51486ffcc6a567182de88654146aefa9991358255cae2795ee26",
+      "page": null
+    },
+    "T5-MQM-d446b00b2cf9204b7be6": {
+      "document_id": "ITU-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-197c96fd45bfa933e3ebfef82333ae807e5d9e3306fc9cd719de18e20048d152",
+      "page": null
+    },
+    "T5-MQM-d83e70e023c435c08143": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-b9d3ae9ef10504164762b0f0f795d83b8c39ae51734775e60e2ef3ad80e22637",
+      "page": null
+    },
+    "T5-MQM-dc707175daa8ef604a6d": {
+      "document_id": "Courier-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-04ed20197273619151b4bbaf98a6e6b9d467e331b634a1bed2355ebc01bada18",
+      "page": null
+    },
+    "T5-MQM-e8e9804acb6cb31b9e0b": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-0e9e454369face054c25b0b46a56c580e23b4fbf7d6fff9fcb672fa91a11eeb2",
+      "page": null
+    },
+    "T5-MQM-f4a6d681a992574749a4": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-f437e8c32f8a034f0d3b2771bc25f8c7dd4ad804435735c25d936a546c76d099",
+      "page": null
+    },
+    "T5-MQM-f4be6810aecc8525f39c": {
+      "document_id": "WIPO-zh",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-94f066e6e393e182ddd342f5ac2b500e910c10a2750a178115d2768073b6d865",
+      "page": null
+    },
+    "T5-MQM-f6d0ead431345a5aab15": {
+      "document_id": "FD-en-v2",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-9d60894dc6a4bee26149b84f9a068833bfa3f8238b318a733ea6d051bcb93832",
+      "page": null
+    },
+    "T5-MQM-f832b8d53dd5aac0449c": {
+      "document_id": "Courier-en",
+      "family": "positive_seam_mqm",
+      "item_id": "chain-d21292f34c5f76002141470ce06de542343e85cf22456f65854c1a7b5beab10b",
+      "page": null
+    },
+    "T5-PGE-01df18fc9c925767036a": {
+      "document_id": "Courier-zh",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "T5-PGE-0467429ce1265bb30153": {
+      "document_id": "Courier-zh",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "T5-PGE-07004c236206d7aec96a": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "T5-PGE-08011d9c73d0b5ff6650": {
+      "document_id": "ABB-zh",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "T5-PGE-094e8c8268a79b7a1cc8": {
+      "document_id": "bull-zh",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "T5-PGE-0ff493473b6954b7629d": {
+      "document_id": "fd-zh",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "T5-PGE-1102ff7e6c9d847fba7c": {
+      "document_id": "ABB-zh",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "T5-PGE-110d0f11516ed1dbae07": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "T5-PGE-15c9f1a84c72a094f345": {
+      "document_id": "HuaweiTech-zh",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "T5-PGE-16ce59402a34917b24f9": {
+      "document_id": "bull-zh",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "T5-PGE-1afc19258076ff1c97be": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "page_visual",
+      "item_id": "page:7",
+      "page": 7
+    },
+    "T5-PGE-1f3bf6fe3d326f41e382": {
+      "document_id": "CERNCourier-en",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "T5-PGE-1f5aa818267c7ef8940f": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:7",
+      "page": 7
+    },
+    "T5-PGE-207395d4645353509afc": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "page_visual",
+      "item_id": "page:8",
+      "page": 8
+    },
+    "T5-PGE-20b73a3aadc61d0ea68e": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "T5-PGE-2164cc3902f98e58e6eb": {
+      "document_id": "fd-zh",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "T5-PGE-23ac5c2ac44fb7ce32c4": {
+      "document_id": "fd-zh",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "T5-PGE-254f3d6dc6a0c13a699a": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "T5-PGE-259890c15b18f730d729": {
+      "document_id": "ABB-zh",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "T5-PGE-277532643702dd0513b2": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "T5-PGE-2b88bd343ba1f4e979c8": {
+      "document_id": "ABB-zh",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "T5-PGE-3511c30096dbaa6914b5": {
+      "document_id": "Courier-zh",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "T5-PGE-358c77e2556dd4a0ec03": {
+      "document_id": "HuaweiTech-zh",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "T5-PGE-35c11cd06d1de1cb8b9c": {
+      "document_id": "Courier-zh",
+      "family": "page_visual",
+      "item_id": "page:7",
+      "page": 7
+    },
+    "T5-PGE-36271d75d18120c2ff8d": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "T5-PGE-3666fc7369548edef8c9": {
+      "document_id": "Courier-zh",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "T5-PGE-38ec6cce9388cb4b255c": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "T5-PGE-3bee2d1032d5c3b0e0ef": {
+      "document_id": "ABB-zh",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "T5-PGE-3d068d150a45be395de7": {
+      "document_id": "Vogue-en",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "T5-PGE-403d4ba89efa3c278d86": {
+      "document_id": "HuaweiTech-zh",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "T5-PGE-412385209c8309cc4b81": {
+      "document_id": "HuaweiTech-zh",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "T5-PGE-45e418e273462f9fdabe": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "T5-PGE-471be074899d18330a56": {
+      "document_id": "Vogue-en",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "T5-PGE-4ad90b59ea09e3370afc": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "T5-PGE-4da43ae88bf74a3053fc": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "T5-PGE-4e1a268c261fb3fb716d": {
+      "document_id": "bull-zh",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "T5-PGE-5153c4a4528edddb2d55": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "T5-PGE-53a90f45394a6cc4f9b3": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "page_visual",
+      "item_id": "page:9",
+      "page": 9
+    },
+    "T5-PGE-5a4a43dd7dcbf5417cd2": {
+      "document_id": "ABB-zh",
+      "family": "page_visual",
+      "item_id": "page:8",
+      "page": 8
+    },
+    "T5-PGE-61a535641bff364f39cc": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "T5-PGE-63e0609bd973916476f2": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "T5-PGE-67f35708d5a7fee03f7b": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "T5-PGE-69057bfd0162bca06930": {
+      "document_id": "WIPO-zh",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "T5-PGE-6a707c298db69d4ca7ed": {
+      "document_id": "WIPO-zh",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "T5-PGE-6c3eba6885d7c783d33d": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "T5-PGE-71311f61abc4cc56135a": {
+      "document_id": "ABB-zh",
+      "family": "page_visual",
+      "item_id": "page:9",
+      "page": 9
+    },
+    "T5-PGE-74a9dd04dd3374f516fd": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "T5-PGE-755394fc5b8967db9e55": {
+      "document_id": "WIPO-zh",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "T5-PGE-7634472b062cd6b55d31": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:8",
+      "page": 8
+    },
+    "T5-PGE-79873e520edf9d4d0c62": {
+      "document_id": "CERNCourier-en",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "T5-PGE-7df08443c0527d69a044": {
+      "document_id": "bull-zh",
+      "family": "page_visual",
+      "item_id": "page:8",
+      "page": 8
+    },
+    "T5-PGE-7e2cd35aba28b851483e": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "T5-PGE-7f84200700bfbcbddd39": {
+      "document_id": "Vogue-en",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "T5-PGE-81fc06220b8d216a31d8": {
+      "document_id": "Courier-zh",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "T5-PGE-8935b8add8c1f3ab73b8": {
+      "document_id": "fd-zh",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "T5-PGE-89424f06b3a76f018524": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "T5-PGE-895dd6498b9c07842713": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "T5-PGE-8b68096dca4bd88a087b": {
+      "document_id": "Courier-zh",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "T5-PGE-8bab68de8a3e19c632ec": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "T5-PGE-94af36ce26413147bec1": {
+      "document_id": "HuaweiTech-zh",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "T5-PGE-a22352ed17bcb01357f0": {
+      "document_id": "ABB-zh",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "T5-PGE-aa5105d4e91ec2dc0bdd": {
+      "document_id": "ABB-zh",
+      "family": "page_visual",
+      "item_id": "page:7",
+      "page": 7
+    },
+    "T5-PGE-ae0c1ab6908127cf8833": {
+      "document_id": "bull-zh",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "T5-PGE-af281b925d05e9a0b21e": {
+      "document_id": "bull-zh",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "T5-PGE-b587f5a9265188e22d8e": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "T5-PGE-b7a5a7a4765ba95bdcef": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "T5-PGE-b9bc065c271a1ea1e5f8": {
+      "document_id": "fd-zh",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "T5-PGE-be5aa8be131d34af3c50": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:8",
+      "page": 8
+    },
+    "T5-PGE-c054a151d4521c280403": {
+      "document_id": "bull-zh",
+      "family": "page_visual",
+      "item_id": "page:7",
+      "page": 7
+    },
+    "T5-PGE-c0fbd1a3b08c6fe7da95": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:8",
+      "page": 8
+    },
+    "T5-PGE-c2a34cd59ba4b552a2b4": {
+      "document_id": "WIPO-zh",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "T5-PGE-c62cbdab073a08420386": {
+      "document_id": "fd-zh",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "T5-PGE-c6aaeb3f1fb972526fdf": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "T5-PGE-cb5046683f75c573c964": {
+      "document_id": "CERNCourier-en",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "T5-PGE-cdf9f2e190565b78c798": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "T5-PGE-d1fdcb102bfe12f736f1": {
+      "document_id": "WIPO-zh",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "T5-PGE-dce362949e4e775a190a": {
+      "document_id": "WIPO-zh",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "T5-PGE-df965e0433dc703b2e7c": {
+      "document_id": "bull-zh",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "T5-PGE-e0841a8fe4c81fa456f1": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:9",
+      "page": 9
+    },
+    "T5-PGE-ec27cc3032c5adb09d9f": {
+      "document_id": "CERNCourier-en",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "T5-PGE-f00ac077f67c39f13c49": {
+      "document_id": "HuaweiTech-zh",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "T5-PGE-f1c16e7fe2292b67f0ef": {
+      "document_id": "bull-zh",
+      "family": "page_visual",
+      "item_id": "page:9",
+      "page": 9
+    },
+    "T5-PGE-f242270d344bed28ae19": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:7",
+      "page": 7
+    },
+    "T5-PGE-fa18653a3ecda619aa4d": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:7",
+      "page": 7
+    },
+    "T5-PGE-ff5597531cbc7e322da9": {
+      "document_id": "Courier-zh",
+      "family": "page_visual",
+      "item_id": "page:8",
+      "page": 8
+    },
+    "T5-PGK-07def3e1ff4298785094": {
+      "document_id": "ABB-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:8",
+      "page": 8
+    },
+    "T5-PGK-09273c09f4fa23a37197": {
+      "document_id": "bull-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:5",
+      "page": 5
+    },
+    "T5-PGK-09a787bb458438fdd4eb": {
+      "document_id": "bull-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:1",
+      "page": 1
+    },
+    "T5-PGK-09f5697cf5b9d1bffd7a": {
+      "document_id": "HuaweiTech-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:4",
+      "page": 4
+    },
+    "T5-PGK-0ebce4020afc5b4f04a0": {
+      "document_id": "Courier-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:1",
+      "page": 1
+    },
+    "T5-PGK-1c63c2049e69de801345": {
+      "document_id": "Courier-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:6",
+      "page": 6
+    },
+    "T5-PGK-26391de9fbcb60313069": {
+      "document_id": "ABB-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:9",
+      "page": 9
+    },
+    "T5-PGK-29702d57d71f2b85d0c1": {
+      "document_id": "ABB-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:4",
+      "page": 4
+    },
+    "T5-PGK-2dabe01ddfe9fbabd427": {
+      "document_id": "HuaweiTech-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:5",
+      "page": 5
+    },
+    "T5-PGK-2e6c7bdd3d59b01f70fe": {
+      "document_id": "FD-en-v2",
+      "family": "page_kind",
+      "item_id": "page-kind:2",
+      "page": 2
+    },
+    "T5-PGK-2f06ac5a076794e7cd0b": {
+      "document_id": "bull-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:2",
+      "page": 2
+    },
+    "T5-PGK-304bcbc5e7db4607d076": {
+      "document_id": "Courier-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:7",
+      "page": 7
+    },
+    "T5-PGK-3a2a625f05c4e2dc37e0": {
+      "document_id": "bull-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:4",
+      "page": 4
+    },
+    "T5-PGK-3a97c8bb3193a0f8ec3b": {
+      "document_id": "HuaweiTech-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:1",
+      "page": 1
+    },
+    "T5-PGK-3e1f8d67b805b210a0c4": {
+      "document_id": "WIPO-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:1",
+      "page": 1
+    },
+    "T5-PGK-3e31c24314eb8ba287cb": {
+      "document_id": "fd-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:3",
+      "page": 3
+    },
+    "T5-PGK-3fc6f1df05623096c416": {
+      "document_id": "WIPO-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:6",
+      "page": 6
+    },
+    "T5-PGK-4252131ea5b5ad5b8f11": {
+      "document_id": "ABB-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:2",
+      "page": 2
+    },
+    "T5-PGK-430beb9daed151418acb": {
+      "document_id": "ITU-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:6",
+      "page": 6
+    },
+    "T5-PGK-4322e82537eefd0ef4ce": {
+      "document_id": "ABB-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:5",
+      "page": 5
+    },
+    "T5-PGK-51fbdf6c53d52a3ef85f": {
+      "document_id": "fd-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:2",
+      "page": 2
+    },
+    "T5-PGK-592f50a05f26f72ef63d": {
+      "document_id": "fd-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:6",
+      "page": 6
+    },
+    "T5-PGK-5a4c1b56ecba91749e77": {
+      "document_id": "Courier-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:8",
+      "page": 8
+    },
+    "T5-PGK-612826702b2bab85137c": {
+      "document_id": "bull-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:7",
+      "page": 7
+    },
+    "T5-PGK-683dbfe069217641f471": {
+      "document_id": "ABB-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:1",
+      "page": 1
+    },
+    "T5-PGK-6dc577293dc6a300d94d": {
+      "document_id": "fd-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:4",
+      "page": 4
+    },
+    "T5-PGK-6e2254c3dac172667fc5": {
+      "document_id": "bull-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:6",
+      "page": 6
+    },
+    "T5-PGK-6eba240446030e81b292": {
+      "document_id": "fd-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:1",
+      "page": 1
+    },
+    "T5-PGK-6fb4c798437c30b9b5fb": {
+      "document_id": "HuaweiTech-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:6",
+      "page": 6
+    },
+    "T5-PGK-7a8940c2ae7deaf31ae9": {
+      "document_id": "ITU-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:1",
+      "page": 1
+    },
+    "T5-PGK-8b07dd7963542961cbce": {
+      "document_id": "bull-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:9",
+      "page": 9
+    },
+    "T5-PGK-8f3c6f0c3ba3858397e4": {
+      "document_id": "Courier-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:2",
+      "page": 2
+    },
+    "T5-PGK-996d849fb873b96985f8": {
+      "document_id": "fd-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:5",
+      "page": 5
+    },
+    "T5-PGK-997d18f3023e5ce01ba6": {
+      "document_id": "Courier-en",
+      "family": "page_kind",
+      "item_id": "page-kind:1",
+      "page": 1
+    },
+    "T5-PGK-9b15080de0c3a5d3c987": {
+      "document_id": "ITU-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:2",
+      "page": 2
+    },
+    "T5-PGK-9ea884db6b268b2fbba9": {
+      "document_id": "ABB-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:3",
+      "page": 3
+    },
+    "T5-PGK-a0cc3028468ee55ea80a": {
+      "document_id": "WIPO-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:2",
+      "page": 2
+    },
+    "T5-PGK-a1c71bbf2e86757cb3dd": {
+      "document_id": "Courier-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:5",
+      "page": 5
+    },
+    "T5-PGK-a2a39c2a01ce6b7128da": {
+      "document_id": "Courier-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:3",
+      "page": 3
+    },
+    "T5-PGK-a98e06bf29927f009480": {
+      "document_id": "ABB-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:7",
+      "page": 7
+    },
+    "T5-PGK-afddff543cfab6a61a49": {
+      "document_id": "Courier-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:4",
+      "page": 4
+    },
+    "T5-PGK-b2102c7872e708daadca": {
+      "document_id": "bull-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:3",
+      "page": 3
+    },
+    "T5-PGK-d0bcc92a2a3b550c86f5": {
+      "document_id": "ABB-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:6",
+      "page": 6
+    },
+    "T5-PGK-d2dfac724d40a44bfe76": {
+      "document_id": "ITU-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:3",
+      "page": 3
+    },
+    "T5-PGK-d59b3bf5b2c21fc458fe": {
+      "document_id": "HuaweiTech-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:2",
+      "page": 2
+    },
+    "T5-PGK-ded06f1d664c124cfb18": {
+      "document_id": "WIPO-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:4",
+      "page": 4
+    },
+    "T5-PGK-df509ea89771aa0337cf": {
+      "document_id": "ITU-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:5",
+      "page": 5
+    },
+    "T5-PGK-edd486a496dc7b8cabb5": {
+      "document_id": "WIPO-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:5",
+      "page": 5
+    },
+    "T5-PGK-efa6da703f48d919fbe2": {
+      "document_id": "ITU-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:7",
+      "page": 7
+    },
+    "T5-PGK-f05881d924b9fdd47505": {
+      "document_id": "bull-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:8",
+      "page": 8
+    },
+    "T5-PGK-f1b2600c670502639ee9": {
+      "document_id": "ITU-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:8",
+      "page": 8
+    },
+    "T5-PGK-f4d42aa2ac7c8f47aa98": {
+      "document_id": "HuaweiTech-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:3",
+      "page": 3
+    },
+    "T5-PGK-f65c0ee4a06fed737fe0": {
+      "document_id": "WIPO-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:3",
+      "page": 3
+    },
+    "T5-PGK-fbe00523f0ef8d50b2a7": {
+      "document_id": "CERNCourier-en",
+      "family": "page_kind",
+      "item_id": "page-kind:4",
+      "page": 4
+    },
+    "T5-PGK-fbf008e97b219d8f6546": {
+      "document_id": "ITU-zh",
+      "family": "page_kind",
+      "item_id": "page-kind:4",
+      "page": 4
+    },
+    "T5-ROL-0030195622609cefb1e7": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p1#0",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-0054d6a43fedc49e3b4d": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p2#16",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-00b99260057464eaa0c6": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#18",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-00e1fa320505001858d7": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#70",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-01867db02573f0d5e571": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#30",
+      "page": 3,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-028ab96ae572dbf2e772": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p1#18",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-02eb307fa34f311f4aa7": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#9",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-02eb4aa7a00599f8074c": {
+      "document_id": "WIPO-zh",
+      "family": "element_role",
+      "item_id": "p2#3",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-02f4822021a4f52dc61c": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p8#8",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T5-ROL-042f63a099209498816b": {
+      "document_id": "WIPO-zh",
+      "family": "element_role",
+      "item_id": "p1#0",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-048ca8428c26fbc66162": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p7#4",
+      "page": 7,
+      "predicted_role": "body"
+    },
+    "T5-ROL-06beebf6a0b651848d45": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p1#0",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-07268f9af0df7784d1e6": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#12",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-094ed79c3d2e45f4a462": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#13",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-0ae6899ad473405f4e35": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#5",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-0b8688dfe0eeba68ac2a": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p3#1",
+      "page": 3,
+      "predicted_role": "title"
+    },
+    "T5-ROL-0c245a472c48948282dc": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p2#2",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-0dc8b5fc102cdf6d8493": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p2#21",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-0e126d5aaeb9ba81f9dc": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#16",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-0e4e81cefc9b94ce6fad": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p3#6",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-0e7b6164f31c2bf66cf6": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p6#7",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T5-ROL-0f528864b4b77eff0a88": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p2#14",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-0fcbb10f437bb27e1465": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#8",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-108aff958b57327f2b46": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p8#6",
+      "page": 8,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-10ec312b687fab3c7a44": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p3#2",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-1115483a90c46a95aa8a": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p1#15",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-11e7628877bc81d0169b": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p3#11",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-1206a6836336d438c428": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p8#3",
+      "page": 8,
+      "predicted_role": "byline"
+    },
+    "T5-ROL-12137dcde1e974c7d61e": {
+      "document_id": "WIPO-zh",
+      "family": "element_role",
+      "item_id": "p2#6",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-121f163f2dcf62d4469e": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p5#38",
+      "page": 5,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-13a5947ef9fd58e4a9a7": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#28",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-141da99417c6f3e7754a": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p6#4",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T5-ROL-14b4cc9d69a5097fc4a0": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p4#1",
+      "page": 4,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-14ba998a851c6f992c22": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#33",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-15b5a13009ddce531a8d": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p1#0",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-15c0d3a3e75f615699d1": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p1#1",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-16817d8874124623dd69": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p7#11",
+      "page": 7,
+      "predicted_role": "title"
+    },
+    "T5-ROL-182c8c7a9c56c0976987": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p3#38",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-18400073104f5154530a": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#17",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-19993ad60cbadedafab7": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p7#1",
+      "page": 7,
+      "predicted_role": "body"
+    },
+    "T5-ROL-1a198c0668ab127bdc95": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p2#3",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-1abe04779c027e6167c7": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p6#3",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T5-ROL-1b1a2ebef5bd6ac4e3f9": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p1#19",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-1e43ac32f352fee189a5": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#20",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-1eb80c580f854d7f2a2b": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p4#9",
+      "page": 4,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-1f4e3976390d43450285": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p1#21",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-20615856165a940dd853": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p6#16",
+      "page": 6,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-210bcc0d37edfb91653d": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p3#4",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-217039eb9ebc097b161a": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p5#6",
+      "page": 5,
+      "predicted_role": "title"
+    },
+    "T5-ROL-21b89540ef9961ab68b5": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p2#5",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-221c6c35d12af44cc8a6": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p9#4",
+      "page": 9,
+      "predicted_role": "title"
+    },
+    "T5-ROL-234595fc3aa45352977d": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p4#14",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-23b6aad932013602f2d4": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p3#31",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-2429b9cf4d80ee5e3b5a": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p4#6",
+      "page": 4,
+      "predicted_role": "title"
+    },
+    "T5-ROL-24b95cf5865b64036470": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p3#18",
+      "page": 3,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-25c5ebabf3be370c7298": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p2#4",
+      "page": 2,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-25c6e6a7ec1508c9ef96": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p1#10",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-2612906cd68c809c2671": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p2#61",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-2657b94b4f844cfa0943": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p4#13",
+      "page": 4,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-2672541ccb12889ba306": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p5#2",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-26966aef567d5b79c6ff": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p8#8",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T5-ROL-26d8c52e93d8498e2844": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#13",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-28c7d0a34cd91502504d": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p2#6",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-2905ccacee8523700e0a": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p3#13",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-29bc71fdc7fed9920b6b": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#21",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-2a4411b056976d774c40": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p2#20",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-2a48e738ee36e752a278": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p8#6",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T5-ROL-2a5358c3a09c2bf0bdac": {
+      "document_id": "WIPO-zh",
+      "family": "element_role",
+      "item_id": "p3#5",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-2a837a6fff14516c1262": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p6#8",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T5-ROL-2aa83a4a40f442f71e2d": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#27",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-2ae5100e334f5700b3c9": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p3#18",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-2b0369c7395a1b4d6686": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p1#28",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-2b0ba64eec9e2ae390bc": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p2#9",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-2b20e46113b1852497d1": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p7#26",
+      "page": 7,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-2b79fb66bb0885e33f1c": {
+      "document_id": "WIPO-zh",
+      "family": "element_role",
+      "item_id": "p6#6",
+      "page": 6,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-2b7c709b87395439c904": {
+      "document_id": "WIPO-zh",
+      "family": "element_role",
+      "item_id": "p5#5",
+      "page": 5,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-2be1a08f25af95298fc9": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p5#6",
+      "page": 5,
+      "predicted_role": "title"
+    },
+    "T5-ROL-2c05df1614979080332a": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#54",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-2c27ed17f58a15676d36": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p6#6",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T5-ROL-2c568888080c51bc700f": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#12",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-2c6a9f1b463a8d2a7dc4": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p2#6",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-2c8420001270e0283e5e": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#2",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-2c8a1132fa98485a5836": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p1#14",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-2d816857b2cf7dfbe458": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p1#14",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-2d87d9fede8dafe92693": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p3#19",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-2e36a292e049dd4be3a8": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p8#7",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T5-ROL-2e557921e6bdce40d341": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#20",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-2ea545685a33fa3e0e2f": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p8#1",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T5-ROL-2eb6c1aee004153e96e8": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p9#10",
+      "page": 9,
+      "predicted_role": "body"
+    },
+    "T5-ROL-2fa82363425ac525ebc4": {
+      "document_id": "WIPO-zh",
+      "family": "element_role",
+      "item_id": "p2#4",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-3168c319bf2adc40f148": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#67",
+      "page": 2,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-326c698d5ff521728ba4": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#4",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-329c1ceff54b8622b37c": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p3#12",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-3413b8b1e0f5a95a348c": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p5#12",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-342188a2c23438f457b6": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#19",
+      "page": 3,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-34260bae7b35ad8a2e09": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p2#10",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-3492ceb668e3ead9ddb4": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p4#40",
+      "page": 4,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-35221deefea4282a17f7": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p1#17",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-35542c6950b878094e2e": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p6#12",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T5-ROL-35b204824cae19e66197": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p7#3",
+      "page": 7,
+      "predicted_role": "body"
+    },
+    "T5-ROL-36ccedb225616124b820": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p1#16",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-376ae2ed2835cc92911d": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#7",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-378d6d441fd8d125ec76": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p3#3",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-382a28f71cb3dc7c9562": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p1#12",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-383d5be5c346e0688275": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p9#20",
+      "page": 9,
+      "predicted_role": "body"
+    },
+    "T5-ROL-3861cf647255dae8eca6": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p1#11",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-388185404343f6427190": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p3#21",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-38ae1010b7fac68a9627": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#34",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-3a317417c1238875ff78": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#47",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-3b673188ca24c1f82f62": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p4#34",
+      "page": 4,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-3c25bb2a42c38cd4abdb": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p8#7",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T5-ROL-3c6b860ba7a4a68ae30d": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#12",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-3c95230d735a2560ae83": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p5#11",
+      "page": 5,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-3d681f67834ad0e79069": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p3#11",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-3da1857d326aee00ef4a": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p5#8",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-3dc52b312e38c615de74": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p2#5",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-3dd2ae3b6c27a5fb266e": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#16",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-3f3d9b5deb4348729a36": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p4#2",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-3fc67fa564386fa7c845": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#39",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-4033a0c8a31d013ce453": {
+      "document_id": "WIPO-zh",
+      "family": "element_role",
+      "item_id": "p2#7",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-40560d9913b6ec4c3ccb": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#13",
+      "page": 4,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-411212edc56b34064651": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#11",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-41a24e86e34acee83191": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#26",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-42914adc7afcffa4da09": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p5#14",
+      "page": 5,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-42a4271c2ed6aa64cd66": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p5#43",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-42a7e70f1d8d3d28d35a": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p8#14",
+      "page": 8,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-42c8c264de937ad38ead": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#31",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-43080d58104148899959": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p1#13",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-43bbbd2825e25f500962": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#11",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-43ca8158cef048681202": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p7#17",
+      "page": 7,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-4446f259abc4889b6a68": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p6#10",
+      "page": 6,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-445ae1af5da19f7dffe9": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p3#8",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-458bc9e74e2b40cf22c7": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p2#3",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-45bcf19eedeed780b305": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p1#6",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-46c071ae0b560d1baf57": {
+      "document_id": "WIPO-zh",
+      "family": "element_role",
+      "item_id": "p5#6",
+      "page": 5,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-477c8491d2a1e33a8ce7": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#15",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-4795422cb8df4a6e5820": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p4#1",
+      "page": 4,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-47c0f609bf0e06d31206": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p3#23",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-4845e503983956e2a302": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p1#0",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-48825e463f3838610303": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p5#1",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-48ac827d939a3600db8a": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p1#26",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-48e03d0fb2708a566926": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p1#14",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-492b5ee8bf32b659fbd8": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p6#7",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T5-ROL-4a1688c7273bb11b06e4": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#9",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-4a54cef4269ad7484f09": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p4#6",
+      "page": 4,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-4b69b4d443dc98164ef1": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p1#12",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-4c2e6d39d43039023d11": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p2#24",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-4cf26d71440448234482": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p1#4",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-4d1482fc17754b13d056": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#8",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-4d50fa2d03336ff03f6e": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p7#4",
+      "page": 7,
+      "predicted_role": "body"
+    },
+    "T5-ROL-4e0165cd18cd3688fb87": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#23",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-4e8902e5acff674a989b": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p9#10",
+      "page": 9,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-4ea1d229fbe1745b4f8c": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p4#37",
+      "page": 4,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-4ec4cbb97f05fc34602c": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p1#18",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-4f98270c9dcbc223d624": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p8#4",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T5-ROL-4faf25d5bf4256ff2bcd": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p3#30",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-507f9dc1096d0cb766ac": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#11",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-50944aff1284cafbe153": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p2#2",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-50d70f6754cf9e8bc3f3": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p2#6",
+      "page": 2,
+      "predicted_role": "byline"
+    },
+    "T5-ROL-51b6eaf6c081699080cd": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p3#1",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-52040f0bfe4d08a8f83f": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p2#1",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-5230031f8308c5126bf9": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p5#5",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-52c4f4d581c84a851306": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#13",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-540d9ffb14c3de55a353": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p2#10",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-54437e9a2c6b8ca8b2b2": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p1#1",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-54add992effc673386c5": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p3#0",
+      "page": 3,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-54b20524cff0a40b7ec6": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p7#4",
+      "page": 7,
+      "predicted_role": "body"
+    },
+    "T5-ROL-54b270797a503ad75c22": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p8#9",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T5-ROL-559d0955309c0d5dbb5b": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p8#3",
+      "page": 8,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-56fd6b7aed7eff3b0cb0": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p3#5",
+      "page": 3,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-57723aa19d249bc56fa3": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p1#18",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-57b9e774f83d56f47bb4": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p6#37",
+      "page": 6,
+      "predicted_role": "byline"
+    },
+    "T5-ROL-57d84cf6755cceb8888d": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p7#5",
+      "page": 7,
+      "predicted_role": "body"
+    },
+    "T5-ROL-58d965eb1036b15e6c76": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#11",
+      "page": 1,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-58fef3a4479fa38712eb": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p2#2",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-5955a3fbd990ae6fd9de": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#71",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-5988085a7defe37e5806": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p3#16",
+      "page": 3,
+      "predicted_role": "title"
+    },
+    "T5-ROL-5a1382d83d676eda67db": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p4#21",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-5a8cca32266280035692": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p7#14",
+      "page": 7,
+      "predicted_role": "body"
+    },
+    "T5-ROL-5b774714bd975b14a385": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p3#0",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-5c04f42c3bbb78ead0a0": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p5#6",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-5c19376d565f920e988f": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p6#11",
+      "page": 6,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-5d951fa2ac5049591511": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#10",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-5efdee149f2933dd62d9": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#11",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-5f3d4570f6436fc62c4e": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p1#5",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-5f599e38f7aa3346be5a": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#9",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-6071b5a394f4530fd983": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p1#1",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-60f8438c5827fa083f4c": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#16",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-61126a9df49ebb4b40be": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p1#9",
+      "page": 1,
+      "predicted_role": "byline"
+    },
+    "T5-ROL-61254c240eb32bdcc77b": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p1#15",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-61755f49b2b3f003c555": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p4#17",
+      "page": 4,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-617e66f3e015f1bac982": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p4#36",
+      "page": 4,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-622e1759a943166b880e": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p5#11",
+      "page": 5,
+      "predicted_role": "byline"
+    },
+    "T5-ROL-63558dc60595e7b37790": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p2#14",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-637ec59125eb6df823ce": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p4#3",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-63e9d1d3b9a8e75825a2": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p6#56",
+      "page": 6,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-641b9abe5c8e1345ec99": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#9",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-649a78e9f8bfa2ffdf72": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p5#3",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-65565f2dec20b5bd377e": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p8#8",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T5-ROL-6578a82a6104feb45ea2": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p1#13",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-6592c134297e6c8f3a01": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p6#1",
+      "page": 6,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-66031b66fe365ff9bd22": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p5#32",
+      "page": 5,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-67403c17198070c7313b": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p5#1",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-675e2a45d87fbb41ca51": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#13",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-67a27bca841da2072a32": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p6#10",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T5-ROL-688ff336460a07823a35": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#10",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-693d53d115416014df50": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p3#3",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-6a00ccddefd89b423bb2": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#18",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-6b0fa3b1e52043c054c6": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p5#33",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-6d126bd54149bb11df77": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p7#13",
+      "page": 7,
+      "predicted_role": "title"
+    },
+    "T5-ROL-6d5c95ddf8ac80160e5f": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p5#25",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-6da2e2551c14c4f4553d": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p4#6",
+      "page": 4,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-6da78f8fbd180d7bbf2e": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p4#0",
+      "page": 4,
+      "predicted_role": "title"
+    },
+    "T5-ROL-6daa26d2c5587bafd0e2": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p2#11",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-6f44dcdcd53674729342": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p8#2",
+      "page": 8,
+      "predicted_role": "title"
+    },
+    "T5-ROL-6f7ec9d1c8ee91b0d40a": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p3#1",
+      "page": 3,
+      "predicted_role": "title"
+    },
+    "T5-ROL-704217556a35db6daeb1": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#7",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-7069da636c999636b38c": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#24",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-710ec1d5028ccb814a64": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p4#12",
+      "page": 4,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-71d9d022955d01849dcd": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p6#5",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T5-ROL-7225c3f04c91584a3029": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#16",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-7291fc88492d2268de78": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p1#15",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-72a2852be4a861d61df3": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p6#11",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T5-ROL-72dd1150a8cc4382030d": {
+      "document_id": "WIPO-zh",
+      "family": "element_role",
+      "item_id": "p2#8",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-72f6445707f48aca70cb": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p1#8",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-736829715daa6f8b48e0": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p2#5",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-7409606ad4f96d4f0e5a": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p2#19",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-7426645efa03dac825f0": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p3#3",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-746ba3fa06aae9c8234d": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#36",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-75de281851571d0869d4": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#21",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-767b9501f438b19b8bd9": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p4#8",
+      "page": 4,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-76962884d14c73770450": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p1#20",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-76dbe2c9d8f470fafafa": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p3#35",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-771db43d7be965af49da": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p8#12",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T5-ROL-7738e78747eeb4ea074b": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#22",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-77aff664dd82935822cc": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#65",
+      "page": 2,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-77c07c84ca6475abf7a2": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p3#28",
+      "page": 3,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-79b8003a67ed5140b7d5": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p3#34",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-7b61cd22b4895a077ef0": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#2",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-7bd26a72e65d55272e59": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p4#18",
+      "page": 4,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-7c72f9fc3701a8111838": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#19",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-7ccc78efab95ab54c132": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p2#17",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-7d3862e4381ae293d004": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p2#26",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-7e30a2f73048befb7605": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p5#8",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-7eb3d5d5e3685f50c06f": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#2",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-800ddae7647d493cf3f7": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p3#16",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-802b07c3ae016a0a0e13": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p7#9",
+      "page": 7,
+      "predicted_role": "body"
+    },
+    "T5-ROL-80517072ceb8483d0fad": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p7#1",
+      "page": 7,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-818d375bb11f4987fdf3": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#6",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-83ab4d0ee2d31a3d08ae": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p3#25",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-848d4dd3105006806361": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p1#11",
+      "page": 1,
+      "predicted_role": "title"
+    },
+    "T5-ROL-84cda91f6dcdd8c93d57": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p1#0",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-84f57033f7bb7bcf262b": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p6#9",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T5-ROL-8559bb7f1cfafee83f10": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#21",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-8694ae9a5bdd8df9bcef": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#17",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-879d298fcc0e9d2dc693": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p5#4",
+      "page": 5,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-8866b70c77d9573842c0": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#10",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-88e88d27332b3cceef68": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#56",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-8912e2eb056b48e9d447": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#17",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-893e2de15efaf7a83591": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p1#19",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-89cdb40267993d6b6112": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p9#18",
+      "page": 9,
+      "predicted_role": "body"
+    },
+    "T5-ROL-8a99fb4645eb5cb12b7b": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#46",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-8b5259c65306b6207211": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#3",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-8b61ccd0bc2942b77a4b": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p4#12",
+      "page": 4,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-8bae2f856d832e74aca8": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#12",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-8bdb756b3822993571f6": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p3#17",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-8c9ffe2ed316f9605b6d": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p7#12",
+      "page": 7,
+      "predicted_role": "body"
+    },
+    "T5-ROL-8dcdc046d7ee320a8a3c": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#55",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-8ec28fc24c3487f8b9bd": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p1#5",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-8f19a30e6ec32cf6b138": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p1#2",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-906a5ad39498053d79c9": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p5#5",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-90cf3e591113bdc2e549": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p2#17",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-91518b77203807eb408c": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p2#7",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-91bf20af2040a267b26c": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p2#1",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-920a5a1d796e7fe47c44": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p2#0",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-92932ea83e99e2ec659d": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p3#40",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-930c5ba60f2185713a72": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p6#12",
+      "page": 6,
+      "predicted_role": "title"
+    },
+    "T5-ROL-93a449583c7f7910e88a": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p1#11",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-946850c90e7e75de285d": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#3",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-94c2ac195d16875c05e1": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p3#8",
+      "page": 3,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-950077e91590d0cb4380": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p3#10",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-955f2158e0307df6e6d0": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#5",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-95844f524e75e96584d2": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p5#4",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-970ad3de605f7de00da9": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p7#2",
+      "page": 7,
+      "predicted_role": "body"
+    },
+    "T5-ROL-973f2ba90d00243c6f8b": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#9",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-9765c8ef946968b189c9": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p1#2",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-982a43bc12b9ccd1aa99": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p4#2",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-9831ed9955fb5ffb9a2f": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p4#21",
+      "page": 4,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-9840ac08120470f3d18c": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p5#28",
+      "page": 5,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-986f398134b75720b881": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p1#30",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-98e773d997938f675b05": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#26",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-98f127f9303d1d53f88c": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p8#3",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T5-ROL-996e1b8227400e5c98a5": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p2#18",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-99c2d427f316441f18e0": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p5#3",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-9a539b9026b47f1c0778": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p2#5",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-9a8cf9c26eed01358a52": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p1#16",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-9c1e507f379246ab72d7": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p2#13",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-9d477bbbcd139fd0c055": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#18",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-9d4f061338974fb1af38": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p8#12",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T5-ROL-9d76e00c97cec4dfca7a": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#15",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-9d8e35d476239cc266b6": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#69",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-9df0f0e17ad4b77effcf": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p2#11",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-9f0274b339febce452d0": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#22",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-9f8d1f700b3c527b360c": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p9#11",
+      "page": 9,
+      "predicted_role": "body"
+    },
+    "T5-ROL-9fd9193aba62f906fe77": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p2#7",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-a05f15a70832e2cf162f": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#45",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-a09453db599e3c65b8cc": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p7#8",
+      "page": 7,
+      "predicted_role": "body"
+    },
+    "T5-ROL-a1b6b824d989c29c47d4": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p2#8",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-a2134b6ebd15e609b413": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p4#16",
+      "page": 4,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-a22fe48507bfb3598e36": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p8#7",
+      "page": 8,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-a2d113ebf15cbb778c56": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p4#20",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-a33f44821083a53d1751": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#1",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-a35e4f86b0b9f2514666": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p4#7",
+      "page": 4,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-a4f14b78ad5e0e8f8bc3": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p2#66",
+      "page": 2,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-a5102d2aa5309fed331f": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#10",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-a52f529ebc2ba8ecfd7b": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p8#9",
+      "page": 8,
+      "predicted_role": "title"
+    },
+    "T5-ROL-a5c15f9cde030ad7095d": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#13",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-a6cbdac3be16d8e5c2bc": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#0",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-a755023ceb2b074ebe9e": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#23",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-a756ee75aaa272b0b477": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p7#8",
+      "page": 7,
+      "predicted_role": "body"
+    },
+    "T5-ROL-a77c9ac810f500785e10": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p5#34",
+      "page": 5,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-a8fede2e3a55adda93fd": {
+      "document_id": "WIPO-zh",
+      "family": "element_role",
+      "item_id": "p3#8",
+      "page": 3,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-a956f5e2e6e5411ec0a1": {
+      "document_id": "WIPO-zh",
+      "family": "element_role",
+      "item_id": "p1#3",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-aa57b0ac9bc93f8053af": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p9#7",
+      "page": 9,
+      "predicted_role": "body"
+    },
+    "T5-ROL-ac529411266bc6436840": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p1#17",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-ad3bc806981707d2c9e3": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p1#10",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-add0d409a04291309429": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p6#36",
+      "page": 6,
+      "predicted_role": "title"
+    },
+    "T5-ROL-ae1cd00cecda7275e710": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p3#42",
+      "page": 3,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-af8fde9c35be1be4bf44": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p5#17",
+      "page": 5,
+      "predicted_role": "title"
+    },
+    "T5-ROL-af9968128d770e8a6768": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p8#1",
+      "page": 8,
+      "predicted_role": "title"
+    },
+    "T5-ROL-b0ed9db3ea94f8913a50": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p4#11",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-b1270bab49a8bda71c62": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p1#2",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-b47be0c2492f0f4c4bda": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p6#3",
+      "page": 6,
+      "predicted_role": "byline"
+    },
+    "T5-ROL-b546c3db95a67ff37f21": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p8#4",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T5-ROL-b563db4f64a055c5e59c": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#0",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-b5a014497b2c4dfe52cb": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#33",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-b5ab60b1bc78c71acb41": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p9#5",
+      "page": 9,
+      "predicted_role": "body"
+    },
+    "T5-ROL-b610bec91cd5613c9126": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p1#9",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-b718b5adf78fa54b79bc": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p2#15",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-b7249f7b3e3ba2dd77ed": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p2#4",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-b7403fa6beb0108ebb36": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#7",
+      "page": 3,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-b8e81e09cf67189ee07e": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#6",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-ba3258b6bd628ddebccf": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p2#7",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-bc03c6a558d437a9106a": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p4#2",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-bc085f444b7198840f81": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#17",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-bc448fd66618c82561df": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p2#16",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-bd01f4da6c82d32b0c12": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p5#27",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-bd0f749680e33620d18b": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p1#1",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-bd4d9661b8133a1b72a3": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#37",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-bd6e175a1a8f2a53c79e": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#0",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-beb579b2b4f517042626": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#12",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-bf731d25dcda27051034": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p2#6",
+      "page": 2,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-bfe9ab0f41b6220811d6": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p1#12",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-c0aba7dee5a8836ed587": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#18",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-c0f71d0d6e7d5707f90e": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p6#39",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T5-ROL-c0f9554183a25a6a228b": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p2#4",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-c114cf0d9390766ff1db": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p8#8",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T5-ROL-c1219dce19e8ff7ffc81": {
+      "document_id": "WIPO-zh",
+      "family": "element_role",
+      "item_id": "p6#1",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T5-ROL-c22ce3c0f3410c8f87c9": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#15",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-c299732abdd1b72c0fb2": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p5#3",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-c311c05a342599e9e123": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#10",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-c3643fc90fcb573c5d96": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p6#13",
+      "page": 6,
+      "predicted_role": "byline"
+    },
+    "T5-ROL-c39c3cf906a896ba691f": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p6#2",
+      "page": 6,
+      "predicted_role": "title"
+    },
+    "T5-ROL-c3ef5f5cac2ffa5386e8": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p1#4",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-c40f92779d722d542074": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p1#24",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-c41527ac248b9d11bf37": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p2#6",
+      "page": 2,
+      "predicted_role": "byline"
+    },
+    "T5-ROL-c46463dc3bb234f0e993": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p3#24",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-c503edf3e36602c84d81": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p1#13",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-c655d294e21a6a864bf8": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p3#36",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-c6a5a0d8a74776ddb90f": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p5#7",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-c7984b32902c26bcb773": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p1#1",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-c7eab59a2d5c59d038ae": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p1#1",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-c86169e9bda0202cb95d": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p8#14",
+      "page": 8,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-c8a8213880142e7bd1d2": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p2#23",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-c930831602a9173eb1a1": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p2#12",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-c95498e9323fa07866bc": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#19",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-c9a080f640aaba97ad8d": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p2#15",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-cd61e52dadb8836d2e68": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p2#4",
+      "page": 2,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-cde0f6a68338689f5c58": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p9#17",
+      "page": 9,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-cf8150d2d784a3352625": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p7#15",
+      "page": 7,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-cfe31d055ebe70bfacd7": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p4#17",
+      "page": 4,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-d000ac5d25d3756bc03b": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#4",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-d061ca82bc7e4107c716": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p8#10",
+      "page": 8,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-d14f59e4edd2c0a63a7e": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p1#5",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-d418d33edb6ae58dc9de": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p9#15",
+      "page": 9,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-d45f3cd7d87279ed5b93": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p1#6",
+      "page": 1,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-d4b2632f84bd4157b516": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p5#7",
+      "page": 5,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-d5264348d988a3394e6c": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p6#10",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T5-ROL-d5700765607b05e5624d": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p3#7",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-d621cbf1804b926f29e5": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p3#20",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-d64c4b43afc309db2379": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p6#3",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T5-ROL-d73e7f18ea3ebebff72c": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p9#4",
+      "page": 9,
+      "predicted_role": "body"
+    },
+    "T5-ROL-d7b100a53fd263374305": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p8#7",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T5-ROL-d84ae228b2a9c9ed1c7c": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p1#17",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-d86c8d639c9dd4822875": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p3#13",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-d86d2456ceac8e5b5063": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p2#0",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-d8e5bc58c11a3a488d61": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p2#13",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-d929bc60351f9ebdf53e": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p8#13",
+      "page": 8,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-d9bee5f02400887ee430": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#1",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-db0eb25da331d05b9f5e": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#0",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-dc6426a5ac552b5b1bc4": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#23",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-dc967a0b7fb2bbfa3983": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p5#29",
+      "page": 5,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-dca58e4870a4178ea8bb": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#1",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-dd46b4ecb5b2cfcb5d5e": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p3#1",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-de1cff1930c30c96c460": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p8#9",
+      "page": 8,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-de2cd6ee7445edc998da": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#33",
+      "page": 3,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-df661c3b2d7860a25e1f": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p2#39",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-dfefbcfe54a150924b33": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#14",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-e0160568cb4b8384e31b": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p5#4",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-e0e54877dd6f19763586": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p2#3",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-e187e9a9b0d3b82a0c15": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p8#11",
+      "page": 8,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-e18edf0d3bb7aa2ae8ee": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p6#3",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T5-ROL-e1f6149a515f0a700f44": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p6#10",
+      "page": 6,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-e249cba9382d848d5d5a": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#19",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-e27de9de3688e46447af": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#12",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-e424b29a7c5afa00e956": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p9#0",
+      "page": 9,
+      "predicted_role": "body"
+    },
+    "T5-ROL-e4a03c82e914cc2cd09b": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p2#3",
+      "page": 2,
+      "predicted_role": "title"
+    },
+    "T5-ROL-e4c2b53a8b6fcb3917c7": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p2#3",
+      "page": 2,
+      "predicted_role": "title"
+    },
+    "T5-ROL-e4cbdb23a4afafa3d722": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p2#4",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-e594bf319a6bdd6984b8": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p2#25",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-e6f93fbd8bbbf7ea5cbe": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p2#11",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-e713119f1e369dfb0ed0": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p1#2",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-e79d179b637e65f3287e": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p6#5",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T5-ROL-e7c30630aaa1cff1f39b": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p1#31",
+      "page": 1,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-e7cb66d2f2c40442bada": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p8#1",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T5-ROL-e81abadf0fa7b8e5166c": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p5#8",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-e82018aa07de9be4e5d7": {
+      "document_id": "WIPO-zh",
+      "family": "element_role",
+      "item_id": "p2#1",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-e84943d12c4114ccefae": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p8#0",
+      "page": 8,
+      "predicted_role": "body"
+    },
+    "T5-ROL-e8b5bdd780079ec07d73": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p1#9",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-e9399966ba59bcd84157": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p1#16",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-e9e2ca147ebd9cd4bad3": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p2#0",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-ea196acc8afc54fcdfbc": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#2",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-ebb5a69ed460bcd48abc": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#20",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-ec55ad2a9cc7d0bceb37": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p3#7",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-ed165be5e5ce7216fe74": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p2#1",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-ed46ca0aba7832a52a3b": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p6#8",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T5-ROL-edf0aa61eca79ab984e6": {
+      "document_id": "HuaweiTech-zh",
+      "family": "element_role",
+      "item_id": "p6#8",
+      "page": 6,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-ef0fa5f2b7409770fc88": {
+      "document_id": "WIPO-zh",
+      "family": "element_role",
+      "item_id": "p2#9",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-ef75c9cfe41a43be7d82": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p7#5",
+      "page": 7,
+      "predicted_role": "body"
+    },
+    "T5-ROL-efcc52b416f38ea895bb": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#35",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-efef5d9af9f6075e7497": {
+      "document_id": "WIPO-zh",
+      "family": "element_role",
+      "item_id": "p2#5",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-f0a37287ba6371c22261": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p4#10",
+      "page": 4,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-f0b17e2a2c1388586c1d": {
+      "document_id": "Courier-zh",
+      "family": "element_role",
+      "item_id": "p4#7",
+      "page": 4,
+      "predicted_role": "body"
+    },
+    "T5-ROL-f12b1d9a6ad0ff3662bc": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p2#1",
+      "page": 2,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-f18d7b90993cf601b0c7": {
+      "document_id": "ABB-zh",
+      "family": "element_role",
+      "item_id": "p3#14",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-f19ae55386a894c54bf6": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p3#4",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-f25937c53b52586bd929": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p3#11",
+      "page": 3,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-f2ccd48b62a5b19c956c": {
+      "document_id": "fd-zh",
+      "family": "element_role",
+      "item_id": "p5#7",
+      "page": 5,
+      "predicted_role": "body"
+    },
+    "T5-ROL-f2f5b7df404aeaf45216": {
+      "document_id": "FD-en-v2",
+      "family": "element_role",
+      "item_id": "p9#12",
+      "page": 9,
+      "predicted_role": "title"
+    },
+    "T5-ROL-f42ccdf35fa2755f1d1f": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p1#3",
+      "page": 1,
+      "predicted_role": "other_display"
+    },
+    "T5-ROL-f488fe04a46346341e4e": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p7#10",
+      "page": 7,
+      "predicted_role": "body"
+    },
+    "T5-ROL-f564edf3eb0aeeb806d9": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "element_role",
+      "item_id": "p9#10",
+      "page": 9,
+      "predicted_role": "title"
+    },
+    "T5-ROL-f5dee378a635917041ef": {
+      "document_id": "WIPO-zh",
+      "family": "element_role",
+      "item_id": "p2#2",
+      "page": 2,
+      "predicted_role": "body"
+    },
+    "T5-ROL-f6b92e1d72bc23c30b6d": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p6#15",
+      "page": 6,
+      "predicted_role": "body"
+    },
+    "T5-ROL-f8d61eb30f82ac2c6bac": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#15",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-f9a4106b5dc55827264c": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p1#1",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-ROL-f9e0f4fd9c9b7c7bdff7": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p7#15",
+      "page": 7,
+      "predicted_role": "byline"
+    },
+    "T5-ROL-fa0ea124fdf913e7f91a": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#10",
+      "page": 2,
+      "predicted_role": "pull_quote"
+    },
+    "T5-ROL-fa115b435ea9f31d6fae": {
+      "document_id": "WIPO-zh",
+      "family": "element_role",
+      "item_id": "p1#2",
+      "page": 1,
+      "predicted_role": "title"
+    },
+    "T5-ROL-fa279b7f072ce1251b9f": {
+      "document_id": "ITU-zh",
+      "family": "element_role",
+      "item_id": "p6#0",
+      "page": 6,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-fad60c315203dd78b91f": {
+      "document_id": "bull-zh",
+      "family": "element_role",
+      "item_id": "p9#6",
+      "page": 9,
+      "predicted_role": "body"
+    },
+    "T5-ROL-fc7be77c17ccc13288b8": {
+      "document_id": "Vogue-en",
+      "family": "element_role",
+      "item_id": "p3#14",
+      "page": 3,
+      "predicted_role": "body"
+    },
+    "T5-ROL-fc9125b64f88577b5ec1": {
+      "document_id": "CERNCourier-en",
+      "family": "element_role",
+      "item_id": "p2#68",
+      "page": 2,
+      "predicted_role": "caption"
+    },
+    "T5-ROL-fdebf61f12b47cc3838b": {
+      "document_id": "Courier-en",
+      "family": "element_role",
+      "item_id": "p1#14",
+      "page": 1,
+      "predicted_role": "body"
+    },
+    "T5-RPR-00c51d39558d8f91cfe7": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p3:p3#5",
+      "item_id": "untranslated_residue:p3:p3#5",
+      "page": 3
+    },
+    "T5-RPR-0d8c56566dc54bfddcfd": {
+      "document_id": "bull-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#27",
+      "item_id": "untranslated_residue:p4:p4#27",
+      "page": 4
+    },
+    "T5-RPR-0dce1e19af2ba6a22833": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p5:p5#19",
+      "item_id": "untranslated_residue:p5:p5#19",
+      "page": 5
+    },
+    "T5-RPR-0fe5837fb933449113d3": {
+      "document_id": "Vogue-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p1:p1#0",
+      "item_id": "untranslated_residue:p1:p1#0",
+      "page": 1
+    },
+    "T5-RPR-102ecdf69b1b009d70c4": {
+      "document_id": "HuaweiTech-zh",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p6:p6#18+p6#19+p6#20+p6#21+p6#22+p6#23+p6#24+p6#25+p6#26+p6#27",
+      "item_id": "fragment_cluster:p6:p6#18+p6#19+p6#20+p6#21+p6#22+p6#23+p6#24+p6#25+p6#26+p6#27",
+      "page": 6
+    },
+    "T5-RPR-11b9890ce7eaf3fedb1c": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p3:p3#44",
+      "item_id": "untranslated_residue:p3:p3#44",
+      "page": 3
+    },
+    "T5-RPR-11cf1400bcef60852608": {
+      "document_id": "ABB-zh",
+      "family": "repair_residual",
+      "issue_id": "out_of_page:p6:p6#4",
+      "item_id": "out_of_page:p6:p6#4",
+      "page": 6
+    },
+    "T5-RPR-128d1f0b98cfb8b9f2f8": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p1:p1#6",
+      "item_id": "untranslated_residue:p1:p1#6",
+      "page": 1
+    },
+    "T5-RPR-15d1ec910ba2cb653ba5": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p3:p3#26+p3#27+p3#28",
+      "item_id": "fragment_cluster:p3:p3#26+p3#27+p3#28",
+      "page": 3
+    },
+    "T5-RPR-1bf408871ec8328f45db": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#44",
+      "item_id": "untranslated_residue:p4:p4#44",
+      "page": 4
+    },
+    "T5-RPR-1d28dbaf6232465468d3": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p2:p2#54+p2#55+p2#56",
+      "item_id": "fragment_cluster:p2:p2#54+p2#55+p2#56",
+      "page": 2
+    },
+    "T5-RPR-1ec67e019ec9325d7ded": {
+      "document_id": "Courier-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p6:p6#14",
+      "item_id": "untranslated_residue:p6:p6#14",
+      "page": 6
+    },
+    "T5-RPR-2027cf243d747f3b490b": {
+      "document_id": "WIPO-zh",
+      "family": "repair_residual",
+      "issue_id": "text_figure_overlap:p5:p5#1",
+      "item_id": "text_figure_overlap:p5:p5#1",
+      "page": 5
+    },
+    "T5-RPR-21184d01861742b2d68a": {
+      "document_id": "HuaweiTech-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p2:p2#0",
+      "item_id": "untranslated_residue:p2:p2#0",
+      "page": 2
+    },
+    "T5-RPR-2327df4460bf44c0634b": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#3",
+      "item_id": "untranslated_residue:p4:p4#3",
+      "page": 4
+    },
+    "T5-RPR-24ae2c1d0d731617edb6": {
+      "document_id": "Courier-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p5:p5#9",
+      "item_id": "untranslated_residue:p5:p5#9",
+      "page": 5
+    },
+    "T5-RPR-253cdd9c9e000f12e0ac": {
+      "document_id": "bull-zh",
+      "family": "repair_residual",
+      "issue_id": "text_figure_overlap:p4:p4#12",
+      "item_id": "text_figure_overlap:p4:p4#12",
+      "page": 4
+    },
+    "T5-RPR-25f68b071fc3e4915921": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p9:p9#9",
+      "item_id": "untranslated_residue:p9:p9#9",
+      "page": 9
+    },
+    "T5-RPR-26e06027c0df8d1109e2": {
+      "document_id": "HuaweiTech-zh",
+      "family": "repair_residual",
+      "issue_id": "text_figure_overlap:p4:p4#3",
+      "item_id": "text_figure_overlap:p4:p4#3",
+      "page": 4
+    },
+    "T5-RPR-28618a831c1e373f0031": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p5:p5#47+p5#48+p5#49",
+      "item_id": "fragment_cluster:p5:p5#47+p5#48+p5#49",
+      "page": 5
+    },
+    "T5-RPR-2874bf65130076a04fe5": {
+      "document_id": "bull-zh",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p2:p2#3+p2#4+p2#5",
+      "item_id": "fragment_cluster:p2:p2#3+p2#4+p2#5",
+      "page": 2
+    },
+    "T5-RPR-28bff31bd0f3e155568c": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p5:p5#3",
+      "item_id": "untranslated_residue:p5:p5#3",
+      "page": 5
+    },
+    "T5-RPR-28fcc48eb8040166f14b": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#30",
+      "item_id": "untranslated_residue:p4:p4#30",
+      "page": 4
+    },
+    "T5-RPR-2a8a496b4c2142b2579f": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "out_of_page:p5:p5#16",
+      "item_id": "out_of_page:p5:p5#16",
+      "page": 5
+    },
+    "T5-RPR-2b152e721d7693e008a6": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p2:p2#14",
+      "item_id": "untranslated_residue:p2:p2#14",
+      "page": 2
+    },
+    "T5-RPR-2c1cbeacb00bbc783399": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#4",
+      "item_id": "untranslated_residue:p4:p4#4",
+      "page": 4
+    },
+    "T5-RPR-2d7002efa68eafb6dec1": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p2:p2#9",
+      "item_id": "untranslated_residue:p2:p2#9",
+      "page": 2
+    },
+    "T5-RPR-2e558a57f3e245b0b225": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "text_figure_overlap:p7:p7#9",
+      "item_id": "text_figure_overlap:p7:p7#9",
+      "page": 7
+    },
+    "T5-RPR-2e7dfe049a66f4278ca9": {
+      "document_id": "Vogue-en",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p3:VO GU E->VOGUE:p3:term_adoption:VO GU E->VOGUE:p3",
+      "item_id": "instruction_compliance:p3:VO GU E->VOGUE:p3:term_adoption:VO GU E->VOGUE:p3",
+      "page": 3
+    },
+    "T5-RPR-2eb4c3e90605a63b71f9": {
+      "document_id": "fd-zh",
+      "family": "repair_residual",
+      "issue_id": "chain_conservation:p3:p3#38+p3#40:WgYz9",
+      "item_id": "chain_conservation:p3:p3#38+p3#40:WgYz9",
+      "page": 3
+    },
+    "T5-RPR-2ebe4ddf2034818d02dd": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p5:p5#51+p5#52+p5#53",
+      "item_id": "fragment_cluster:p5:p5#51+p5#52+p5#53",
+      "page": 5
+    },
+    "T5-RPR-2f04a0ae8fb4bd4a6425": {
+      "document_id": "fd-zh",
+      "family": "repair_residual",
+      "issue_id": "chain_conservation:p3:p3#34+p3#35+p3#36+p3#6:FTcb4",
+      "item_id": "chain_conservation:p3:p3#34+p3#35+p3#36+p3#6:FTcb4",
+      "page": 3
+    },
+    "T5-RPR-3360f5fc27b237dbf6b5": {
+      "document_id": "fd-zh",
+      "family": "repair_residual",
+      "issue_id": "text_figure_overlap:p1:p1#0",
+      "item_id": "text_figure_overlap:p1:p1#0",
+      "page": 1
+    },
+    "T5-RPR-339bca3ec2e1e912ba6d": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p5:p5#43",
+      "item_id": "untranslated_residue:p5:p5#43",
+      "page": 5
+    },
+    "T5-RPR-350e2959e624461d74e2": {
+      "document_id": "fd-zh",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p3:安德鲁·梅森->Andrew Mason:p3:term_adoption:安德鲁·梅森->Andrew Mason:p3",
+      "item_id": "instruction_compliance:p3:安德鲁·梅森->Andrew Mason:p3:term_adoption:安德鲁·梅森->Andrew Mason:p3",
+      "page": 3
+    },
+    "T5-RPR-35f584b6954bd7a8888b": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p6:p6#4",
+      "item_id": "untranslated_residue:p6:p6#4",
+      "page": 6
+    },
+    "T5-RPR-38ae34779a008d7eb1b9": {
+      "document_id": "fd-zh",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p6:金融与发展->Finance & Development:p6:term_adoption:金融与发展->Finance & Development:p6",
+      "item_id": "instruction_compliance:p6:金融与发展->Finance & Development:p6:term_adoption:金融与发展->Finance & Development:p6",
+      "page": 6
+    },
+    "T5-RPR-3b280d72b9127ffd82e0": {
+      "document_id": "Courier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p3:p3#2",
+      "item_id": "untranslated_residue:p3:p3#2",
+      "page": 3
+    },
+    "T5-RPR-3c6ca0e26f692edbc143": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#38",
+      "item_id": "untranslated_residue:p4:p4#38",
+      "page": 4
+    },
+    "T5-RPR-3c7980c98e8d376323a0": {
+      "document_id": "Courier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p6:p6#15",
+      "item_id": "untranslated_residue:p6:p6#15",
+      "page": 6
+    },
+    "T5-RPR-3eacafeef6e255930a10": {
+      "document_id": "Courier-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p6:p6#15",
+      "item_id": "untranslated_residue:p6:p6#15",
+      "page": 6
+    },
+    "T5-RPR-417ddda5ad1625521ba7": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p2:p2#84",
+      "item_id": "untranslated_residue:p2:p2#84",
+      "page": 2
+    },
+    "T5-RPR-44bcfa7b99aea322d448": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p1:p1#16",
+      "item_id": "untranslated_residue:p1:p1#16",
+      "page": 1
+    },
+    "T5-RPR-45cdec45ef2f7a7de320": {
+      "document_id": "bull-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#22",
+      "item_id": "untranslated_residue:p4:p4#22",
+      "page": 4
+    },
+    "T5-RPR-46708f6418914775adb1": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p2:p2#3",
+      "item_id": "untranslated_residue:p2:p2#3",
+      "page": 2
+    },
+    "T5-RPR-4736015ebc8af49aba0c": {
+      "document_id": "bull-zh",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p6:国际原子能机构->International Atomic Energy Agency:p6:term_adoption:国际原子能机构->International Atomic Energy Agency:p6",
+      "item_id": "instruction_compliance:p6:国际原子能机构->International Atomic Energy Agency:p6:term_adoption:国际原子能机构->International Atomic Energy Agency:p6",
+      "page": 6
+    },
+    "T5-RPR-4806ae80365c9a5ee7c1": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p2:p2#7",
+      "item_id": "untranslated_residue:p2:p2#7",
+      "page": 2
+    },
+    "T5-RPR-4a2e361ccafa1f33ed93": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p7:p7#8",
+      "item_id": "untranslated_residue:p7:p7#8",
+      "page": 7
+    },
+    "T5-RPR-4c7fa653f906cbaf1f1a": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p5:p5#17",
+      "item_id": "untranslated_residue:p5:p5#17",
+      "page": 5
+    },
+    "T5-RPR-5648508c001b3c214265": {
+      "document_id": "fd-zh",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p2:p2#59+p2#60+p2#61",
+      "item_id": "fragment_cluster:p2:p2#59+p2#60+p2#61",
+      "page": 2
+    },
+    "T5-RPR-573b6e64049a142dc0a7": {
+      "document_id": "HuaweiTech-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p2:p2#1",
+      "item_id": "untranslated_residue:p2:p2#1",
+      "page": 2
+    },
+    "T5-RPR-58912bc089f382da4360": {
+      "document_id": "fd-zh",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p3:罗曼·杜瓦尔->Romain Duval:p3:term_adoption:罗曼·杜瓦尔->Romain Duval:p3",
+      "item_id": "instruction_compliance:p3:罗曼·杜瓦尔->Romain Duval:p3:term_adoption:罗曼·杜瓦尔->Romain Duval:p3",
+      "page": 3
+    },
+    "T5-RPR-58ab5648f3b472fbba84": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p5:p5#53",
+      "item_id": "untranslated_residue:p5:p5#53",
+      "page": 5
+    },
+    "T5-RPR-58b02fcc8a68aa79d979": {
+      "document_id": "ABB-zh",
+      "family": "repair_residual",
+      "issue_id": "text_figure_overlap:p4:p4#2",
+      "item_id": "text_figure_overlap:p4:p4#2",
+      "page": 4
+    },
+    "T5-RPR-5a893ca82735633d5860": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p2:p2#39",
+      "item_id": "untranslated_residue:p2:p2#39",
+      "page": 2
+    },
+    "T5-RPR-5bdbdb2ba035ed5d2718": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "out_of_page:p4:p4#3",
+      "item_id": "out_of_page:p4:p4#3",
+      "page": 4
+    },
+    "T5-RPR-5c48c52a495a01e08b16": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p2:p2#69+p2#70+p2#71",
+      "item_id": "fragment_cluster:p2:p2#69+p2#70+p2#71",
+      "page": 2
+    },
+    "T5-RPR-5fa539f3be0f6aaaefc5": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p2:p2#111",
+      "item_id": "untranslated_residue:p2:p2#111",
+      "page": 2
+    },
+    "T5-RPR-606e9793531e605fd6e0": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "out_of_page:p2:p2#8",
+      "item_id": "out_of_page:p2:p2#8",
+      "page": 2
+    },
+    "T5-RPR-649b9788e779235b4e8b": {
+      "document_id": "bull-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#25",
+      "item_id": "untranslated_residue:p4:p4#25",
+      "page": 4
+    },
+    "T5-RPR-64d7c00c666c34f7523f": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p6:马里奥•马尼维奇->Mario Maniewicz:p6:term_adoption:马里奥•马尼维奇->Mario Maniewicz:p6",
+      "item_id": "instruction_compliance:p6:马里奥•马尼维奇->Mario Maniewicz:p6:term_adoption:马里奥•马尼维奇->Mario Maniewicz:p6",
+      "page": 6
+    },
+    "T5-RPR-6563df3c911230cb9d4a": {
+      "document_id": "ABB-zh",
+      "family": "repair_residual",
+      "issue_id": "abnormal_blank:p5:p5#3:p5#3",
+      "item_id": "abnormal_blank:p5:p5#3:p5#3",
+      "page": 5
+    },
+    "T5-RPR-6744bd96f0486a00f6f5": {
+      "document_id": "fd-zh",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p3:罗纳德·李->Ronald Lee:p3:term_adoption:罗纳德·李->Ronald Lee:p3",
+      "item_id": "instruction_compliance:p3:罗纳德·李->Ronald Lee:p3:term_adoption:罗纳德·李->Ronald Lee:p3",
+      "page": 3
+    },
+    "T5-RPR-678d40e5ff201d7d46b8": {
+      "document_id": "bull-zh",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p4:国际原子能机构->International Atomic Energy Agency:p4:term_adoption:国际原子能机构->International Atomic Energy Agency:p4",
+      "item_id": "instruction_compliance:p4:国际原子能机构->International Atomic Energy Agency:p4:term_adoption:国际原子能机构->International Atomic Energy Agency:p4",
+      "page": 4
+    },
+    "T5-RPR-68ac2e28e884f446f9e3": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "out_of_page:p1:p1#2",
+      "item_id": "out_of_page:p1:p1#2",
+      "page": 1
+    },
+    "T5-RPR-69c4def16807b320ad1d": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "text_figure_overlap:p8:p8#0",
+      "item_id": "text_figure_overlap:p8:p8#0",
+      "page": 8
+    },
+    "T5-RPR-6a4926f4d848c2b51370": {
+      "document_id": "bull-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#23",
+      "item_id": "untranslated_residue:p4:p4#23",
+      "page": 4
+    },
+    "T5-RPR-6d1e52038c7a144cf31b": {
+      "document_id": "Courier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p1:p1#33",
+      "item_id": "untranslated_residue:p1:p1#33",
+      "page": 1
+    },
+    "T5-RPR-6d2722fa7c68017b5457": {
+      "document_id": "bull-zh",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p3:拉斐尔·马里亚诺·格罗西->Rafael Mariano Grossi:p3:term_adoption:拉斐尔·马里亚诺·格罗西->Rafael Mariano Grossi:p3",
+      "item_id": "instruction_compliance:p3:拉斐尔·马里亚诺·格罗西->Rafael Mariano Grossi:p3:term_adoption:拉斐尔·马里亚诺·格罗西->Rafael Mariano Grossi:p3",
+      "page": 3
+    },
+    "T5-RPR-6e8072e039fa0548a77b": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p3:p3#51",
+      "item_id": "untranslated_residue:p3:p3#51",
+      "page": 3
+    },
+    "T5-RPR-7335d94b1646afa4d104": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p2:p2#45+p2#46+p2#47",
+      "item_id": "fragment_cluster:p2:p2#45+p2#46+p2#47",
+      "page": 2
+    },
+    "T5-RPR-77517e96e44e2b863f33": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p5:p5#14+p5#15+p5#16",
+      "item_id": "fragment_cluster:p5:p5#14+p5#15+p5#16",
+      "page": 5
+    },
+    "T5-RPR-78c7dddfe4b1d69144de": {
+      "document_id": "Courier-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p5:p5#8",
+      "item_id": "untranslated_residue:p5:p5#8",
+      "page": 5
+    },
+    "T5-RPR-78d5acd5f83f6130fe23": {
+      "document_id": "fd-zh",
+      "family": "repair_residual",
+      "issue_id": "out_of_page:p1:p1#0",
+      "item_id": "out_of_page:p1:p1#0",
+      "page": 1
+    },
+    "T5-RPR-7a656ad70c0390318f7a": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p8:p8#5",
+      "item_id": "untranslated_residue:p8:p8#5",
+      "page": 8
+    },
+    "T5-RPR-7c63c81e03cdb4f0225e": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p7:马里奥•马尼维奇->Mario Maniewicz:p7:term_adoption:马里奥•马尼维奇->Mario Maniewicz:p7",
+      "item_id": "instruction_compliance:p7:马里奥•马尼维奇->Mario Maniewicz:p7:term_adoption:马里奥•马尼维奇->Mario Maniewicz:p7",
+      "page": 7
+    },
+    "T5-RPR-7ceec7ceab71cf99dec9": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p2:p2#31",
+      "item_id": "untranslated_residue:p2:p2#31",
+      "page": 2
+    },
+    "T5-RPR-7e8b0a416f5d584ca4ca": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p3:p3#30",
+      "item_id": "untranslated_residue:p3:p3#30",
+      "page": 3
+    },
+    "T5-RPR-7f5d913c6cda19a00de5": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "text_figure_overlap:p7:p7#10",
+      "item_id": "text_figure_overlap:p7:p7#10",
+      "page": 7
+    },
+    "T5-RPR-7fbb0ea0705c31f6ea58": {
+      "document_id": "fd-zh",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p4:金融与发展->Finance & Development:p4:term_adoption:金融与发展->Finance & Development:p4",
+      "item_id": "instruction_compliance:p4:金融与发展->Finance & Development:p4:term_adoption:金融与发展->Finance & Development:p4",
+      "page": 4
+    },
+    "T5-RPR-83ecc76422717554f655": {
+      "document_id": "fd-zh",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p2:p2#52+p2#53+p2#54+p2#55+p2#56",
+      "item_id": "fragment_cluster:p2:p2#52+p2#53+p2#54+p2#55+p2#56",
+      "page": 2
+    },
+    "T5-RPR-896d8af00d9d03852c5b": {
+      "document_id": "fd-zh",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p4:罗伯特·索洛->Robert Solow:p4:term_adoption:罗伯特·索洛->Robert Solow:p4",
+      "item_id": "instruction_compliance:p4:罗伯特·索洛->Robert Solow:p4:term_adoption:罗伯特·索洛->Robert Solow:p4",
+      "page": 4
+    },
+    "T5-RPR-898bf1f12eb6e9a718be": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "text_figure_overlap:p1:p1#1",
+      "item_id": "text_figure_overlap:p1:p1#1",
+      "page": 1
+    },
+    "T5-RPR-8d13d7bf47551f0e971b": {
+      "document_id": "bull-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#26",
+      "item_id": "untranslated_residue:p4:p4#26",
+      "page": 4
+    },
+    "T5-RPR-8d6483569c673c54af05": {
+      "document_id": "fd-zh",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p5:p5#29+p5#30+p5#31+p5#32",
+      "item_id": "fragment_cluster:p5:p5#29+p5#30+p5#31+p5#32",
+      "page": 5
+    },
+    "T5-RPR-8e56c362f2d83b0da159": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p2:p2#10+p2#11+p2#12+p2#13+p2#14+p2#15+p2#16+p2#17+p2#18",
+      "item_id": "fragment_cluster:p2:p2#10+p2#11+p2#12+p2#13+p2#14+p2#15+p2#16+p2#17+p2#18",
+      "page": 2
+    },
+    "T5-RPR-9009d77309e92081558f": {
+      "document_id": "bull-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#30",
+      "item_id": "untranslated_residue:p4:p4#30",
+      "page": 4
+    },
+    "T5-RPR-901edd2b5673692a2c62": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p5:p5#8+p5#9+p5#10",
+      "item_id": "fragment_cluster:p5:p5#8+p5#9+p5#10",
+      "page": 5
+    },
+    "T5-RPR-9053ff248ab97027ae24": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "text_figure_overlap:p3:p3#24",
+      "item_id": "text_figure_overlap:p3:p3#24",
+      "page": 3
+    },
+    "T5-RPR-91e4f353fc38e86cf924": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p3:p3#5",
+      "item_id": "untranslated_residue:p3:p3#5",
+      "page": 3
+    },
+    "T5-RPR-9386da20f7df500b25f2": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p1:p1#2",
+      "item_id": "untranslated_residue:p1:p1#2",
+      "page": 1
+    },
+    "T5-RPR-9754866ba76a05539ab0": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p2:p2#8",
+      "item_id": "untranslated_residue:p2:p2#8",
+      "page": 2
+    },
+    "T5-RPR-99c45fd7d9e16d1902e2": {
+      "document_id": "fd-zh",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p5:金融与发展->Finance & Development:p5:term_adoption:金融与发展->Finance & Development:p5",
+      "item_id": "instruction_compliance:p5:金融与发展->Finance & Development:p5:term_adoption:金融与发展->Finance & Development:p5",
+      "page": 5
+    },
+    "T5-RPR-9a1a2f8eff9b0ec5e32a": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p8:p8#12",
+      "item_id": "untranslated_residue:p8:p8#12",
+      "page": 8
+    },
+    "T5-RPR-9b27844778558874df7a": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p7:p7#20",
+      "item_id": "untranslated_residue:p7:p7#20",
+      "page": 7
+    },
+    "T5-RPR-9d106767bd78782f95c7": {
+      "document_id": "FD-en-v2",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p5:p5#24+p5#25+p5#26+p5#27+p5#28+p5#29+p5#30+p5#31+p5#32+p5#33",
+      "item_id": "fragment_cluster:p5:p5#24+p5#25+p5#26+p5#27+p5#28+p5#29+p5#30+p5#31+p5#32+p5#33",
+      "page": 5
+    },
+    "T5-RPR-9dc897c6963663afdf7f": {
+      "document_id": "bull-zh",
+      "family": "repair_residual",
+      "issue_id": "text_figure_overlap:p1:p1#2",
+      "item_id": "text_figure_overlap:p1:p1#2",
+      "page": 1
+    },
+    "T5-RPR-9e217ec3e05375993ba6": {
+      "document_id": "Courier-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p5:p5#0",
+      "item_id": "untranslated_residue:p5:p5#0",
+      "page": 5
+    },
+    "T5-RPR-9e2be5a09e22d985628f": {
+      "document_id": "ABB-zh",
+      "family": "repair_residual",
+      "issue_id": "text_figure_overlap:p5:p5#3",
+      "item_id": "text_figure_overlap:p5:p5#3",
+      "page": 5
+    },
+    "T5-RPR-9f064650625682582297": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p3:p3#19",
+      "item_id": "untranslated_residue:p3:p3#19",
+      "page": 3
+    },
+    "T5-RPR-a5e8f2cbb9ab9cfab88e": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p8:p8#0",
+      "item_id": "untranslated_residue:p8:p8#0",
+      "page": 8
+    },
+    "T5-RPR-a74fcb31b8993f362652": {
+      "document_id": "bull-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#16",
+      "item_id": "untranslated_residue:p4:p4#16",
+      "page": 4
+    },
+    "T5-RPR-a9690cebce2bfc22d8ee": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "out_of_page:p1:p1#1",
+      "item_id": "out_of_page:p1:p1#1",
+      "page": 1
+    },
+    "T5-RPR-a9827ec106b58df50bca": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p5:p5#11+p5#12+p5#13+p5#14",
+      "item_id": "fragment_cluster:p5:p5#11+p5#12+p5#13+p5#14",
+      "page": 5
+    },
+    "T5-RPR-ab181ad16d9ffd6e32b2": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p6:p6#13",
+      "item_id": "untranslated_residue:p6:p6#13",
+      "page": 6
+    },
+    "T5-RPR-abdbf14fcb7aee23f4c9": {
+      "document_id": "ITU-zh",
+      "family": "repair_residual",
+      "issue_id": "text_text_collision:p2:p2#10+p2#11",
+      "item_id": "text_text_collision:p2:p2#10+p2#11",
+      "page": 2
+    },
+    "T5-RPR-afe1aed68b73c13b74b5": {
+      "document_id": "fd-zh",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p5:p5#19+p5#20+p5#21+p5#22",
+      "item_id": "fragment_cluster:p5:p5#19+p5#20+p5#21+p5#22",
+      "page": 5
+    },
+    "T5-RPR-b064c32461e65a963305": {
+      "document_id": "Vogue-en",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p3:p3#39+p3#40+p3#41+p3#42",
+      "item_id": "fragment_cluster:p3:p3#39+p3#40+p3#41+p3#42",
+      "page": 3
+    },
+    "T5-RPR-b096a0d647d7845cda82": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p7:p7#12",
+      "item_id": "untranslated_residue:p7:p7#12",
+      "page": 7
+    },
+    "T5-RPR-b45a8d132ea6c4f868b6": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#16",
+      "item_id": "untranslated_residue:p4:p4#16",
+      "page": 4
+    },
+    "T5-RPR-b8153964ab36907cae75": {
+      "document_id": "Vogue-en",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p3:p3#17+p3#18+p3#19",
+      "item_id": "fragment_cluster:p3:p3#17+p3#18+p3#19",
+      "page": 3
+    },
+    "T5-RPR-bb56638ea3781ef81a04": {
+      "document_id": "bull-zh",
+      "family": "repair_residual",
+      "issue_id": "text_figure_overlap:p4:p4#2",
+      "item_id": "text_figure_overlap:p4:p4#2",
+      "page": 4
+    },
+    "T5-RPR-bdd890205efabf095d97": {
+      "document_id": "bull-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#24",
+      "item_id": "untranslated_residue:p4:p4#24",
+      "page": 4
+    },
+    "T5-RPR-c5cc2d860820f1f13909": {
+      "document_id": "Courier-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p3:p3#3",
+      "item_id": "untranslated_residue:p3:p3#3",
+      "page": 3
+    },
+    "T5-RPR-c7f7634ed09803312f10": {
+      "document_id": "Courier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p5:p5#10",
+      "item_id": "untranslated_residue:p5:p5#10",
+      "page": 5
+    },
+    "T5-RPR-cdc164f8e6b2dc6b3519": {
+      "document_id": "Courier-en",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p1:CourierT H E UNESCO->联合国教科文组织《信使》:p1:term_adoption:CourierT H E UNESCO->联合国教科文组织《信使》:p1",
+      "item_id": "instruction_compliance:p1:CourierT H E UNESCO->联合国教科文组织《信使》:p1:term_adoption:CourierT H E UNESCO->联合国教科文组织《信使》:p1",
+      "page": 1
+    },
+    "T5-RPR-cf5e12759b519bb89585": {
+      "document_id": "HuaweiTech-zh",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p6:p6#59+p6#60+p6#61+p6#62",
+      "item_id": "fragment_cluster:p6:p6#59+p6#60+p6#61+p6#62",
+      "page": 6
+    },
+    "T5-RPR-cfd216901f40a58cd686": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "fragment_cluster:p2:p2#107+p2#108+p2#109+p2#110",
+      "item_id": "fragment_cluster:p2:p2#107+p2#108+p2#109+p2#110",
+      "page": 2
+    },
+    "T5-RPR-d130e5e1032e2528da1d": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p9:p9#14",
+      "item_id": "untranslated_residue:p9:p9#14",
+      "page": 9
+    },
+    "T5-RPR-d2471969c92c854be494": {
+      "document_id": "Courier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p8:p8#15",
+      "item_id": "untranslated_residue:p8:p8#15",
+      "page": 8
+    },
+    "T5-RPR-d24d9d193adbe010d092": {
+      "document_id": "HuaweiTech-zh",
+      "family": "repair_residual",
+      "issue_id": "text_figure_overlap:p1:p1#4",
+      "item_id": "text_figure_overlap:p1:p1#4",
+      "page": 1
+    },
+    "T5-RPR-d28b55956f927145a5a9": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#6",
+      "item_id": "untranslated_residue:p4:p4#6",
+      "page": 4
+    },
+    "T5-RPR-d5b823f3e4dae40015d9": {
+      "document_id": "fd-zh",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p3:古斯塔沃·阿德勒->Gustavo Adler:p3:term_adoption:古斯塔沃·阿德勒->Gustavo Adler:p3",
+      "item_id": "instruction_compliance:p3:古斯塔沃·阿德勒->Gustavo Adler:p3:term_adoption:古斯塔沃·阿德勒->Gustavo Adler:p3",
+      "page": 3
+    },
+    "T5-RPR-dd7c3ec3a17fab72e0d3": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p2:p2#37",
+      "item_id": "untranslated_residue:p2:p2#37",
+      "page": 2
+    },
+    "T5-RPR-ddd8e1111a25c97a5ae2": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p1:p1#1",
+      "item_id": "untranslated_residue:p1:p1#1",
+      "page": 1
+    },
+    "T5-RPR-df92265dc56a9ce8deb8": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#23",
+      "item_id": "untranslated_residue:p4:p4#23",
+      "page": 4
+    },
+    "T5-RPR-dfaaeaa88c7eda5fde5f": {
+      "document_id": "fd-zh",
+      "family": "repair_residual",
+      "issue_id": "out_of_page:p3:p3#3",
+      "item_id": "out_of_page:p3:p3#3",
+      "page": 3
+    },
+    "T5-RPR-e150ad4123c90a20c510": {
+      "document_id": "bull-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#17",
+      "item_id": "untranslated_residue:p4:p4#17",
+      "page": 4
+    },
+    "T5-RPR-e6c8adabdc63622a3bea": {
+      "document_id": "Vogue-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p3:p3#53",
+      "item_id": "untranslated_residue:p3:p3#53",
+      "page": 3
+    },
+    "T5-RPR-e76ba97f42b1b4299d46": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p2:p2#7",
+      "item_id": "untranslated_residue:p2:p2#7",
+      "page": 2
+    },
+    "T5-RPR-f0ace46cac26dfbb8b93": {
+      "document_id": "HuaweiTech-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p2:p2#67",
+      "item_id": "untranslated_residue:p2:p2#67",
+      "page": 2
+    },
+    "T5-RPR-f50614af9d01fbe43c76": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p3:p3#49",
+      "item_id": "untranslated_residue:p3:p3#49",
+      "page": 3
+    },
+    "T5-RPR-f59b18e359ec78ea213f": {
+      "document_id": "HuaweiTech-zh",
+      "family": "repair_residual",
+      "issue_id": "text_figure_overlap:p4:p4#2",
+      "item_id": "text_figure_overlap:p4:p4#2",
+      "page": 4
+    },
+    "T5-RPR-fc42e24166455bba8c86": {
+      "document_id": "bull-zh",
+      "family": "repair_residual",
+      "issue_id": "instruction_compliance:p5:国际原子能机构->International Atomic Energy Agency:p5:term_adoption:国际原子能机构->International Atomic Energy Agency:p5",
+      "item_id": "instruction_compliance:p5:国际原子能机构->International Atomic Energy Agency:p5:term_adoption:国际原子能机构->International Atomic Energy Agency:p5",
+      "page": 5
+    },
+    "T5-RPR-fc841661b3473a872dbd": {
+      "document_id": "bull-zh",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p4:p4#28",
+      "item_id": "untranslated_residue:p4:p4#28",
+      "page": 4
+    },
+    "T5-RPR-fda3fc36f2fd926228f0": {
+      "document_id": "CERNCourier-en",
+      "family": "repair_residual",
+      "issue_id": "untranslated_residue:p3:p3#28",
+      "item_id": "untranslated_residue:p3:p3#28",
+      "page": 3
+    },
+    "T5-TRM-0485d4e5fe5b339d30af": {
+      "document_id": "ITU-zh",
+      "family": "raw_variant",
+      "item_id": "term:001",
+      "page": 2,
+      "term_id": "term:001"
+    },
+    "T5-TRM-07f4b3ba6a839503c38f": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "final_variant",
+      "item_id": "term:002",
+      "page": 9,
+      "term_id": "term:002"
+    },
+    "T5-TRM-0b2e2a8f809104bd4636": {
+      "document_id": "fd-zh",
+      "family": "raw_variant",
+      "item_id": "term:031",
+      "page": 3,
+      "term_id": "term:031"
+    },
+    "T5-TRM-0e45c994aab77c99da7f": {
+      "document_id": "Vogue-en",
+      "family": "raw_variant",
+      "item_id": "term:002",
+      "page": 3,
+      "term_id": "term:002"
+    },
+    "T5-TRM-107dd32177bc24a9c969": {
+      "document_id": "fd-zh",
+      "family": "raw_variant",
+      "item_id": "term:018",
+      "page": 3,
+      "term_id": "term:018"
+    },
+    "T5-TRM-114df04555bbe5be009c": {
+      "document_id": "CERNCourier-en",
+      "family": "final_variant",
+      "item_id": "term:009",
+      "page": 4,
+      "term_id": "term:009"
+    },
+    "T5-TRM-11d40f4b26ad6ccf217c": {
+      "document_id": "Courier-en",
+      "family": "final_variant",
+      "item_id": "term:005",
+      "page": 2,
+      "term_id": "term:005"
+    },
+    "T5-TRM-1657d5aceac8b68419a5": {
+      "document_id": "bull-zh",
+      "family": "raw_variant",
+      "item_id": "term:001",
+      "page": 2,
+      "term_id": "term:001"
+    },
+    "T5-TRM-1b95bf3683e9fbd0b21e": {
+      "document_id": "bull-zh",
+      "family": "final_variant",
+      "item_id": "term:010",
+      "page": 2,
+      "term_id": "term:010"
+    },
+    "T5-TRM-1e0e9bc92d711b423c8e": {
+      "document_id": "ABB-zh",
+      "family": "raw_variant",
+      "item_id": "term:001",
+      "page": 2,
+      "term_id": "term:001"
+    },
+    "T5-TRM-1e7c940c8bc297fa25fc": {
+      "document_id": "WIPO-zh",
+      "family": "final_variant",
+      "item_id": "term:003",
+      "page": 3,
+      "term_id": "term:003"
+    },
+    "T5-TRM-2202a0102b72cfc1b985": {
+      "document_id": "bull-zh",
+      "family": "raw_variant",
+      "item_id": "term:011",
+      "page": 3,
+      "term_id": "term:011"
+    },
+    "T5-TRM-25469f0a8e1d70cfec7c": {
+      "document_id": "fd-zh",
+      "family": "final_variant",
+      "item_id": "term:010",
+      "page": 2,
+      "term_id": "term:010"
+    },
+    "T5-TRM-283e32ed4203a220c784": {
+      "document_id": "ITU-zh",
+      "family": "final_variant",
+      "item_id": "term:007",
+      "page": 2,
+      "term_id": "term:007"
+    },
+    "T5-TRM-2c506ac0dc74d87ed89f": {
+      "document_id": "Courier-en",
+      "family": "final_variant",
+      "item_id": "term:012",
+      "page": 1,
+      "term_id": "term:012"
+    },
+    "T5-TRM-2d8e58301ebede0bc66b": {
+      "document_id": "FD-en-v2",
+      "family": "raw_variant",
+      "item_id": "term:003",
+      "page": 5,
+      "term_id": "term:003"
+    },
+    "T5-TRM-2dad59bcd1c6ec49116e": {
+      "document_id": "fd-zh",
+      "family": "raw_variant",
+      "item_id": "term:011",
+      "page": 3,
+      "term_id": "term:011"
+    },
+    "T5-TRM-2e766f9fbace441180b4": {
+      "document_id": "fd-zh",
+      "family": "final_variant",
+      "item_id": "term:021",
+      "page": 2,
+      "term_id": "term:021"
+    },
+    "T5-TRM-2ff49591b4e9bc693e04": {
+      "document_id": "Vogue-en",
+      "family": "final_variant",
+      "item_id": "term:003",
+      "page": 3,
+      "term_id": "term:003"
+    },
+    "T5-TRM-3149b56f4e57036dae37": {
+      "document_id": "FD-en-v2",
+      "family": "final_variant",
+      "item_id": "term:001",
+      "page": 5,
+      "term_id": "term:001"
+    },
+    "T5-TRM-33dd82c0a8c726ac590e": {
+      "document_id": "WIPO-zh",
+      "family": "final_variant",
+      "item_id": "term:008",
+      "page": 1,
+      "term_id": "term:008"
+    },
+    "T5-TRM-3709f319ff171f2239e0": {
+      "document_id": "CERNCourier-en",
+      "family": "raw_variant",
+      "item_id": "term:012",
+      "page": 1,
+      "term_id": "term:012"
+    },
+    "T5-TRM-393a5bc697f2968102b3": {
+      "document_id": "Courier-en",
+      "family": "raw_variant",
+      "item_id": "term:005",
+      "page": 2,
+      "term_id": "term:005"
+    },
+    "T5-TRM-39d4d3afa66c07102117": {
+      "document_id": "fd-zh",
+      "family": "final_variant",
+      "item_id": "term:012",
+      "page": 2,
+      "term_id": "term:012"
+    },
+    "T5-TRM-4199266f1cb8774a1b5e": {
+      "document_id": "ITU-zh",
+      "family": "raw_variant",
+      "item_id": "term:004",
+      "page": 1,
+      "term_id": "term:004"
+    },
+    "T5-TRM-454457f77e85565637e2": {
+      "document_id": "fd-zh",
+      "family": "final_variant",
+      "item_id": "term:026",
+      "page": 2,
+      "term_id": "term:026"
+    },
+    "T5-TRM-4904085e6ffacdb8fb0f": {
+      "document_id": "fd-zh",
+      "family": "raw_variant",
+      "item_id": "term:016",
+      "page": 2,
+      "term_id": "term:016"
+    },
+    "T5-TRM-4a447e2ee65b0b2b9797": {
+      "document_id": "WIPO-zh",
+      "family": "final_variant",
+      "item_id": "term:002",
+      "page": 1,
+      "term_id": "term:002"
+    },
+    "T5-TRM-4a9baeb56072fce7b1ef": {
+      "document_id": "bull-zh",
+      "family": "final_variant",
+      "item_id": "term:001",
+      "page": 2,
+      "term_id": "term:001"
+    },
+    "T5-TRM-4d1023887d98ce887cae": {
+      "document_id": "ITU-zh",
+      "family": "final_variant",
+      "item_id": "term:004",
+      "page": 1,
+      "term_id": "term:004"
+    },
+    "T5-TRM-4d9c1ef6215ebf6436b2": {
+      "document_id": "CERNCourier-en",
+      "family": "raw_variant",
+      "item_id": "term:009",
+      "page": 4,
+      "term_id": "term:009"
+    },
+    "T5-TRM-4f46531b9f62d9ad289d": {
+      "document_id": "fd-zh",
+      "family": "raw_variant",
+      "item_id": "term:043",
+      "page": 3,
+      "term_id": "term:043"
+    },
+    "T5-TRM-546a6b8c8a3ab6c8709b": {
+      "document_id": "Courier-en",
+      "family": "raw_variant",
+      "item_id": "term:008",
+      "page": 1,
+      "term_id": "term:008"
+    },
+    "T5-TRM-54df718e21d9b16cec40": {
+      "document_id": "CERNCourier-en",
+      "family": "final_variant",
+      "item_id": "term:003",
+      "page": 2,
+      "term_id": "term:003"
+    },
+    "T5-TRM-562b30c55e4da2fbea9a": {
+      "document_id": "Courier-en",
+      "family": "final_variant",
+      "item_id": "term:009",
+      "page": 1,
+      "term_id": "term:009"
+    },
+    "T5-TRM-5b346f02c3fc5b25fd6d": {
+      "document_id": "CERNCourier-en",
+      "family": "final_variant",
+      "item_id": "term:002",
+      "page": 2,
+      "term_id": "term:002"
+    },
+    "T5-TRM-5b776cf9322e82924933": {
+      "document_id": "WIPO-zh",
+      "family": "raw_variant",
+      "item_id": "term:008",
+      "page": 1,
+      "term_id": "term:008"
+    },
+    "T5-TRM-5ec1f70fe0eed9daaa53": {
+      "document_id": "fd-zh",
+      "family": "final_variant",
+      "item_id": "term:002",
+      "page": 2,
+      "term_id": "term:002"
+    },
+    "T5-TRM-5edbbb5b8cd77fc59bf4": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "final_variant",
+      "item_id": "term:010",
+      "page": 5,
+      "term_id": "term:010"
+    },
+    "T5-TRM-5fb382207dd59a97e8c0": {
+      "document_id": "CERNCourier-en",
+      "family": "raw_variant",
+      "item_id": "term:006",
+      "page": 2,
+      "term_id": "term:006"
+    },
+    "T5-TRM-64d2a67fa069a6ea5c49": {
+      "document_id": "Courier-en",
+      "family": "raw_variant",
+      "item_id": "term:002",
+      "page": 1,
+      "term_id": "term:002"
+    },
+    "T5-TRM-65f2b25b12d61ebb13e3": {
+      "document_id": "CERNCourier-en",
+      "family": "raw_variant",
+      "item_id": "term:007",
+      "page": 2,
+      "term_id": "term:007"
+    },
+    "T5-TRM-668fc6108158dfbc1c6e": {
+      "document_id": "CERNCourier-en",
+      "family": "final_variant",
+      "item_id": "term:001",
+      "page": 2,
+      "term_id": "term:001"
+    },
+    "T5-TRM-67aa2c405e0c4d5dc58f": {
+      "document_id": "ITU-zh",
+      "family": "final_variant",
+      "item_id": "term:008",
+      "page": 6,
+      "term_id": "term:008"
+    },
+    "T5-TRM-67ad0ceb042f2ffa490d": {
+      "document_id": "bull-zh",
+      "family": "raw_variant",
+      "item_id": "term:002",
+      "page": 1,
+      "term_id": "term:002"
+    },
+    "T5-TRM-680e0c481733a8c97437": {
+      "document_id": "fd-zh",
+      "family": "raw_variant",
+      "item_id": "term:021",
+      "page": 2,
+      "term_id": "term:021"
+    },
+    "T5-TRM-689dd04b753aaf60890b": {
+      "document_id": "fd-zh",
+      "family": "final_variant",
+      "item_id": "term:030",
+      "page": 3,
+      "term_id": "term:030"
+    },
+    "T5-TRM-6949f7188cdda24ba5e2": {
+      "document_id": "fd-zh",
+      "family": "raw_variant",
+      "item_id": "term:019",
+      "page": 2,
+      "term_id": "term:019"
+    },
+    "T5-TRM-6c70065fd226c2eda57f": {
+      "document_id": "Courier-en",
+      "family": "raw_variant",
+      "item_id": "term:012",
+      "page": 1,
+      "term_id": "term:012"
+    },
+    "T5-TRM-6d8e66803921076ccc6e": {
+      "document_id": "Courier-en",
+      "family": "final_variant",
+      "item_id": "term:001",
+      "page": 1,
+      "term_id": "term:001"
+    },
+    "T5-TRM-6e57af42f82a77b180f1": {
+      "document_id": "FD-en-v2",
+      "family": "final_variant",
+      "item_id": "term:003",
+      "page": 5,
+      "term_id": "term:003"
+    },
+    "T5-TRM-6fae215dd846202d8f52": {
+      "document_id": "fd-zh",
+      "family": "final_variant",
+      "item_id": "term:015",
+      "page": 2,
+      "term_id": "term:015"
+    },
+    "T5-TRM-71704359aaf07a90480c": {
+      "document_id": "CERNCourier-en",
+      "family": "final_variant",
+      "item_id": "term:004",
+      "page": 2,
+      "term_id": "term:004"
+    },
+    "T5-TRM-72934acf7114b0cc2325": {
+      "document_id": "fd-zh",
+      "family": "final_variant",
+      "item_id": "term:001",
+      "page": 1,
+      "term_id": "term:001"
+    },
+    "T5-TRM-73a802e7b772507b235b": {
+      "document_id": "Courier-en",
+      "family": "raw_variant",
+      "item_id": "term:007",
+      "page": 1,
+      "term_id": "term:007"
+    },
+    "T5-TRM-74406c619d54049f4fac": {
+      "document_id": "fd-zh",
+      "family": "raw_variant",
+      "item_id": "term:001",
+      "page": 1,
+      "term_id": "term:001"
+    },
+    "T5-TRM-750a46fc468118068c5b": {
+      "document_id": "WIPO-zh",
+      "family": "raw_variant",
+      "item_id": "term:003",
+      "page": 3,
+      "term_id": "term:003"
+    },
+    "T5-TRM-760ce71e540de3a943d6": {
+      "document_id": "fd-zh",
+      "family": "raw_variant",
+      "item_id": "term:013",
+      "page": 2,
+      "term_id": "term:013"
+    },
+    "T5-TRM-761aca9085a534a74de6": {
+      "document_id": "WIPO-zh",
+      "family": "final_variant",
+      "item_id": "term:005",
+      "page": 1,
+      "term_id": "term:005"
+    },
+    "T5-TRM-762828c03fcf1eeae590": {
+      "document_id": "Courier-en",
+      "family": "raw_variant",
+      "item_id": "term:010",
+      "page": 1,
+      "term_id": "term:010"
+    },
+    "T5-TRM-77ba69b3f72397d05250": {
+      "document_id": "fd-zh",
+      "family": "raw_variant",
+      "item_id": "term:022",
+      "page": 2,
+      "term_id": "term:022"
+    },
+    "T5-TRM-77e998d115032920cc60": {
+      "document_id": "FD-en-v2",
+      "family": "raw_variant",
+      "item_id": "term:002",
+      "page": 3,
+      "term_id": "term:002"
+    },
+    "T5-TRM-78c88e1cea936ae97863": {
+      "document_id": "HuaweiTech-zh",
+      "family": "final_variant",
+      "item_id": "term:003",
+      "page": 1,
+      "term_id": "term:003"
+    },
+    "T5-TRM-798b5059a9b9d0e62dd9": {
+      "document_id": "fd-zh",
+      "family": "raw_variant",
+      "item_id": "term:012",
+      "page": 2,
+      "term_id": "term:012"
+    },
+    "T5-TRM-7f1c90e674f169146127": {
+      "document_id": "bull-zh",
+      "family": "raw_variant",
+      "item_id": "term:010",
+      "page": 2,
+      "term_id": "term:010"
+    },
+    "T5-TRM-7f5828daaf46233e16f5": {
+      "document_id": "fd-zh",
+      "family": "final_variant",
+      "item_id": "term:031",
+      "page": 3,
+      "term_id": "term:031"
+    },
+    "T5-TRM-80e9f2731621caa156b4": {
+      "document_id": "fd-zh",
+      "family": "raw_variant",
+      "item_id": "term:030",
+      "page": 3,
+      "term_id": "term:030"
+    },
+    "T5-TRM-81c8b357f0382008fcbe": {
+      "document_id": "Courier-en",
+      "family": "final_variant",
+      "item_id": "term:003",
+      "page": 1,
+      "term_id": "term:003"
+    },
+    "T5-TRM-85b7b7955cdeea37e662": {
+      "document_id": "Courier-en",
+      "family": "final_variant",
+      "item_id": "term:002",
+      "page": 1,
+      "term_id": "term:002"
+    },
+    "T5-TRM-89847af11ce71e8a73ab": {
+      "document_id": "CERNCourier-en",
+      "family": "final_variant",
+      "item_id": "term:012",
+      "page": 1,
+      "term_id": "term:012"
+    },
+    "T5-TRM-89fe415d1bb1276d8fe4": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "raw_variant",
+      "item_id": "term:002",
+      "page": 9,
+      "term_id": "term:002"
+    },
+    "T5-TRM-8bc0e3f2a467a17a5b79": {
+      "document_id": "fd-zh",
+      "family": "raw_variant",
+      "item_id": "term:002",
+      "page": 2,
+      "term_id": "term:002"
+    },
+    "T5-TRM-8da73d2a3691f2e49ad0": {
+      "document_id": "Vogue-en",
+      "family": "final_variant",
+      "item_id": "term:002",
+      "page": 3,
+      "term_id": "term:002"
+    },
+    "T5-TRM-96999e9e43fec2527e23": {
+      "document_id": "CERNCourier-en",
+      "family": "raw_variant",
+      "item_id": "term:005",
+      "page": 2,
+      "term_id": "term:005"
+    },
+    "T5-TRM-990fcc0cdd1d4ff29d9e": {
+      "document_id": "ITU-zh",
+      "family": "final_variant",
+      "item_id": "term:001",
+      "page": 2,
+      "term_id": "term:001"
+    },
+    "T5-TRM-9a4bd66ab1c4fba305a6": {
+      "document_id": "fd-zh",
+      "family": "final_variant",
+      "item_id": "term:042",
+      "page": 4,
+      "term_id": "term:042"
+    },
+    "T5-TRM-9a8a327047376105a7cb": {
+      "document_id": "fd-zh",
+      "family": "final_variant",
+      "item_id": "term:022",
+      "page": 2,
+      "term_id": "term:022"
+    },
+    "T5-TRM-9c3a8ecc25163a17214e": {
+      "document_id": "ABB-zh",
+      "family": "final_variant",
+      "item_id": "term:001",
+      "page": 2,
+      "term_id": "term:001"
+    },
+    "T5-TRM-9d8de4f4bac3c1724f23": {
+      "document_id": "HuaweiTech-zh",
+      "family": "raw_variant",
+      "item_id": "term:003",
+      "page": 1,
+      "term_id": "term:003"
+    },
+    "T5-TRM-a30f8b83c92ec2a13aef": {
+      "document_id": "fd-zh",
+      "family": "final_variant",
+      "item_id": "term:019",
+      "page": 2,
+      "term_id": "term:019"
+    },
+    "T5-TRM-a72de57f33ec2f48eb94": {
+      "document_id": "fd-zh",
+      "family": "final_variant",
+      "item_id": "term:016",
+      "page": 2,
+      "term_id": "term:016"
+    },
+    "T5-TRM-a735ee29dea01efaa319": {
+      "document_id": "fd-zh",
+      "family": "final_variant",
+      "item_id": "term:013",
+      "page": 2,
+      "term_id": "term:013"
+    },
+    "T5-TRM-a984f185bb2026317bb4": {
+      "document_id": "fd-zh",
+      "family": "raw_variant",
+      "item_id": "term:041",
+      "page": 3,
+      "term_id": "term:041"
+    },
+    "T5-TRM-ac23dfda2daddc5e064b": {
+      "document_id": "fd-zh",
+      "family": "final_variant",
+      "item_id": "term:043",
+      "page": 3,
+      "term_id": "term:043"
+    },
+    "T5-TRM-b0a94c7bef21ff6d4b35": {
+      "document_id": "CERNCourier-en",
+      "family": "raw_variant",
+      "item_id": "term:004",
+      "page": 2,
+      "term_id": "term:004"
+    },
+    "T5-TRM-b1f587ff493b62c04f37": {
+      "document_id": "Courier-en",
+      "family": "final_variant",
+      "item_id": "term:008",
+      "page": 1,
+      "term_id": "term:008"
+    },
+    "T5-TRM-b45838bd14ebc7f90180": {
+      "document_id": "fd-zh",
+      "family": "raw_variant",
+      "item_id": "term:026",
+      "page": 2,
+      "term_id": "term:026"
+    },
+    "T5-TRM-b4ea992778670361ac18": {
+      "document_id": "WIPO-zh",
+      "family": "raw_variant",
+      "item_id": "term:009",
+      "page": 5,
+      "term_id": "term:009"
+    },
+    "T5-TRM-b55c4ef962a9e8751042": {
+      "document_id": "WIPO-zh",
+      "family": "raw_variant",
+      "item_id": "term:005",
+      "page": 1,
+      "term_id": "term:005"
+    },
+    "T5-TRM-b5bb50dc6bc917c15446": {
+      "document_id": "FD-en-v2",
+      "family": "raw_variant",
+      "item_id": "term:001",
+      "page": 5,
+      "term_id": "term:001"
+    },
+    "T5-TRM-b62b1958999a28b4e139": {
+      "document_id": "fd-zh",
+      "family": "raw_variant",
+      "item_id": "term:014",
+      "page": 2,
+      "term_id": "term:014"
+    },
+    "T5-TRM-b662691cdafeda7f79bd": {
+      "document_id": "Courier-en",
+      "family": "final_variant",
+      "item_id": "term:010",
+      "page": 1,
+      "term_id": "term:010"
+    },
+    "T5-TRM-bb6839d446bb2fdda2b9": {
+      "document_id": "Courier-en",
+      "family": "raw_variant",
+      "item_id": "term:001",
+      "page": 1,
+      "term_id": "term:001"
+    },
+    "T5-TRM-bb9010ef90492ff7c9c6": {
+      "document_id": "fd-zh",
+      "family": "final_variant",
+      "item_id": "term:011",
+      "page": 3,
+      "term_id": "term:011"
+    },
+    "T5-TRM-bdd874cf489fa6427903": {
+      "document_id": "fd-zh",
+      "family": "final_variant",
+      "item_id": "term:018",
+      "page": 3,
+      "term_id": "term:018"
+    },
+    "T5-TRM-c05174ed2035756a8f16": {
+      "document_id": "CERNCourier-en",
+      "family": "final_variant",
+      "item_id": "term:007",
+      "page": 2,
+      "term_id": "term:007"
+    },
+    "T5-TRM-c1393e5d003bfbcb30df": {
+      "document_id": "fd-zh",
+      "family": "raw_variant",
+      "item_id": "term:015",
+      "page": 2,
+      "term_id": "term:015"
+    },
+    "T5-TRM-c643ff160a106bb8c3fb": {
+      "document_id": "ITU-zh",
+      "family": "raw_variant",
+      "item_id": "term:008",
+      "page": 6,
+      "term_id": "term:008"
+    },
+    "T5-TRM-c9e4879e79ff7495525b": {
+      "document_id": "ITU-zh",
+      "family": "raw_variant",
+      "item_id": "term:007",
+      "page": 2,
+      "term_id": "term:007"
+    },
+    "T5-TRM-d0b1f40e8221631e64d4": {
+      "document_id": "Vogue-en",
+      "family": "raw_variant",
+      "item_id": "term:003",
+      "page": 3,
+      "term_id": "term:003"
+    },
+    "T5-TRM-d13f24d7adc0a8d997f0": {
+      "document_id": "CERNCourier-en",
+      "family": "raw_variant",
+      "item_id": "term:002",
+      "page": 2,
+      "term_id": "term:002"
+    },
+    "T5-TRM-d15e23d9f43f6e281318": {
+      "document_id": "Courier-en",
+      "family": "raw_variant",
+      "item_id": "term:003",
+      "page": 1,
+      "term_id": "term:003"
+    },
+    "T5-TRM-d18bcb7f1254a79a53e6": {
+      "document_id": "Courier-en",
+      "family": "raw_variant",
+      "item_id": "term:009",
+      "page": 1,
+      "term_id": "term:009"
+    },
+    "T5-TRM-d2da428aeeb26388ab9a": {
+      "document_id": "CERNCourier-en",
+      "family": "final_variant",
+      "item_id": "term:005",
+      "page": 2,
+      "term_id": "term:005"
+    },
+    "T5-TRM-d373bb55d7d9a069d1ec": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "final_variant",
+      "item_id": "term:001",
+      "page": 9,
+      "term_id": "term:001"
+    },
+    "T5-TRM-d4b3e109e18844f97e43": {
+      "document_id": "fd-zh",
+      "family": "final_variant",
+      "item_id": "term:041",
+      "page": 3,
+      "term_id": "term:041"
+    },
+    "T5-TRM-dd812681fa28a0c6d3e4": {
+      "document_id": "WIPO-zh",
+      "family": "raw_variant",
+      "item_id": "term:002",
+      "page": 1,
+      "term_id": "term:002"
+    },
+    "T5-TRM-df2ae7942a23739ff93d": {
+      "document_id": "bull-zh",
+      "family": "final_variant",
+      "item_id": "term:011",
+      "page": 3,
+      "term_id": "term:011"
+    },
+    "T5-TRM-df39f9583cf134182c2f": {
+      "document_id": "bull-zh",
+      "family": "final_variant",
+      "item_id": "term:002",
+      "page": 1,
+      "term_id": "term:002"
+    },
+    "T5-TRM-e2bd54cb48b141819639": {
+      "document_id": "WIPO-zh",
+      "family": "final_variant",
+      "item_id": "term:009",
+      "page": 5,
+      "term_id": "term:009"
+    },
+    "T5-TRM-e32cd27e278edea482c4": {
+      "document_id": "CERNCourier-en",
+      "family": "final_variant",
+      "item_id": "term:006",
+      "page": 2,
+      "term_id": "term:006"
+    },
+    "T5-TRM-e446ef6c5e8f58af29b3": {
+      "document_id": "fd-zh",
+      "family": "final_variant",
+      "item_id": "term:014",
+      "page": 2,
+      "term_id": "term:014"
+    },
+    "T5-TRM-e731d91d293c717892d9": {
+      "document_id": "fd-zh",
+      "family": "raw_variant",
+      "item_id": "term:010",
+      "page": 2,
+      "term_id": "term:010"
+    },
+    "T5-TRM-f19272139104f9db8832": {
+      "document_id": "CERNCourier-en",
+      "family": "raw_variant",
+      "item_id": "term:001",
+      "page": 2,
+      "term_id": "term:001"
+    },
+    "T5-TRM-f60c2397a8055f0a06ed": {
+      "document_id": "CERNCourier-en",
+      "family": "raw_variant",
+      "item_id": "term:003",
+      "page": 2,
+      "term_id": "term:003"
+    },
+    "T5-TRM-f87122065015c1574b4a": {
+      "document_id": "Courier-en",
+      "family": "final_variant",
+      "item_id": "term:007",
+      "page": 1,
+      "term_id": "term:007"
+    },
+    "T5-TRM-f9c6983a5aa44f2903f2": {
+      "document_id": "FD-en-v2",
+      "family": "final_variant",
+      "item_id": "term:002",
+      "page": 3,
+      "term_id": "term:002"
+    },
+    "T5-TRM-fbc7ce49730d7d3bf359": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "raw_variant",
+      "item_id": "term:001",
+      "page": 9,
+      "term_id": "term:001"
+    },
+    "T5-TRM-fce9a43cdd0af79063b7": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "raw_variant",
+      "item_id": "term:010",
+      "page": 5,
+      "term_id": "term:010"
+    },
+    "T5-TRM-fdc8b89dca7373a6e4db": {
+      "document_id": "fd-zh",
+      "family": "raw_variant",
+      "item_id": "term:042",
+      "page": 4,
+      "term_id": "term:042"
+    },
+    "T5-TYP-008ea2939f82859a5ff7": {
+      "case_kind": "title",
+      "document_id": "Courier-en",
+      "family": "typography_visual",
+      "item_id": "p3#1",
+      "page": 3
+    },
+    "T5-TYP-11ea7b3c7b6dc63fcb6f": {
+      "case_kind": "title",
+      "document_id": "ABB-zh",
+      "family": "typography_visual",
+      "item_id": "p9#4",
+      "page": 9
+    },
+    "T5-TYP-12cd015cdae6e2613a38": {
+      "case_kind": "title",
+      "document_id": "HuaweiTech-zh",
+      "family": "typography_visual",
+      "item_id": "p6#36",
+      "page": 6
+    },
+    "T5-TYP-28086caf1f7ea9ceaf7c": {
+      "case_kind": "title",
+      "document_id": "AramcoWorld-en-v2",
+      "family": "typography_visual",
+      "item_id": "p8#1",
+      "page": 8
+    },
+    "T5-TYP-300f3178cb35a9895f22": {
+      "case_kind": "title",
+      "document_id": "AramcoWorld-en-v2",
+      "family": "typography_visual",
+      "item_id": "p9#10",
+      "page": 9
+    },
+    "T5-TYP-332a1d380a0f6f08de96": {
+      "case_kind": "title",
+      "document_id": "FD-en-v2",
+      "family": "typography_visual",
+      "item_id": "p6#2",
+      "page": 6
+    },
+    "T5-TYP-3d54cda9516e7df51f04": {
+      "case_kind": "title",
+      "document_id": "CERNCourier-en",
+      "family": "typography_visual",
+      "item_id": "p3#16",
+      "page": 3
+    },
+    "T5-TYP-434debfd288317dba138": {
+      "case_kind": "title",
+      "document_id": "Courier-zh",
+      "family": "typography_visual",
+      "item_id": "p3#1",
+      "page": 3
+    },
+    "T5-TYP-4d7d6a492117a0ee073f": {
+      "case_kind": "title",
+      "document_id": "Courier-zh",
+      "family": "typography_visual",
+      "item_id": "p2#3",
+      "page": 2
+    },
+    "T5-TYP-4da7243429f3fc5575bd": {
+      "case_kind": "toc",
+      "document_id": "Courier-en",
+      "family": "typography_visual",
+      "item_id": "toc-page",
+      "page": 1
+    },
+    "T5-TYP-52cf5897889d8b28f8c6": {
+      "case_kind": "title",
+      "document_id": "fd-zh",
+      "family": "typography_visual",
+      "item_id": "p4#6",
+      "page": 4
+    },
+    "T5-TYP-6518599d4e018aa17cae": {
+      "case_kind": "title",
+      "document_id": "Courier-en",
+      "family": "typography_visual",
+      "item_id": "p2#3",
+      "page": 2
+    },
+    "T5-TYP-6e1613739da0e63223fb": {
+      "case_kind": "title",
+      "document_id": "FD-en-v2",
+      "family": "typography_visual",
+      "item_id": "p9#12",
+      "page": 9
+    },
+    "T5-TYP-72c919cd8651597a5874": {
+      "case_kind": "toc",
+      "document_id": "Courier-zh",
+      "family": "typography_visual",
+      "item_id": "toc-page",
+      "page": 1
+    },
+    "T5-TYP-7947d5f2a002d9dd6dfc": {
+      "case_kind": "toc",
+      "document_id": "bull-zh",
+      "family": "typography_visual",
+      "item_id": "toc-page",
+      "page": 1
+    },
+    "T5-TYP-83582caab2dbb08b1f34": {
+      "case_kind": "title",
+      "document_id": "Courier-zh",
+      "family": "typography_visual",
+      "item_id": "p7#13",
+      "page": 7
+    },
+    "T5-TYP-89731b1be23c77fbf4a2": {
+      "case_kind": "title",
+      "document_id": "WIPO-zh",
+      "family": "typography_visual",
+      "item_id": "p1#2",
+      "page": 1
+    },
+    "T5-TYP-93a7ff2ccc673c30127e": {
+      "case_kind": "title",
+      "document_id": "Courier-en",
+      "family": "typography_visual",
+      "item_id": "p7#11",
+      "page": 7
+    },
+    "T5-TYP-ae2bcc93284bb0f9260c": {
+      "case_kind": "title",
+      "document_id": "HuaweiTech-zh",
+      "family": "typography_visual",
+      "item_id": "p1#11",
+      "page": 1
+    },
+    "T5-TYP-b383efcdb8f5111cb495": {
+      "case_kind": "toc",
+      "document_id": "ABB-zh",
+      "family": "typography_visual",
+      "item_id": "toc-page",
+      "page": 1
+    },
+    "T5-TYP-b51f1748beafbc62c40c": {
+      "case_kind": "title",
+      "document_id": "ITU-zh",
+      "family": "typography_visual",
+      "item_id": "p4#0",
+      "page": 4
+    },
+    "T5-TYP-cdbb75a984d57307f659": {
+      "case_kind": "title",
+      "document_id": "FD-en-v2",
+      "family": "typography_visual",
+      "item_id": "p8#2",
+      "page": 8
+    },
+    "T5-TYP-d2b4cd45f53e072602ae": {
+      "case_kind": "title",
+      "document_id": "Courier-en",
+      "family": "typography_visual",
+      "item_id": "p5#6",
+      "page": 5
+    },
+    "T5-TYP-df0a82ae1ad8bfef41fa": {
+      "case_kind": "title",
+      "document_id": "bull-zh",
+      "family": "typography_visual",
+      "item_id": "p6#12",
+      "page": 6
+    },
+    "T5-TYP-e79079c2e6eb49753670": {
+      "case_kind": "title",
+      "document_id": "bull-zh",
+      "family": "typography_visual",
+      "item_id": "p8#9",
+      "page": 8
+    },
+    "T5-TYP-f7218e541d08931be085": {
+      "case_kind": "title",
+      "document_id": "Courier-zh",
+      "family": "typography_visual",
+      "item_id": "p5#6",
+      "page": 5
+    },
+    "T5-TYP-feeff8d551638fb8ac73": {
+      "case_kind": "toc",
+      "document_id": "HuaweiTech-zh",
+      "family": "typography_visual",
+      "item_id": "toc-page",
+      "page": 1
+    }
+  },
+  "schema_version": 1
+}

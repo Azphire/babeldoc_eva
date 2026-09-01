@@ -34,9 +34,28 @@ def _root_path(value: str, root: Path) -> Path:
 
 
 def _normal_text(value: str) -> str:
-    return " ".join(
-        unicodedata.normalize("NFKC", value).replace("\u00ad", "").split()
-    )
+    return " ".join(unicodedata.normalize("NFKC", value).replace("\u00ad", "").split())
+
+
+def decision_term_pairs(decisions: dict[str, Any]) -> list[tuple[str, str]]:
+    """Normalize the two decision-file term encodings present in T5 inputs."""
+    raw = decisions.get("terms", {})
+    if isinstance(raw, dict):
+        return [(str(source), str(target)) for source, target in raw.items()]
+    if isinstance(raw, list):
+        pairs: list[tuple[str, str]] = []
+        for index, value in enumerate(raw):
+            if not isinstance(value, dict):
+                raise ValueError(f"terms[{index}] must be an object")
+            source = value.get("source", value.get("term"))
+            target = value.get("target", value.get("translation"))
+            if not isinstance(source, str) or not isinstance(target, str):
+                raise ValueError(
+                    f"terms[{index}] requires source/target (or term/translation) strings"
+                )
+            pairs.append((source, target))
+        return pairs
+    raise ValueError("decisions.terms must be an object or array")
 
 
 def _page_signatures(path: Path) -> list[dict[str, Any]]:
@@ -70,8 +89,13 @@ def _page_signatures(path: Path) -> list[dict[str, Any]]:
             rows.append(
                 {
                     "page": page_index,
-                    "size": [round(float(page.rect.width), 3), round(float(page.rect.height), 3)],
-                    "normalized_text_sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(),
+                    "size": [
+                        round(float(page.rect.width), 3),
+                        round(float(page.rect.height), 3),
+                    ],
+                    "normalized_text_sha256": hashlib.sha256(
+                        text.encode("utf-8")
+                    ).hexdigest(),
                     "major_images_sha256": canonical_sha256(major),
                     "major_image_count": len(major),
                 }
@@ -102,7 +126,9 @@ def build_source_comparability(
             "arm_source_pdf": document["source_pdf"],
             "arm_source_sha256": document["source_sha256"],
             "upstream_source_pdf": str(base_value) if base_value else None,
-            "upstream_source_sha256": sha256_file(baseline_path) if baseline_path and baseline_path.is_file() else None,
+            "upstream_source_sha256": sha256_file(baseline_path)
+            if baseline_path and baseline_path.is_file()
+            else None,
             "status": "NOT_COMPARABLE_SOURCE_IDENTITY",
             "page_mapping": [],
         }
@@ -135,16 +161,22 @@ def build_source_comparability(
                 candidate
                 for candidate in upstream_pages
                 if candidate["size"] == page["size"]
-                and candidate["normalized_text_sha256"] == page["normalized_text_sha256"]
+                and candidate["normalized_text_sha256"]
+                == page["normalized_text_sha256"]
                 and candidate["major_images_sha256"] == page["major_images_sha256"]
             ]
             if len(matches) != 1:
                 unique = False
             else:
                 mapping.append(
-                    {"arm_page": int(page["page"]), "upstream_page": int(matches[0]["page"])}
+                    {
+                        "arm_page": int(page["page"]),
+                        "upstream_page": int(matches[0]["page"]),
+                    }
                 )
-        if unique and len({value["upstream_page"] for value in mapping}) == len(t3_pages):
+        if unique and len({value["upstream_page"] for value in mapping}) == len(
+            t3_pages
+        ):
             row.update(
                 {
                     "status": "COMPARABLE_UNIQUE_PAGE_MAPPING",
@@ -153,7 +185,9 @@ def build_source_comparability(
                 }
             )
         else:
-            row["reason"] = "source SHA differs and page signatures do not form a unique bijection"
+            row["reason"] = (
+                "source SHA differs and page signatures do not form a unique bijection"
+            )
         row["arm_page_signatures"] = t3_pages
         row["upstream_page_signatures"] = upstream_pages
         documents.append(row)
@@ -174,14 +208,18 @@ def _tracking_records(tracking: Any) -> list[dict[str, Any]]:
                 continue
             for record in group.get("paragraph", []):
                 if isinstance(record, dict):
-                    records.append({**record, "_group": group_name, "_page": page_number})
+                    records.append(
+                        {**record, "_group": group_name, "_page": page_number}
+                    )
     return records
 
 
 def _raw_pages(tracking: Any, page_count: int) -> list[str]:
     pages: list[list[str]] = [[] for _ in range(page_count)]
     for record in _tracking_records(tracking):
-        page = int(str(record.get("source_ref", "p1#0")).split("#")[0].removeprefix("p") or 1)
+        page = int(
+            str(record.get("source_ref", "p1#0")).split("#")[0].removeprefix("p") or 1
+        )
         if 1 <= page <= page_count and str(record.get("output", "")).strip():
             pages[page - 1].append(str(record["output"]))
     return ["\n".join(values) for values in pages]
@@ -191,18 +229,28 @@ def _term_material(
     document: dict[str, Any], root: Path, source_lang: str, target_lang: str
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     decisions_path = document.get("decisions_path", document.get("decisions"))
-    decisions = read_json(_root_path(str(decisions_path), root)) if decisions_path else {}
+    decisions = (
+        read_json(_root_path(str(decisions_path), root)) if decisions_path else {}
+    )
     terms = [
         {"term_id": f"term:{index:03d}", "source": source, "target": target}
-        for index, (source, target) in enumerate(decisions.get("terms", {}).items(), 1)
+        for index, (source, target) in enumerate(decision_term_pairs(decisions), 1)
     ]
     tracking_path = document.get("tracking")
-    tracking = read_json(_root_path(str(tracking_path), root)) if tracking_path else None
+    tracking = (
+        read_json(_root_path(str(tracking_path), root)) if tracking_path else None
+    )
     hitl_info = document.get("sidecars", {}).get("hitl_apply", {})
-    hitl = read_json(_root_path(str(hitl_info.get("path")), root)) if hitl_info.get("readable") else {}
+    hitl = (
+        read_json(_root_path(str(hitl_info.get("path")), root))
+        if hitl_info.get("readable")
+        else {}
+    )
+    applied = hitl.get("applied") or {}
+    applied_terms = applied.get("terms") or {}
     accepted_pairs = {
         (str(value.get("source")), str(value.get("target")))
-        for value in hitl.get("applied", {}).get("terms", {}).get("entries", [])
+        for value in applied_terms.get("entries", [])
         if isinstance(value, dict)
     }
     accepted_ids = [
@@ -227,17 +275,30 @@ def _term_material(
     observed: list[dict[str, Any]] = []
     for occurrence in occurrences:
         term = by_id[occurrence["term_id"]]
-        source_norm = normalize_term_text(term["source"], english=source_lang.startswith("en"))
-        target_norm = normalize_term_text(term["target"], english=target_lang.startswith("en"))
+        source_norm = normalize_term_text(
+            term["source"], english=source_lang.startswith("en")
+        )
+        target_norm = normalize_term_text(
+            term["target"], english=target_lang.startswith("en")
+        )
         candidates = [
             value
             for value in records
             if source_norm
-            in normalize_term_text(value.get("input", value.get("pdf_unicode", "")), english=source_lang.startswith("en"))
+            in normalize_term_text(
+                value.get("input", value.get("pdf_unicode", "")),
+                english=source_lang.startswith("en"),
+            )
         ]
         prompt_delivered = any(
-            source_norm in normalize_term_text(str(tracker.get("input", "")), english=source_lang.startswith("en"))
-            and target_norm in normalize_term_text(str(tracker.get("input", "")), english=target_lang.startswith("en"))
+            source_norm
+            in normalize_term_text(
+                str(tracker.get("input", "")), english=source_lang.startswith("en")
+            )
+            and target_norm
+            in normalize_term_text(
+                str(tracker.get("input", "")), english=target_lang.startswith("en")
+            )
             for value in candidates
             for tracker in value.get("llm_translate_trackers", [])
             if isinstance(tracker, dict)
@@ -248,7 +309,8 @@ def _term_material(
         strict_outputs = [
             value
             for value in outputs
-            if target_norm in normalize_term_text(value, english=target_lang.startswith("en"))
+            if target_norm
+            in normalize_term_text(value, english=target_lang.startswith("en"))
         ]
         if strict_outputs:
             observed.append(
@@ -270,9 +332,15 @@ def _term_material(
     return terms, arm_data
 
 
-def _chain_material(document: dict[str, Any], root: Path) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+def _chain_material(
+    document: dict[str, Any], root: Path
+) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     chain_info = document.get("sidecars", {}).get("chain_translation", {})
-    payload = read_json(_root_path(str(chain_info.get("path")), root)) if chain_info.get("readable") else {}
+    payload = (
+        read_json(_root_path(str(chain_info.get("path")), root))
+        if chain_info.get("readable")
+        else {}
+    )
     seams: list[dict[str, Any]] = []
     member_to_unit: dict[str, str] = {}
     outputs: dict[str, str] = {}
@@ -281,7 +349,11 @@ def _chain_material(document: dict[str, Any], root: Path) -> tuple[list[dict[str
             continue
         refs = [str(value) for value in chain.get("ordered_source_refs", [])]
         if not refs:
-            refs = [str(value.get("source_ref")) for value in chain.get("members", []) if isinstance(value, dict)]
+            refs = [
+                str(value.get("source_ref"))
+                for value in chain.get("members", [])
+                if isinstance(value, dict)
+            ]
         chain_id = str(chain.get("canonical_chain_id", chain.get("chain_id", index)))
         fragments = [str(value) for value in chain.get("ordered_fragments", [])]
         for member_index, ref in enumerate(refs):
@@ -303,7 +375,7 @@ def _chain_material(document: dict[str, Any], root: Path) -> tuple[list[dict[str
 def _source_handling_coverage(
     document: dict[str, Any], root: Path, arm: str, direction: str
 ) -> list[dict[str, Any]]:
-    """Adapt the T3 element/continuity-chain coverage sidecar to atomic rows."""
+    """Adapt the project element/continuity-chain coverage sidecar to atomic rows."""
     document_id = str(document["sample_id"])
     sidecar = document.get("sidecars", {}).get("demo_coverage", {})
     path_value = sidecar.get("path") if isinstance(sidecar, dict) else sidecar
@@ -452,7 +524,11 @@ def evaluate_common(
     source_documents: list[dict[str, Any]] = []
     arm_documents: list[dict[str, Any]] = []
     results: list[dict[str, Any]] = []
-    project_profile = manifest.get("profile") in {"project_t3", "project_t4"}
+    project_profile = manifest.get("profile") in {
+        "project_t3",
+        "project_t4",
+        "project_t5",
+    }
     for document in manifest["documents"]:
         document_id = str(document["sample_id"])
         direction = str(document.get("direction", "en-zh"))
@@ -475,10 +551,18 @@ def evaluate_common(
         }
         if comparable.get(document_id) and document_id in frozen_by_id:
             source_document.update(frozen_by_id[document_id])
-            source_document["source_pdf"] = str(_root_path(str(document["source_pdf"]), root))
-            source_paragraphs, mapped = _paragraph_maps(frozen_dir, document_id, tracking)
-            source_document["formula_placeholders"] = _formula_cases(frozen_dir, document_id)
-            source_document["reading_order"] = _reading_order_cases(frozen_dir, document_id, mapped)
+            source_document["source_pdf"] = str(
+                _root_path(str(document["source_pdf"]), root)
+            )
+            source_paragraphs, mapped = _paragraph_maps(
+                frozen_dir, document_id, tracking
+            )
+            source_document["formula_placeholders"] = _formula_cases(
+                frozen_dir, document_id
+            )
+            source_document["reading_order"] = _reading_order_cases(
+                frozen_dir, document_id, mapped
+            )
             source_document["primary_grids"] = _grid_cases(frozen_dir, document_id)
             arm_document["tracking"] = _tracking_summary(
                 frozen_dir, source_document, tracking
@@ -495,7 +579,10 @@ def evaluate_common(
         for row in document_results:
             row["arm"] = arm
             row["evidence"].setdefault("direction", direction)
-            if project_profile and row["metric_id"] == "conservation.source_to_translation":
+            if (
+                project_profile
+                and row["metric_id"] == "conservation.source_to_translation"
+            ):
                 continue
             if row["metric_id"] in {"layout.overlap", "layout.alignment"}:
                 row["evidence"]["implementation_status"] = "LEGACY_IMPLEMENTATION"
@@ -506,9 +593,7 @@ def evaluate_common(
             filtered_document_results.append(row)
         results.extend(filtered_document_results)
         if project_profile:
-            results.extend(
-                _source_handling_coverage(document, root, arm, direction)
-            )
+            results.extend(_source_handling_coverage(document, root, arm, direction))
 
         terms, term_arm = _term_material(document, root, source_lang, target_lang)
         source_document["terms"] = terms
@@ -535,4 +620,4 @@ def evaluate_common(
     return results
 
 
-__all__ = ["build_source_comparability", "evaluate_common"]
+__all__ = ["build_source_comparability", "decision_term_pairs", "evaluate_common"]

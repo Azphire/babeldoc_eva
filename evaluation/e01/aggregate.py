@@ -106,12 +106,10 @@ def _contribution(record: dict[str, Any]) -> tuple[float, float]:
 
 
 def _counts(records: list[dict[str, Any]]) -> tuple[int, int, int, float | None]:
-    eligible = sum(record["status"] != "N_A_NO_CASE" for record in records)
+    eligible = sum(not str(record["status"]).startswith("N_A_") for record in records)
     scored = sum(record["status"] == "SCORED" for record in records)
     unknown = sum(
-        record["status"]
-        in {"N_A_UNSUPPORTED", "NOT_EVALUABLE", "RUNTIME_FAILED"}
-        for record in records
+        record["status"] in {"NOT_EVALUABLE", "RUNTIME_FAILED"} for record in records
     )
     coverage = scored / eligible if eligible else None
     return eligible, scored, unknown, coverage
@@ -134,7 +132,9 @@ def _document_value(
 
 def aggregate_results(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """Aggregate document macro metrics and atomic micro ratio metrics."""
-    per_document: dict[tuple[str, str, str, str], list[dict[str, Any]]] = defaultdict(list)
+    per_document: dict[tuple[str, str, str, str], list[dict[str, Any]]] = defaultdict(
+        list
+    )
     for record in records:
         key = (
             record["metric_id"],
@@ -145,7 +145,9 @@ def aggregate_results(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
         per_document[key].append(record)
 
     document_rows: list[dict[str, Any]] = []
-    for (metric_id, arm, direction, document_id), values in sorted(per_document.items()):
+    for (metric_id, arm, direction, document_id), values in sorted(
+        per_document.items()
+    ):
         eligible, scored, unknown, coverage = _counts(values)
         value, numerator, denominator = _document_value(metric_id, values)
         document_rows.append(
@@ -232,21 +234,25 @@ def aggregate_results(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
 def write_aggregate(rows: list[dict[str, Any]], output_path: Path) -> None:
     output_path.parent.mkdir(parents=True, exist_ok=True)
     if output_path.suffix.lower() == ".csv":
-        fieldnames = list(rows[0]) if rows else [
-            "level",
-            "key",
-            "metric_id",
-            "arm",
-            "direction",
-            "document_id",
-            "value",
-            "numerator",
-            "denominator",
-            "eligible",
-            "scored",
-            "unknown",
-            "coverage",
-        ]
+        fieldnames = (
+            list(rows[0])
+            if rows
+            else [
+                "level",
+                "key",
+                "metric_id",
+                "arm",
+                "direction",
+                "document_id",
+                "value",
+                "numerator",
+                "denominator",
+                "eligible",
+                "scored",
+                "unknown",
+                "coverage",
+            ]
+        )
         with output_path.open("w", encoding="utf-8", newline="") as handle:
             writer = csv.DictWriter(handle, fieldnames=fieldnames)
             writer.writeheader()

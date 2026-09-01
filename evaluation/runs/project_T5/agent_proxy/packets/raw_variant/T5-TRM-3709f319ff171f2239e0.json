@@ -1,0 +1,15 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T5-TRM-3709f319ff171f2239e0",
+  "prescribed_translation": "CERNCOURIER",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "CERNCOURIER",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "<style id='1'>欧洲核子研究组织</style><style id='3'>CERNCOURIER</style><style id='5'>2026年7月/8月</style><style id='7'>cerncourier.com</style><style id='9'>国际高能物理报道</style>",
+    "<style id='1'>要订阅该杂志，请访问：</style>https://cerncourier.com/p/about-cern-courier",
+    "CERNCOURIER.COM"
+  ],
+  "target_language": "zh"
+}

@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T5-MQM-4d1ece962c5a2716f2bc",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "黎 明 时 分, 空 气 里 弥 漫 着 铁 锈 般的潮湿气息,与炭火烟味交织在一 起。保马里人是一个约有两千人的土 著族群,世居在巴西西北部亚马孙州 的 广 袤 土 地 上。 他 们 对 自 己 的 定 义, 在 科 学 教 科 书 里 无 从 寻 觅:“ 我 们 是 水之民族,是唯一真正生活在水中的"
+    },
+    {
+      "role": "member_2",
+      "text": "民族。”2009 年,世界上最大的淡水 鱼 — 巨骨舌鱼只剩下 266 尾成鱼, 保马里人的生存遭到威胁。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "At dawn, the air is filled with a rusty, humid scent, intertwined with the smell of charcoal smoke. The Paumari people are an indigenous group of about two thousand, residing on the vast lands of the Amazonas state in northwestern Brazil. Their definition of themselves cannot be found in scientific textbooks: \"We are the people of the water, the only ones truly living in the water.\""
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "Nation.\" In 2009, the world's largest freshwater fish, the Arapaima, was reduced to only 266 adult individuals, threatening the survival of the Pama people."
+    }
+  ]
+}

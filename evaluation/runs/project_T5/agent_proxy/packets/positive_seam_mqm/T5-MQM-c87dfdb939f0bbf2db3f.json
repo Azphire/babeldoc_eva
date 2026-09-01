@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "page",
+  "family": "positive_seam_mqm",
+  "packet_id": "T5-MQM-c87dfdb939f0bbf2db3f",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "时代变迁背景下的"
+    },
+    {
+      "role": "member_2",
+      "text": "土著知识"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "Indigenous Knowledge in the Context of Changing "
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "Times"
+    }
+  ]
+}

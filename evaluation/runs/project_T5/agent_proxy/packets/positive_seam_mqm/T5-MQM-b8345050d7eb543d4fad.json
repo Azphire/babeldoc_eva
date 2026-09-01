@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "T5-MQM-b8345050d7eb543d4fad",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "在普鲁斯河上,暮光渐褪,热气仍在 水面萦绕,一条巨骨舌鱼浮出水面大 口吞吸着空气。这深沉、湿润、带着 古 老 气 息 的 声 响 唤 醒 了 这 片 土 地 几 近 断 绝 的 生 机。“ 大 自 然 在 向 我 们 求 救,”年轻渔民奇科·保马里 (Chico Paumari)回忆道,“我们赶到湖边时, 却发现空空如也。眼看生计没了着落,"
+    },
+    {
+      "role": "member_2",
+      "text": "令人心碎,真不知道该怎么养活孩子。”"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "As twilight fades over the Purús River, heat still lingers above the water's surface, and an Arapaima surfaces, gulping in air. This deep, humid sound, imbued with an ancient essence, awakens the nearly lifeless land. \"Nature is calling for our help,\" recalls young fisherman Chico Paumari. \"When we reached the lake, we found it completely empty. It was heartbreaking to see our livelihood vanish, and I truly didn't know how to feed my "
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "children.\""
+    }
+  ]
+}

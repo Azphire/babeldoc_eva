@@ -1,0 +1,515 @@
+{
+  "items": {
+    "PROJECT-T5-BASEL-PGE-014feb6d6e8eff4d6c20": {
+      "document_id": "Courier-zh",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "PROJECT-T5-BASEL-PGE-064564a178fda4dd620a": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "PROJECT-T5-BASEL-PGE-06b0bd3744c5fe0ad2e1": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "PROJECT-T5-BASEL-PGE-0882f25eb146b4379b65": {
+      "document_id": "bull-zh",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "PROJECT-T5-BASEL-PGE-0a383a977c724d9cd9c2": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "PROJECT-T5-BASEL-PGE-0d4a51374a93a7580629": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "page_visual",
+      "item_id": "page:8",
+      "page": 8
+    },
+    "PROJECT-T5-BASEL-PGE-0f231bf429f5856ff3b3": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "PROJECT-T5-BASEL-PGE-15008170e242e04d49d1": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:7",
+      "page": 7
+    },
+    "PROJECT-T5-BASEL-PGE-1920e13603ad645de452": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:7",
+      "page": 7
+    },
+    "PROJECT-T5-BASEL-PGE-1e77089e8ce490c32165": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "PROJECT-T5-BASEL-PGE-2278b726c66479d1265d": {
+      "document_id": "ABB-zh",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "PROJECT-T5-BASEL-PGE-25739575bbb69a61481c": {
+      "document_id": "Courier-zh",
+      "family": "page_visual",
+      "item_id": "page:7",
+      "page": 7
+    },
+    "PROJECT-T5-BASEL-PGE-27d2fd5bd1e8ecf4a8ac": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:8",
+      "page": 8
+    },
+    "PROJECT-T5-BASEL-PGE-2a2a4ad2899483fb859e": {
+      "document_id": "Courier-zh",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "PROJECT-T5-BASEL-PGE-2b3db467a45429c12c96": {
+      "document_id": "ABB-zh",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "PROJECT-T5-BASEL-PGE-2c378882ae83360b5476": {
+      "document_id": "bull-zh",
+      "family": "page_visual",
+      "item_id": "page:9",
+      "page": 9
+    },
+    "PROJECT-T5-BASEL-PGE-37a576a84933d1e92a5f": {
+      "document_id": "ABB-zh",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "PROJECT-T5-BASEL-PGE-387883772eda0065c287": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "PROJECT-T5-BASEL-PGE-3bfa321cd24c05ed8138": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:8",
+      "page": 8
+    },
+    "PROJECT-T5-BASEL-PGE-3e533b94084100cd5eb0": {
+      "document_id": "Vogue-en",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "PROJECT-T5-BASEL-PGE-3f3d7b7029481c5a2c34": {
+      "document_id": "fd-zh",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "PROJECT-T5-BASEL-PGE-3f9ce06f2944cd2b3055": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "page_visual",
+      "item_id": "page:7",
+      "page": 7
+    },
+    "PROJECT-T5-BASEL-PGE-41cefbce82fb13f09cef": {
+      "document_id": "CERNCourier-en",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "PROJECT-T5-BASEL-PGE-421106b2565f971f88d8": {
+      "document_id": "fd-zh",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "PROJECT-T5-BASEL-PGE-4642b280a3654fc38416": {
+      "document_id": "WIPO-zh",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "PROJECT-T5-BASEL-PGE-4d13353f10ba76283983": {
+      "document_id": "bull-zh",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "PROJECT-T5-BASEL-PGE-53718bc5baf62affea20": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "PROJECT-T5-BASEL-PGE-5476216bc6c57240bbca": {
+      "document_id": "ABB-zh",
+      "family": "page_visual",
+      "item_id": "page:8",
+      "page": 8
+    },
+    "PROJECT-T5-BASEL-PGE-54b5c1cba0880e8b9da1": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:7",
+      "page": 7
+    },
+    "PROJECT-T5-BASEL-PGE-54e86f07169e0afb6a13": {
+      "document_id": "Courier-zh",
+      "family": "page_visual",
+      "item_id": "page:8",
+      "page": 8
+    },
+    "PROJECT-T5-BASEL-PGE-572fe7e00c4c06b5e296": {
+      "document_id": "CERNCourier-en",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "PROJECT-T5-BASEL-PGE-58cb66ca38313d6a57b6": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:9",
+      "page": 9
+    },
+    "PROJECT-T5-BASEL-PGE-60ff6356e763add099d6": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "PROJECT-T5-BASEL-PGE-6108897755ee382b9435": {
+      "document_id": "Vogue-en",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "PROJECT-T5-BASEL-PGE-6341b443099cc06f953f": {
+      "document_id": "Courier-zh",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "PROJECT-T5-BASEL-PGE-64cffd90ba82649bde9b": {
+      "document_id": "fd-zh",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "PROJECT-T5-BASEL-PGE-6830f937c78d58108599": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "PROJECT-T5-BASEL-PGE-6915c4dd60b00f630822": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "PROJECT-T5-BASEL-PGE-6cddd57c02828a5bef81": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "PROJECT-T5-BASEL-PGE-6f695723bfbaf3830377": {
+      "document_id": "HuaweiTech-zh",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "PROJECT-T5-BASEL-PGE-70de0f236ceb328accd0": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "PROJECT-T5-BASEL-PGE-734ef36d546692be395a": {
+      "document_id": "Courier-zh",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "PROJECT-T5-BASEL-PGE-776aa2221921c35c25ae": {
+      "document_id": "Vogue-en",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "PROJECT-T5-BASEL-PGE-77b82da18efffba34751": {
+      "document_id": "bull-zh",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "PROJECT-T5-BASEL-PGE-788aaf93c98c4dce9f83": {
+      "document_id": "ABB-zh",
+      "family": "page_visual",
+      "item_id": "page:7",
+      "page": 7
+    },
+    "PROJECT-T5-BASEL-PGE-7dcdf26266a49c3fae7f": {
+      "document_id": "CERNCourier-en",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "PROJECT-T5-BASEL-PGE-80c583384049d9b6ebf4": {
+      "document_id": "Courier-zh",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "PROJECT-T5-BASEL-PGE-8160f8d314bcde64e597": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "PROJECT-T5-BASEL-PGE-8266622ca8dab568d921": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "PROJECT-T5-BASEL-PGE-8891091b295d83e7ffb0": {
+      "document_id": "ABB-zh",
+      "family": "page_visual",
+      "item_id": "page:9",
+      "page": 9
+    },
+    "PROJECT-T5-BASEL-PGE-88ccef4169d030e5fc78": {
+      "document_id": "WIPO-zh",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "PROJECT-T5-BASEL-PGE-8a83db9ee945b62681a2": {
+      "document_id": "fd-zh",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "PROJECT-T5-BASEL-PGE-8b0bfafc980acaf44b33": {
+      "document_id": "HuaweiTech-zh",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "PROJECT-T5-BASEL-PGE-91dbf3383ff9072e756e": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "PROJECT-T5-BASEL-PGE-92fe6da383ddb64162cf": {
+      "document_id": "Courier-en",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "PROJECT-T5-BASEL-PGE-93eb1f3348ce8b6834c0": {
+      "document_id": "bull-zh",
+      "family": "page_visual",
+      "item_id": "page:7",
+      "page": 7
+    },
+    "PROJECT-T5-BASEL-PGE-9429c3120644a3e3425a": {
+      "document_id": "HuaweiTech-zh",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "PROJECT-T5-BASEL-PGE-98bb78819ac8cb8b2fba": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "page_visual",
+      "item_id": "page:9",
+      "page": 9
+    },
+    "PROJECT-T5-BASEL-PGE-9a16cf789fdee9fef2f7": {
+      "document_id": "fd-zh",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "PROJECT-T5-BASEL-PGE-9b9804eb02572aabe4ec": {
+      "document_id": "AramcoWorld-en-v2",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "PROJECT-T5-BASEL-PGE-a083e7a7ef2e79606b57": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:2",
+      "page": 2
+    },
+    "PROJECT-T5-BASEL-PGE-a1c4d794929e772b6a5c": {
+      "document_id": "fd-zh",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "PROJECT-T5-BASEL-PGE-a1edbaaaed218c58b730": {
+      "document_id": "Courier-zh",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "PROJECT-T5-BASEL-PGE-a59b5ede53e4b16d9221": {
+      "document_id": "HuaweiTech-zh",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "PROJECT-T5-BASEL-PGE-abb4f078bf9fa46beaae": {
+      "document_id": "WIPO-zh",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "PROJECT-T5-BASEL-PGE-ae72a8c000871f666b89": {
+      "document_id": "bull-zh",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "PROJECT-T5-BASEL-PGE-b1c0ade42b07cefd56d3": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "PROJECT-T5-BASEL-PGE-b2b707c974c641d8e98a": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "PROJECT-T5-BASEL-PGE-b4e703dd23b3301c3a83": {
+      "document_id": "HuaweiTech-zh",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    },
+    "PROJECT-T5-BASEL-PGE-bb703155c43ea99da4fe": {
+      "document_id": "ABB-zh",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "PROJECT-T5-BASEL-PGE-bd29141a71e49724c39b": {
+      "document_id": "bull-zh",
+      "family": "page_visual",
+      "item_id": "page:8",
+      "page": 8
+    },
+    "PROJECT-T5-BASEL-PGE-be5438c1b2bfad04fcc5": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "PROJECT-T5-BASEL-PGE-c85a41163d6ca9014b1b": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:8",
+      "page": 8
+    },
+    "PROJECT-T5-BASEL-PGE-cd1d0ab9c03923796c41": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "PROJECT-T5-BASEL-PGE-d06f8107a0148d06e507": {
+      "document_id": "FD-en-v2",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "PROJECT-T5-BASEL-PGE-d44f2729d5405fd58cef": {
+      "document_id": "ABB-zh",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "PROJECT-T5-BASEL-PGE-da005e23e381207a64d4": {
+      "document_id": "ABB-zh",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "PROJECT-T5-BASEL-PGE-dae7bd19112f200ec20a": {
+      "document_id": "WIPO-zh",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "PROJECT-T5-BASEL-PGE-e545a38d5f97946b0f28": {
+      "document_id": "WIPO-zh",
+      "family": "page_visual",
+      "item_id": "page:5",
+      "page": 5
+    },
+    "PROJECT-T5-BASEL-PGE-eb2c1aab0a0a7cfd9fd1": {
+      "document_id": "CERNCourier-en",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "PROJECT-T5-BASEL-PGE-eb657ad09544aa22ec4d": {
+      "document_id": "bull-zh",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "PROJECT-T5-BASEL-PGE-f08b3ca878b55cb90da5": {
+      "document_id": "bull-zh",
+      "family": "page_visual",
+      "item_id": "page:3",
+      "page": 3
+    },
+    "PROJECT-T5-BASEL-PGE-f3292bc69feef7a69715": {
+      "document_id": "WIPO-zh",
+      "family": "page_visual",
+      "item_id": "page:6",
+      "page": 6
+    },
+    "PROJECT-T5-BASEL-PGE-f9ec4d25addf0b774eba": {
+      "document_id": "HuaweiTech-zh",
+      "family": "page_visual",
+      "item_id": "page:4",
+      "page": 4
+    },
+    "PROJECT-T5-BASEL-PGE-fe9b9bccd053b22deaac": {
+      "document_id": "ITU-zh",
+      "family": "page_visual",
+      "item_id": "page:1",
+      "page": 1
+    }
+  },
+  "schema_version": 1
+}

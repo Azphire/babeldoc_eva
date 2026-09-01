@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "T5-MQM-84f2fd8dee36facec2aa",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "由摩洛哥阿甘树 (学名:Argania"
+    },
+    {
+      "role": "member_2",
+      "text": "spinosa L.) 坚果提取的油脂则是又 一例证。如今,阿甘油被广泛应用于 全球各类护发和护肤产品中,其用途 本质上与阿马齐格 (又称柏柏尔) 妇 女 沿用了 一 千多 年的 用 途如出 一 辙。 虽然部分持有相关专利并销售阿甘油 相关产品的国际巨头已与阿马齐格妇 女合作社签订了惠益分享协议,但其 他企业似乎从未与阿马齐格社群共享 过相关惠益。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "The oil extracted from the "
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "nuts of the Argania spinosa (scientific name: Argania spinosa L.) is another example. Today, argan oil is widely used in various hair and skin care products globally, and its uses are essentially the same as those that Amazigh (also known as Berber) women have utilized for over a thousand years. Although some international giants holding relevant patents and selling argan oil products have signed benefit-sharing agreements with Amazigh women's cooperatives, other companies seem to have never shared any related benefits with the Amazigh community."
+    }
+  ]
+}

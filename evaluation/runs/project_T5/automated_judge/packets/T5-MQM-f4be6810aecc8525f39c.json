@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "page",
+  "family": "positive_seam_mqm",
+  "packet_id": "T5-MQM-f4be6810aecc8525f39c",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "同大多数艺术家一样,他60%的收入来自演出, 而流媒体收入只占15%。他还与多个品牌合作,"
+    },
+    {
+      "role": "member_2",
+      "text": "在观众中推广它们的产品。通过这段 经历,他了解到知识产权的另一面。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "Like most artists, 60% of his income comes from performances, while "
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "streaming revenue accounts for only 15%. He also collaborates with multiple brands to promote their products among the audience. Through this experience, he learned about another aspect of intellectual property."
+    }
+  ]
+}

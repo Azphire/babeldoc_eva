@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T5-MQM-49381b6518be4847782c",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "On the Purus River, as the light fades and the heat lingers over the water, a pirarucu fish comes to the surface to gulp some air. This sound — deep, damp, ancestral — revives a pulse that this land had almost lost. “Nature was begging for our help,” recalls Chico Paumari, a young fisherman. “We would arrive at the lake to find there was nothing left. It was"
+    },
+    {
+      "role": "member_2",
+      "text": "heartbreaking to see our food supply exhausted. We didn’t know how to feed our children.”"
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "<style id='1'>在</style>普鲁斯河上，当光线渐渐消退而热气仍在水面徘徊时，一条巨骨舌鱼浮出水面，吸了一口空气。这种声音——深沉、潮湿、古老——唤醒了这片土地几乎失去的脉动。“大自然在向我们求助，”年轻渔夫奇科·帕乌马里回忆道。“我们到达湖边时，发现什么都没有了。"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "看到我们的食物供应耗尽，令人心碎。我们不知道如何养活我们的孩子。"
+    }
+  ]
+}

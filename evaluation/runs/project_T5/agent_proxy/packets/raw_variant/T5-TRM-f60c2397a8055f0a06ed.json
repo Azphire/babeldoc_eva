@@ -1,0 +1,13 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T5-TRM-f60c2397a8055f0a06ed",
+  "prescribed_translation": "汉娜·达尔",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "Hanna Dahl",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "汉娜·达尔"
+  ],
+  "target_language": "zh"
+}

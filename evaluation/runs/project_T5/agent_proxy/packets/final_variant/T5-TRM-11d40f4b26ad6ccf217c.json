@@ -1,0 +1,11 @@
+{
+  "family": "final_variant",
+  "packet_id": "T5-TRM-11d40f4b26ad6ccf217c",
+  "prescribed_translation": "联合国教科文组织《信使》",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "The UNESCO Courier",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "zh"
+}

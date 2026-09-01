@@ -1,0 +1,15 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T5-TRM-9d8de4f4bac3c1724f23",
+  "prescribed_translation": "HuaweiTech",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_term": "HuaweiTech",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "For inquiries, submissions, suggestions, and feedback, please contact the HuaweiTech editorial department Email: HWtech@huawei.com Address: Huawei Base G1, Bantian, Longgang District, Shenzhen, Postal Code: 518129 Phone: (0755) 89241326 Publication approval number: Yue B L0240114",
+    "HuaweiTech 2026<style id='1'>year</style> <style id='3'>issue</style>1<style id='5'>period</style>",
+    "Collect HuaweiTech, explore cutting-edge technology, gain insights into industry trends, interpret technological innovations, and share successful practices."
+  ],
+  "target_language": "en"
+}

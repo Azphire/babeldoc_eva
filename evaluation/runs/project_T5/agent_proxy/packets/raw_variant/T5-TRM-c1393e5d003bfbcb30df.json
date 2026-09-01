@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T5-TRM-c1393e5d003bfbcb30df",
+  "prescribed_translation": "Romain Duval",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_term": "罗曼·杜瓦尔",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "Gustavo Adler, Romain Duval",
+    "Gustavo Adler, Romain Duval"
+  ],
+  "target_language": "en"
+}

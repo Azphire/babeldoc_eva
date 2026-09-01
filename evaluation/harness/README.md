@@ -3,7 +3,7 @@
 This harness evaluates already-produced translation PDFs. It never invokes BabelDOC or
 translation. E01 formulas, prompt, schema, penalty calculation, and aggregation are
 called from `evaluation/e01`; project-specific directory discovery is isolated in
-`evaluation/profiles/project_t3.py`.
+the modules under `evaluation/profiles`.
 
 ## Minimal manifest contract
 
@@ -46,8 +46,9 @@ The output atomic-result contract remains:
 }
 ```
 
-Legal statuses are `SCORED`, `N_A_UNSUPPORTED`, `N_A_NO_CASE`, `NOT_EVALUABLE`, and
-`RUNTIME_FAILED`. Values are never filled with zero for a missing or unsupported case.
+Legal statuses are `SCORED`, `N_A_UNSUPPORTED`, `N_A_NO_CASE`, `N_A_NO_CHAIN`,
+`NOT_EVALUABLE`, and `RUNTIME_FAILED`. Values are never filled with zero for a missing
+or unsupported case.
 
 ## Project T3 run
 

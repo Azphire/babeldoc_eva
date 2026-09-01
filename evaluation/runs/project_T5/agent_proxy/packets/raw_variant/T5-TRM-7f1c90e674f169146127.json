@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T5-TRM-7f1c90e674f169146127",
+  "prescribed_translation": "Vienna International Centre",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_term": "维也纳国际中心",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "<style id='1'>Address:</style> Vienna International Centre",
+    "The IAEA is headquartered at the Vienna International Centre. It has regional and liaison offices in Geneva, New York, Tokyo, and Toronto. The IAEA operates scientific laboratories in Monaco, Seibersdorf, and Vienna. Additionally, the IAEA provides support and funding to the Abdus Salam International Centre for Theoretical Physics located in Trieste, Italy."
+  ],
+  "target_language": "en"
+}

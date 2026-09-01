@@ -1,0 +1,11 @@
+{
+  "family": "final_variant",
+  "packet_id": "T5-TRM-4d1023887d98ce887cae",
+  "prescribed_translation": "World Radiocommunication Conference",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_term": "世界无线电通信大会",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "en"
+}

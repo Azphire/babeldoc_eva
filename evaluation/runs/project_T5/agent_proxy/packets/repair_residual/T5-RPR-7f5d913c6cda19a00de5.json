@@ -1,0 +1,13 @@
+{
+  "detector_evidence": {
+    "paragraph_refs": [
+      "p7#10"
+    ]
+  },
+  "family": "repair_residual",
+  "issue_kind": "text_figure_overlap",
+  "packet_id": "T5-RPR-7f5d913c6cda19a00de5",
+  "schema_version": 1,
+  "severity": "medium",
+  "target_language": "zh"
+}

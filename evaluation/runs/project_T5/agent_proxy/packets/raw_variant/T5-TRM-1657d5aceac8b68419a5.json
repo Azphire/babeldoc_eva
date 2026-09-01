@@ -1,0 +1,24 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T5-TRM-1657d5aceac8b68419a5",
+  "prescribed_translation": "IAEA Bulletin",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_term": "国际原子能机构通报",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "IAEA Bulletin",
+    "The IAEA Bulletin is available online at the following website:",
+    "Excerpts from the IAEA materials published in the IAEA Bulletin may be freely used elsewhere, but the source must be cited. Works by individuals not affiliated with the IAEA must obtain permission from the author or the creative unit for reproduction, except for purposes of commentary.",
+    "The views expressed in any signed articles in the IAEA Bulletin do not necessarily represent those of the IAEA, and the IAEA does not take responsibility for them.",
+    "This issue of the IAEA Bulletin outlines our work in this area. You can learn how Senegal collaborates with the IAEA to develop the Integrated Nuclear Security Support Plan to strengthen its national nuclear security regime (page 6), and how Romania utilizes IAEA support to conduct nuclear law enforcement investigations against criminals involved in the illegal use of radioactive materials (page 20).",
+    "IAEA Bulletin, February 2020 {v1}",
+    "{v1}IAEA Bulletin, February 2020",
+    "IAEA Bulletin, February 2020 {v1}",
+    "{v1}IAEA Bulletin, February 2020",
+    "IAEA Bulletin, February 2020 {v1}",
+    "{v1}IAEA Bulletin, February 2020",
+    "IAEA Bulletin, February 2020 {v1}"
+  ],
+  "target_language": "en"
+}

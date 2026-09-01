@@ -12,6 +12,7 @@ from evaluation.e01.p07 import RUBRICS as E01_RUBRICS
 
 from . import write_json
 from .manifest import repo_root
+from .manifest import run_label
 from .manifest import sha256_file
 
 CUSTOM_RUBRICS: dict[str, dict[str, Any]] = {
@@ -74,8 +75,8 @@ def _packet_id(
     document_id: str,
     item_id: str,
     *,
-    run_id: str = "project_T3",
-    prefix: str = "T3",
+    run_id: str,
+    prefix: str,
 ) -> str:
     digest = hashlib.sha256(
         f"{run_id}:{family}:{document_id}:{item_id}".encode()
@@ -99,8 +100,8 @@ def _asset_id(
     document_id: str,
     page: int,
     *,
-    run_id: str = "project_T3",
-    prefix: str = "T3",
+    run_id: str,
+    prefix: str,
 ) -> str:
     digest = hashlib.sha256(
         f"{run_id}:render:{side}:{document_id}:{page}".encode()
@@ -114,8 +115,8 @@ def _highlight_asset_id(
     item_id: str,
     bbox: list[float],
     *,
-    run_id: str = "project_T3",
-    prefix: str = "T3",
+    run_id: str,
+    prefix: str,
 ) -> str:
     digest = hashlib.sha256(
         f"{run_id}:render:source-highlight:{document_id}:{page}:{item_id}:{bbox}".encode()
@@ -139,11 +140,13 @@ def _render(path: Path, page_number: int, output: Path) -> str:
 
 
 def build_packets(
-    manifest: dict[str, Any], trace_outputs: dict[str, list[dict[str, Any]]], run_dir: Path
+    manifest: dict[str, Any],
+    trace_outputs: dict[str, list[dict[str, Any]]],
+    run_dir: Path,
 ) -> dict[str, Any]:
     root = repo_root(run_dir)
     run_id = str(manifest["run_id"])
-    readable_prefix = "T4" if manifest.get("profile") == "project_t4" else "T3"
+    readable_prefix = run_label(manifest)
     automatic_root = run_dir / "automated_judge/packets"
     proxy_root = run_dir / "agent_proxy/packets"
     rendered_root = run_dir / "agent_proxy/rendered"
@@ -213,9 +216,7 @@ def build_packets(
                     width=2.0,
                     overlay=True,
                 )
-                pixmap = page.get_pixmap(
-                    matrix=pymupdf.Matrix(1.25, 1.25), alpha=False
-                )
+                pixmap = page.get_pixmap(matrix=pymupdf.Matrix(1.25, 1.25), alpha=False)
                 pixmap.save(output)
             finally:
                 document.close()
@@ -306,11 +307,19 @@ def build_packets(
                 {
                     "source_language": languages[document_id][0],
                     "target_language": languages[document_id][1],
-                    "checks": ["visual_layout", "overlap", "overflow", "fragments", "abnormal_whitespace"],
+                    "checks": [
+                        "visual_layout",
+                        "overlap",
+                        "overflow",
+                        "fragments",
+                        "abnormal_whitespace",
+                    ],
                 },
                 assets(document_id, page_number),
             )
-            blind[next(task["packet_id"] for task in reversed(tasks))]["page"] = page_number
+            blind[next(task["packet_id"] for task in reversed(tasks))]["page"] = (
+                page_number
+            )
 
     classifications = {
         str(value["document_id"]): value
@@ -340,11 +349,11 @@ def build_packets(
                     "allowed_roles": allowed_roles,
                     "bbox": bbox,
                 },
-                highlighted_source(
-                    document_id, int(page_number), item_id, bbox
-                ),
+                highlighted_source(document_id, int(page_number), item_id, bbox),
             )
-            blind[packet_id].update({"page": int(page_number), "predicted_role": item.get("predicted_role")})
+            blind[packet_id].update(
+                {"page": int(page_number), "predicted_role": item.get("predicted_role")}
+            )
 
     decisions = {
         str(value["document_id"]): value
@@ -367,7 +376,8 @@ def build_packets(
                         "source_language": languages[document_id][0],
                         "target_language": languages[document_id][1],
                         "source_term": row["source"],
-                        "prescribed_translation": row["actual_applied_target"] or row["current_expected_target"],
+                        "prescribed_translation": row["actual_applied_target"]
+                        or row["current_expected_target"],
                         "target_candidates": candidates,
                         "strict_match_absent": True,
                     },
@@ -377,7 +387,9 @@ def build_packets(
                         else []
                     ),
                 )
-                blind[packet_id].update({"term_id": row["term_id"], "page": page_number})
+                blind[packet_id].update(
+                    {"term_id": row["term_id"], "page": page_number}
+                )
 
     typography = {
         str(value["document_id"]): value
@@ -415,7 +427,12 @@ def build_packets(
                     "source_language": languages[document_id][0],
                     "target_language": languages[document_id][1],
                     "case_kind": kind,
-                    "checks": ["readability", "line_wrapping", "first_line_indent", "entry_integrity"],
+                    "checks": [
+                        "readability",
+                        "line_wrapping",
+                        "first_line_indent",
+                        "entry_integrity",
+                    ],
                 },
                 assets(document_id, page_number),
             )
@@ -436,11 +453,18 @@ def build_packets(
                     "source_decision": "keep",
                     "source_language": languages[document_id][0],
                     "target_language": languages[document_id][1],
-                    "checks": ["two_line_embedded_initial", "no_overlap", "no_displacement", "no_duplicate_initial"],
+                    "checks": [
+                        "two_line_embedded_initial",
+                        "no_overlap",
+                        "no_displacement",
+                        "no_duplicate_initial",
+                    ],
                 },
                 assets(document_id, page_number),
             )
-            blind[packet_id].update({"page": page_number, "source_ref": item["source_ref"]})
+            blind[packet_id].update(
+                {"page": page_number, "source_ref": item["source_ref"]}
+            )
 
     repairs = {
         str(value["document_id"]): value
@@ -483,7 +507,9 @@ def build_packets(
         {
             "schema_version": 1,
             "review_type": "AGENT_PROXY",
-            "family_counts": dict(sorted(Counter(value["family"] for value in tasks).items())),
+            "family_counts": dict(
+                sorted(Counter(value["family"] for value in tasks).items())
+            ),
             "task_count": len(tasks),
             "tasks": [
                 {
@@ -512,7 +538,9 @@ def build_packets(
     )
     return {
         "task_count": len(tasks),
-        "family_counts": dict(sorted(Counter(value["family"] for value in tasks).items())),
+        "family_counts": dict(
+            sorted(Counter(value["family"] for value in tasks).items())
+        ),
         "automated_packets": len(list(automatic_root.glob("*.json"))),
     }
 

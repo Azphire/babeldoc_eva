@@ -1,0 +1,14 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T5-TRM-fbc7ce49730d7d3bf359",
+  "prescribed_translation": "大卫·S·鲍尔斯",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "David S. Powers",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "<style id='1'>伊斯兰普世文明圈：比较穆斯林社会</style>大卫·S·鲍尔斯和埃里克·塔利亚科佐主编。康奈尔大学出版社，2023。",
+    "<style id='1'>伊斯兰普世文明圈</style>以坚定的拒绝开篇：伊斯兰教无法被局限于单一的地理、传统或政治形式。由康奈尔大学历史学教授大卫·S·鲍尔斯和埃里克·塔利亚科佐编辑的这本22篇论文的合集提出了一个简单但重要的主张。穆斯林世界并不是一个统一或单一的文明，而是一个由几个世纪的区域选择、相遇、翻译和经验塑造的历史层叠的普世文明圈。这种坚持认为伊斯兰生活始终是通过多样性而非同质性出现的观点将本书紧密联系在一起。"
+  ],
+  "target_language": "zh"
+}

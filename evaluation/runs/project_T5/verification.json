@@ -1,0 +1,10 @@
+{
+  "automated_packets": 46,
+  "documents": 12,
+  "errors": [],
+  "ledger_rows": 46408,
+  "pages": 85,
+  "reviewer_tasks": 939,
+  "schema_version": 1,
+  "status": "PASS"
+}

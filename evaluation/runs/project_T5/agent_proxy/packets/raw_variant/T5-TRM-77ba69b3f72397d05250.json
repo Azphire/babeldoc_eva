@@ -1,0 +1,13 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T5-TRM-77ba69b3f72397d05250",
+  "prescribed_translation": "Eswar Prasad",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_term": "埃斯瓦尔·普拉萨德",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "Eswar Prasad"
+  ],
+  "target_language": "en"
+}

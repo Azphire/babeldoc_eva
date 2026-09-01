@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "visual_layout",
+    "overlap",
+    "overflow",
+    "fragments",
+    "abnormal_whitespace"
+  ],
+  "family": "page_visual",
+  "packet_id": "PROJECT-T5-BASEL-PGE-c85a41163d6ca9014b1b",
+  "schema_version": 1,
+  "source_language": "zh",
+  "target_language": "en"
+}

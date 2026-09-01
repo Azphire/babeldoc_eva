@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "page",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T5-MQM-ee714eb08b618c54c45e",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "并非所有与遗传 资源相关的土 著知识商业化利用行为都构成生物剽 窃;部分项目实现了互利共赢。以澳大 利亚的印贾兰吉 - 迪达努 (Indjalan- dji-Dhidhanu) 部族为例,该部族与 昆士兰大学的研究人员合作,根据其 关于三齿稃 (一种多年生丛生草本植 物,传统用途广泛) 的土著知识开展 研究。双方签订的合作研究协议中包"
+    },
+    {
+      "role": "member_2",
+      "text": "含惠益分享条款。一家衍生企业目前 正利用从三齿稃中提取的纤维素纳米 纤维开发医用凝胶,同时,该草本植 物制成的复合材料也已获得专利。根 据该协议,已实现的惠益分享包括为 第一民族青年提供就业机会,并为澳 大利亚土著群体提供培训与教育相关 的资金支持。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "Not all commercial uses of indigenous knowledge related to genetic resources constitute biopiracy; some projects achieve mutual benefits. For example, the Indjalandji-Dhidhanu tribe in Australia collaborated with researchers from the University of Queensland to conduct research based on their indigenous knowledge of Triodia (a perennial tussock grass with various traditional uses). The cooperative research agreement signed by both parties included"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "to include benefit-sharing clauses. A spin-off company is currently using cellulose nanofibers extracted from Triodia to develop medical gels, and composite materials made from this herb have also been patented. According to the agreement, realized benefits include providing employment opportunities for First Nations youth and funding support for training and education related to Australian indigenous communities."
+    }
+  ]
+}

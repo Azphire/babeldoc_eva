@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "T5-MQM-5a0c3675355fb56b82af",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "量子传感器在医学领域的另一项 令 人 振 奋 的 应 用 是“ 纠 缠 相 机 ”, 目 前正被用于乳腺癌组织样本成像。其 背后的科学原理听起来简直如同魔法。 这种技术依赖两种光的量子纠缠:一种"
+    },
+    {
+      "role": "member_2",
+      "text": "是红外光,它非常适合生物成像,能 够轻松穿透组织内部;另一种是可见 光,它无法穿透组织,但能在相机中 生成更清晰的图像。这项技术能为我 们提供红外光探测过的组织样本的相 关信息。纠缠相机能够为肿瘤科医生 提供指导,快速判断女性在乳腺癌手 术后是否应接受化疗。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "Another exciting application of quantum sensors in the medical field is the \"entangled camera,\" which is currently being used for imaging breast cancer tissue samples. The scientific principles "
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "behind it sound almost like magic. This technology relies on quantum entanglement of two types of light: one is infrared light, which is well-suited for biological imaging and can easily penetrate tissues; the other is visible light, which cannot penetrate tissues but can generate clearer images in the camera. This technology provides us with relevant information about tissue samples detected by infrared light. The entangled camera can guide oncologists in quickly determining whether women should undergo chemotherapy after breast cancer surgery."
+    }
+  ]
+}

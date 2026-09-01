@@ -1,0 +1,16 @@
+{
+  "detector_evidence": {
+    "paragraph_refs": [
+      "p3#34",
+      "p3#35",
+      "p3#36",
+      "p3#6"
+    ]
+  },
+  "family": "repair_residual",
+  "issue_kind": "chain_conservation",
+  "packet_id": "T5-RPR-2f04a0ae8fb4bd4a6425",
+  "schema_version": 1,
+  "severity": "high",
+  "target_language": "en"
+}

@@ -1,0 +1,167 @@
+{
+  "answer_schema": {
+    "answer": "complete answer when new_resolution",
+    "packet_id": "string",
+    "rationale": "short string",
+    "resolution": "adopt_A|adopt_B|new_resolution|unresolved"
+  },
+  "instruction": "Resolve only the listed substantive A/B disagreements from the original anonymous packet and locked answers.",
+  "items": [
+    {
+      "answer_A": {
+        "defects": {
+          "abnormal_whitespace": true,
+          "fragments": true,
+          "overflow": false,
+          "overlap": true
+        },
+        "layout_quality": 2,
+        "packet_id": "PROJECT-T5-BASEL-PGE-6f695723bfbaf3830377",
+        "rationale": "The final remains legible in parts but has conspicuous fragmentation/spacing loss and visible composition defects.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "defects": {
+          "abnormal_whitespace": false,
+          "fragments": false,
+          "overflow": false,
+          "overlap": false
+        },
+        "layout_quality": 4,
+        "packet_id": "PROJECT-T5-BASEL-PGE-6f695723bfbaf3830377",
+        "rationale": "The final page is clean and readable, with only minor spacing or density differences.",
+        "status": "SCORED"
+      },
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-6f695723bfbaf3830377",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-6f695723bfbaf3830377",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-fa55aed7de1328a4f88c.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-a045a5b32e413ce8f251.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "defects": {
+          "abnormal_whitespace": true,
+          "fragments": false,
+          "overflow": false,
+          "overlap": false
+        },
+        "layout_quality": 3,
+        "packet_id": "PROJECT-T5-BASEL-PGE-d44f2729d5405fd58cef",
+        "rationale": "The content is readable, but the final leaves an unusually large unused lower area relative to the source.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "defects": {
+          "abnormal_whitespace": false,
+          "fragments": false,
+          "overflow": false,
+          "overlap": false
+        },
+        "layout_quality": 5,
+        "packet_id": "PROJECT-T5-BASEL-PGE-d44f2729d5405fd58cef",
+        "rationale": "The final page is balanced, readable, and free of clear visible layout defects.",
+        "status": "SCORED"
+      },
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-d44f2729d5405fd58cef",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-d44f2729d5405fd58cef",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-406ab62ae1d2f4ca14ec.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-2a3864c8ef0a16df4af5.png"
+      ]
+    },
+    {
+      "answer_A": {
+        "defects": {
+          "abnormal_whitespace": true,
+          "fragments": true,
+          "overflow": false,
+          "overlap": true
+        },
+        "layout_quality": 2,
+        "packet_id": "PROJECT-T5-BASEL-PGE-da005e23e381207a64d4",
+        "rationale": "The final remains legible in parts but has conspicuous fragmentation/spacing loss and visible composition defects.",
+        "status": "SCORED"
+      },
+      "answer_B": {
+        "defects": {
+          "abnormal_whitespace": false,
+          "fragments": true,
+          "overflow": false,
+          "overlap": false
+        },
+        "layout_quality": 2,
+        "packet_id": "PROJECT-T5-BASEL-PGE-da005e23e381207a64d4",
+        "rationale": "The final page visibly breaks the heading into isolated letter fragments.",
+        "status": "SCORED"
+      },
+      "family": "page_visual",
+      "packet": {
+        "checks": [
+          "visual_layout",
+          "overlap",
+          "overflow",
+          "fragments",
+          "abnormal_whitespace"
+        ],
+        "family": "page_visual",
+        "packet_id": "PROJECT-T5-BASEL-PGE-da005e23e381207a64d4",
+        "schema_version": 1,
+        "source_language": "zh",
+        "target_language": "en"
+      },
+      "packet_id": "PROJECT-T5-BASEL-PGE-da005e23e381207a64d4",
+      "png_paths": [
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-51dcdc6db8460b8773a1.png",
+        "evaluation/runs/project_T5/baseline_reference/agent_proxy/rendered/PROJECT-T5-BASEL-PNG-c5a8fffbd55858bd505e.png"
+      ]
+    }
+  ],
+  "review_type": "AGENT_PROXY",
+  "rubrics": {
+    "page_visual": {
+      "answer_schema": {
+        "defects": {
+          "abnormal_whitespace": "boolean",
+          "fragments": "boolean",
+          "overflow": "boolean",
+          "overlap": "boolean"
+        },
+        "layout_quality": "integer 1..5|null",
+        "rationale": "short string",
+        "status": "SCORED|NOT_SCORABLE"
+      },
+      "instruction": "Inspect the anonymous source and final-page PNGs. Rate final layout quality 1 (broken) to 5 (excellent) and mark only clearly visible defects."
+    }
+  },
+  "schema_version": 1
+}

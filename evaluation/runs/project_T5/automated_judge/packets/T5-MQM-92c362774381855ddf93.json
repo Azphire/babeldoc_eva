@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "T5-MQM-92c362774381855ddf93",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "作 为 “ 核 安 保 综 合 支 助 计 划 ”"
+    },
+    {
+      "role": "member_2",
+      "text": "定期审查和更新的一部分,塞内加尔 的“核安保综合支助计划”于2017年 进行了修订,以反映该国自该计划实 施以来取得的成就,并审查其核安保 优先事项和需求。计划于2020年进行 下一次修订。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "As part of the regular "
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "review and update of the Integrated Nuclear Security Support Plan, Senegal's \"Integrated Nuclear Security Support Plan\" was revised in 2017 to reflect the achievements the country has made since the implementation of the plan and to review its nuclear security priorities and needs. The next revision is scheduled for 2020."
+    }
+  ]
+}

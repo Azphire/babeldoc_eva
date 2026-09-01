@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "page",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T5-MQM-99776bc9991d63e5b1e2",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "长久以来,学术研究与传统知识 各行其道,互不交融。技术人员运用 科学方法,土著社区则依赖直觉感知。 转 折 点 出 现 在 双 方 决 定“ 同 舟 共 济 ” 之时 —这一联盟由巴西最古老的原"
+    },
+    {
+      "role": "member_2",
+      "text": "为纪念量子力学诞生 100 周年,联合国宣布将 2025 年定为国际量子科学技术年。 作为该倡议的牵头机构,联合国教科文组织于 2 月 4 日和 5 日在巴黎启动了这项为 期一年的活动,共吸引了1200 多名参与者,其中包括多位诺贝尔奖得主。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "For a long time, academic research and traditional knowledge have each followed their own paths without merging. Technicians use scientific methods, while indigenous communities rely on intuitive perception. A turning point emerged when both sides decided to \"join forces\"—this alliance was formed by Brazil's oldest indigenous group."
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "To commemorate the 100th anniversary of the birth of quantum mechanics, the United Nations has declared 2025 as the International Year of Quantum Science and Technology. As the leading organization for this initiative, UNESCO launched this year-long event on February 4th and 5th in Paris, attracting over 1,200 participants, including several Nobel laureates."
+    }
+  ]
+}

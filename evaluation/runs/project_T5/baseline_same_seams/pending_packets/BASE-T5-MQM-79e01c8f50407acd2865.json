@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T5-MQM-79e01c8f50407acd2865",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "ABB DynafinTM 解决方案包括一个摆线螺旋 桨,配备单独控制的垂直叶片。其主要元件 是一个主电机,该电机为一个以 30-80rpm"
+    },
+    {
+      "role": "member_2",
+      "text": "ABB DynafinTM 配置高度较低,让设计者 能 够轻 松 优 化 船舶 布 局。 该 概 念 提供 了 前所未有的推进效率,在开放水域可高达 85%。与常规螺旋浆相比,Dynafin 的效 率提升了 22%。ABB DynafinTM 运行速度 适中,且受作用模式和低压脉冲影响,产 生的振动较低,噪音较小,在提高舒适度 的同时,能最大限度地减少水下辐射噪声 (URN) 的影响。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "The ABB DynafinTM solution includes a cycloidal propeller equipped with individually controlled vertical blades. Its main component is a main motor, which operates at 30-80 rpm."
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "The ABB DynafinTM has a low-profile configuration, allowing designers to easily optimize ship layouts. This concept offers unprecedented propulsion efficiency, reaching up to 85% in open waters. Compared to conventional propellers, Dynafin's efficiency is improved by 22%. The ABB DynafinTM operates at a moderate speed, and due to its mode of operation and low-pressure pulses, it generates less vibration and noise, enhancing comfort while minimizing the impact of underwater radiated noise (URN)."
+    }
+  ]
+}

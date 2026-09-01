@@ -1,0 +1,24 @@
+{
+  "arm": "project_T5",
+  "automated_packets": 46,
+  "baseline_documents": 12,
+  "baseline_layout_atomic_results": 170,
+  "common_atomic_results": 44396,
+  "documents": 12,
+  "family_counts": {
+    "drop_cap": 6,
+    "element_role": 464,
+    "final_variant": 60,
+    "page_kind": 55,
+    "page_visual": 85,
+    "positive_seam_mqm": 46,
+    "raw_variant": 60,
+    "repair_residual": 136,
+    "typography_visual": 27
+  },
+  "run_id": "project_T5",
+  "schema_version": 1,
+  "strict_layout_pages": 85,
+  "target_pages": 85,
+  "task_count": 939
+}

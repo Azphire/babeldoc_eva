@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "T5-MQM-04a4c4856c3d5cbcd0c6",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "800xA Simulator What-if 系统源自 ABB 的 研究项目“Augmented Operator”{v1},将:"
+    },
+    {
+      "role": "member_2",
+      "text": "{v1}帮助控制室操作员避免紧急情况,例如高 压跳闸情况。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "The 800xA Simulator What-if system originates from ABB's research project \""
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "Augmented Operator\"{v1}, which: {v1} helps control room operators avoid emergency situations, such as high-pressure trip scenarios."
+    }
+  ]
+}

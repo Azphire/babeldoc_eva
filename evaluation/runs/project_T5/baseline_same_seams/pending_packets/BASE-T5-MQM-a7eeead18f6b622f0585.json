@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T5-MQM-a7eeead18f6b622f0585",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "这些实践代表着完整的知识体系。 它们将认知进行编码、加以保存并代代 相传。如今,世界各地的土著社区正 在捍卫保护此类文化遗产的权利,同 时积极阐明传统知识体系作为平行科"
+    },
+    {
+      "role": "member_2",
+      "text": "土著人民积累的技艺与智慧并非只 是简单地代代相传,而是被系统化地编 纂成复杂的知识体系,太平洋与非洲的 纺织技艺便是有力例证。太平洋地区的 织工深谙植物生态学、帆船动力学及文 化礼仪规范,西非织工则精通织机技术、 天然染料与符号图案语言。在这两个地 区,知识通过学徒制与文化实践传承延 续。纺织品本身成为承载知识的“活档"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "These practices represent complete knowledge systems. They encode, preserve, and pass on cognition from generation to generation. Today, indigenous communities worldwide are defending their rights to protect such cultural heritage while actively articulating the value of traditional knowledge systems as parallel scientific frameworks."
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "The skills and wisdom accumulated by Indigenous peoples are not merely passed down through generations; they are systematically compiled into complex knowledge systems. The textile techniques of the Pacific and Africa are powerful examples. Weavers in the Pacific region are well-versed in plant ecology, sailing dynamics, and cultural etiquette, while West African weavers are skilled in loom technology, natural dyes, and the language of symbolic patterns. In these regions, knowledge is passed on through apprenticeships and cultural practices. The textiles themselves become \"living archives\" that carry knowledge."
+    }
+  ]
+}

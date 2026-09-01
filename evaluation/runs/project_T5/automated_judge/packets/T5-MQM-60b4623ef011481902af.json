@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "T5-MQM-60b4623ef011481902af",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "同年,V'ghn被提名为格林纳达、卡里亚库岛和小 马提尼克岛的文化大使,以表彰他年纪轻轻就为 格林纳达音乐事业做出的贡献。2025年4月,他成"
+    },
+    {
+      "role": "member_2",
+      "text": "为世界知识产权组织(产权组织)新的知识产权 青年大使。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "In the same year, V'ghn was nominated as the cultural ambassador for Grenada, Carriacou, and Petite Martinique, in "
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "recognition of his contributions to the music industry at such a young age. In April 2025, he became the new youth ambassador for intellectual property at the World Intellectual Property Organization (WIPO)."
+    }
+  ]
+}

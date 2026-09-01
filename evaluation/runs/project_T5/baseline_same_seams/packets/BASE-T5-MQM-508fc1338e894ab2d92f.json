@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T5-MQM-508fc1338e894ab2d92f",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "历经 30 年构建的强化版国际规则与 协议框架已带来积极变化。如今,许 多国家要求,土著知识的潜在使用者"
+    },
+    {
+      "role": "member_2",
+      "text": "必 须 首 先 获 得 知 识 持 有 者 的 明 确 同 意,并签署详细载明惠益分享方式的 协议。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "The enhanced international rules and agreement framework, built over 30 years, has brought about positive changes. Nowadays, many countries require potential users of indigenous knowledge"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "It is necessary to first obtain the explicit consent of the knowledge holders and sign an agreement that clearly specifies the method of benefit-sharing."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T5-TRM-b45838bd14ebc7f90180",
+  "prescribed_translation": "Eric D. Gould",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_term": "埃里克·D. 古尔德",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "en"
+}

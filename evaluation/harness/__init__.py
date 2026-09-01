@@ -9,14 +9,16 @@ from __future__ import annotations
 
 import json
 import math
+from collections.abc import Iterable
 from pathlib import Path
-from typing import Any, Iterable
+from typing import Any
 
 STATUSES = frozenset(
     {
         "SCORED",
         "N_A_UNSUPPORTED",
         "N_A_NO_CASE",
+        "N_A_NO_CHAIN",
         "NOT_EVALUABLE",
         "RUNTIME_FAILED",
     }
@@ -65,7 +67,9 @@ def atomic_result(
     }
 
 
-def validate_results(records: Iterable[dict[str, Any]], arm: str | None = None) -> list[str]:
+def validate_results(
+    records: Iterable[dict[str, Any]], arm: str | None = None
+) -> list[str]:
     errors: list[str] = []
     for index, record in enumerate(records):
         missing = sorted(REQUIRED_RESULT_FIELDS - record.keys())
@@ -106,7 +110,9 @@ def write_json(path: Path, payload: Any) -> None:
 
 def read_jsonl(path: Path) -> list[dict[str, Any]]:
     values: list[dict[str, Any]] = []
-    for line_number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+    for line_number, line in enumerate(
+        path.read_text(encoding="utf-8").splitlines(), 1
+    ):
         if not line.strip():
             continue
         value = json.loads(line)

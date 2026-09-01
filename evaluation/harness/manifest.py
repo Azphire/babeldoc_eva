@@ -5,13 +5,16 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import re
+from collections.abc import Iterable
 from pathlib import Path
-from typing import Any, Iterable
+from typing import Any
 
 from . import read_json
 
 SCHEMA_VERSION = 1
 REQUIRED_DOCUMENT_FIELDS = ("sample_id", "source_pdf", "target_pdf")
+_RUN_LABEL = re.compile(r"(?:^|[_-])(T\d+)$", re.IGNORECASE)
 
 
 def repo_root(start: Path | None = None) -> Path:
@@ -37,6 +40,16 @@ def canonical_sha256(value: Any) -> str:
     return hashlib.sha256(raw).hexdigest()
 
 
+def run_label(manifest: dict[str, Any]) -> str:
+    """Return a short readable packet/report label derived from the manifest."""
+    run_id = str(manifest.get("run_id") or manifest.get("arm_id") or "RUN")
+    match = _RUN_LABEL.search(run_id)
+    if match:
+        return match.group(1).upper()
+    readable = re.sub(r"[^A-Za-z0-9]+", "-", run_id).strip("-").upper()
+    return readable[:16] or "RUN"
+
+
 def _resolve(value: str | Path, base: Path) -> Path:
     path = Path(value)
     return path.resolve() if path.is_absolute() else (base / path).resolve()
@@ -54,9 +67,7 @@ def pdf_identity(path: Path) -> dict[str, Any]:
 
     document = pymupdf.open(path)
     try:
-        sizes = [
-            [float(page.rect.width), float(page.rect.height)] for page in document
-        ]
+        sizes = [[float(page.rect.width), float(page.rect.height)] for page in document]
         rotations = [int(page.rotation) for page in document]
         return {
             "sha256": sha256_file(path),
@@ -80,7 +91,13 @@ def inspect_sidecar(path: Path, root: Path) -> dict[str, Any]:
     try:
         if suffix == ".json":
             value = read_json(path)
-            result["outer_type"] = "object" if isinstance(value, dict) else "array" if isinstance(value, list) else type(value).__name__
+            result["outer_type"] = (
+                "object"
+                if isinstance(value, dict)
+                else "array"
+                if isinstance(value, list)
+                else type(value).__name__
+            )
         elif suffix == ".jsonl":
             rows = [
                 json.loads(line)
@@ -98,7 +115,13 @@ def inspect_sidecar(path: Path, root: Path) -> dict[str, Any]:
             path.read_bytes()
             result["outer_type"] = "bytes"
         result["readable"] = True
-    except (OSError, UnicodeError, ValueError, json.JSONDecodeError, csv.Error) as error:
+    except (
+        OSError,
+        UnicodeError,
+        ValueError,
+        json.JSONDecodeError,
+        csv.Error,
+    ) as error:
         result["error"] = f"{type(error).__name__}: {error}"
     return result
 
@@ -146,9 +169,7 @@ def enrich_manifest(
         target_path = _resolve(str(source["target_pdf"]), manifest_base)
         if not source_path.is_file() or not target_path.is_file():
             missing = [
-                str(path)
-                for path in (source_path, target_path)
-                if not path.is_file()
+                str(path) for path in (source_path, target_path) if not path.is_file()
             ]
             raise ValueError(f"{source['sample_id']}: missing PDF(s): {missing}")
         source_id = pdf_identity(source_path)
@@ -172,9 +193,13 @@ def enrich_manifest(
             if not source.get(optional):
                 continue
             path = _resolve(str(source[optional]), manifest_base)
-            document[f"{optional}_path" if optional == "decisions" else optional] = _display(path, root)
+            document[f"{optional}_path" if optional == "decisions" else optional] = (
+                _display(path, root)
+            )
             if optional == "decisions":
-                document["decisions_sha256"] = sha256_file(path) if path.is_file() else None
+                document["decisions_sha256"] = (
+                    sha256_file(path) if path.is_file() else None
+                )
         sidecars: dict[str, Any] = {}
         for logical, raw in sorted(source.get("sidecars", {}).items()):
             value = raw.get("path") if isinstance(raw, dict) else raw
@@ -252,6 +277,7 @@ __all__ = [
     "pdf_identity",
     "protected_snapshot",
     "repo_root",
+    "run_label",
     "sha256_file",
     "validate_manifest",
 ]

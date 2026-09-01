@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T5-MQM-9ca4e1b7da800f58b079",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "与典型的经济减速不同,严重 萧条(通常伴随着金融危机)包括大 规模持久性的产出下降。这些产出损 失反映的不仅是就业和投资的持续 下降,还有生产力的持久下降(见图 2)。 而全球金融危机之后的情况与严重萧"
+    },
+    {
+      "role": "member_2",
+      "text": "条毫无二致。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "Unlike typical economic slowdowns, severe recessions (often accompanied by financial crises) involve large-scale, persistent output declines. These output losses reflect not only sustained declines in employment and investment but also persistent declines in productivity (see Figure 2). The situation after the global financial crisis was no different from a severe recession."
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "recession."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T5-MQM-938acd638b407539e6a5",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "“世界无线电通信大会的复杂性日益增加,其 原因在于,大量无线电通信服务需要为新的"
+    },
+    {
+      "role": "member_2",
+      "text": "应用而使用频谱和轨道资源;在于研究组可 用于开展共用和兼容性研究的时间有限;而 且在于每个成员国的需求不同”,赵表示。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "“The complexity of the World Radiocommunication Conference is increasing due to the need for a large number of radiocommunication services to use spectrum and orbital resources for new"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "applications; due to the limited time available for study groups to conduct sharing and compatibility studies; and due to the differing needs of each member state,” Zhao stated."
+    }
+  ]
+}

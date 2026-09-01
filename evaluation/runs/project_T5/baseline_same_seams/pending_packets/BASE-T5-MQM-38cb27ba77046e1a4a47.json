@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T5-MQM-38cb27ba77046e1a4a47",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "恰恰相反,即便不能称其为“无处不 在”,量子纠缠也是整个宇宙中最为普 遍的现象。在量子领域里,一切事物 时时刻刻都在不断地与其他事物发生 纠缠与解纠缠,从未停息。新的量子 革命涉及直接利用量子叠加与纠缠的"
+    },
+    {
+      "role": "member_2",
+      "text": "其 中 一 项 技 术 便 是 量 子 传 感。 如 今, 我们已拥有量子传感设备,能够感知 地球重力变化中十亿分之一的微小差 异,这类设备不仅有助于研究地球气 候, 在 建 筑 行 业 也 有 诸 多 实 际 应 用。 甚至还有正在研发的量子传感器,用 于探寻暗物质 —这种神秘莫测的隐 形物质维系着星系的完整。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "On the contrary, even if it cannot be described as 'ubiquitous,' quantum entanglement is one of the most common phenomena in the entire universe. In the quantum realm, everything is constantly entangling and disentangling with other things, never ceasing. The new quantum revolution involves directly utilizing quantum superposition and entanglement."
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "One such technology is quantum sensing. Today, we have quantum sensing devices capable of detecting minute differences in Earth's gravitational changes down to one billionth. These devices not only aid in climate research but also have numerous practical applications in the construction industry. There are even quantum sensors under development for exploring dark matter—this mysterious, invisible substance that holds galaxies together."
+    }
+  ]
+}

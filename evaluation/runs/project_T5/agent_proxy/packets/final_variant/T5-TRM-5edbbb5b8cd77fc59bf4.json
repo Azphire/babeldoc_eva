@@ -1,0 +1,11 @@
+{
+  "family": "final_variant",
+  "packet_id": "T5-TRM-5edbbb5b8cd77fc59bf4",
+  "prescribed_translation": "阿尔·朱哈尼",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "Al Juhani",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "zh"
+}

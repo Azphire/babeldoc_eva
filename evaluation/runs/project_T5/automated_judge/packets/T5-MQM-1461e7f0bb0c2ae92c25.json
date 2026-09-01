@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "page",
+  "family": "positive_seam_mqm",
+  "packet_id": "T5-MQM-1461e7f0bb0c2ae92c25",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "“The railway workers had to overcome many technical difficulties,” writes Nicholson. These, iron- ically, also included a scarcity of water along much of"
+    },
+    {
+      "role": "member_2",
+      "text": "the route south of the Hauran and a severe shortage of locally available fuel sources."
+    }
+  ],
+  "target_language": "zh",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "尼科尔森写道：“铁路工人必须克服许多技术难题。”这些问题，具有讽刺意味的是，还包"
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "括霍兰以南大部分路线的水资源短缺以及当地可用燃料来源的严重不足。"
+    }
+  ]
+}

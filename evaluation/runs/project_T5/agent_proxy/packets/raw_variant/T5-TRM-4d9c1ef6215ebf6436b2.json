@@ -1,0 +1,13 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T5-TRM-4d9c1ef6215ebf6436b2",
+  "prescribed_translation": "SLAC国家加速器实验室",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "SLAC",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "在讨论中，各种人类行为的表现形式在竞争与合作中得以体现：CERN的UA1与UA2之间的内部竞争，SLAC与康奈尔大学之间的国家竞争，LEP与SLC之间的国际竞争，以及在B工厂中KEK与SLAC之间的竞争。所有这些故事都为未来提供了教训。对我而言，没有什么比合作竞争更重要。"
+  ],
+  "target_language": "zh"
+}

@@ -1,0 +1,13 @@
+{
+  "detector_evidence": {
+    "paragraph_refs": [
+      "p4#26"
+    ]
+  },
+  "family": "repair_residual",
+  "issue_kind": "untranslated_residue",
+  "packet_id": "T5-RPR-8d13d7bf47551f0e971b",
+  "schema_version": 1,
+  "severity": "high",
+  "target_language": "en"
+}

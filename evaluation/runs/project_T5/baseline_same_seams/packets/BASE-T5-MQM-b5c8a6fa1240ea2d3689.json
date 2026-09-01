@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "BASE-T5-MQM-b5c8a6fa1240ea2d3689",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "一般来说,生产力增长来自于技术创新及扩散,对这 两方面或其中之一的减速原因并不缺乏解释,其中包括抱 怨衰退的信息和通信技术繁荣(Fernald,2015 ;Gordon, 2016);懒散的企业和不充分的劳动力和产品市场改革 (Andrews、Criscuolo 和 Gal,2015 ;Cette、Fernald 和 Mojon,2016);专业知识资本和赢家通吃市场动力学的兴"
+    },
+    {
+      "role": "member_2",
+      "text": "但是,重大(但似乎短暂的)金融冲击怎么能对生产 力产生如此大规模持久性的效应呢?"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "Generally speaking, productivity growth stems from technological innovation and diffusion. There is no shortage of explanations for the slowdown in one or both of these areas, including complaints about the decline of the information and communication technology boom (Fernald, 2015; Gordon, 2016); sluggish companies and insufficient labor and product market reforms (Andrews, Criscuolo, and Gal, 2015; Cette, Fernald, and Mojon, 2016); the rise of expertise capital and winner-takes-all market dynamics."
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "But how can a significant (yet seemingly temporary) financial shock have such a large-scale, persistent effect on productivity?"
+    }
+  ]
+}

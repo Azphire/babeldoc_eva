@@ -1,0 +1,13 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T5-TRM-65f2b25b12d61ebb13e3",
+  "prescribed_translation": "托尼娅·巴滕",
+  "schema_version": 1,
+  "source_language": "en",
+  "source_term": "Tonia Batten",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "托尼娅·巴滕 (CLS)"
+  ],
+  "target_language": "zh"
+}

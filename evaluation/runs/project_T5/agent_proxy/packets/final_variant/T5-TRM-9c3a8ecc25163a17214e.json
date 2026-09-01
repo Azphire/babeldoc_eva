@@ -1,0 +1,11 @@
+{
+  "family": "final_variant",
+  "packet_id": "T5-TRM-9c3a8ecc25163a17214e",
+  "prescribed_translation": "ABB Review",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_term": "ABB 评论",
+  "strict_match_absent": true,
+  "target_candidates": [],
+  "target_language": "en"
+}

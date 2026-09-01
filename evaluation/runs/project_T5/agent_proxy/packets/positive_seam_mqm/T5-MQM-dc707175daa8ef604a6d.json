@@ -1,0 +1,30 @@
+{
+  "boundary_kind": "column",
+  "family": "positive_seam_mqm",
+  "packet_id": "T5-MQM-dc707175daa8ef604a6d",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_members": [
+    {
+      "role": "member_1",
+      "text": "在人类历史的大部分时期,国际 法都将这类生物资源视为“人类共有 遗产”,这意味着任何人都可获取并"
+    },
+    {
+      "role": "member_2",
+      "text": "使用这些资源,无需获得资源提供者 的许可,也不必与其分享惠益。然而, 自 20 世纪中叶遗传学取得新进展以 来,基于生物多样性或由其衍生的相 关产品开始被视为“遗传资源”。这恰 好与生物多样性价值评估方式的革新 同步 —其价值不再仅取决于实际用 途,更延伸至潜在应用。"
+    }
+  ],
+  "target_language": "en",
+  "target_members": [
+    {
+      "candidates": [],
+      "role": "member_1",
+      "text": "For most of human history, international law has regarded these biological resources as \"the "
+    },
+    {
+      "candidates": [],
+      "role": "member_2",
+      "text": "common heritage of mankind,\" meaning that anyone could access and use these resources without obtaining permission from the providers or sharing benefits with them. However, since the mid-20th century, with new advancements in genetics, resources based on biodiversity or derived from it have begun to be viewed as \"genetic resources.\" This coincides with a transformation in the assessment of biodiversity value — its worth is no longer solely determined by actual uses but extends to potential applications."
+    }
+  ]
+}

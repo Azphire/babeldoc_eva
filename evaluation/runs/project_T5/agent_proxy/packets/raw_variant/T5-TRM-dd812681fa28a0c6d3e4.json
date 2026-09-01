@@ -1,0 +1,16 @@
+{
+  "family": "raw_variant",
+  "packet_id": "T5-TRM-dd812681fa28a0c6d3e4",
+  "prescribed_translation": "WIPO",
+  "schema_version": 1,
+  "source_language": "zh",
+  "source_term": "产权组织",
+  "strict_match_absent": true,
+  "target_candidates": [
+    "V’ghn, the rising soca music star from Grenada, is making a name for himself on the global stage, not only because of his increasing number of followers but also because he is the latest Youth Ambassador for the WIPO. Discover his insights on how musicians can transform artistic creation into a sustainable livelihood.",
+    "Prince of Soca Music from Grenada and Youth Ambassador for WIPO",
+    "\"I am honored to represent Grenada as a Youth Ambassador for the Intellectual Property Organization,\" V'ghn said upon hearing the news. \"I hope to set a good example for young creators like myself, showing what my industry has to offer.\"",
+    "recognition of his contributions to the music industry at such a young age. In April 2025, he became the new youth ambassador for intellectual property at the World Intellectual Property Organization (WIPO)."
+  ],
+  "target_language": "en"
+}
