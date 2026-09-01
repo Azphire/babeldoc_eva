@@ -10,11 +10,13 @@ from typing import Any
 
 from evaluation.e01.pdf_metrics import extract_pdf_text_pages
 from evaluation.e01.terminology import normalize_term_text
+from evaluation.profiles.single_publication import is_single_publication_profile
 
 from . import read_json
 from . import read_jsonl
 from . import write_jsonl
 from .manifest import repo_root
+from .manifest import run_label
 from .term_audit import ARMS
 from .term_audit import _direction
 from .term_audit import _resolve
@@ -250,7 +252,10 @@ def _ltcr_outputs(
                     len(paired),
                 ),
                 "paired_delta": (
-                    _score(sum(int(value["T5_consistent"]) for value in paired), len(paired))
+                    _score(
+                        sum(int(value["T5_consistent"]) for value in paired),
+                        len(paired),
+                    )
                     - _score(
                         sum(int(value["baseline_consistent"]) for value in paired),
                         len(paired),
@@ -311,10 +316,16 @@ def _ltcr_outputs(
     documents = sorted(direction_by_document)
     document_rows: list[dict[str, Any]] = []
     for document_id in documents:
-        selected_terms = [value for value in term_rows if value["document_id"] == document_id]
-        selected_pairs = [value for value in pair_rows if value["document_id"] == document_id]
+        selected_terms = [
+            value for value in term_rows if value["document_id"] == document_id
+        ]
+        selected_pairs = [
+            value for value in pair_rows if value["document_id"] == document_id
+        ]
         direction = direction_by_document[document_id]
-        row = _aggregate_ltcr_group(document_id, direction, selected_terms, selected_pairs)
+        row = _aggregate_ltcr_group(
+            document_id, direction, selected_terms, selected_pairs
+        )
         document_rows.append(row)
     document_fields = [
         "document_id",
@@ -343,7 +354,9 @@ def _ltcr_outputs(
         "term_macro_baseline",
     ]
     _write_csv(audit_dir / "ltcr_by_document.csv", document_rows, document_fields)
-    _write_ltcr_markdown(audit_dir, term_rows, occurrence_rows, document_rows, pair_rows)
+    _write_ltcr_markdown(
+        audit_dir, term_rows, occurrence_rows, document_rows, pair_rows
+    )
     return pair_rows, term_rows, document_rows
 
 
@@ -392,8 +405,7 @@ def _aggregate_ltcr_group(
             "T5_paired_LTCR": _score(t5_paired, len(paired)),
             "baseline_paired_LTCR": _score(baseline_paired, len(paired)),
             "paired_delta": (
-                _score(t5_paired, len(paired))
-                - _score(baseline_paired, len(paired))
+                _score(t5_paired, len(paired)) - _score(baseline_paired, len(paired))
                 if paired
                 else None
             ),
@@ -457,7 +469,9 @@ def _write_ltcr_markdown(
         occurrences_by_term[value["term_id"]].append(value)
     for document_id in sorted({value["document_id"] for value in term_rows}):
         lines.extend(["", f"## {document_id}"])
-        for term in [value for value in term_rows if value["document_id"] == document_id]:
+        for term in [
+            value for value in term_rows if value["document_id"] == document_id
+        ]:
             lines.extend(
                 [
                     "",
@@ -603,7 +617,9 @@ def _decision_items(
         }
         for term in terms_by_document.get(document_id, []):
             term_occurrences = occurrences_by_term.get(term["term_id"], [])
-            loaded = applied_entries.get(term["source_term"]) == term["prescribed_target"]
+            loaded = (
+                applied_entries.get(term["source_term"]) == term["prescribed_target"]
+            )
             if not term_occurrences:
                 items.append(
                     {
@@ -622,7 +638,11 @@ def _decision_items(
                         "decision_diagnosis": "NOT_SCORABLE",
                         "numerator": None,
                         "denominator": 0,
-                        "evidence": {"actual_applied_target": applied_entries.get(term["source_term"])},
+                        "evidence": {
+                            "actual_applied_target": applied_entries.get(
+                                term["source_term"]
+                            )
+                        },
                     }
                 )
                 continue
@@ -636,9 +656,7 @@ def _decision_items(
                     str(value.get("input", ""))
                     for value in (record or {}).get("llm_translate_trackers", [])
                 ]
-                source_norm = normalize_term_text(
-                    term["source_term"], english=True
-                )
+                source_norm = normalize_term_text(term["source_term"], english=True)
                 target_norm = normalize_term_text(term["prescribed_target"])
                 prompt_delivered = any(
                     source_norm in normalize_term_text(value, english=True)
@@ -690,7 +708,9 @@ def _decision_items(
                         "numerator": int(final_compliant),
                         "denominator": 1,
                         "evidence": {
-                            "actual_applied_target": applied_entries.get(term["source_term"]),
+                            "actual_applied_target": applied_entries.get(
+                                term["source_term"]
+                            ),
                             "tracking_record": pointer,
                             "tracking_output": raw_output,
                             "prompt_inputs": prompt_inputs,
@@ -846,13 +866,9 @@ def _decision_items(
                         "source_text_fingerprint": (intended or {}).get(
                             "source_text_fingerprint"
                         ),
-                        "source_style_hash": (intended or {}).get(
-                            "source_style_hash"
-                        ),
+                        "source_style_hash": (intended or {}).get("source_style_hash"),
                         "config_version": (intended or {}).get("config_version"),
-                        "decision_version": (intended or {}).get(
-                            "decision_version"
-                        ),
+                        "decision_version": (intended or {}).get("decision_version"),
                         "candidate": candidate,
                         "apply": applied,
                         "intent": intended,
@@ -861,7 +877,10 @@ def _decision_items(
                     },
                 }
             )
-    return sorted(items, key=lambda value: (value["document_id"], value["item_type"], value["item_id"]))
+    return sorted(
+        items,
+        key=lambda value: (value["document_id"], value["item_type"], value["item_id"]),
+    )
 
 
 def _decision_reports(audit_dir: Path, items: list[dict[str, Any]]) -> None:
@@ -894,7 +913,9 @@ def _decision_reports(audit_dir: Path, items: list[dict[str, Any]]) -> None:
     csv_rows = [
         {
             **value,
-            "evidence": json.dumps(value.get("evidence", {}), ensure_ascii=False, sort_keys=True),
+            "evidence": json.dumps(
+                value.get("evidence", {}), ensure_ascii=False, sort_keys=True
+            ),
         }
         for value in items
     ]
@@ -906,9 +927,13 @@ def _decision_reports(audit_dir: Path, items: list[dict[str, Any]]) -> None:
         "Term, page-kind, and drop-cap results are reported separately; they are not combined into one score.",
     ]
     for document_id in sorted({value["document_id"] for value in items}):
-        document_items = [value for value in items if value["document_id"] == document_id]
+        document_items = [
+            value for value in items if value["document_id"] == document_id
+        ]
         lines.extend(["", f"## {document_id}"])
-        file_item = next(value for value in document_items if value["item_type"] == "DECISION_FILE")
+        file_item = next(
+            value for value in document_items if value["item_type"] == "DECISION_FILE"
+        )
         lines.extend(
             [
                 "",
@@ -921,7 +946,9 @@ def _decision_reports(audit_dir: Path, items: list[dict[str, Any]]) -> None:
             ("PAGE_KIND", "Page kinds"),
             ("DROP_CAP", "Drop caps"),
         ):
-            selected = [value for value in document_items if value["item_type"] == item_type]
+            selected = [
+                value for value in document_items if value["item_type"] == item_type
+            ]
             lines.extend(["", f"### {title}", ""])
             if not selected:
                 lines.append("N_A_NO_DECISION")
@@ -960,24 +987,70 @@ def _decision_reports(audit_dir: Path, items: list[dict[str, Any]]) -> None:
     term_items = [
         value
         for value in items
-        if value["item_type"] == "TERM_OCCURRENCE"
-        and value.get("denominator") == 1
+        if value["item_type"] == "TERM_OCCURRENCE" and value.get("denominator") == 1
     ]
     page_items = [value for value in items if value["item_type"] == "PAGE_KIND"]
     drop_items = [value for value in items if value["item_type"] == "DROP_CAP"]
     summary_rows = [
-        ("decision file identity", sum(value["numerator"] for value in file_items), len(file_items)),
-        ("term loaded", sum(value.get("loaded_status") == "LOADED" for value in term_items), len(term_items)),
-        ("term prompt delivered", sum(value.get("prompt_status") == "PROMPT_DELIVERED" for value in term_items), len(term_items)),
-        ("term raw strict", sum(value.get("raw_status") == "RAW_COMPLIANT" for value in term_items), len(term_items)),
-        ("term final strict", sum(value.get("final_status") == "FINAL_COMPLIANT" for value in term_items), len(term_items)),
-        ("term semantic variant", sum(value.get("decision_diagnosis") == "SEMANTIC_VARIANT" for value in term_items), len(term_items)),
-        ("page-kind structural", sum(value["status"] == "APPLIED" for value in page_items), len(page_items)),
-        ("page-kind visible", sum(value.get("visible_status") == "PRESERVED" for value in page_items), len(page_items)),
-        ("drop-cap structural", sum(value["status"] == "APPLIED" for value in drop_items), len(drop_items)),
-        ("drop-cap visible", sum(value.get("visible_status") == "COMPLIANT" for value in drop_items), len(drop_items)),
+        (
+            "decision file identity",
+            sum(value["numerator"] for value in file_items),
+            len(file_items),
+        ),
+        (
+            "term loaded",
+            sum(value.get("loaded_status") == "LOADED" for value in term_items),
+            len(term_items),
+        ),
+        (
+            "term prompt delivered",
+            sum(
+                value.get("prompt_status") == "PROMPT_DELIVERED" for value in term_items
+            ),
+            len(term_items),
+        ),
+        (
+            "term raw strict",
+            sum(value.get("raw_status") == "RAW_COMPLIANT" for value in term_items),
+            len(term_items),
+        ),
+        (
+            "term final strict",
+            sum(value.get("final_status") == "FINAL_COMPLIANT" for value in term_items),
+            len(term_items),
+        ),
+        (
+            "term semantic variant",
+            sum(
+                value.get("decision_diagnosis") == "SEMANTIC_VARIANT"
+                for value in term_items
+            ),
+            len(term_items),
+        ),
+        (
+            "page-kind structural",
+            sum(value["status"] == "APPLIED" for value in page_items),
+            len(page_items),
+        ),
+        (
+            "page-kind visible",
+            sum(value.get("visible_status") == "PRESERVED" for value in page_items),
+            len(page_items),
+        ),
+        (
+            "drop-cap structural",
+            sum(value["status"] == "APPLIED" for value in drop_items),
+            len(drop_items),
+        ),
+        (
+            "drop-cap visible",
+            sum(value.get("visible_status") == "COMPLIANT" for value in drop_items),
+            len(drop_items),
+        ),
     ]
-    lines.extend(["| category | numerator | denominator | rate |", "|---|---:|---:|---:|"])
+    lines.extend(
+        ["| category | numerator | denominator | rate |", "|---|---:|---:|---:|"]
+    )
     for name, numerator, denominator in summary_rows:
         lines.append(
             f"| {name} | {numerator} | {denominator} | {_fmt(_score(numerator, denominator))} |"
@@ -989,7 +1062,11 @@ def _decision_reports(audit_dir: Path, items: list[dict[str, Any]]) -> None:
 
 def _scored_atomic(path: Path) -> dict[tuple[str, str, str], dict[str, Any]]:
     return {
-        (str(value["document_id"]), str(value["metric_id"]), str(value["item_id"])): value
+        (
+            str(value["document_id"]),
+            str(value["metric_id"]),
+            str(value["item_id"]),
+        ): value
         for value in read_jsonl(path)
         if value.get("status") == "SCORED"
     }
@@ -1008,11 +1085,7 @@ def _atomic_comparison_items(
     baseline = _scored_atomic(run_dir / "baseline_reference/metric_ledger.jsonl")
     items: list[dict[str, Any]] = []
     for metric_id, (unit, higher) in _PUBLIC_METRICS.items():
-        keys = sorted(
-            key
-            for key in set(t5) & set(baseline)
-            if key[1] == metric_id
-        )
+        keys = sorted(key for key in set(t5) & set(baseline) if key[1] == metric_id)
         for document_id, _, item_id in keys:
             items.append(
                 {
@@ -1139,7 +1212,9 @@ def _unsupported_decision_rows(
                     "metric_id": metric_id,
                     "unit": unit,
                     "status": _NA if selected else "N_A_NO_DECISION",
-                    "T5_numerator": sum(value.get(field) == expected for value in selected),
+                    "T5_numerator": sum(
+                        value.get(field) == expected for value in selected
+                    ),
                     "T5_denominator": len(selected),
                     "T5_score": _score(
                         sum(value.get(field) == expected for value in selected),
@@ -1275,13 +1350,17 @@ def _comparison_rows(
     for direction in ("EN_TO_ZH", "ZH_TO_EN"):
         for metric_id in all_metrics:
             selected = atomic_by_direction.get((direction, metric_id), [])
-            unit = selected[0]["unit"] if selected else next(
-                (
-                    row["unit"]
-                    for row in document_rows
-                    if row["metric_id"] == metric_id
-                ),
-                "item",
+            unit = (
+                selected[0]["unit"]
+                if selected
+                else next(
+                    (
+                        row["unit"]
+                        for row in document_rows
+                        if row["metric_id"] == metric_id
+                    ),
+                    "item",
+                )
             )
             higher = selected[0]["higher_is_better"] if selected else True
             t5_sum = sum(value["T5_value"] for value in selected)
@@ -1391,9 +1470,7 @@ def _comparison_reports(
         "coverage",
     ]
     direction_fields = [value for value in document_fields if value != "document_id"]
-    _write_csv(
-        audit_dir / "comparison_by_document.csv", document_rows, document_fields
-    )
+    _write_csv(audit_dir / "comparison_by_document.csv", document_rows, document_fields)
     _write_csv(
         audit_dir / "comparison_by_direction.csv",
         direction_rows,
@@ -1414,7 +1491,9 @@ def _comparison_reports(
                 "|---|---|---|---|---|---:|---:|---:|---:|",
             ]
         )
-        for row in [value for value in document_rows if value["document_id"] == document_id]:
+        for row in [
+            value for value in document_rows if value["document_id"] == document_id
+        ]:
             lines.append(
                 f"| {row['metric_id']} | {row['unit']} | {row['status']} | "
                 f"{_fmt(row['T5_numerator'])}/{_fmt(row['T5_denominator'])}/{_fmt(row['T5_score'])} | "
@@ -1440,7 +1519,9 @@ def _comparison_reports(
                 "|---|---|---|---|---|---:|---:|---:|",
             ]
         )
-        for row in [value for value in direction_rows if value["direction"] == direction]:
+        for row in [
+            value for value in direction_rows if value["direction"] == direction
+        ]:
             lines.append(
                 f"| {row['metric_id']} | {row['unit']} | {row['status']} | "
                 f"{_fmt(row['T5_numerator'])}/{_fmt(row['T5_denominator'])}/{_fmt(row['T5_score'])} | "
@@ -1463,7 +1544,9 @@ def _append_final_report(
     end = "<!-- term-audit:end -->"
     if start in text and end in text:
         text = text.split(start, 1)[0].rstrip() + "\n"
-    corpus_rows = [value for value in document_rows if value["metric_id"] == "ltcr.cross_page"]
+    corpus_rows = [
+        value for value in document_rows if value["metric_id"] == "ltcr.cross_page"
+    ]
     paired = sum(int(value["paired_units"]) for value in corpus_rows)
     t5_num = sum(float(value["T5_numerator"] or 0) for value in corpus_rows)
     base_num = sum(float(value["baseline_numerator"] or 0) for value in corpus_rows)
@@ -1499,6 +1582,7 @@ def _summary(
     decision_items: list[dict[str, Any]],
     *,
     project_label: str = "T5",
+    direction_detail: str = "comparison_by_direction.md",
 ) -> None:
     paired = [value for value in pair_rows if value["paired_scorable"]]
     t5_num = sum(int(value["T5_consistent"]) for value in paired)
@@ -1509,11 +1593,12 @@ def _summary(
         for value in decision_items
         if value["item_type"] == "TERM_OCCURRENCE" and value.get("denominator") == 1
     ]
-    page_items = [value for value in decision_items if value["item_type"] == "PAGE_KIND"]
+    page_items = [
+        value for value in decision_items if value["item_type"] == "PAGE_KIND"
+    ]
     drop_items = [value for value in decision_items if value["item_type"] == "DROP_CAP"]
-    is_nea = project_label == "NEA"
-    ltcr_report = "ltcr_NEA_vs_baseline.md" if is_nea else "ltcr_T5_vs_baseline.md"
-    decision_report = "decision_audit_NEA.md" if is_nea else "decision_audit_T5.md"
+    ltcr_report = f"ltcr_{project_label}_vs_baseline.md"
+    decision_report = f"decision_audit_{project_label}.md"
     lines = [
         f"# {project_label} term audit summary",
         "",
@@ -1545,7 +1630,9 @@ def _summary(
         "",
         "## Direction accounting",
         "",
-        "All direction rows are direct atomic-unit aggregates. See [comparison_by_direction.md](comparison_by_direction.md) for unit and paired-denominator details.",
+        "All direction rows are direct atomic-unit aggregates. See "
+        f"[the paired comparison]({direction_detail}) for unit and "
+        "paired-denominator details.",
         "",
         f"Detailed evidence: [LTCR]({ltcr_report}) and [decision audit]({decision_report}).",
     ]
@@ -1557,7 +1644,8 @@ def finalize(run_dir: Path) -> dict[str, Any]:
     run_dir = run_dir.resolve()
     audit_dir = run_dir / "term_audit"
     manifest = read_json(run_dir / "input_manifest.json")
-    is_nea = manifest.get("profile") == "project_nea"
+    is_single = is_single_publication_profile(manifest)
+    label = run_label(manifest)
     universe = read_json(audit_dir / "source_term_universe.json")
     occurrences = read_jsonl(audit_dir / "source_occurrences.jsonl")
     pairs = read_jsonl(audit_dir / "cross_page_pair_universe.jsonl")
@@ -1583,17 +1671,17 @@ def finalize(run_dir: Path) -> dict[str, Any]:
         run_dir, root, manifest, universe, occurrences, t5_rows
     )
     _decision_reports(audit_dir, decision_items)
-    if is_nea:
+    if is_single:
         legacy_decision = audit_dir / "decision_audit_T5.md"
         decision_text = legacy_decision.read_text(encoding="utf-8")
-        (audit_dir / "decision_audit_NEA.md").write_text(
-            decision_text.replace("T5 human", "NEA project human"),
+        (audit_dir / f"decision_audit_{label}.md").write_text(
+            decision_text.replace("T5 human", f"{label} project human"),
             encoding="utf-8",
         )
         legacy_decision.unlink()
         legacy_ltcr = audit_dir / "ltcr_T5_vs_baseline.md"
-        (audit_dir / "ltcr_NEA_vs_baseline.md").write_text(
-            legacy_ltcr.read_text(encoding="utf-8").replace("T5", "NEA"),
+        (audit_dir / f"ltcr_{label}_vs_baseline.md").write_text(
+            legacy_ltcr.read_text(encoding="utf-8").replace("T5", label),
             encoding="utf-8",
         )
         legacy_ltcr.unlink()
@@ -1612,7 +1700,7 @@ def finalize(run_dir: Path) -> dict[str, Any]:
             "decision_items": len(decision_items),
             "comparison_document_rows": 0,
             "comparison_direction_rows": 0,
-            "comparison_deferred_to": "evaluation.harness.nea_report",
+            "comparison_deferred_to": "evaluation.harness.single_publication_report",
         }
         from . import write_json
 
@@ -1622,7 +1710,8 @@ def finalize(run_dir: Path) -> dict[str, Any]:
             provenance,
             pair_rows,
             decision_items,
-            project_label="NEA",
+            project_label=label,
+            direction_detail=f"../../comparison/{label}_project_vs_baseline.md",
         )
         return {"status": "PASS", **provenance["final_counts"]}
     document_rows, direction_rows = _comparison_rows(

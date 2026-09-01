@@ -13,6 +13,8 @@ from copy import deepcopy
 from pathlib import Path
 from typing import Any
 
+from evaluation.profiles.single_publication import supports_baseline_comparison
+
 from . import read_json
 from . import read_jsonl
 from . import write_json
@@ -51,6 +53,13 @@ _STYLE_DROP_CAP = re.compile(
 _LINE_BREAK_HYPHEN = re.compile(r"(?<=\w)-[ \t]*\r?\n[ \t]*(?=\w)")
 _WHITESPACE = re.compile(r"\s+")
 _SOURCE_REF = re.compile(r"^p(?P<page>\d+)#(?P<index>\d+)$")
+
+
+def _runtime_run_id(run_dir: Path) -> str:
+    manifest_path = run_dir / "input_manifest.json"
+    if manifest_path.is_file():
+        return str(read_json(manifest_path).get("run_id") or run_dir.name)
+    return run_dir.name
 
 
 def normalize_source(value: Any) -> str:
@@ -527,7 +536,10 @@ def _reconcile_pending_ledger(
 ) -> int:
     """Preserve exact scored calls when a corrected prepare changes packet membership."""
     ledger_path = (
-        root / ".runtime/evaluation" / run_dir.name / "baseline_same_seams_mqm_run.json"
+        root
+        / ".runtime/evaluation"
+        / _runtime_run_id(run_dir)
+        / "baseline_same_seams_mqm_run.json"
     )
     if not ledger_path.is_file():
         return 0
@@ -745,7 +757,7 @@ def prepare(
             f"arm MQM results={len(arm_results)}, expected={expected_chains}"
         )
     result_ids = {str(value["packet_id"]) for value in arm_results}
-    t5_preflight_only = manifest.get("profile") in {"project_t5", "project_nea"}
+    t5_preflight_only = supports_baseline_comparison(manifest)
     if result_ids != set(arm_packets) or (
         not t5_preflight_only
         and any(value.get("terminal_status") != "SCORED" for value in arm_results)
@@ -868,7 +880,7 @@ def prepare(
         "chain_bindings": chain_bindings,
     }
     write_json(output_dir / "summary.json", preflight_summary)
-    if failures and manifest.get("profile") not in {"project_t5", "project_nea"}:
+    if failures and not supports_baseline_comparison(manifest):
         details = "; ".join(
             f"{value['chain_id']}:{value['role']}={value['reason']}"
             for value in failures
@@ -1190,7 +1202,7 @@ def aggregate(run_dir: Path) -> dict[str, Any]:
     run_dir = run_dir.resolve()
     output_dir = run_dir / "baseline_same_seams"
     manifest = read_json(run_dir / "input_manifest.json")
-    is_t5 = manifest.get("profile") in {"project_t5", "project_nea"}
+    is_t5 = supports_baseline_comparison(manifest)
     summary = read_json(output_dir / "summary.json")
     bindings = summary.get("chain_bindings", [])
     arm_key = str(summary.get("arm_key", "t3"))
@@ -1344,7 +1356,7 @@ def run(
             output_dir=scoring_dir,
             ledger_path=root
             / ".runtime/evaluation"
-            / run_dir.name
+            / _runtime_run_id(run_dir)
             / "baseline_same_seams_mqm_run.json",
             rerun_incomplete=rerun_incomplete,
             prompt_version=prompt_version,
@@ -1356,10 +1368,22 @@ def run(
             destination = formal_raw / source.name
             if destination.exists():
                 if destination.read_bytes() != source.read_bytes():
-                    raise ValueError(
-                        f"baseline raw response collision: {source.name}"
+                    previous_hash = sha256_file(destination)[:12]
+                    archived = destination.with_name(
+                        f"{destination.stem}.previous-{previous_hash}{destination.suffix}"
                     )
-                source.unlink()
+                    if (
+                        archived.exists()
+                        and archived.read_bytes() != destination.read_bytes()
+                    ):
+                        raise ValueError(
+                            f"baseline raw response archive collision: {archived.name}"
+                        )
+                    if not archived.exists():
+                        destination.replace(archived)
+                    source.replace(destination)
+                else:
+                    source.unlink()
             else:
                 source.replace(destination)
         pending_provenance = read_json(scoring_dir / "provenance.json")
@@ -1450,7 +1474,7 @@ def validate_outputs(run_dir: Path) -> list[str]:
     errors: list[str] = []
     output_dir = run_dir / "baseline_same_seams"
     manifest = read_json(run_dir / "input_manifest.json")
-    is_t5 = manifest.get("profile") in {"project_t5", "project_nea"}
+    is_t5 = supports_baseline_comparison(manifest)
     required = (
         "mapping.jsonl",
         "item_results.jsonl",

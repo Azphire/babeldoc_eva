@@ -6,6 +6,8 @@ from pathlib import Path
 from typing import Any
 
 from evaluation.e01.aggregate import aggregate_results
+from evaluation.profiles.single_publication import is_single_publication_profile
+from evaluation.profiles.single_publication import supports_baseline_comparison
 
 from . import atomic_result
 from . import read_json
@@ -56,11 +58,11 @@ def prepare(run_dir: Path, baseline_manifest_path: Path) -> dict[str, Any]:
     run_dir = run_dir.resolve()
     root = repo_root(run_dir)
     manifest = read_json(run_dir / "input_manifest.json")
-    if manifest.get("profile") not in {"project_t5", "project_nea"}:
+    if not supports_baseline_comparison(manifest):
         raise ValueError(
-            "baseline-reference-prepare is only defined for project_t5/project_nea"
+            "baseline-reference-prepare is only defined for baseline-comparison profiles"
         )
-    is_nea = manifest.get("profile") == "project_nea"
+    is_single = is_single_publication_profile(manifest)
     baseline_manifest_path = _resolve(baseline_manifest_path, root)
     baseline_runtime = read_json(baseline_manifest_path)
     current = {str(value["sample_id"]): value for value in manifest["documents"]}
@@ -92,7 +94,7 @@ def prepare(run_dir: Path, baseline_manifest_path: Path) -> dict[str, Any]:
         target_language = str(source["direction"]).split("-", 1)[1]
         target = (
             _resolve(str(sample.get("output_pdf", "")), root)
-            if is_nea
+            if is_single
             else root
             / "examples/ci/output_baseline/pdf"
             / document_id
@@ -101,7 +103,7 @@ def prepare(run_dir: Path, baseline_manifest_path: Path) -> dict[str, Any]:
         if not target.is_file():
             raise ValueError(f"{document_id}: missing baseline PDF {target}")
         actual_target_sha = sha256_file(target)
-        if is_nea and actual_target_sha != sample.get("output_pdf_sha256"):
+        if is_single and actual_target_sha != sample.get("output_pdf_sha256"):
             raise ValueError(
                 f"{document_id}: baseline target differs from its run manifest"
             )
@@ -151,7 +153,7 @@ def prepare(run_dir: Path, baseline_manifest_path: Path) -> dict[str, Any]:
             "source_gate": "EXACT_SHA256",
             "target_policy": (
                 "authoritative single-run manifest output_pdf"
-                if is_nea
+                if is_single
                 else "examples/ci/output_baseline/pdf/<document>/<document>.no_watermark.<lang>.mono.pdf"
             ),
         },
@@ -164,7 +166,7 @@ def prepare(run_dir: Path, baseline_manifest_path: Path) -> dict[str, Any]:
                 str(manifest["protected_input_root"]),
                 (
                     str(Path(identities[0]["baseline_target_pdf"]).parent)
-                    if is_nea
+                    if is_single
                     else "examples/ci/output_baseline"
                 ),
                 *PROTECTED_ROOTS,
@@ -188,7 +190,7 @@ def prepare(run_dir: Path, baseline_manifest_path: Path) -> dict[str, Any]:
         ],
     }
     write_json(output_dir / "source_comparability.json", comparability)
-    if is_nea:
+    if is_single:
         # The initial project prepare has no historical E01 record for NEA. Once
         # the one-shot baseline manifest is frozen, this becomes the authoritative
         # exact-source page map used by both public metrics and seam mapping.

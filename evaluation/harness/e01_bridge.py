@@ -19,6 +19,7 @@ from evaluation.e01.stage_p05 import _tracking_summary
 from evaluation.e01.terminology import evaluate_terms
 from evaluation.e01.terminology import leftmost_longest_occurrences
 from evaluation.e01.terminology import normalize_term_text
+from evaluation.profiles.single_publication import is_single_publication_profile
 
 from . import atomic_result
 from . import read_json
@@ -528,8 +529,7 @@ def evaluate_common(
         "project_t3",
         "project_t4",
         "project_t5",
-        "project_nea",
-    }
+    } or is_single_publication_profile(manifest)
     for document in manifest["documents"]:
         document_id = str(document["sample_id"])
         direction = str(document.get("direction", "en-zh"))

@@ -26,6 +26,7 @@ from evaluation.e01.mqm import _failure_kind
 from evaluation.e01.pdf_metrics import extract_pdf_text_pages
 from evaluation.e01.terminology import leftmost_longest_occurrences
 from evaluation.e01.terminology import normalize_term_text
+from evaluation.profiles.single_publication import is_single_publication_profile
 
 from . import read_json
 from . import read_jsonl
@@ -192,7 +193,11 @@ def decision_identity_status(current_sha256: str, applied_sha256: str | None) ->
 
 def _sidecar(document: dict[str, Any], name: str, root: Path) -> Any:
     value = document.get("sidecars", {}).get(name)
-    if not isinstance(value, dict) or not value.get("readable") or not value.get("path"):
+    if (
+        not isinstance(value, dict)
+        or not value.get("readable")
+        or not value.get("path")
+    ):
         return None
     path = _resolve(str(value["path"]), root)
     return read_jsonl(path) if path.suffix.lower() == ".jsonl" else read_json(path)
@@ -220,7 +225,9 @@ def _tracking_records(payload: Any) -> list[dict[str, Any]]:
                 if ref_match
                 else physical_page,
                 "source_ref": source_ref or f"p{physical_page}#{index}",
-                "source_text": str(paragraph.get("input", paragraph.get("pdf_unicode", ""))),
+                "source_text": str(
+                    paragraph.get("input", paragraph.get("pdf_unicode", ""))
+                ),
                 "output": str(paragraph.get("output", "")),
                 "llm_translate_trackers": [
                     value
@@ -237,13 +244,16 @@ def _tracking_records(payload: Any) -> list[dict[str, Any]]:
             for index, paragraph in enumerate(group.get("paragraph", []), 1):
                 if not isinstance(paragraph, dict):
                     continue
-                source_text = str(paragraph.get("input", paragraph.get("pdf_unicode", "")))
+                source_text = str(
+                    paragraph.get("input", paragraph.get("pdf_unicode", ""))
+                )
                 source_ref = str(paragraph.get("source_ref") or "")
                 ref_match = _SOURCE_REF.fullmatch(source_ref)
                 exact_pages = {
                     int(value["physical_page"])
                     for value in page_records
-                    if normalize_source(value["source_text"]) == normalize_source(source_text)
+                    if normalize_source(value["source_text"])
+                    == normalize_source(source_text)
                     and normalize_source(source_text)
                 }
                 related_pages = {
@@ -251,8 +261,10 @@ def _tracking_records(payload: Any) -> list[dict[str, Any]]:
                     for value in page_records
                     if normalize_source(source_text)
                     and (
-                        normalize_source(source_text) in normalize_source(value["source_text"])
-                        or normalize_source(value["source_text"]) in normalize_source(source_text)
+                        normalize_source(source_text)
+                        in normalize_source(value["source_text"])
+                        or normalize_source(value["source_text"])
+                        in normalize_source(source_text)
                     )
                 }
                 inferred = exact_pages or related_pages
@@ -320,13 +332,19 @@ def _assign_records(
             record
             for record in records
             if record.get("physical_page") == page
-            and _source_contains(record.get("source_text", ""), term["source_term"], term["direction"])
+            and _source_contains(
+                record.get("source_text", ""), term["source_term"], term["direction"]
+            )
         ]
         if not candidates:
             global_candidates = [
                 record
                 for record in records
-                if _source_contains(record.get("source_text", ""), term["source_term"], term["direction"])
+                if _source_contains(
+                    record.get("source_text", ""),
+                    term["source_term"],
+                    term["direction"],
+                )
             ]
             candidates = global_candidates if len(global_candidates) == 1 else []
         candidates.sort(
@@ -346,11 +364,15 @@ def _assign_records(
             slots.extend([candidate] * max(1, count))
         ordered = sorted(values, key=lambda value: int(value["source_span_start"]))
         for index, occurrence in enumerate(ordered):
-            assignments[occurrence["occurrence_id"]] = slots[index] if index < len(slots) else None
+            assignments[occurrence["occurrence_id"]] = (
+                slots[index] if index < len(slots) else None
+            )
     return assignments
 
 
-def _glossary_targets(record: dict[str, Any] | None, source_term: str, direction: str) -> list[str]:
+def _glossary_targets(
+    record: dict[str, Any] | None, source_term: str, direction: str
+) -> list[str]:
     if record is None:
         return []
     result: list[str] = []
@@ -395,9 +417,7 @@ def strict_literal_alignment(
         )
         if len(raw) == len(final) == 1:
             matches.append((candidate, raw[0], final[0]))
-    normalized = {
-        normalize_observed(value[2], direction): value for value in matches
-    }
+    normalized = {normalize_observed(value[2], direction): value for value in matches}
     if len(normalized) != 1:
         return None
     candidate, raw_span, final_span = next(iter(normalized.values()))
@@ -621,7 +641,9 @@ def _baseline_documents(path: Path, root: Path) -> dict[str, dict[str, Any]]:
             **sample,
             "document_id": document_id,
             "output_pdf_path": _resolve(str(sample.get("output_pdf", "")), root),
-            "tracking_path": _resolve(str(sidecars[0]), root) if len(sidecars) == 1 else None,
+            "tracking_path": _resolve(str(sidecars[0]), root)
+            if len(sidecars) == 1
+            else None,
         }
     return result
 
@@ -639,7 +661,9 @@ def _manifest_hash_preflight(
             ("target_pdf", "target_sha256"),
             ("decisions_path", "decisions_sha256"),
         ):
-            path = _resolve(str(document.get(field, document.get("decisions", ""))), root)
+            path = _resolve(
+                str(document.get(field, document.get("decisions", ""))), root
+            )
             expected = document.get(hash_field)
             if not path.is_file() or not expected or sha256_file(path) != expected:
                 document_errors.append(f"{field} identity mismatch")
@@ -661,7 +685,9 @@ def _manifest_hash_preflight(
             tracking_path = baseline_document.get("tracking_path")
             if not target_path.is_file():
                 document_errors.append("missing baseline target PDF")
-            elif baseline_document.get("output_pdf_sha256") and sha256_file(target_path) != baseline_document.get("output_pdf_sha256"):
+            elif baseline_document.get("output_pdf_sha256") and sha256_file(
+                target_path
+            ) != baseline_document.get("output_pdf_sha256"):
                 document_errors.append("baseline target PDF hash mismatch")
             if not isinstance(tracking_path, Path) or not tracking_path.is_file():
                 document_errors.append("baseline tracking sidecar count/path invalid")
@@ -675,7 +701,9 @@ def _manifest_hash_preflight(
             if isinstance(target_path, Path) and target_path.is_file():
                 pages = extract_pdf_text_pages(target_path)
                 if not pages or not any(value.strip() for value in pages):
-                    document_errors.append(f"{arm_name} target PDF has no readable text layer")
+                    document_errors.append(
+                        f"{arm_name} target PDF has no readable text layer"
+                    )
         rows.append(
             {
                 "document_id": document_id,
@@ -726,9 +754,7 @@ def _alignment_rows(
                 if 0 < target_page <= len(target_pages)
                 else ""
             )
-            candidates = _glossary_targets(
-                record, term["source_term"], direction
-            )
+            candidates = _glossary_targets(record, term["source_term"], direction)
             if arm == "T5":
                 candidates.insert(0, term["prescribed_target"])
             elif term["prescribed_target"] not in candidates:
@@ -775,13 +801,17 @@ def _alignment_rows(
                 "alignment_method": method,
                 "alignment_provenance": {
                     "tracking_record": _record_pointer(record),
-                    "tracking_source_text": record.get("source_text") if record else None,
+                    "tracking_source_text": record.get("source_text")
+                    if record
+                    else None,
                     "tracking_output": record.get("output") if record else None,
                     "candidate_literals": list(dict.fromkeys(candidates)),
                     "target_pdf": _relative(target_path, root),
                     "target_pdf_sha256": target_sha256,
                     "target_page_text": target_text,
-                    "reason": None if record else "no unique occurrence-scoped tracking record",
+                    "reason": None
+                    if record
+                    else "no unique occurrence-scoped tracking record",
                 },
                 "decision_diagnosis": diagnosis,
                 "rationale": "unique literal in the mapped raw paragraph and final page"
@@ -838,12 +868,16 @@ def _review_tasks(
     tasks: list[dict[str, Any]] = []
     for (arm, document_id, term_id), rows in sorted(grouped.items()):
         term = terms_by_id[term_id]
-        anonymous_arm_id = "ARM-" + hashlib.sha256(
-            f"term-audit-arm:{arm}:{document_id}".encode()
-        ).hexdigest()[:16]
-        packet_id = "TA-ALN-" + hashlib.sha256(
-            f"{arm}:{document_id}:{term_id}".encode()
-        ).hexdigest()[:20]
+        anonymous_arm_id = (
+            "ARM-"
+            + hashlib.sha256(
+                f"term-audit-arm:{arm}:{document_id}".encode()
+            ).hexdigest()[:16]
+        )
+        packet_id = (
+            "TA-ALN-"
+            + hashlib.sha256(f"{arm}:{document_id}:{term_id}".encode()).hexdigest()[:20]
+        )
         items = []
         images: list[str] = []
         for row in sorted(rows, key=lambda value: value["occurrence_id"]):
@@ -894,15 +928,22 @@ def _historical_drift(
     terms: list[dict[str, Any]], occurrences: list[dict[str, Any]], root: Path
 ) -> dict[str, Any]:
     historical_terms_path = root / "evaluation/e01/frozen/source/term_decisions.json"
-    historical_occurrences_path = root / "evaluation/e01/frozen/source/term_occurrences.json"
+    historical_occurrences_path = (
+        root / "evaluation/e01/frozen/source/term_occurrences.json"
+    )
     historical_terms = read_json(historical_terms_path).get("decision_rows", [])
-    historical_occurrences = read_json(historical_occurrences_path).get("occurrences", [])
+    historical_occurrences = read_json(historical_occurrences_path).get(
+        "occurrences", []
+    )
     current_keys = {
         (value["document_id"], normalize_term_text(value["source_term"])): value
         for value in terms
     }
     historical_keys = {
-        (str(value.get("document_id")), normalize_term_text(str(value.get("source", "")))): value
+        (
+            str(value.get("document_id")),
+            normalize_term_text(str(value.get("source", ""))),
+        ): value
         for value in historical_terms
     }
     added = sorted(current_keys.keys() - historical_keys.keys())
@@ -929,10 +970,7 @@ def _historical_drift(
         historical_pair_count += pairs
         historical_cross_terms += pairs > 0
     current_cross_terms = len(
-        {
-            value["term_id"]
-            for value in _freeze_pairs(occurrences)
-        }
+        {value["term_id"] for value in _freeze_pairs(occurrences)}
     )
     return {
         "historical": {
@@ -953,8 +991,7 @@ def _historical_drift(
             {"document_id": key[0], "normalized_source_term": key[1]} for key in added
         ],
         "removed_terms": [
-            {"document_id": key[0], "normalized_source_term": key[1]}
-            for key in removed
+            {"document_id": key[0], "normalized_source_term": key[1]} for key in removed
         ],
         "changed_targets": [
             {
@@ -979,6 +1016,7 @@ def _protected_artifacts(root: Path) -> dict[str, str]:
             "evaluation/runs/project_T3",
             "evaluation/runs/project_T4",
             "evaluation/runs/project_T5",
+            "evaluation/runs/project_NEA",
         ],
         cwd=root,
         check=True,
@@ -1019,7 +1057,7 @@ def prepare(run_dir: Path, baseline_manifest: Path) -> dict[str, Any]:
     audit_dir.mkdir(parents=True, exist_ok=True)
     manifest = read_json(run_dir / "input_manifest.json")
     expected_documents = (
-        1 if manifest.get("profile") == "project_nea" else EXPECTED_DOCUMENT_COUNT
+        1 if is_single_publication_profile(manifest) else EXPECTED_DOCUMENT_COUNT
     )
     if len(manifest.get("documents", [])) != expected_documents:
         raise ValueError(
@@ -1055,9 +1093,7 @@ def prepare(run_dir: Path, baseline_manifest: Path) -> dict[str, Any]:
             },
         )
         raise ValueError("term audit preflight failed: " + "; ".join(errors))
-    occurrences, accounting, _source_pages = _freeze_occurrences(
-        manifest, terms, root
-    )
+    occurrences, accounting, _source_pages = _freeze_occurrences(manifest, terms, root)
     pairs = _freeze_pairs(occurrences)
     t5_rows, t5_renders = _alignment_rows(
         arm="T5",
@@ -1076,7 +1112,10 @@ def prepare(run_dir: Path, baseline_manifest: Path) -> dict[str, Any]:
         root=root,
     )
     runtime_render_dir = (
-        root / ".runtime/evaluation" / run_dir.name / "term_audit_rendered"
+        root
+        / ".runtime/evaluation"
+        / str(manifest.get("run_id") or run_dir.name)
+        / "term_audit_rendered"
     )
     renders = _render_pages(
         {**t5_renders, **baseline_renders}, runtime_render_dir, root
@@ -1115,9 +1154,7 @@ def prepare(run_dir: Path, baseline_manifest: Path) -> dict[str, Any]:
     write_jsonl(audit_dir / "source_occurrences.jsonl", occurrences)
     write_jsonl(audit_dir / "cross_page_pair_universe.jsonl", pairs)
     write_jsonl(audit_dir / "occurrence_alignment_T5.jsonl", t5_rows)
-    write_jsonl(
-        audit_dir / "occurrence_alignment_baseline.jsonl", baseline_rows
-    )
+    write_jsonl(audit_dir / "occurrence_alignment_baseline.jsonl", baseline_rows)
     write_jsonl(audit_dir / "review_tasks.jsonl", tasks)
     write_jsonl(audit_dir / "review_results.jsonl", strict_results)
     provenance = {
@@ -1163,6 +1200,13 @@ ADJUDICATION_PROMPT = """You are Reviewer C. Resolve the supplied A/B disagreeme
 using only the occurrence packet and rendered evidence. Return a complete fresh
 answer for every occurrence. Apply the same occurrence-scoped rules; do not score
 cross-page consistency and do not infer a missing occurrence from text elsewhere."""
+
+VALIDATION_CORRECTION_PROMPT = """Your previous answer failed deterministic
+validation: {error}. Return a complete corrected answer for every occurrence.
+The target_page value in each occurrence packet is a frozen evidence locator:
+copy that exact integer for ALIGNED results, and re-evaluate the status if your
+span came from any other page. Do not change valid judgments merely to avoid the
+validation error."""
 
 
 def _review_schema() -> dict[str, Any]:
@@ -1258,7 +1302,10 @@ def _validate_review(
                 raise ValueError(f"ALIGNED {occurrence_id} has wrong target page")
         elif span is not None:
             raise ValueError(f"{status} {occurrence_id} must have null span")
-        if not isinstance(value.get("rationale"), str) or not value["rationale"].strip():
+        if (
+            not isinstance(value.get("rationale"), str)
+            or not value["rationale"].strip()
+        ):
             raise ValueError(f"{occurrence_id} requires rationale")
         if diagnosis not in DIAGNOSES:
             raise ValueError(f"invalid diagnosis for {occurrence_id}")
@@ -1293,13 +1340,27 @@ def _call_review(
         },
         *_image_content([str(value) for value in task.get("png_paths", [])], root),
     ]
-    def create_completion(max_completion_tokens: int) -> Any:
+
+    def create_completion(
+        max_completion_tokens: int,
+        *,
+        previous_answer: str | None = None,
+        correction: str | None = None,
+    ) -> Any:
+        messages: list[dict[str, Any]] = [
+            {"role": "system", "content": prompt},
+            {"role": "user", "content": content},
+        ]
+        if previous_answer is not None and correction is not None:
+            messages.extend(
+                [
+                    {"role": "assistant", "content": previous_answer},
+                    {"role": "user", "content": correction},
+                ]
+            )
         return client.chat.completions.create(
             model=model,
-            messages=[
-                {"role": "system", "content": prompt},
-                {"role": "user", "content": content},
-            ],
+            messages=messages,
             response_format={
                 "type": "json_schema",
                 "json_schema": {
@@ -1348,17 +1409,34 @@ def _call_review(
             "review response content is empty; "
             f"finish_reason={completion.choices[0].finish_reason}"
         )
+    invalid_content = completion.choices[0].message.content
     try:
         answer = _validate_review(
-            json.loads(completion.choices[0].message.content),
+            json.loads(invalid_content),
             task,
             prescribed=task["arm"] == "T5",
         )
     except ValueError as error:
-        if str(error) != "review occurrence universe mismatch" or len(attempts) > 1:
-            raise
-        completion = create_completion(8000)
-        attempts.append(completion_metadata(completion, 8000))
+        correction = VALIDATION_CORRECTION_PROMPT.format(error=str(error))
+        completion = create_completion(
+            8000,
+            previous_answer=invalid_content,
+            correction=correction,
+        )
+        retry_metadata = completion_metadata(completion, 8000)
+        retry_metadata.update(
+            {
+                "retry_reason": "deterministic_validation_error",
+                "validation_error": str(error)[:500],
+                "invalid_response_sha256": hashlib.sha256(
+                    invalid_content.encode("utf-8")
+                ).hexdigest(),
+                "correction_prompt_sha256": hashlib.sha256(
+                    correction.encode("utf-8")
+                ).hexdigest(),
+            }
+        )
+        attempts.append(retry_metadata)
         retry_finish_reason = (
             completion.choices[0].finish_reason
             if len(completion.choices) == 1
@@ -1370,7 +1448,7 @@ def _call_review(
             or not completion.choices[0].message.content.strip()
         ):
             raise ValueError(
-                "universe retry did not contain one textual choice; "
+                "validation retry did not contain one textual choice; "
                 f"finish_reason={retry_finish_reason}"
             ) from error
         answer = _validate_review(
@@ -1387,9 +1465,7 @@ def _call_review(
     return answer, metadata
 
 
-def _answers_agree(
-    left: dict[str, Any], right: dict[str, Any], direction: str
-) -> bool:
+def _answers_agree(left: dict[str, Any], right: dict[str, Any], direction: str) -> bool:
     left_rows = {value["occurrence_id"]: value for value in left["occurrences"]}
     right_rows = {value["occurrence_id"]: value for value in right["occurrences"]}
     if set(left_rows) != set(right_rows):
@@ -1398,9 +1474,9 @@ def _answers_agree(
         a, b = left_rows[occurrence_id], right_rows[occurrence_id]
         if a["status"] != b["status"]:
             return False
-        if normalize_observed(a.get("observed_target_span"), direction) != normalize_observed(
-            b.get("observed_target_span"), direction
-        ):
+        if normalize_observed(
+            a.get("observed_target_span"), direction
+        ) != normalize_observed(b.get("observed_target_span"), direction):
             return False
         if a.get("decision_diagnosis") != b.get("decision_diagnosis"):
             return False
@@ -1468,21 +1544,15 @@ def _update_alignments(audit_dir: Path, review_rows: list[dict[str, Any]]) -> No
                 {
                     "status": review["status"],
                     "observed_target_span": review["observed_target_span"],
-                    "normalized_observed_target": review[
-                        "normalized_observed_target"
-                    ],
+                    "normalized_observed_target": review["normalized_observed_target"],
                     "target_page": review["target_page"],
                     "alignment_method": "A_B_C_REVIEW",
                     "decision_diagnosis": review["decision_diagnosis"],
                     "rationale": review["rationale"],
                 }
             )
-            row["alignment_provenance"]["review_packet_id"] = review.get(
-                "packet_id"
-            )
-            row["alignment_provenance"]["review_resolution"] = review.get(
-                "resolution"
-            )
+            row["alignment_provenance"]["review_packet_id"] = review.get("packet_id")
+            row["alignment_provenance"]["review_resolution"] = review.get("resolution")
         write_jsonl(path, rows)
 
 
@@ -1496,11 +1566,12 @@ def review(
     root = repo_root(run_dir)
     run_dir = run_dir.resolve()
     audit_dir = run_dir / "term_audit"
+    manifest = read_json(run_dir / "input_manifest.json")
     tasks = read_jsonl(audit_dir / "review_tasks.jsonl")
-    task_hashes = {
-        value["packet_id"]: canonical_sha256(value) for value in tasks
-    }
-    runtime_dir = root / ".runtime/evaluation" / run_dir.name
+    task_hashes = {value["packet_id"]: canonical_sha256(value) for value in tasks}
+    runtime_dir = (
+        root / ".runtime/evaluation" / str(manifest.get("run_id") or run_dir.name)
+    )
     ledger_path = runtime_dir / "term_audit_review_ledger.json"
     prompt_metadata = {
         "model": model,
@@ -1638,9 +1709,7 @@ def review(
                 write_json(ledger_path, ledger)
             adopted = calls["C"]["answer"]
             resolution = "C_ADJUDICATION"
-        result_rows = _review_result_rows(
-            task, adopted, calls, resolution, direction
-        )
+        result_rows = _review_result_rows(task, adopted, calls, resolution, direction)
         item["result_rows"] = result_rows
         item["terminal_status"] = "SCORED"
         final_rows.extend(result_rows)
@@ -1663,16 +1732,24 @@ def review(
     _update_alignments(audit_dir, all_rows)
     provenance = read_json(audit_dir / "provenance.json")
     provenance["review"] = {
-        **{key: value for key, value in prompt_metadata.items() if key != "task_hashes"},
+        **{
+            key: value for key, value in prompt_metadata.items() if key != "task_hashes"
+        },
         "task_count": len(tasks),
         "scored_tasks": sum(
             value.get("terminal_status") == "SCORED"
             for value in ledger["items"].values()
         ),
         "failed_tasks": failed,
-        "A_calls": sum("A" in value.get("calls", {}) for value in ledger["items"].values()),
-        "B_calls": sum("B" in value.get("calls", {}) for value in ledger["items"].values()),
-        "C_calls": sum("C" in value.get("calls", {}) for value in ledger["items"].values()),
+        "A_calls": sum(
+            "A" in value.get("calls", {}) for value in ledger["items"].values()
+        ),
+        "B_calls": sum(
+            "B" in value.get("calls", {}) for value in ledger["items"].values()
+        ),
+        "C_calls": sum(
+            "C" in value.get("calls", {}) for value in ledger["items"].values()
+        ),
     }
     provenance["status"] = "REVIEWED" if not failed else "REVIEW_INCOMPLETE"
     write_json(audit_dir / "provenance.json", provenance)
@@ -1738,6 +1815,7 @@ def validate_outputs(run_dir: Path) -> list[str]:
     audit_dir = run_dir / "term_audit"
     errors: list[str] = []
     manifest = read_json(run_dir / "input_manifest.json")
+    label = str(manifest.get("run_label") or "RUN")
     expected_outputs = (
         tuple(
             value
@@ -1753,26 +1831,25 @@ def validate_outputs(run_dir: Path) -> list[str]:
             }
         )
         + (
-            "decision_audit_NEA.md",
-            "ltcr_NEA_vs_baseline.md",
+            f"decision_audit_{label}.md",
+            f"ltcr_{label}_vs_baseline.md",
             "term_occurrences_detailed.csv",
         )
-        if manifest.get("profile") == "project_nea"
+        if is_single_publication_profile(manifest)
         else EXPECTED_OUTPUTS
     )
-    missing = [
-        value for value in expected_outputs if not (audit_dir / value).is_file()
-    ]
+    missing = [value for value in expected_outputs if not (audit_dir / value).is_file()]
     if missing:
         return [f"term audit missing outputs: {missing}"]
     universe = read_json(audit_dir / "source_term_universe.json")
     files = universe.get("decision_files", [])
     expected_documents = (
-        1 if manifest.get("profile") == "project_nea" else EXPECTED_DOCUMENT_COUNT
+        1 if is_single_publication_profile(manifest) else EXPECTED_DOCUMENT_COUNT
     )
-    if len(files) != expected_documents or len(
-        {value.get("document_id") for value in files}
-    ) != expected_documents:
+    if (
+        len(files) != expected_documents
+        or len({value.get("document_id") for value in files}) != expected_documents
+    ):
         errors.append(
             f"decision audit must contain {expected_documents} unique decision files"
         )
@@ -1791,7 +1868,9 @@ def validate_outputs(run_dir: Path) -> list[str]:
         ids = [value.get("occurrence_id") for value in rows]
         if set(ids) != set(occurrence_ids) or len(ids) != len(set(ids)):
             errors.append(f"{arm} alignment occurrence universe mismatch")
-        pending = [value for value in rows if value.get("status") not in ALIGNMENT_STATUSES]
+        pending = [
+            value for value in rows if value.get("status") not in ALIGNMENT_STATUSES
+        ]
         if pending:
             errors.append(f"{arm} has {len(pending)} non-terminal alignments")
         for value in rows:
@@ -1801,13 +1880,15 @@ def validate_outputs(run_dir: Path) -> list[str]:
                 or value.get("target_page") is None
                 or not isinstance(value.get("alignment_provenance"), dict)
             ):
-                errors.append(f"{arm} aligned occurrence lacks evidence: {value.get('occurrence_id')}")
+                errors.append(
+                    f"{arm} aligned occurrence lacks evidence: {value.get('occurrence_id')}"
+                )
                 break
     pair_rows = build_pair_rows(pairs, alignments["T5"], alignments["baseline"])
     csv_rows = _read_csv(audit_dir / "ltcr_pairs_detailed.csv")
     if len(csv_rows) != len(pair_rows):
         errors.append("LTCR pair CSV row count does not match frozen universe")
-    if manifest.get("profile") != "project_nea":
+    if not is_single_publication_profile(manifest):
         comparison_document = _read_csv(audit_dir / "comparison_by_document.csv")
         if {value.get("document_id") for value in comparison_document} != {
             value.get("sample_id") for value in manifest.get("documents", [])
@@ -1830,8 +1911,11 @@ def validate_outputs(run_dir: Path) -> list[str]:
         errors.append(f"protected layout/MQM artifacts changed: {changed[:10]}")
     report_text = (run_dir / "final/evaluation_report.md").read_text(encoding="utf-8")
     targets = (
-        ("../term_audit/summary.md", "../term_audit/decision_audit_NEA.md")
-        if manifest.get("profile") == "project_nea"
+        (
+            "../term_audit/summary.md",
+            f"../term_audit/decision_audit_{manifest.get('run_label', 'RUN')}.md",
+        )
+        if is_single_publication_profile(manifest)
         else ("../term_audit/summary.md", "../term_audit/decision_audit_T5.md")
     )
     for target in targets:

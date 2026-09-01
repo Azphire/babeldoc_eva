@@ -47,7 +47,11 @@ RERUN_INCOMPLETE_STATUSES = {
 
 def _usage(completion: Any) -> dict[str, Any] | None:
     value = getattr(completion, "usage", None)
-    return value.model_dump(mode="json", exclude_none=True) if hasattr(value, "model_dump") else None
+    return (
+        value.model_dump(mode="json", exclude_none=True)
+        if hasattr(value, "model_dump")
+        else None
+    )
 
 
 def _request_id(value: Any) -> str | None:
@@ -110,7 +114,9 @@ def resolve_selected_model(
         raise ValueError("command-line model conflicts with frozen model selection")
     expected_parameters = model_parameters(selected_model)
     if selected[0].get("parameters") != expected_parameters:
-        raise ValueError(f"{path}: selected model parameters are not frozen harness parameters")
+        raise ValueError(
+            f"{path}: selected model parameters are not frozen harness parameters"
+        )
     provenance = {
         "path": path.relative_to(root).as_posix(),
         "sha256": sha256_file(path),
@@ -203,6 +209,12 @@ def _run_packet_set(
 ) -> dict[str, Any]:
     """Run one MQM contract over an explicitly selected packet set."""
     root = repo_root(run_dir)
+    manifest_path = run_dir / "input_manifest.json"
+    runtime_run_id = (
+        str(read_json(manifest_path).get("run_id"))
+        if manifest_path.is_file()
+        else run_dir.name
+    )
     model, selection_provenance = resolve_selected_model(
         model, model_selection_path, root
     )
@@ -225,7 +237,10 @@ def _run_packet_set(
     api_key = os.environ.get("OPENAI_API_KEY")
     if ledger_path.exists():
         ledger = read_json(ledger_path)
-        actual = {str(value["packet_id"]): str(value["packet_sha256"]) for value in ledger.get("items", [])}
+        actual = {
+            str(value["packet_id"]): str(value["packet_sha256"])
+            for value in ledger.get("items", [])
+        }
         expected_metadata = {
             "model": model,
             "prompt_path": prompt_path.relative_to(root).as_posix(),
@@ -258,8 +273,12 @@ def _run_packet_set(
             elif locked:
                 return {
                     "status": "ALREADY_LOCKED",
-                    "terminal_status_counts": ledger["response_lock"]["terminal_status_counts"],
-                    "started_calls": sum(bool(value.get("started")) for value in ledger["items"]),
+                    "terminal_status_counts": ledger["response_lock"][
+                        "terminal_status_counts"
+                    ],
+                    "started_calls": sum(
+                        bool(value.get("started")) for value in ledger["items"]
+                    ),
                 }
         elif locked:
             missing_key_stop = bool(api_key) and all(
@@ -271,18 +290,25 @@ def _run_packet_set(
             if not missing_key_stop:
                 return {
                     "status": "ALREADY_LOCKED",
-                    "terminal_status_counts": ledger["response_lock"]["terminal_status_counts"],
-                    "started_calls": sum(bool(value.get("started")) for value in ledger["items"]),
+                    "terminal_status_counts": ledger["response_lock"][
+                        "terminal_status_counts"
+                    ],
+                    "started_calls": sum(
+                        bool(value.get("started")) for value in ledger["items"]
+                    ),
                 }
             for value in ledger["items"]:
                 value["terminal_status"] = None
                 value.pop("failure_type", None)
-            ledger["response_lock"] = {"locked": False, "reopened_from": "MISSING_API_KEY_ZERO_CALL_STOP"}
+            ledger["response_lock"] = {
+                "locked": False,
+                "reopened_from": "MISSING_API_KEY_ZERO_CALL_STOP",
+            }
             write_json(ledger_path, ledger)
     else:
         ledger = {
             "schema_version": 1,
-            "run_id": run_dir.name,
+            "run_id": runtime_run_id,
             "model": model,
             "prompt_path": prompt_path.relative_to(root).as_posix(),
             "prompt_sha256": sha256_file(prompt_path),
@@ -330,10 +356,15 @@ def _run_packet_set(
             continue
         response_path = item.get("response_path")
         if not response_path:
-            raise ValueError(f"SCORED item has no raw response path: {item['packet_id']}")
-        scores[item["packet_id"]] = _score_from_raw(
-            root / str(response_path), validator
-        )
+            raise ValueError(
+                f"SCORED item has no raw response path: {item['packet_id']}"
+            )
+        raw_path = root / str(response_path)
+        if not raw_path.is_file() and output_dir.name == "pending_scoring":
+            moved_path = output_dir.parent / "raw" / raw_path.name
+            if moved_path.is_file():
+                raw_path = moved_path
+        scores[item["packet_id"]] = _score_from_raw(raw_path, validator)
     stop_reason = None if client is not None else "MISSING_API_KEY"
     paths = {path.stem: path for path in packet_files}
     for item in ledger["items"]:
@@ -355,7 +386,11 @@ def _run_packet_set(
         except Exception as error:
             failure_type, shared_stop = _failure_kind(error)
             item["failure_type"] = failure_type
-            item["terminal_status"] = "SUBMISSION_AMBIGUOUS" if failure_type == "NETWORK_OR_TIMEOUT" else "REQUEST_FAILED"
+            item["terminal_status"] = (
+                "SUBMISSION_AMBIGUOUS"
+                if failure_type == "NETWORK_OR_TIMEOUT"
+                else "REQUEST_FAILED"
+            )
             request_id = getattr(error, "request_id", None)
             item["request_id"] = str(request_id) if request_id else None
             if shared_stop and failure_type != "NETWORK_OR_TIMEOUT":
@@ -383,7 +418,9 @@ def _run_packet_set(
             item["terminal_status"] = "SCORED"
             scores[item["packet_id"]] = score
         write_json(ledger_path, ledger)
-    counts = dict(sorted(Counter(value["terminal_status"] for value in ledger["items"]).items()))
+    counts = dict(
+        sorted(Counter(value["terminal_status"] for value in ledger["items"]).items())
+    )
     ledger["response_lock"] = {
         "locked": True,
         "item_count": len(ledger["items"]),
@@ -410,7 +447,9 @@ def _run_packet_set(
         rows.append(row)
     write_jsonl(output_dir / "item_results.jsonl", rows)
     return {
-        "status": "COMPLETE" if counts.get("SCORED", 0) == len(rows) else "COMPLETE_WITH_FAILURES",
+        "status": "COMPLETE"
+        if counts.get("SCORED", 0) == len(rows)
+        else "COMPLETE_WITH_FAILURES",
         "packets": len(rows),
         "started_calls": sum(bool(value.get("started")) for value in ledger["items"]),
         "terminal_status_counts": counts,
@@ -426,12 +465,17 @@ def run(
     model_selection_path: Path | None = None,
 ) -> dict[str, Any]:
     root = repo_root(run_dir)
+    manifest = read_json(run_dir / "input_manifest.json")
+    runtime_run_id = str(manifest.get("run_id") or run_dir.name)
     return _run_packet_set(
         run_dir,
         model,
         packet_dir=run_dir / "automated_judge/packets",
         output_dir=run_dir / "automated_judge",
-        ledger_path=root / ".runtime/evaluation" / run_dir.name / "automated_mqm_run.json",
+        ledger_path=root
+        / ".runtime/evaluation"
+        / runtime_run_id
+        / "automated_mqm_run.json",
         rerun_incomplete=rerun_incomplete,
         prompt_version=prompt_version,
         model_selection_path=model_selection_path,

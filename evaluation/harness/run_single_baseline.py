@@ -1,4 +1,4 @@
-"""Run the single NEA GPT-4o BabelDOC baseline exactly once."""
+"""Run a frozen single-publication GPT-4o BabelDOC baseline exactly once."""
 
 from __future__ import annotations
 
@@ -18,11 +18,17 @@ from evaluation.harness.e01_bridge import decision_term_pairs
 from evaluation.harness.manifest import protected_snapshot
 from evaluation.harness.manifest import repo_root
 from evaluation.harness.manifest import sha256_file
+from evaluation.profiles.project_nea import CONFIG as NEA_CONFIG
+from evaluation.profiles.project_nuclear import CONFIG as NUCLEAR_CONFIG
 
 SAMPLE_ID = "NEA_Arts-whole-en"
 MODEL = "gpt-4o"
-SOURCE_LANGUAGE = "en"
-TARGET_LANGUAGE = "zh"
+SOURCE_LANGUAGE = NEA_CONFIG.source_lang
+TARGET_LANGUAGE = NEA_CONFIG.target_lang
+PROFILE_CONFIGS = {
+    NEA_CONFIG.profile: NEA_CONFIG,
+    NUCLEAR_CONFIG.profile: NUCLEAR_CONFIG,
+}
 TERMINAL_STATUSES = {
     "SUCCESS",
     "PROCESS_FAILED",
@@ -104,15 +110,19 @@ def _load_api_key(root: Path) -> None:
     raise PreflightError("OPENAI_API_KEY is absent or empty")
 
 
-def _terms(decision_path: Path) -> list[tuple[str, str]]:
+def _terms(decision_path: Path, missing_terms_code: str) -> list[tuple[str, str]]:
     decisions = _read_json(decision_path)
     pairs = decision_term_pairs(decisions)
-    if not pairs or any(not source.strip() or not target.strip() for source, target in pairs):
-        raise PreflightError("MISSING_NEA_TERM_DECISIONS")
+    if not pairs or any(
+        not source.strip() or not target.strip() for source, target in pairs
+    ):
+        raise PreflightError(missing_terms_code)
     return pairs
 
 
-def _write_glossary(path: Path, pairs: list[tuple[str, str]]) -> None:
+def _write_glossary(
+    path: Path, pairs: list[tuple[str, str]], target_language: str
+) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(
@@ -122,21 +132,27 @@ def _write_glossary(path: Path, pairs: list[tuple[str, str]]) -> None:
         )
         writer.writeheader()
         writer.writerows(
-            {"source": source, "target": target, "tgt_lng": TARGET_LANGUAGE}
+            {"source": source, "target": target, "tgt_lng": target_language}
             for source, target in pairs
         )
 
 
 def _logical_args(
-    source: Path, out_dir: Path, working_dir: Path, glossary: Path, model: str
+    source: Path,
+    out_dir: Path,
+    working_dir: Path,
+    glossary: Path,
+    model: str,
+    source_language: str,
+    target_language: str,
 ) -> list[str]:
     return [
         "--files",
         str(source),
         "--lang-in",
-        SOURCE_LANGUAGE,
+        source_language,
         "--lang-out",
-        TARGET_LANGUAGE,
+        target_language,
         "--output",
         str(out_dir),
         "--working-dir",
@@ -151,7 +167,13 @@ def _logical_args(
 
 
 def _process_argv(
-    source: Path, out_dir: Path, working_dir: Path, glossary: Path, model: str
+    source: Path,
+    out_dir: Path,
+    working_dir: Path,
+    glossary: Path,
+    model: str,
+    source_language: str,
+    target_language: str,
 ) -> list[str]:
     return [
         sys.executable,
@@ -159,22 +181,41 @@ def _process_argv(
         "-m",
         "evaluation.harness.run_single_baseline",
         "_upstream",
-        *_logical_args(source, out_dir, working_dir, glossary, model),
+        *_logical_args(
+            source,
+            out_dir,
+            working_dir,
+            glossary,
+            model,
+            source_language,
+            target_language,
+        ),
     ]
 
 
-def _inventory(root: Path, project_input: Path, source: Path) -> dict[str, Any]:
-    return protected_snapshot(
-        root,
-        (
-            _relative(project_input, root),
-            _relative(source, root),
-            "babeldoc",
-            "evaluation/runs/project_T3",
-            "evaluation/runs/project_T4",
-            "evaluation/runs/project_T5",
-        ),
+def _inventory(
+    root: Path,
+    project_input: Path,
+    source: Path,
+    run_dir: Path | None = None,
+) -> dict[str, Any]:
+    candidates = (
+        _relative(project_input, root),
+        _relative(source, root),
+        "babeldoc",
+        "evaluation/runs/project_T3",
+        "evaluation/runs/project_T4",
+        "evaluation/runs/project_T5",
+        "evaluation/runs/project_NEA",
     )
+    resolved_run = run_dir.resolve() if run_dir is not None else None
+    roots = tuple(
+        value
+        for value in candidates
+        if resolved_run is None
+        or not resolved_run.is_relative_to((root / value).resolve())
+    )
+    return protected_snapshot(root, roots)
 
 
 def _output_evidence(out_dir: Path) -> dict[str, Any]:
@@ -219,7 +260,9 @@ def _output_evidence(out_dir: Path) -> dict[str, Any]:
 
 
 def _working_sidecars(working_dir: Path) -> list[str]:
-    return sorted(str(value.resolve()) for value in working_dir.rglob("*") if value.is_file())
+    return sorted(
+        str(value.resolve()) for value in working_dir.rglob("*") if value.is_file()
+    )
 
 
 def _external_reason(stdout_path: Path, stderr_path: Path) -> str | None:
@@ -229,13 +272,30 @@ def _external_reason(stdout_path: Path, stderr_path: Path) -> str | None:
         if value.is_file()
     ).lower()
     patterns = {
-        "AUTHENTICATION": ("authenticationerror", "incorrect api key", "status code: 401"),
+        "AUTHENTICATION": (
+            "authenticationerror",
+            "incorrect api key",
+            "status code: 401",
+        ),
         "QUOTA": ("insufficient_quota", "quota exceeded", "billing hard limit"),
-        "MODEL_UNAVAILABLE": ("model_not_found", "model is not available", "unsupported model"),
-        "NETWORK": ("apiconnectionerror", "getaddrinfo failed", "connection refused", "timed out"),
+        "MODEL_UNAVAILABLE": (
+            "model_not_found",
+            "model is not available",
+            "unsupported model",
+        ),
+        "NETWORK": (
+            "apiconnectionerror",
+            "getaddrinfo failed",
+            "connection refused",
+            "timed out",
+        ),
     }
     return next(
-        (reason for reason, values in patterns.items() if any(value in text for value in values)),
+        (
+            reason
+            for reason, values in patterns.items()
+            if any(value in text for value in values)
+        ),
         None,
     )
 
@@ -263,36 +323,60 @@ def _sandbox_launcher_failure(sample: dict[str, Any], root: Path) -> bool:
 def _preflight(args: argparse.Namespace) -> int:
     root = repo_root()
     _load_api_key(root)
-    if args.sample_id != SAMPLE_ID:
-        raise PreflightError(f"sample-id must be {SAMPLE_ID}")
-    source = _resolve(args.source, root)
+    profile = str(args.profile or "project_nea")
+    config = PROFILE_CONFIGS.get(profile)
+    if config is None:
+        raise PreflightError(f"unsupported single-publication profile: {profile}")
     project_input = _resolve(args.project_input, root)
     out_dir = _resolve(args.out, root)
     run_dir = _resolve(args.run_dir, root)
     manifest_path = run_dir / "run_manifest.json"
-    decisions = project_input / f"{SAMPLE_ID}.decisions.json"
-    project_target = (
-        project_input / SAMPLE_ID / f"{SAMPLE_ID}.no_watermark.zh.mono.pdf"
-    )
-    required = (source, decisions, project_target)
-    missing = [str(value) for value in required if not value.is_file()]
-    if missing:
-        raise PreflightError(f"missing NEA preflight inputs: {missing}")
-    pairs = _terms(decisions)
+    if profile == "project_nea":
+        from evaluation.profiles.project_nea import discover
+    else:
+        from evaluation.profiles.project_nuclear import discover
+
+    frozen = discover(project_input, root, config.default_run_id)
+    document = frozen["documents"][0]
+    sample_id = str(document["sample_id"])
+    source = _resolve(str(document["source_pdf"]), root)
+    decisions = _resolve(str(document["decisions"]), root)
+    project_target = _resolve(str(document["target_pdf"]), root)
+    if args.sample_id is not None and args.sample_id != sample_id:
+        raise PreflightError(
+            f"sample-id {args.sample_id!r} differs from discovered {sample_id!r}"
+        )
+    if args.source is not None and _resolve(args.source, root) != source:
+        raise PreflightError(
+            "--source differs from the profile's frozen canonical source"
+        )
+    pairs = _terms(decisions, config.missing_terms_code)
     run_dir.mkdir(parents=True, exist_ok=True)
-    glossary = run_dir / "NEA_terms.csv"
-    _write_glossary(glossary, pairs)
+    glossary = run_dir / f"{config.run_label}_terms.csv"
+    _write_glossary(glossary, pairs, config.target_lang)
     from babeldoc.glossary import Glossary
 
-    loaded = Glossary.from_csv(glossary, TARGET_LANGUAGE)
+    loaded = Glossary.from_csv(glossary, config.target_lang)
     loaded_pairs = [(value.source, value.target) for value in loaded.entries]
     if loaded_pairs != pairs:
-        raise PreflightError("Glossary.from_csv did not preserve the NEA decision terms")
+        raise PreflightError(
+            "Glossary.from_csv did not preserve the frozen decision terms"
+        )
     working_dir = run_dir / "working"
-    argv = _process_argv(source, out_dir, working_dir, glossary, MODEL)
+    argv = _process_argv(
+        source,
+        out_dir,
+        working_dir,
+        glossary,
+        MODEL,
+        config.source_lang,
+        config.target_lang,
+    )
     prior = _read_json(manifest_path) if manifest_path.is_file() else None
     immutable = {
-        "sample_id": SAMPLE_ID,
+        "profile": profile,
+        "run_label": config.run_label,
+        "sample_id": sample_id,
         "source_pdf": _relative(source, root),
         "source_sha256": sha256_file(source),
         "project_input": _relative(project_input, root),
@@ -304,8 +388,9 @@ def _preflight(args: argparse.Namespace) -> int:
         "glossary_sha256": sha256_file(glossary),
         "glossary_entries": len(pairs),
         "glossary_loader": "babeldoc.glossary.Glossary.from_csv",
-        "source_language": SOURCE_LANGUAGE,
-        "target_language": TARGET_LANGUAGE,
+        "source_language": config.source_lang,
+        "target_language": config.target_lang,
+        "direction": config.direction_label,
         "model": MODEL,
         "auto_term_extraction": False,
         "out_dir": _relative(out_dir, root),
@@ -321,10 +406,12 @@ def _preflight(args: argparse.Namespace) -> int:
             raise PreflightError(
                 "fixed baseline output exists for a non-successful batch; manually remove the failed batch before retrying"
             )
-        print("NEA baseline preflight PASS (existing immutable batch)")
+        print(f"{config.run_label} baseline preflight PASS (existing immutable batch)")
         return 0
     if out_dir.exists():
-        raise PreflightError(f"fixed baseline output already exists without this manifest: {out_dir}")
+        raise PreflightError(
+            f"fixed baseline output already exists without this manifest: {out_dir}"
+        )
     (run_dir / "logs").mkdir(parents=True, exist_ok=True)
     (run_dir / "logs/.gitignore").write_text("*\n!.gitignore\n", encoding="utf-8")
     (run_dir / ".gitignore").write_text("working/\n", encoding="utf-8")
@@ -348,16 +435,21 @@ def _preflight(args: argparse.Namespace) -> int:
     }
     manifest = {
         "schema_version": 1,
-        "experiment": "project_NEA_baseline",
+        "experiment": f"{config.default_run_id}_baseline",
+        "profile": profile,
+        "run_label": config.run_label,
         "stage": "baseline_translation",
         "preflight_passed": True,
         "repository_head_at_preflight": _git_value(root, "rev-parse", "HEAD"),
         "babeldoc_tree_at_preflight": _git_value(root, "rev-parse", "HEAD:babeldoc"),
-        "protected_inputs_before": _inventory(root, project_input, source),
+        "protected_inputs_before": _inventory(root, project_input, source, run_dir),
         "samples": [sample],
     }
     _write_json(manifest_path, manifest)
-    print(f"NEA baseline preflight PASS: 1 sample, {len(pairs)} terms, 0 secrets displayed")
+    print(
+        f"{config.run_label} baseline preflight PASS: 1 sample, "
+        f"{len(pairs)} terms, 0 secrets displayed"
+    )
     return 0
 
 
@@ -374,12 +466,17 @@ def _run(args: argparse.Namespace) -> int:
     if not manifest.get("preflight_passed") or len(manifest.get("samples", [])) != 1:
         raise PreflightError("run manifest has no successful one-sample preflight")
     sample = manifest["samples"][0]
+    sample_id = str(sample.get("sample_id"))
     if sample.get("started"):
         if _sandbox_launcher_failure(sample, root):
             stdout_path = _resolve(sample["stdout_path"], root)
             stderr_path = _resolve(sample["stderr_path"], root)
-            archived_stdout = stdout_path.with_name("baseline.sandbox_launcher.stdout.log")
-            archived_stderr = stderr_path.with_name("baseline.sandbox_launcher.stderr.log")
+            archived_stdout = stdout_path.with_name(
+                "baseline.sandbox_launcher.stdout.log"
+            )
+            archived_stderr = stderr_path.with_name(
+                "baseline.sandbox_launcher.stderr.log"
+            )
             if stdout_path.is_file():
                 stdout_path.replace(archived_stdout)
             if stderr_path.is_file():
@@ -412,17 +509,29 @@ def _run(args: argparse.Namespace) -> int:
             sample["terminal_status"] = "START_AMBIGUOUS"
             _write_json(manifest_path, manifest)
         else:
-            print(f"{SAMPLE_ID}: skipped (the one permitted process was already started)")
+            print(
+                f"{sample_id}: skipped (the one permitted process was already started)"
+            )
             return 0
     source = _resolve(sample["source_pdf"], root)
     out_dir = _resolve(sample["out_dir"], root)
     working_dir = _resolve(sample["working_dir"], root)
     glossary = _resolve(sample["glossary_path"], root)
-    expected_argv = _process_argv(source, out_dir, working_dir, glossary, MODEL)
+    expected_argv = _process_argv(
+        source,
+        out_dir,
+        working_dir,
+        glossary,
+        MODEL,
+        str(sample["source_language"]),
+        str(sample["target_language"]),
+    )
     if sample.get("argv_redacted") != expected_argv:
         raise PreflightError("exact baseline argv changed after preflight")
     if out_dir.exists():
-        raise PreflightError("fixed output appeared after preflight; refusing to overwrite")
+        raise PreflightError(
+            "fixed output appeared after preflight; refusing to overwrite"
+        )
     stdout_path = _resolve(sample["stdout_path"], root)
     stderr_path = _resolve(sample["stderr_path"], root)
     sample["started"] = True
@@ -487,7 +596,7 @@ def _run(args: argparse.Namespace) -> int:
     if sample["terminal_status"] != "SUCCESS":
         sample["external_failure_reason"] = _external_reason(stdout_path, stderr_path)
     _write_json(manifest_path, manifest)
-    print(f"{SAMPLE_ID}: {sample['terminal_status']} (exit={exit_code})")
+    print(f"{sample_id}: {sample['terminal_status']} (exit={exit_code})")
     return 0
 
 
@@ -503,8 +612,15 @@ def verify_manifest(run_dir: Path) -> list[str]:
     if not isinstance(rows, list) or len(rows) != 1:
         return ["baseline run manifest must contain exactly one sample"]
     row = rows[0]
-    if row.get("sample_id") != SAMPLE_ID:
-        errors.append("baseline sample_id mismatch")
+    config = PROFILE_CONFIGS.get(str(row.get("profile") or manifest.get("profile")))
+    if config is None:
+        errors.append("baseline profile is not a supported single-publication profile")
+    elif (
+        row.get("source_language") != config.source_lang
+        or row.get("target_language") != config.target_lang
+        or row.get("run_label") != config.run_label
+    ):
+        errors.append("baseline language/label configuration mismatch")
     if row.get("model") != MODEL:
         errors.append("baseline model mismatch")
     if row.get("auto_term_extraction") is not False:
@@ -539,6 +655,10 @@ def verify_manifest(run_dir: Path) -> list[str]:
         or evidence.get("page_count") != row.get("page_count")
     ):
         errors.append("baseline output PDF evidence changed or is invalid")
+    if config is not None and not output.name.endswith(
+        f".{config.target_lang}.mono.pdf"
+    ):
+        errors.append("baseline output filename does not encode the target language")
     tracking = row.get("tracking_sidecars") or []
     if len(tracking) != 1 or not _resolve(tracking[0], root).is_file():
         errors.append("baseline must record one readable translate_tracking.json")
@@ -547,7 +667,7 @@ def verify_manifest(run_dir: Path) -> list[str]:
     ):
         errors.append("babeldoc product tree changed after baseline preflight")
     before = manifest.get("protected_inputs_before")
-    after = _inventory(root, _resolve(row["project_input"], root), source)
+    after = _inventory(root, _resolve(row["project_input"], root), source, run_dir)
     manifest["protected_inputs_after"] = after
     manifest["verification"] = {
         "status": "PASS" if not errors else "FAIL",
@@ -570,7 +690,11 @@ def _verify(args: argparse.Namespace) -> int:
         for error in errors:
             print(f"VERIFY ERROR: {error}", file=sys.stderr)
         return 1
-    print("NEA baseline verify PASS: one GPT-4o process, readable target PDF")
+    manifest = _read_json(run_dir / "run_manifest.json")
+    print(
+        f"{manifest.get('run_label', 'single-publication')} baseline verify PASS: "
+        "one GPT-4o process, readable target PDF"
+    )
     return 0
 
 
@@ -590,8 +714,9 @@ def _parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description=__doc__)
     subparsers = parser.add_subparsers(dest="command", required=True)
     preflight = subparsers.add_parser("preflight")
-    preflight.add_argument("--sample-id", required=True)
-    preflight.add_argument("--source", required=True)
+    preflight.add_argument("--profile", choices=tuple(sorted(PROFILE_CONFIGS)))
+    preflight.add_argument("--sample-id")
+    preflight.add_argument("--source")
     preflight.add_argument("--project-input", required=True)
     preflight.add_argument("--out", required=True)
     preflight.add_argument("--run-dir", required=True)
@@ -614,7 +739,7 @@ def main(argv: list[str] | None = None) -> int:
     try:
         return args.handler(args)
     except (OSError, ValueError, PreflightError) as error:
-        print(f"NEA baseline {args.command} failed: {error}", file=sys.stderr)
+        print(f"single baseline {args.command} failed: {error}", file=sys.stderr)
         return 1
 
 

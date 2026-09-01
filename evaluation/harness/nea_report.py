@@ -1,4 +1,4 @@
-"""NEA single-publication project/baseline detailed and paired reports."""
+"""Manifest-driven single-publication project/baseline reports."""
 
 from __future__ import annotations
 
@@ -17,12 +17,12 @@ from . import read_json
 from . import read_jsonl
 from . import write_jsonl
 from .manifest import repo_root
+from .manifest import run_label
 from .mqm_input import build_judge_input
 from .t5_report import write_page_details
 from .term_audit import _tracking_records
 from .term_audit import normalize_observed
 
-SAMPLE_ID = "NEA_Arts-whole-en"
 PUBLIC_METRICS: dict[str, tuple[str, bool]] = {
     "layout.reference_free_overlap": ("page", False),
     "layout.reference_free_alignment": ("page", False),
@@ -118,7 +118,8 @@ def _prompt_delivered(record: dict[str, Any] | None, source: str, target: str) -
     source_normalized = normalize_term_text(source, english=True)
     target_normalized = normalize_term_text(target)
     return any(
-        source_normalized in normalize_term_text(str(value.get("input", "")), english=True)
+        source_normalized
+        in normalize_term_text(str(value.get("input", "")), english=True)
         and target_normalized in normalize_term_text(str(value.get("input", "")))
         for value in (record or {}).get("llm_translate_trackers", [])
     )
@@ -232,7 +233,9 @@ def _term_rows(
         )
         baseline_rows.append(
             {
-                key.replace("baseline_", "", 1) if key.startswith("baseline_") else key: value
+                key.replace("baseline_", "", 1)
+                if key.startswith("baseline_")
+                else key: value
                 for key, value in row.items()
                 if not key.startswith("project_")
             }
@@ -343,6 +346,11 @@ def _page_pairs(
 
 def _mqm_pairs(run_dir: Path) -> list[dict[str, Any]]:
     source = _read_csv(run_dir / "baseline_same_seams/paired_items.csv")
+    arm_key = str(
+        read_json(run_dir / "baseline_same_seams/summary.json").get(
+            "arm_key", "project"
+        )
+    )
     rows: list[dict[str, Any]] = []
     for value in source:
         row: dict[str, Any] = {
@@ -351,11 +359,11 @@ def _mqm_pairs(run_dir: Path) -> list[dict[str, Any]]:
             "boundary_kind": value["boundary_kind"],
             "member_count": value["member_count"],
             "baseline_packet_id": value["baseline_packet_id"],
-            "project_packet_id": value.get("nea_packet_id"),
+            "project_packet_id": value.get(f"{arm_key}_packet_id"),
         }
         for metric in MQM_METRICS:
             row[f"baseline_{metric}"] = value[f"baseline_{metric}"]
-            row[f"project_{metric}"] = value[f"nea_{metric}"]
+            row[f"project_{metric}"] = value[f"{arm_key}_{metric}"]
             row[f"delta_{metric}"] = value[f"delta_{metric}"]
         rows.append(row)
     return rows
@@ -364,10 +372,7 @@ def _mqm_pairs(run_dir: Path) -> list[dict[str, Any]]:
 def _ltcr_pairs(run_dir: Path) -> list[dict[str, Any]]:
     rows = _read_csv(run_dir / "term_audit/ltcr_pairs_detailed.csv")
     return [
-        {
-            key.replace("T5_", "project_"): value
-            for key, value in row.items()
-        }
+        {key.replace("T5_", "project_"): value for key, value in row.items()}
         for row in rows
     ]
 
@@ -577,10 +582,13 @@ def _failures(
 
 def _errors_text(value: dict[str, Any]) -> str:
     errors = value.get("errors") or []
-    return "; ".join(
-        f"{item.get('type')}/{item.get('severity')}: {item.get('evidence')}"
-        for item in errors
-    ) or "none"
+    return (
+        "; ".join(
+            f"{item.get('type')}/{item.get('severity')}: {item.get('evidence')}"
+            for item in errors
+        )
+        or "none"
+    )
 
 
 def _mqm_sections(run_dir: Path) -> list[str]:
@@ -607,9 +615,10 @@ def _mqm_sections(run_dir: Path) -> list[str]:
         for value in read_jsonl(run_dir / "baseline_same_seams/item_results.jsonl")
     }
     summary = read_json(run_dir / "baseline_same_seams/summary.json")
+    arm_key = str(summary.get("arm_key", "project"))
     sections: list[str] = []
     for binding in summary["chain_bindings"]:
-        project_id = binding["nea_packet_id"]
+        project_id = binding[f"{arm_key}_packet_id"]
         project_packet = arm_packets[project_id]
         project_result = project_results[project_id]
         source = build_judge_input(project_packet)["source_text"]
@@ -669,13 +678,14 @@ def _report(
     failures: list[dict[str, Any]],
 ) -> str:
     manifest = read_json(run_dir / "input_manifest.json")
+    label = run_label(manifest)
     document = manifest["documents"][0]
     baseline = baseline_runtime["samples"][0]
     provenance = read_json(run_dir / "automated_judge/provenance.json")
     lines = [
-        "# NEA project output vs unchanged BabelDOC GPT-4o baseline",
+        f"# {label} project output vs unchanged BabelDOC GPT-4o baseline",
         "",
-        "This report covers one 24-page EN→ZH publication only. Its paired differences are observations for this publication and are not a corpus-level or general product claim.",
+        f"This report covers one {document['target_pages']}-page {document.get('direction_label', manifest.get('direction'))} publication only. Its paired differences are observations for this publication and are not a corpus-level or general product claim.",
         "",
         "## Run identity and frozen inputs",
         "",
@@ -687,7 +697,7 @@ def _report(
         f"| glossary | decisions `{document['decisions_sha256']}` / {document['decision_counts']['terms']} terms | CSV `{baseline['glossary_sha256']}` / {baseline['glossary_entries']} terms |",
         f"| MQM | `{provenance.get('model')}`; prompt `{provenance.get('prompt_sha256')}` | same model, prompt, reasoning, and schema |",
         "",
-        "The baseline argv contains `--no-auto-extract-glossary` and the frozen `NEA_terms.csv`; the API key is absent from argv and manifests.",
+        f"The baseline argv contains `--no-auto-extract-glossary` and the frozen `{label}_terms.csv`; the API key is absent from argv and manifests.",
         "",
         "## Per-page layout and visible quality",
         "",
@@ -713,7 +723,7 @@ def _report(
     lines.extend(_mqm_sections(run_dir))
     lines.extend(
         [
-            "Detailed MQM files: [project](../project/final/mqm_NEA_detailed.md), [baseline](../baseline/final/mqm_NEA_baseline_detailed.md), and [paired items](mqm_paired_items.csv).",
+            f"Detailed MQM files: [project](../project/final/mqm_{label}_detailed.md), [baseline](../baseline/final/mqm_{label}_baseline_detailed.md), and [paired items](mqm_paired_items.csv).",
             "",
             "## Human terminology occurrences",
             "",
@@ -761,7 +771,7 @@ def _report(
             "",
             "ArticleIR/owner flow, classification, chain conservation, typography, drop-cap, repair, and HITL handlers ran for the project. The baseline has no same-contract sidecars for these operands; each handler therefore records `N_A_UNSUPPORTED`, never a synthetic zero.",
             "",
-            "Decision detail: [decision_audit_NEA.md](../project/term_audit/decision_audit_NEA.md). Project trace families remain under `../project/project_trace/`.",
+            f"Decision detail: [decision_audit_{label}.md](../project/term_audit/decision_audit_{label}.md). Project trace families remain under `../project/project_trace/`.",
             "",
             "## Atomic paired metric summary",
             "",
@@ -804,15 +814,21 @@ def _report(
 
 
 def _arm_report(
-    *, arm: str, pages: int, ledger: list[dict[str, Any]], links: list[str]
+    *,
+    arm: str,
+    pages: int,
+    ledger: list[dict[str, Any]],
+    links: list[str],
+    label: str = "NEA",
+    direction: str = "EN_TO_ZH",
 ) -> str:
     aggregates = [
         value for value in aggregate_results(ledger) if value.get("level") == "overall"
     ]
     lines = [
-        f"# NEA {arm} complete evaluation",
+        f"# {label} {arm} complete evaluation",
         "",
-        f"One EN→ZH publication, {pages} target pages. Every metric handler is represented by SCORED or a typed N/A status.",
+        f"One {direction} publication, {pages} target pages. Every metric handler is represented by SCORED or a typed N/A status.",
         "",
         "| metric | value | eligible | scored | coverage |",
         "|---|---:|---:|---:|---:|",
@@ -821,7 +837,9 @@ def _arm_report(
         lines.append(
             f"| {value['metric_id']} | {_fmt(value.get('value'))} | {value.get('eligible')} | {value.get('scored')} | {_fmt(value.get('coverage'))} |"
         )
-    lines.extend(["", "## Detailed evidence", "", *[f"- {value}" for value in links], ""])
+    lines.extend(
+        ["", "## Detailed evidence", "", *[f"- {value}" for value in links], ""]
+    )
     return "\n".join(lines)
 
 
@@ -835,6 +853,13 @@ def write_nea_reports(
     baseline_final = baseline_out / "final"
     comparison_dir = run_root / "comparison"
     baseline_runtime = read_json(run_root / "baseline_translation/run_manifest.json")
+    manifest = read_json(run_dir / "input_manifest.json")
+    label = run_label(manifest)
+    direction = str(
+        manifest["documents"][0].get("direction_label")
+        or manifest.get("direction")
+        or "UNSPECIFIED"
+    )
 
     baseline_common = read_jsonl(baseline_internal / "common/item_results.jsonl")
     baseline_proxy = read_json(baseline_internal / "agent_proxy/metric_rows.json").get(
@@ -849,39 +874,41 @@ def write_nea_reports(
     write_jsonl(baseline_final / "metric_ledger.jsonl", baseline_ledger)
 
     project_pages = write_page_details(
-        run_dir, run_dir / "final", "NEA project per-page detail"
+        run_dir, run_dir / "final", f"{label} project per-page detail"
     )
     baseline_pages = write_page_details(
-        baseline_internal, baseline_final, "NEA baseline per-page detail"
+        baseline_internal, baseline_final, f"{label} baseline per-page detail"
     )
     page_rows = _page_pairs(project_pages, baseline_pages)
     _write_csv(comparison_dir / "page_paired_items.csv", page_rows)
 
     write_jsonl(
-        run_dir / "final/mqm_NEA_items.jsonl",
+        run_dir / f"final/mqm_{label}_items.jsonl",
         read_jsonl(run_dir / "automated_judge/item_results.jsonl"),
     )
     _copy_text(
         run_dir / "baseline_same_seams/mqm_baseline_detailed.md",
-        baseline_final / "mqm_NEA_baseline_detailed.md",
+        baseline_final / f"mqm_{label}_baseline_detailed.md",
     )
     write_jsonl(
-        baseline_final / "mqm_NEA_baseline_items.jsonl",
+        baseline_final / f"mqm_{label}_baseline_items.jsonl",
         read_jsonl(run_dir / "baseline_same_seams/item_results.jsonl"),
     )
     mqm_rows = _mqm_pairs(run_dir)
     _write_csv(comparison_dir / "mqm_paired_items.csv", mqm_rows)
 
     _write_csv(comparison_dir / "term_paired_occurrences.csv", term_rows)
-    _write_csv(
-        run_dir / "term_audit/term_occurrences_detailed.csv", project_term_rows
-    )
+    _write_csv(run_dir / "term_audit/term_occurrences_detailed.csv", project_term_rows)
     _write_csv(
         baseline_out / "term_audit/term_occurrences_detailed.csv",
         baseline_term_rows,
     )
     ltcr_rows = _ltcr_pairs(run_dir)
     _write_csv(comparison_dir / "ltcr_paired_pairs.csv", ltcr_rows)
+    _copy_text(
+        run_dir / "term_audit/decision_audit_items.csv",
+        comparison_dir / "decision_audit_items.csv",
+    )
 
     metric_rows = _metric_summary(
         project_ledger, baseline_ledger, mqm_rows, term_rows, ltcr_rows
@@ -894,19 +921,20 @@ def write_nea_reports(
         ["arm", "family", "item_id", "metric_id", "status", "reason"],
     )
 
-    manifest = read_json(run_dir / "input_manifest.json")
     project_report = _arm_report(
         arm="project",
         pages=int(manifest["documents"][0]["target_pages"]),
         ledger=project_ledger,
         links=[
             "[page detail](page_scores_detailed.md)",
-            "[MQM detail](mqm_NEA_detailed.md)",
+            f"[MQM detail](mqm_{label}_detailed.md)",
             "[term audit summary](../term_audit/summary.md)",
             "[term occurrences](../term_audit/term_occurrences_detailed.csv)",
-            "[decision audit](../term_audit/decision_audit_NEA.md)",
-            "[complete comparison](../../comparison/NEA_project_vs_baseline.md)",
+            f"[decision audit](../term_audit/decision_audit_{label}.md)",
+            f"[complete comparison](../../comparison/{label}_project_vs_baseline.md)",
         ],
+        label=label,
+        direction=direction,
     )
     (run_dir / "final/evaluation_report.md").write_text(
         project_report, encoding="utf-8"
@@ -917,10 +945,12 @@ def write_nea_reports(
         ledger=baseline_ledger,
         links=[
             "[page detail](page_scores_detailed.md)",
-            "[MQM detail](mqm_NEA_baseline_detailed.md)",
+            f"[MQM detail](mqm_{label}_baseline_detailed.md)",
             "[term occurrences](../term_audit/term_occurrences_detailed.csv)",
-            "[complete comparison](../../comparison/NEA_project_vs_baseline.md)",
+            f"[complete comparison](../../comparison/{label}_project_vs_baseline.md)",
         ],
+        label=label,
+        direction=direction,
     )
     (baseline_final / "evaluation_report.md").write_text(
         baseline_report, encoding="utf-8"
@@ -934,7 +964,7 @@ def write_nea_reports(
         metric_rows,
         failures,
     )
-    (comparison_dir / "NEA_project_vs_baseline.md").write_text(
+    (comparison_dir / f"{label}_project_vs_baseline.md").write_text(
         comparison_report, encoding="utf-8"
     )
     return {
@@ -945,8 +975,17 @@ def write_nea_reports(
         "ltcr_pairs": len(ltcr_rows),
         "paired_metrics": len(metric_rows),
         "failures_and_na": len(failures),
-        "comparison_report": "evaluation/runs/project_NEA/comparison/NEA_project_vs_baseline.md",
+        "comparison_report": (comparison_dir / f"{label}_project_vs_baseline.md")
+        .relative_to(repo_root(run_dir))
+        .as_posix(),
     }
 
 
-__all__ = ["PUBLIC_METRICS", "write_nea_reports"]
+write_single_publication_reports = write_nea_reports
+
+
+__all__ = [
+    "PUBLIC_METRICS",
+    "write_nea_reports",
+    "write_single_publication_reports",
+]

@@ -100,6 +100,7 @@ def _review_index(arm_dir: Path) -> dict[tuple[str, int], dict[str, Any]]:
                 rationales.append(f"{role}: {rationale}")
         result[(document_id, page)] = {
             "layout_quality": answer.get("layout_quality"),
+            "page_visual_status": answer.get("status"),
             "defects": answer.get("defects", {}),
             "review_packet_id": packet_id,
             "reviewers": "+".join(row.get("reviewer_roles", [])),
@@ -175,9 +176,14 @@ def build_page_rows(arm_dir: Path) -> list[dict[str, Any]]:
         for page in range(1, int(document["target_pages"]) + 1):
             item_id = f"page:{page}"
             review = reviews.get((document_id, page), {})
-            if not review or review.get("layout_quality") is None:
+            if not review:
                 raise ValueError(
                     f"missing final page_visual review for {document_id} page {page}"
+                )
+            layout_quality = review.get("layout_quality")
+            if layout_quality is None:
+                layout_quality = (
+                    f"N_A_{review.get('page_visual_status') or 'NOT_SCORABLE'}"
                 )
             defects = review.get("defects", {})
             row = {
@@ -189,7 +195,7 @@ def build_page_rows(arm_dir: Path) -> list[dict[str, Any]]:
                 "reference_free_alignment": _metric(
                     index, document_id, "layout.reference_free_alignment", item_id
                 ),
-                "layout_quality": review["layout_quality"],
+                "layout_quality": layout_quality,
                 "abnormal_whitespace": defects.get("abnormal_whitespace"),
                 "fragments": defects.get("fragments"),
                 "overflow": defects.get("overflow"),

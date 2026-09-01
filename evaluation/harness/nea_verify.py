@@ -1,4 +1,4 @@
-"""Acceptance verifier for the complete one-publication NEA comparison."""
+"""Acceptance verifier for a complete single-publication comparison."""
 
 from __future__ import annotations
 
@@ -16,39 +16,49 @@ from . import write_json
 from .baseline_seam_mqm import validate_outputs as validate_baseline_same_seams
 from .manifest import protected_snapshot
 from .manifest import repo_root
+from .manifest import run_label
 from .manifest import sha256_file
 from .review import validate_reviewer_payload
 from .run_single_baseline import verify_manifest as verify_baseline_manifest
 from .term_audit import validate_outputs as validate_term_audit
 
-EXPECTED_DOCUMENT = "NEA_Arts-whole-en"
-EXPECTED_PAGES = 24
-EXPECTED_CHAINS = 17
-EXPECTED_MEMBERS = 34
-EXPECTED_DECISIONS = {"terms": 37, "page_kinds": 24, "drop_caps": 1}
-EXACT_OUTPUTS = (
-    "project/final/evaluation_report.md",
-    "project/final/page_scores_detailed.md",
-    "project/final/page_scores_detailed.csv",
-    "project/final/mqm_NEA_detailed.md",
-    "project/final/mqm_NEA_items.jsonl",
-    "project/term_audit/term_occurrences_detailed.csv",
-    "project/term_audit/decision_audit_NEA.md",
-    "baseline_translation/run_manifest.json",
-    "baseline/final/evaluation_report.md",
-    "baseline/final/page_scores_detailed.md",
-    "baseline/final/page_scores_detailed.csv",
-    "baseline/final/mqm_NEA_baseline_detailed.md",
-    "baseline/final/mqm_NEA_baseline_items.jsonl",
-    "baseline/term_audit/term_occurrences_detailed.csv",
-    "comparison/NEA_project_vs_baseline.md",
-    "comparison/page_paired_items.csv",
-    "comparison/mqm_paired_items.csv",
-    "comparison/term_paired_occurrences.csv",
-    "comparison/ltcr_paired_pairs.csv",
-    "comparison/metrics_paired_summary.csv",
-    "comparison/failures_and_na.csv",
-)
+
+def exact_outputs(label: str) -> tuple[str, ...]:
+    extras = (
+        (
+            "input_discovery.json",
+            "protected_inputs.json",
+            "comparison/decision_audit_items.csv",
+        )
+        if label == "NUCLEAR"
+        else ()
+    )
+    return extras + (
+        "project/final/evaluation_report.md",
+        "project/final/page_scores_detailed.md",
+        "project/final/page_scores_detailed.csv",
+        f"project/final/mqm_{label}_detailed.md",
+        f"project/final/mqm_{label}_items.jsonl",
+        "project/term_audit/term_occurrences_detailed.csv",
+        f"project/term_audit/decision_audit_{label}.md",
+        "baseline_translation/run_manifest.json",
+        "baseline/final/evaluation_report.md",
+        "baseline/final/page_scores_detailed.md",
+        "baseline/final/page_scores_detailed.csv",
+        f"baseline/final/mqm_{label}_baseline_detailed.md",
+        f"baseline/final/mqm_{label}_baseline_items.jsonl",
+        "baseline/term_audit/term_occurrences_detailed.csv",
+        f"comparison/{label}_project_vs_baseline.md",
+        "comparison/page_paired_items.csv",
+        "comparison/mqm_paired_items.csv",
+        "comparison/term_paired_occurrences.csv",
+        "comparison/ltcr_paired_pairs.csv",
+        "comparison/metrics_paired_summary.csv",
+        "comparison/failures_and_na.csv",
+    )
+
+
+EXACT_OUTPUTS = exact_outputs("NEA")
 INTERNAL_OUTPUTS = (
     "input_manifest.json",
     "input_protection_before.json",
@@ -105,9 +115,7 @@ def _review_errors(arm_dir: Path, prefix: str = "") -> list[str]:
         else:
             errors.extend(
                 f"{prefix}{value}"
-                for value in validate_reviewer_payload(
-                    arm_dir, read_json(path), role
-                )
+                for value in validate_reviewer_payload(arm_dir, read_json(path), role)
             )
     adjudicated = read_jsonl(arm_dir / "agent_proxy/adjudicated.jsonl")
     if len(adjudicated) != len(tasks):
@@ -139,7 +147,9 @@ def _hash_inventory_errors(manifest: dict[str, Any], root: Path) -> list[str]:
         for value in document.get("input_files", []):
             path = root / str(value["path"])
             if not path.is_file() or sha256_file(path) != value.get("sha256"):
-                errors.append(f"protected NEA input changed: {value.get('path')}")
+                errors.append(
+                    f"protected single-publication input changed: {value.get('path')}"
+                )
     return errors
 
 
@@ -153,7 +163,9 @@ def _secret_errors(run_root: Path) -> list[str]:
         if path.suffix.lower() not in {".json", ".jsonl", ".csv", ".md", ".txt"}:
             continue
         if secret.search(path.read_text(encoding="utf-8", errors="ignore")):
-            errors.append(f"possible API key in {path.relative_to(run_root).as_posix()}")
+            errors.append(
+                f"possible API key in {path.relative_to(run_root).as_posix()}"
+            )
     return errors
 
 
@@ -162,46 +174,50 @@ def verify(run_dir: Path) -> list[str]:
     root = repo_root(run_dir)
     run_root = run_dir.parent
     errors: list[str] = []
+    manifest_path = run_dir / "input_manifest.json"
+    if not manifest_path.is_file():
+        return ["missing internal output: input_manifest.json"]
+    manifest = read_json(manifest_path)
+    label = run_label(manifest)
     for relative in INTERNAL_OUTPUTS:
         if not (run_dir / relative).is_file():
             errors.append(f"missing internal output: {relative}")
-    for relative in EXACT_OUTPUTS:
+    for relative in exact_outputs(label):
         if not (run_root / relative).is_file():
-            errors.append(f"missing required NEA output: {relative}")
+            errors.append(f"missing required {label} output: {relative}")
     if errors:
         return errors
 
-    manifest = read_json(run_dir / "input_manifest.json")
     documents = manifest.get("documents", [])
-    if manifest.get("profile") != "project_nea" or len(documents) != 1:
-        errors.append("project_nea manifest must contain exactly one document")
+    if (
+        not str(manifest.get("profile", "")).startswith("project_")
+        or len(documents) != 1
+    ):
+        errors.append("single-publication manifest must contain exactly one document")
         document = {}
     else:
         document = documents[0]
-    if document.get("sample_id") != EXPECTED_DOCUMENT:
-        errors.append("project_nea sample ID differs from NEA_Arts-whole-en")
-    if int(document.get("target_pages", 0)) != EXPECTED_PAGES:
-        errors.append("project target page count must be 24")
-    if document.get("decision_counts") != EXPECTED_DECISIONS:
-        errors.append(
-            f"decision counts={document.get('decision_counts')}, expected={EXPECTED_DECISIONS}"
-        )
+    expected_pages = int(document.get("target_pages", 0))
+    expected_decisions = document.get("decision_counts", {})
+    expected_chain = document.get("trace_expectations", {}).get("chain", {})
+    expected_chains = int(expected_chain.get("chains", 0))
+    expected_members = int(expected_chain.get("members", 0))
     if document.get("source_sidecar_identity", {}).get("status") != "MATCH":
         errors.append("canonical/project-sidecar source identity did not pass")
     errors.extend(_hash_inventory_errors(manifest, root))
     if manifest.get("babeldoc_tree_at_prepare") != _git_value(
         root, "rev-parse", "HEAD:babeldoc"
     ):
-        errors.append("babeldoc product tree changed since NEA prepare")
+        errors.append(f"babeldoc product tree changed since {label} prepare")
 
     chain_documents = read_json(run_dir / "project_trace/chain_metrics.json").get(
         "documents", []
     )
     chains = sum(int(value.get("chains", 0)) for value in chain_documents)
     members = sum(int(value.get("members", 0)) for value in chain_documents)
-    if (chains, members) != (EXPECTED_CHAINS, EXPECTED_MEMBERS):
+    if (chains, members) != (expected_chains, expected_members):
         errors.append(
-            f"project chain/member universe={chains}/{members}, expected={EXPECTED_CHAINS}/{EXPECTED_MEMBERS}"
+            f"project chain/member universe={chains}/{members}, expected={expected_chains}/{expected_members}"
         )
 
     project_common = read_jsonl(run_dir / "common/item_results.jsonl")
@@ -235,10 +251,10 @@ def verify(run_dir: Path) -> list[str]:
     baseline_tasks = read_json(
         run_dir / "baseline_reference/agent_proxy/tasks.json"
     ).get("tasks", [])
-    if len(baseline_tasks) != EXPECTED_PAGES or any(
+    if len(baseline_tasks) != expected_pages or any(
         value.get("family") != "page_visual" for value in baseline_tasks
     ):
-        errors.append("baseline must have exactly 24 page_visual tasks")
+        errors.append(f"baseline must have exactly {expected_pages} page_visual tasks")
 
     for arm, path in (
         ("project", run_dir / "final/page_scores_detailed.csv"),
@@ -247,9 +263,10 @@ def verify(run_dir: Path) -> list[str]:
     ):
         rows = _read_csv(path)
         keys = {(value.get("document_id"), value.get("page")) for value in rows}
-        if len(rows) != EXPECTED_PAGES or len(keys) != EXPECTED_PAGES:
+        if len(rows) != expected_pages or len(keys) != expected_pages:
             errors.append(
-                f"{arm} page rows/unique keys={len(rows)}/{len(keys)}, expected=24/24"
+                f"{arm} page rows/unique keys={len(rows)}/{len(keys)}, "
+                f"expected={expected_pages}/{expected_pages}"
             )
     for path in (
         run_dir / "final/page_scores_detailed.csv",
@@ -269,22 +286,27 @@ def verify(run_dir: Path) -> list[str]:
                     )
                     break
 
-    project_mqm = read_jsonl(run_dir / "final/mqm_NEA_items.jsonl")
+    project_mqm = read_jsonl(run_dir / f"final/mqm_{label}_items.jsonl")
     baseline_mqm = read_jsonl(
-        run_root / "baseline/final/mqm_NEA_baseline_items.jsonl"
+        run_root / f"baseline/final/mqm_{label}_baseline_items.jsonl"
     )
-    if len(project_mqm) != EXPECTED_CHAINS or any(
-        value.get("terminal_status") != "SCORED" for value in project_mqm
+    project_legal = {"SCORED"} if expected_chains else {"N_A_NO_CHAIN"}
+    if len(project_mqm) != expected_chains or any(
+        value.get("terminal_status") not in project_legal for value in project_mqm
     ):
-        errors.append("project MQM must contain 17 SCORED rows")
-    if len(baseline_mqm) != EXPECTED_CHAINS or any(
+        errors.append(f"project MQM must contain {expected_chains} legal terminal rows")
+    if len(baseline_mqm) != expected_chains or any(
         value.get("terminal_status") not in {"SCORED", "UNMAPPED"}
         for value in baseline_mqm
     ):
-        errors.append("baseline MQM must contain 17 SCORED/UNMAPPED rows")
+        errors.append(
+            f"baseline MQM must contain {expected_chains} SCORED/UNMAPPED rows"
+        )
     mapping = read_jsonl(run_dir / "baseline_same_seams/mapping.jsonl")
-    if len(mapping) != EXPECTED_MEMBERS:
-        errors.append("baseline seam mapping must retain all 34 members")
+    if len(mapping) != expected_members:
+        errors.append(
+            f"baseline seam mapping must retain all {expected_members} members"
+        )
     errors.extend(validate_baseline_same_seams(run_dir))
     project_provenance = read_json(run_dir / "automated_judge/provenance.json")
     baseline_provenance = read_json(run_dir / "baseline_same_seams/provenance.json")
@@ -304,16 +326,18 @@ def verify(run_dir: Path) -> list[str]:
     )
     for path in legacy_reports:
         if path.exists():
-            errors.append(f"NEA term audit retains legacy T5 report: {path.name}")
+            errors.append(f"{label} term audit retains legacy T5 report: {path.name}")
     for path in (
         run_dir / "term_audit/summary.md",
-        run_dir / "term_audit/decision_audit_NEA.md",
-        run_dir / "term_audit/ltcr_NEA_vs_baseline.md",
+        run_dir / f"term_audit/decision_audit_{label}.md",
+        run_dir / f"term_audit/ltcr_{label}_vs_baseline.md",
     ):
         if not path.is_file():
-            errors.append(f"missing NEA term-audit report: {path.name}")
-        elif "T5" in path.read_text(encoding="utf-8"):
-            errors.append(f"NEA term-audit report contains legacy T5 label: {path.name}")
+            errors.append(f"missing {label} term-audit report: {path.name}")
+        elif label != "T5" and "T5" in path.read_text(encoding="utf-8"):
+            errors.append(
+                f"{label} term-audit report contains legacy T5 label: {path.name}"
+            )
     source_occurrences = read_jsonl(run_dir / "term_audit/source_occurrences.jsonl")
     for name, path in (
         ("project", run_dir / "term_audit/term_occurrences_detailed.csv"),
@@ -330,9 +354,11 @@ def verify(run_dir: Path) -> list[str]:
     decision_items = _read_csv(run_dir / "term_audit/decision_audit_items.csv")
     decision_types = Counter(value.get("item_type") for value in decision_items)
     if decision_types["DECISION_FILE"] != 1:
-        errors.append("NEA decision audit must contain one decision-file item")
-    if decision_types["PAGE_KIND"] != 24 or decision_types["DROP_CAP"] != 1:
-        errors.append("NEA page-kind/drop-cap item universe is incomplete")
+        errors.append(f"{label} decision audit must contain one decision-file item")
+    if decision_types["PAGE_KIND"] != int(
+        expected_decisions.get("page_kinds", 0)
+    ) or decision_types["DROP_CAP"] != int(expected_decisions.get("drop_caps", 0)):
+        errors.append(f"{label} page-kind/drop-cap item universe is incomplete")
 
     metric_rows = _read_csv(run_root / "comparison/metrics_paired_summary.csv")
     metric_ids = {value["metric_id"] for value in metric_rows}
@@ -360,7 +386,7 @@ def verify(run_dir: Path) -> list[str]:
         ):
             errors.append(f"paired denominator mismatch: {row.get('metric_id')}")
 
-    report = (run_root / "comparison/NEA_project_vs_baseline.md").read_text(
+    report = (run_root / f"comparison/{label}_project_vs_baseline.md").read_text(
         encoding="utf-8"
     )
     for marker in (
@@ -375,9 +401,13 @@ def verify(run_dir: Path) -> list[str]:
         "not a corpus-level or general product claim",
     ):
         if marker not in report:
-            errors.append(f"standalone NEA report is missing section/guard: {marker}")
-    if report.count("\n### chain-") != EXPECTED_CHAINS:
-        errors.append("standalone NEA report must contain all 17 MQM chain sections")
+            errors.append(
+                f"standalone {label} report is missing section/guard: {marker}"
+            )
+    if report.count("\n### chain-") != expected_chains:
+        errors.append(
+            f"standalone {label} report must contain all {expected_chains} MQM chain sections"
+        )
 
     errors.extend(
         f"baseline translation: {value}"
@@ -397,13 +427,16 @@ def verify(run_dir: Path) -> list[str]:
     errors.extend(_secret_errors(run_root))
 
     try:
-        from .test_nea_smoke import run_smoke
+        if manifest.get("profile") == "project_nuclear":
+            from .test_nuclear_smoke import run_smoke
+        else:
+            from .test_nea_smoke import run_smoke
 
         run_smoke()
         smoke_status = "PASS"
     except Exception as error:
         smoke_status = "FAIL"
-        errors.append(f"NEA offline smoke failed: {type(error).__name__}: {error}")
+        errors.append(f"{label} offline smoke failed: {type(error).__name__}: {error}")
     verification = {
         "schema_version": 1,
         "status": "PASS" if not errors else "FAIL",
@@ -423,7 +456,7 @@ def verify(run_dir: Path) -> list[str]:
         run_dir / "verification_smokes.json",
         {
             "schema_version": 1,
-            "nea_one_page_manifest": {"status": smoke_status},
+            f"{label.lower()}_single_publication_manifest": {"status": smoke_status},
             "baseline_manifest": {
                 "status": "PASS"
                 if not any("baseline translation:" in value for value in errors)
@@ -446,4 +479,4 @@ def verify(run_dir: Path) -> list[str]:
     return errors
 
 
-__all__ = ["EXACT_OUTPUTS", "verify"]
+__all__ = ["EXACT_OUTPUTS", "exact_outputs", "verify"]

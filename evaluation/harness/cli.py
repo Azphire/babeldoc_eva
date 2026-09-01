@@ -8,9 +8,12 @@ from pathlib import Path
 from typing import Any
 
 from evaluation.profiles.project_nea import discover as discover_project_nea
+from evaluation.profiles.project_nuclear import discover as discover_project_nuclear
 from evaluation.profiles.project_t3 import discover as discover_project_t3
 from evaluation.profiles.project_t4 import discover as discover_project_t4
 from evaluation.profiles.project_t5 import discover as discover_project_t5
+from evaluation.profiles.single_publication import supports_baseline_comparison
+from evaluation.profiles.single_publication import write_m0_records
 
 from . import read_json
 from . import write_json
@@ -43,7 +46,13 @@ def _parser() -> argparse.ArgumentParser:
     source = prepare.add_mutually_exclusive_group(required=True)
     source.add_argument(
         "--profile",
-        choices=("project_t3", "project_t4", "project_t5", "project_nea"),
+        choices=(
+            "project_t3",
+            "project_t4",
+            "project_t5",
+            "project_nea",
+            "project_nuclear",
+        ),
     )
     source.add_argument("--manifest", type=Path)
     prepare.add_argument("--input", type=Path)
@@ -168,6 +177,17 @@ def _prepare(args: argparse.Namespace) -> dict[str, Any]:
             else (root / args.input).resolve()
         )
         manifest = discover_project_nea(input_dir, root, args.run_id or "project_NEA")
+    elif args.profile == "project_nuclear":
+        if args.input is None:
+            raise ValueError("--profile project_nuclear requires --input")
+        input_dir = (
+            args.input.resolve()
+            if args.input.is_absolute()
+            else (root / args.input).resolve()
+        )
+        manifest = discover_project_nuclear(
+            input_dir, root, args.run_id or "project_nuclear"
+        )
     else:
         if args.input is not None or args.run_id is not None:
             raise ValueError(
@@ -180,6 +200,7 @@ def _prepare(args: argparse.Namespace) -> dict[str, Any]:
         )
         manifest = load_and_enrich(manifest_path, root=root)
     out.mkdir(parents=True, exist_ok=True)
+    write_m0_records(manifest, out.parent, root)
     write_json(out / "input_manifest.json", manifest)
     return prepare_run(manifest, out)
 
@@ -231,7 +252,7 @@ def main(argv: list[str] | None = None) -> int:
         manifest = read_json(run_dir / "input_manifest.json")
         proxy = aggregate_reviews(run_dir, str(manifest["arm_id"]))
         baseline_proxy = None
-        if manifest.get("profile") in {"project_t5", "project_nea"}:
+        if supports_baseline_comparison(manifest):
             baseline_proxy = aggregate_reviews(
                 run_dir / "baseline_reference", "baseline_reference"
             )

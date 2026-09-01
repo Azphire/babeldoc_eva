@@ -43,6 +43,10 @@ def canonical_sha256(value: Any) -> str:
 
 def run_label(manifest: dict[str, Any]) -> str:
     """Return a short readable packet/report label derived from the manifest."""
+    explicit = str(manifest.get("run_label") or "").strip()
+    if explicit:
+        readable = re.sub(r"[^A-Za-z0-9]+", "-", explicit).strip("-").upper()
+        return readable[:16] or "RUN"
     run_id = str(manifest.get("run_id") or manifest.get("arm_id") or "RUN")
     match = _RUN_LABEL.search(run_id)
     if match:

@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any
 
 from evaluation.e01.aggregate import aggregate_results
+from evaluation.profiles.single_publication import is_single_publication_profile
 
 from . import write_json
 from . import write_jsonl
@@ -29,6 +30,7 @@ PROTECTED_ROOTS = (
     "evaluation/runs/project_T3",
     "evaluation/runs/project_T4",
     "evaluation/runs/project_T5",
+    "evaluation/runs/project_NEA",
     ".runtime/e01",
 )
 
@@ -36,6 +38,15 @@ PROTECTED_ROOTS = (
 def _root_path(value: str, root: Path) -> Path:
     path = Path(value)
     return path.resolve() if path.is_absolute() else (root / path).resolve()
+
+
+def _protected_roots_for_run(run_dir: Path, root: Path) -> tuple[str, ...]:
+    resolved_run = run_dir.resolve()
+    return tuple(
+        value
+        for value in PROTECTED_ROOTS
+        if not resolved_run.is_relative_to(_root_path(value, root))
+    )
 
 
 def _coverage(records: list[dict[str, Any]]) -> dict[str, Any]:
@@ -69,11 +80,10 @@ def prepare(manifest: dict[str, Any], run_dir: Path) -> dict[str, Any]:
         "project_t3",
         "project_t4",
         "project_t5",
-        "project_nea",
-    }:
+    } or is_single_publication_profile(manifest):
         protected_roots = (
             str(manifest["protected_input_root"]),
-            *PROTECTED_ROOTS,
+            *_protected_roots_for_run(run_dir, root),
         )
         write_json(
             run_dir / "input_protection_before.json",
@@ -84,8 +94,7 @@ def prepare(manifest: dict[str, Any], run_dir: Path) -> dict[str, Any]:
         "project_t3",
         "project_t4",
         "project_t5",
-        "project_nea",
-    }:
+    } or is_single_publication_profile(manifest):
         comparability = build_source_comparability(manifest, root)
         baseline_manifest = discover_e01_baselines(root)
     else:
