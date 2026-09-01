@@ -23,6 +23,9 @@ from .manifest import repo_root
 from .mqm import run as run_mqm
 from .mqm_calibration import run as run_mqm_calibration
 from .review import aggregate as aggregate_reviews
+from .term_audit import prepare as prepare_term_audit
+from .term_audit import review as review_term_audit
+from .term_audit_report import finalize as finalize_term_audit
 from .verify import verify as verify_run
 
 
@@ -89,6 +92,32 @@ def _parser() -> argparse.ArgumentParser:
         "finalize", help="merge proxy reviews and build final outputs"
     )
     finalize.add_argument("--run", type=Path, required=True)
+
+    term_prepare = subparsers.add_parser(
+        "term-audit-prepare",
+        help="freeze current human terms and prepare paired occurrence alignment",
+    )
+    term_prepare.add_argument("--run", type=Path, required=True)
+    term_prepare.add_argument("--baseline-manifest", type=Path, required=True)
+
+    term_review = subparsers.add_parser(
+        "term-audit-review",
+        help="run resumable independent A/B/C occurrence span alignment",
+    )
+    term_review.add_argument("--run", type=Path, required=True)
+    term_review.add_argument("--model", required=True)
+    term_review.add_argument(
+        "--reasoning-effort",
+        choices=("low", "medium", "high", "xhigh"),
+        default="medium",
+    )
+    term_review.add_argument("--rerun-incomplete", action="store_true")
+
+    term_finalize = subparsers.add_parser(
+        "term-audit-finalize",
+        help="compute paired LTCR, decision audit, and comparison reports",
+    )
+    term_finalize.add_argument("--run", type=Path, required=True)
 
     verify = subparsers.add_parser("verify", help="verify manifest-derived accounting")
     verify.add_argument("--run", type=Path, required=True)
@@ -195,6 +224,20 @@ def main(argv: list[str] | None = None) -> int:
             ),
             "final": finalize_run(run_dir),
         }
+    elif args.command == "term-audit-prepare":
+        result = prepare_term_audit(
+            args.run.resolve(),
+            args.baseline_manifest,
+        )
+    elif args.command == "term-audit-review":
+        result = review_term_audit(
+            args.run.resolve(),
+            args.model,
+            args.reasoning_effort,
+            rerun_incomplete=args.rerun_incomplete,
+        )
+    elif args.command == "term-audit-finalize":
+        result = finalize_term_audit(args.run.resolve())
     elif args.command == "verify":
         errors = verify_run(args.run.resolve())
         result = {"status": "PASS" if not errors else "FAIL", "errors": errors}

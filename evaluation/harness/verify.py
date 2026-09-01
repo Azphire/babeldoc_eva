@@ -20,6 +20,8 @@ from .manifest import protected_snapshot
 from .manifest import repo_root
 from .manifest import validate_manifest
 from .review import validate_reviewer_payload
+from .term_audit import EXPECTED_OUTPUTS as TERM_AUDIT_OUTPUTS
+from .term_audit import validate_outputs as validate_term_audit
 
 REQUIRED_RUN_FILES = (
     "input_manifest.json",
@@ -118,6 +120,7 @@ def verify(run_dir: Path) -> list[str]:
                 "final/page_scores_detailed.md",
                 "final/mqm_T5_detailed.md",
                 "final/mqm_T5_items.jsonl",
+                *(f"term_audit/{value}" for value in TERM_AUDIT_OUTPUTS),
             )
         )
     for relative in required:
@@ -654,6 +657,7 @@ def verify(run_dir: Path) -> list[str]:
             errors.append(
                 f"baseline protected inputs/evidence changed: {baseline_changed}"
             )
+        errors.extend(validate_term_audit(run_dir))
 
     smokes = {
         "schema_version": 1,

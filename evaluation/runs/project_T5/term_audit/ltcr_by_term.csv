@@ -1,0 +1,138 @@
+﻿document_id,direction,term_id,source_term,prescribed_target,source_occurrences,source_pages,frozen_pairs,T5_numerator,T5_scorable_pairs,T5_LTCR,T5_coverage,T5_omissions,T5_not_scorable,baseline_numerator,baseline_scorable_pairs,baseline_LTCR,baseline_coverage,baseline_omissions,baseline_not_scorable,paired_pairs,T5_paired_numerator,baseline_paired_numerator,T5_paired_LTCR,baseline_paired_LTCR,paired_delta,win,tie,loss,status
+ABB-zh,ZH_TO_EN,term:ABB-zh:e20dcbf91c00,ABB 评论,ABB Review,10,2;3;4;5;6;8,38,38,38,1.0,1.0,0,0,20,26,0.7692307692307693,0.6842105263157895,0,2,26,26,20,1.0,0.7692307692307693,0.23076923076923073,6,20,0,SCORED
+AramcoWorld-en-v2,EN_TO_ZH,term:AramcoWorld-en-v2:2d4f7cec053a,Hagia Sophia,圣索菲亚大教堂,1,8,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+AramcoWorld-en-v2,EN_TO_ZH,term:AramcoWorld-en-v2:3cdc44982b6f,ADIL ZHAN ANAY,阿迪勒赞·阿奈,0,,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_ZERO_SOURCE_OCCURRENCE
+AramcoWorld-en-v2,EN_TO_ZH,term:AramcoWorld-en-v2:53bc5c2728d3,Al Juhani,阿尔·朱哈尼,7,5;7,6,4,4,1.0,0.6666666666666666,0,2,1,4,0.25,0.6666666666666666,0,2,3,3,0,1.0,0.0,1.0,3,0,0,SCORED
+AramcoWorld-en-v2,EN_TO_ZH,term:AramcoWorld-en-v2:7d530dfb3341,B A K H O D I R B A LTAY E V,巴霍迪尔·巴尔塔耶夫,0,,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_ZERO_SOURCE_OCCURRENCE
+AramcoWorld-en-v2,EN_TO_ZH,term:AramcoWorld-en-v2:84eac5f425b2,David S. Powers,大卫·S·鲍尔斯,2,9,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+AramcoWorld-en-v2,EN_TO_ZH,term:AramcoWorld-en-v2:bd69a6ddc041,Islamic Ecumene,伊斯兰普世文明圈,4,9,0,0,0,,,0,0,0,0,,,0,1,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+AramcoWorld-en-v2,EN_TO_ZH,term:AramcoWorld-en-v2:c64b6e0ee0fb,Registan,雷吉斯坦,2,3;4,1,1,1,1.0,1.0,0,0,1,1,1.0,1.0,0,0,1,1,1,1.0,1.0,0.0,0,1,0,SCORED
+AramcoWorld-en-v2,EN_TO_ZH,term:AramcoWorld-en-v2:c818b467c700,The Hejaz Railway,希贾兹铁路,1,6,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+AramcoWorld-en-v2,EN_TO_ZH,term:AramcoWorld-en-v2:d3939f703aa2,Eric Tagliacozzo,埃里克·塔利亚科佐,2,9,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+AramcoWorld-en-v2,EN_TO_ZH,term:AramcoWorld-en-v2:f44c026c9dd0,Bear & Company,Bear & Company,1,8,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+CERNCourier-en,EN_TO_ZH,term:CERNCourier-en:0ede38339e19,SLAC,SLAC国家加速器实验室,2,4,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+CERNCourier-en,EN_TO_ZH,term:CERNCourier-en:124885912c03,Hanna Dahl,汉娜·达尔,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+CERNCourier-en,EN_TO_ZH,term:CERNCourier-en:145ef13f3380,Tonia Batten,托尼娅·巴滕,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+CERNCourier-en,EN_TO_ZH,term:CERNCourier-en:21c4ad1a7c4e,quark–gluon plasma,夸克-胶子等离子体,2,4,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+CERNCourier-en,EN_TO_ZH,term:CERNCourier-en:4529d5949590,Chloe Beaumier-Martin,克洛伊·博米耶-马丁,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+CERNCourier-en,EN_TO_ZH,term:CERNCourier-en:4e622309b561,Barbara Storaci,芭芭拉·斯托拉奇,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+CERNCourier-en,EN_TO_ZH,term:CERNCourier-en:5615e3bd09df,Davide De Biasio,达维德·德·比亚西奥,1,1,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+CERNCourier-en,EN_TO_ZH,term:CERNCourier-en:79318eb97cc6,Tiffany Angus,蒂芙尼·安格斯,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+CERNCourier-en,EN_TO_ZH,term:CERNCourier-en:b82236c6b0d5,CERNCOURIER,CERNCOURIER,11,1;2;3;4,44,3,4,0.75,0.09090909090909091,0,6,7,28,0.25,0.6363636363636364,0,2,4,3,3,0.75,0.75,0.0,0,4,0,SCORED
+CERNCourier-en,EN_TO_ZH,term:CERNCourier-en:bf3fa328c0cd,Paul Dirksen,保罗·德克森,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+CERNCourier-en,EN_TO_ZH,term:CERNCourier-en:c7bd0733df86,HERA,HERA,2,4,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+CERNCourier-en,EN_TO_ZH,term:CERNCourier-en:cc2ba6bd4724,Marco Marchetto,马尔科·马尔凯托,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+CERNCourier-en,EN_TO_ZH,term:CERNCourier-en:ef9d21056efe,ERNCOURIER,ERNCOURIER,0,,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_ZERO_SOURCE_OCCURRENCE
+CERNCourier-en,EN_TO_ZH,term:CERNCourier-en:fa88de024364,ISABELLE,ISABELLE,2,4,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+Courier-en,EN_TO_ZH,term:Courier-en:112e584f7651,The UNESCO Courier,联合国教科文组织《信使》,5,2;4;6;7,9,6,6,1.0,0.6666666666666666,1,0,6,9,0.6666666666666666,1.0,0,0,6,6,6,1.0,1.0,0.0,0,6,0,SCORED
+Courier-en,EN_TO_ZH,term:Courier-en:1c4bef8cc9d6,Anna Ruohonen,安娜·罗霍宁,1,1,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+Courier-en,EN_TO_ZH,term:Courier-en:2903605d5cdd,Du Junzhi,杜俊志,1,1,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+Courier-en,EN_TO_ZH,term:Courier-en:29eba4f6b273,CourierT H E UNESCO,联合国教科文组织《信使》,0,,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_ZERO_SOURCE_OCCURRENCE
+Courier-en,EN_TO_ZH,term:Courier-en:301c9e2e3d99,Ora Marek-Martinez,奥拉·马雷克-马丁内斯,1,1,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+Courier-en,EN_TO_ZH,term:Courier-en:53a7493849f6,Marcelo Silva de Sousa,马塞洛·席尔瓦·德·索萨,2,1;5,1,0,1,0.0,1.0,0,0,1,1,1.0,1.0,0,0,1,0,1,0.0,1.0,-1.0,0,0,1,SCORED
+Courier-en,EN_TO_ZH,term:Courier-en:53e8f64ec3cb,David Jefferson,大卫·杰斐逊,2,1;7,1,1,1,1.0,1.0,0,0,1,1,1.0,1.0,0,0,1,1,1,1.0,1.0,0.0,0,1,0,SCORED
+Courier-en,EN_TO_ZH,term:Courier-en:71a088cbbb82,Sisco Auala,西斯科·阿瓦拉,1,1,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+Courier-en,EN_TO_ZH,term:Courier-en:72eb3847e211,Chimamanda Ngozi Adichie,奇玛曼达·恩戈兹·阿迪契,1,1,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+Courier-en,EN_TO_ZH,term:Courier-en:a275eebfefb6,Jim Al-Khalili,吉姆·艾尔-哈利利,1,1,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+Courier-en,EN_TO_ZH,term:Courier-en:aad87d86651b,Yang Sha,杨沙,1,1,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+Courier-en,EN_TO_ZH,term:Courier-en:c858fe6a01ee,Lagipoiva Cherelle Jackson,拉吉波伊瓦·谢雷尔·杰克逊,2,1;2,1,1,1,1.0,1.0,0,0,1,1,1.0,1.0,0,0,1,1,1,1.0,1.0,0.0,0,1,0,SCORED
+Courier-en,EN_TO_ZH,term:Courier-en:eb64ce33f160,Daniel Robinson,丹尼尔·罗宾逊,2,1;7,1,1,1,1.0,1.0,0,0,1,1,1.0,1.0,0,0,1,1,1,1.0,1.0,0.0,0,1,0,SCORED
+Courier-en,EN_TO_ZH,term:Courier-en:fcadf5e225f8,Katerina Markelova,卡特琳娜·马尔可洛娃,0,,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_ZERO_SOURCE_OCCURRENCE
+FD-en-v2,EN_TO_ZH,term:FD-en-v2:0d265286889e,S M Ali Abbas,S·M·阿里·阿巴斯,1,5,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+FD-en-v2,EN_TO_ZH,term:FD-en-v2:5012b3daf537,Masthead,报头,1,5,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+FD-en-v2,EN_TO_ZH,term:FD-en-v2:71ca635ce663,Huong (Vanessa) Le,香（凡妮莎）·黎,1,5,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+FD-en-v2,EN_TO_ZH,term:FD-en-v2:7c527d7acdce,F&D,F&D,10,3;5;6;7;8;9,38,38,38,1.0,1.0,0,0,38,38,1.0,1.0,0,0,38,38,38,1.0,1.0,0.0,0,38,0,SCORED
+FD-en-v2,EN_TO_ZH,term:FD-en-v2:b697e9845de3,2communiqué,二号公报,1,5,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+HuaweiTech-zh,ZH_TO_EN,term:HuaweiTech-zh:0684c4f2a2f9,中国电信,China Telecom,2,1;4,1,1,1,1.0,1.0,0,0,1,1,1.0,1.0,0,0,1,1,1,1.0,1.0,0.0,0,1,0,SCORED
+HuaweiTech-zh,ZH_TO_EN,term:HuaweiTech-zh:4ef9ef9358b4,华为技术有限公司,"Huawei Technologies Co., Ltd.",5,1,0,0,0,,,0,0,0,0,,,0,1,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+HuaweiTech-zh,ZH_TO_EN,term:HuaweiTech-zh:623b110e2122,HuaweiTech,HuaweiTech,8,1;4;5;6,24,2,2,1.0,0.08333333333333333,0,5,24,24,1.0,1.0,0,0,2,2,2,1.0,1.0,0.0,0,2,0,SCORED
+HuaweiTech-zh,ZH_TO_EN,term:HuaweiTech-zh:7b88db321092,中国联通,China Unicom,2,2;4,1,1,1,1.0,1.0,0,0,1,1,1.0,1.0,0,0,1,1,1,1.0,1.0,0.0,0,1,0,SCORED
+HuaweiTech-zh,ZH_TO_EN,term:HuaweiTech-zh:82eaaba81d9d,华为,Huawei,15,1;2,44,33,44,0.75,1.0,0,0,22,33,0.6666666666666666,0.75,0,1,33,22,22,0.6666666666666666,0.6666666666666666,0.0,0,33,0,SCORED
+HuaweiTech-zh,ZH_TO_EN,term:HuaweiTech-zh:89654a489e0a,中国信通院,CAICT,1,4,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+HuaweiTech-zh,ZH_TO_EN,term:HuaweiTech-zh:8d0fc70cea91,中国移动,China Mobile,2,2;4,1,1,1,1.0,1.0,0,0,1,1,1.0,1.0,0,0,1,1,1,1.0,1.0,0.0,0,1,0,SCORED
+HuaweiTech-zh,ZH_TO_EN,term:HuaweiTech-zh:9c319a3a8dd2,中国信息通信研究院,China Academy of Information and Communications Technology,3,2;4;5,3,3,3,1.0,1.0,0,0,3,3,1.0,1.0,0,0,3,3,3,1.0,1.0,0.0,0,3,0,SCORED
+HuaweiTech-zh,ZH_TO_EN,term:HuaweiTech-zh:b244ea4495ac,中国通信学会,China Institute of Communications,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+ITU-zh,ZH_TO_EN,term:ITU-zh:271d89da206f,阿卜杜勒·法塔赫·塞西,Abdel Fattah el-Sisi,1,4,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+ITU-zh,ZH_TO_EN,term:ITU-zh:39163014f29b,安东尼奥·古特雷斯,António Guterres,1,4,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+ITU-zh,ZH_TO_EN,term:ITU-zh:46c593bcfd66,国际电联无线电通信局,the ITU Radiocommunication Bureau,4,2;3;6,5,5,5,1.0,1.0,0,0,1,5,0.2,1.0,0,0,5,5,1,1.0,0.2,0.8,4,1,0,SCORED
+ITU-zh,ZH_TO_EN,term:ITU-zh:4fb4f7ec6458,国际电联,ITU,24,1;2;3;4;5;7;8,227,185,206,0.8980582524271845,0.9074889867841409,0,1,142,142,1.0,0.6255506607929515,0,5,126,109,126,0.8650793650793651,1.0,-0.13492063492063489,0,109,17,SCORED
+ITU-zh,ZH_TO_EN,term:ITU-zh:702f9259cc94,世界无线电通信大会,World Radiocommunication Conference,5,1;2;3;7,9,9,9,1.0,1.0,0,0,9,9,1.0,1.0,0,0,9,9,9,1.0,1.0,0.0,0,9,0,SCORED
+ITU-zh,ZH_TO_EN,term:ITU-zh:773c03f20244,马尼维奇,Maniewicz,1,8,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+ITU-zh,ZH_TO_EN,term:ITU-zh:a13dc2dd58f1,马里奥·马尼维奇,Mario Maniewicz,3,2;3,2,2,2,1.0,1.0,0,0,2,2,1.0,1.0,0,0,2,2,2,1.0,1.0,0.0,0,2,0,SCORED
+ITU-zh,ZH_TO_EN,term:ITU-zh:babc5749000d,马里奥•马尼维奇,Mario Maniewicz,4,6;7,4,4,4,1.0,1.0,0,0,4,4,1.0,1.0,0,0,4,4,4,1.0,1.0,0.0,0,4,0,SCORED
+ITU-zh,ZH_TO_EN,term:ITU-zh:e19e86666250,国际电联新闻杂志,ITU News Magazine,7,2;3;4;5;6;7;8,21,0,0,,0.0,7,0,0,0,,0.0,7,0,0,0,0,,,,0,0,0,SCORED
+ITU-zh,ZH_TO_EN,term:ITU-zh:ece96e9d18d9,无线电规则,Radio Regulations,1,7,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+ITU-zh,ZH_TO_EN,term:ITU-zh:efa7625604f5,埃及通信和信息技术部,the Egyptian Ministry of Communications and Information Technology,0,,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_ZERO_SOURCE_OCCURRENCE
+Vogue-en,EN_TO_ZH,term:Vogue-en:3639f2df24cf,VO GU E,VOGUE,0,,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_ZERO_SOURCE_OCCURRENCE
+Vogue-en,EN_TO_ZH,term:Vogue-en:54fc3daaa29b,Yohana Lebasi,约哈娜·勒巴西,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+Vogue-en,EN_TO_ZH,term:Vogue-en:7c17cc1a607f,Gabby Thomas,加比·托马斯,2,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+Vogue-en,EN_TO_ZH,term:Vogue-en:d2fc88b99a8d,Angel Reese,安吉尔·里斯,2,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+Vogue-en,EN_TO_ZH,term:Vogue-en:ddac842820fe,Norman Jean Roy,诺曼·让·罗伊,0,,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_ZERO_SOURCE_OCCURRENCE
+Vogue-en,EN_TO_ZH,term:Vogue-en:f2fbee1320ab,Julia Sarr-Jamois,朱莉娅·萨尔-雅莫瓦,2,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+WIPO-zh,ZH_TO_EN,term:WIPO-zh:09c17ac1a718,东加勒比音乐版权集体组织,Eastern Caribbean Collective Organisation for Music Rights,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+WIPO-zh,ZH_TO_EN,term:WIPO-zh:13bee7361e5d,世界知识产权组织,World Intellectual Property Organization,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+WIPO-zh,ZH_TO_EN,term:WIPO-zh:7e3c8b7ef788,WIPO杂志,WIPO Magazine,2,3;5,1,1,1,1.0,1.0,0,0,1,1,1.0,1.0,0,0,1,1,1,1.0,1.0,0.0,0,1,0,SCORED
+WIPO-zh,ZH_TO_EN,term:WIPO-zh:857b3bba6c66,泰勒•斯威夫特,Taylor Swift,2,5;6,1,1,1,1.0,1.0,0,0,0,1,0.0,1.0,0,0,1,1,0,1.0,0.0,1.0,1,0,0,SCORED
+WIPO-zh,ZH_TO_EN,term:WIPO-zh:a032066ee58e,知识产权青年大使,IP Youth Ambassador,1,1,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+WIPO-zh,ZH_TO_EN,term:WIPO-zh:a31b5db849b4,产权组织,WIPO,4,1;2,4,4,4,1.0,1.0,0,0,2,2,1.0,0.5,0,1,2,2,2,1.0,1.0,0.0,0,2,0,SCORED
+WIPO-zh,ZH_TO_EN,term:WIPO-zh:aef6eda23ad8,维珍唱片,Virgin Records,2,2,0,0,0,,,0,0,0,0,,,0,1,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+WIPO-zh,ZH_TO_EN,term:WIPO-zh:b29ec1b7cca3,蕾哈娜,Rihanna,1,5,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+WIPO-zh,ZH_TO_EN,term:WIPO-zh:c3baa49c4551,索卡,soca,6,1;2,8,4,8,0.5,1.0,0,0,6,6,1.0,0.75,0,1,6,2,6,0.3333333333333333,1.0,-0.6666666666666667,0,2,4,SCORED
+WIPO-zh,ZH_TO_EN,term:WIPO-zh:f73236812300,布鲁内尔大学,Brunel University London,1,6,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+bull-zh,ZH_TO_EN,term:bull-zh:236926cbb71b,不扩散核武器条约,Treaty on the Non-Proliferation of Nuclear Weapons,0,,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_ZERO_SOURCE_OCCURRENCE
+bull-zh,ZH_TO_EN,term:bull-zh:30215dea6077,阿布杜斯·萨拉姆国际理论物理中心,Abdus Salam International Centre for Theoretical Physics,0,,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_ZERO_SOURCE_OCCURRENCE
+bull-zh,ZH_TO_EN,term:bull-zh:3b2352dfd1eb,拉斐尔·马里亚诺·格罗西,Rafael Mariano Grossi,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+bull-zh,ZH_TO_EN,term:bull-zh:3f9b5c9e48fe,核安保综合支助计划,Integrated Nuclear Security Support Plan,15,3;8;9,59,49,59,0.8305084745762712,1.0,0,0,49,49,1.0,0.8305084745762712,0,1,49,39,49,0.7959183673469388,1.0,-0.20408163265306123,0,39,10,SCORED
+bull-zh,ZH_TO_EN,term:bull-zh:6658ca8328e9,中国国家核安保技术中心,State Nuclear Security Technology Center,1,4,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+bull-zh,ZH_TO_EN,term:bull-zh:671e58ec1221,维也纳国际中心,Vienna International Centre,2,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+bull-zh,ZH_TO_EN,term:bull-zh:70a85a294075,国际原子能机构,International Atomic Energy Agency,20,1;2;3;5;7;8;9,165,53,147,0.36054421768707484,0.8909090909090909,0,1,49,103,0.47572815533980584,0.6242424242424243,0,4,103,31,49,0.30097087378640774,0.47572815533980584,-0.1747572815533981,16,53,34,SCORED
+bull-zh,ZH_TO_EN,term:bull-zh:9077e1cf42d5,国际原子能机构通报,IAEA Bulletin,12,2;3;4;5;6;7;8;9,59,59,59,1.0,1.0,0,0,59,59,1.0,1.0,0,0,59,59,59,1.0,1.0,0.0,0,59,0,SCORED
+bull-zh,ZH_TO_EN,term:bull-zh:b14a426a5292,核安保丛书,Nuclear Security Series,2,2;9,1,1,1,1.0,1.0,0,0,1,1,1.0,1.0,0,0,1,1,1,1.0,1.0,0.0,0,1,0,SCORED
+bull-zh,ZH_TO_EN,term:bull-zh:e2c3f5407fc7,原子能机构,IAEA,28,2;3;9,196,88,196,0.4489795918367347,1.0,0,0,95,196,0.4846938775510204,1.0,0,0,196,88,95,0.4489795918367347,0.4846938775510204,-0.0357142857142857,54,81,61,SCORED
+bull-zh,ZH_TO_EN,term:bull-zh:ee4a069d1b4c,核材料实物保护公约,Convention on the Physical Protection of Nuclear Material,1,9,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:085e066d1ba7,罗曼·杜瓦尔,Romain Duval,3,2;3;4,3,1,3,0.3333333333333333,1.0,0,0,1,3,0.3333333333333333,1.0,0,0,3,1,1,0.3333333333333333,0.3333333333333333,0.0,0,3,0,SCORED
+fd-zh,ZH_TO_EN,term:fd-zh:0a90380beeb8,乔吉娅·切基纳托,Giorgia Cecchinato,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:140266a8f71c,玛利亚·约瓦诺维奇,Maria Jovanović,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:21853baabe55,雷曼兄弟,Lehman Brothers,1,5,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:28e3c666cbcc,克莉丝汀·福布斯,Kristin Forbes,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:299dd283eade,布拉德福德·德隆,Bradford DeLong,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:2eb08d13c6eb,戴安·科伊尔,Diane Coyle,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:38ebcaa89ad3,尼古拉斯·克拉夫茨,Nicholas Crafts,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:3cd9f1265b78,乔尔·莫基尔,Joel Mokyr,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:400133729731,马丁·奇哈克,Martin Čihák,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:40196d0bb35b,卡米拉·伦德·安德森,Camilla Lund Andersen,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:4259959b5afe,阿道尔夫·巴拉加斯,Adolfo Barajas,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:42b20347d8eb,托马斯·科西马诺,Thomas Cosimano,0,,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_ZERO_SOURCE_OCCURRENCE
+fd-zh,ZH_TO_EN,term:fd-zh:489b344a6907,拉特纳·萨海,Ratna Sahay,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:53d4c087c69e,金融与发展,Finance & Development,8,1;2;3;4;5;6,25,12,25,0.48,1.0,0,0,20,20,1.0,0.8,0,1,20,9,20,0.45,1.0,-0.55,0,9,11,SCORED
+fd-zh,ZH_TO_EN,term:fd-zh:5409161c11af,埃斯瓦尔·普拉萨德,Eswar Prasad,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:58f77cfbb0ab,艾伦·格林斯潘,Alan Greenspan,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:65bf3df8bd37,塞利娜·罗雄,Céline Rochon,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:67850fca5ca6,弗朗西丝·西摩,Frances Seymour,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:6ce50e1864db,埃里克·D. 古尔德,Eric D. Gould,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:73d35d72f107,J. 布拉德福德·德隆,J. Bradford DeLong,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:7bbf92c2cfdd,塞巴斯蒂安·马拉比,Sebastian Mallaby,0,,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_ZERO_SOURCE_OCCURRENCE
+fd-zh,ZH_TO_EN,term:fd-zh:7e568cd4f195,黛安·科伊尔,Diane Coyle,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:87d53e7fbca3,阿提世·雷克斯·戈什,Atish Rex Ghosh,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:892fb752b924,古斯塔沃·阿德勒,Gustavo Adler,3,2;3;4,3,1,3,0.3333333333333333,1.0,0,0,1,3,0.3333333333333333,1.0,0,0,3,1,1,0.3333333333333333,0.3333333333333333,0.0,0,3,0,SCORED
+fd-zh,ZH_TO_EN,term:fd-zh:8bfd3f54465c,安德鲁·梅森,Andrew Mason,2,2;3,1,0,1,0.0,1.0,0,0,0,1,0.0,1.0,0,0,1,0,0,0.0,0.0,0.0,0,1,0,SCORED
+fd-zh,ZH_TO_EN,term:fd-zh:9a8963570be6,夏威夷大学马诺阿分校,the University of Hawaii at Manoa,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:9aaba92c37a8,康奈尔·富伦坎普,Connel Fullenkamp,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:9f448ec10e6a,华威大学,the University of Warwick,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:a1fd18a553d3,拉尔夫·恰米,Ralph Chami,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:a5b06b3a7c70,乔纳·布施,Jonah Busch,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:a9035804ff59,加州大学伯克利分校,"the University of California, Berkeley",0,,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_ZERO_SOURCE_OCCURRENCE
+fd-zh,ZH_TO_EN,term:fd-zh:b799fc9a3614,佩恩表,Penn World Table,2,5,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:b8f04130123a,尼古拉斯• 克拉夫茨,Nicholas Crafts,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:c0762ac9f7ef,彼得·特敏,Peter Temin,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:c1fd59a5ef26,亚历山大·海曾,Alexander Hijzen,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:c35063c86cb0,玛丽·布尔西夸特,Marie Boursiquot,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:c67fd632b5f6,约翰·B. 泰勒,John B. Taylor,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:c97ddb1d8001,雷曼,Lehman,1,6,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:ce41d48d7f90,詹姆斯·卡斯特,James Cust,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:d2c3d08c5295,国际货币基金组织,International Monetary Fund,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:d75c958f248d,罗伯特·索洛,Robert Solow,1,4,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:dbc5aaa34ccb,曼切斯特大学,the University of Manchester,0,,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_ZERO_SOURCE_OCCURRENCE
+fd-zh,ZH_TO_EN,term:fd-zh:f7a5eec277ff,罗纳德·李,Ronald Lee,2,2;3,1,0,1,0.0,1.0,0,0,0,1,0.0,1.0,0,0,1,0,0,0.0,0.0,0.0,0,1,0,SCORED
+fd-zh,ZH_TO_EN,term:fd-zh:f8351e73c8ea,鲁德·德穆伊,Ruud de Mooij,1,2,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR
+fd-zh,ZH_TO_EN,term:fd-zh:fb6d3386d28e,大卫·曼利,David Manley,1,3,0,0,0,,,0,0,0,0,,,0,0,0,0,0,,,,0,0,0,N_A_NO_CROSS_PAGE_PAIR

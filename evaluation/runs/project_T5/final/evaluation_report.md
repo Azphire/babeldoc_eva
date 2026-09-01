@@ -842,3 +842,14 @@ Baseline seam account: `{'new_or_changed_scored': 29, 'reused_identical': 17, 't
 - T5 逐接缝：`mqm_T5_detailed.md` / `mqm_T5_items.jsonl`
 - 页面配对：`../comparison/T5_vs_baseline_summary.md` / `../comparison/page_paired_items.csv`
 - 同接缝配对：`../baseline_same_seams/mqm_paired_comparison.md`
+
+<!-- term-audit:start -->
+## Cross-page terminology and decision audit
+
+- [Cross-page LTCR and paired comparison](../term_audit/summary.md)
+- [T5 human decision audit](../term_audit/decision_audit_T5.md)
+
+| paired LTCR pairs | T5 LTCR | baseline LTCR | delta | decision identity | final strict terms |
+|---:|---:|---:|---:|---:|---:|
+| 715 | 0.662937 | 0.738462 | -0.075524 | 12/12 | 281/347 |
+<!-- term-audit:end -->

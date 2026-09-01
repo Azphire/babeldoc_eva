@@ -1,0 +1,3099 @@
+{
+  "accounting": [
+    {
+      "document_id": "ABB-zh",
+      "occurrences": 10,
+      "source_pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "source_term": "ABB 评论",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:ABB-zh:e20dcbf91c00"
+    },
+    {
+      "document_id": "AramcoWorld-en-v2",
+      "occurrences": 1,
+      "source_pages": [
+        8
+      ],
+      "source_term": "Hagia Sophia",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:AramcoWorld-en-v2:2d4f7cec053a"
+    },
+    {
+      "document_id": "AramcoWorld-en-v2",
+      "occurrences": 0,
+      "source_pages": [],
+      "source_term": "ADIL ZHAN ANAY",
+      "status": "N_A_ZERO_SOURCE_OCCURRENCE",
+      "term_id": "term:AramcoWorld-en-v2:3cdc44982b6f"
+    },
+    {
+      "document_id": "AramcoWorld-en-v2",
+      "occurrences": 7,
+      "source_pages": [
+        5,
+        7
+      ],
+      "source_term": "Al Juhani",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:AramcoWorld-en-v2:53bc5c2728d3"
+    },
+    {
+      "document_id": "AramcoWorld-en-v2",
+      "occurrences": 0,
+      "source_pages": [],
+      "source_term": "B A K H O D I R B A LTAY E V",
+      "status": "N_A_ZERO_SOURCE_OCCURRENCE",
+      "term_id": "term:AramcoWorld-en-v2:7d530dfb3341"
+    },
+    {
+      "document_id": "AramcoWorld-en-v2",
+      "occurrences": 2,
+      "source_pages": [
+        9
+      ],
+      "source_term": "David S. Powers",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:AramcoWorld-en-v2:84eac5f425b2"
+    },
+    {
+      "document_id": "AramcoWorld-en-v2",
+      "occurrences": 4,
+      "source_pages": [
+        9
+      ],
+      "source_term": "Islamic Ecumene",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:AramcoWorld-en-v2:bd69a6ddc041"
+    },
+    {
+      "document_id": "AramcoWorld-en-v2",
+      "occurrences": 2,
+      "source_pages": [
+        3,
+        4
+      ],
+      "source_term": "Registan",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:AramcoWorld-en-v2:c64b6e0ee0fb"
+    },
+    {
+      "document_id": "AramcoWorld-en-v2",
+      "occurrences": 1,
+      "source_pages": [
+        6
+      ],
+      "source_term": "The Hejaz Railway",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:AramcoWorld-en-v2:c818b467c700"
+    },
+    {
+      "document_id": "AramcoWorld-en-v2",
+      "occurrences": 2,
+      "source_pages": [
+        9
+      ],
+      "source_term": "Eric Tagliacozzo",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:AramcoWorld-en-v2:d3939f703aa2"
+    },
+    {
+      "document_id": "AramcoWorld-en-v2",
+      "occurrences": 1,
+      "source_pages": [
+        8
+      ],
+      "source_term": "Bear & Company",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:AramcoWorld-en-v2:f44c026c9dd0"
+    },
+    {
+      "document_id": "CERNCourier-en",
+      "occurrences": 2,
+      "source_pages": [
+        4
+      ],
+      "source_term": "SLAC",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:CERNCourier-en:0ede38339e19"
+    },
+    {
+      "document_id": "CERNCourier-en",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "Hanna Dahl",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:CERNCourier-en:124885912c03"
+    },
+    {
+      "document_id": "CERNCourier-en",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "Tonia Batten",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:CERNCourier-en:145ef13f3380"
+    },
+    {
+      "document_id": "CERNCourier-en",
+      "occurrences": 2,
+      "source_pages": [
+        4
+      ],
+      "source_term": "quark–gluon plasma",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:CERNCourier-en:21c4ad1a7c4e"
+    },
+    {
+      "document_id": "CERNCourier-en",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "Chloe Beaumier-Martin",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:CERNCourier-en:4529d5949590"
+    },
+    {
+      "document_id": "CERNCourier-en",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "Barbara Storaci",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:CERNCourier-en:4e622309b561"
+    },
+    {
+      "document_id": "CERNCourier-en",
+      "occurrences": 1,
+      "source_pages": [
+        1
+      ],
+      "source_term": "Davide De Biasio",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:CERNCourier-en:5615e3bd09df"
+    },
+    {
+      "document_id": "CERNCourier-en",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "Tiffany Angus",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:CERNCourier-en:79318eb97cc6"
+    },
+    {
+      "document_id": "CERNCourier-en",
+      "occurrences": 11,
+      "source_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_term": "CERNCOURIER",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:CERNCourier-en:b82236c6b0d5"
+    },
+    {
+      "document_id": "CERNCourier-en",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "Paul Dirksen",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:CERNCourier-en:bf3fa328c0cd"
+    },
+    {
+      "document_id": "CERNCourier-en",
+      "occurrences": 2,
+      "source_pages": [
+        4
+      ],
+      "source_term": "HERA",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:CERNCourier-en:c7bd0733df86"
+    },
+    {
+      "document_id": "CERNCourier-en",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "Marco Marchetto",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:CERNCourier-en:cc2ba6bd4724"
+    },
+    {
+      "document_id": "CERNCourier-en",
+      "occurrences": 0,
+      "source_pages": [],
+      "source_term": "ERNCOURIER",
+      "status": "N_A_ZERO_SOURCE_OCCURRENCE",
+      "term_id": "term:CERNCourier-en:ef9d21056efe"
+    },
+    {
+      "document_id": "CERNCourier-en",
+      "occurrences": 2,
+      "source_pages": [
+        4
+      ],
+      "source_term": "ISABELLE",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:CERNCourier-en:fa88de024364"
+    },
+    {
+      "document_id": "Courier-en",
+      "occurrences": 5,
+      "source_pages": [
+        2,
+        4,
+        6,
+        7
+      ],
+      "source_term": "The UNESCO Courier",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:Courier-en:112e584f7651"
+    },
+    {
+      "document_id": "Courier-en",
+      "occurrences": 1,
+      "source_pages": [
+        1
+      ],
+      "source_term": "Anna Ruohonen",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:Courier-en:1c4bef8cc9d6"
+    },
+    {
+      "document_id": "Courier-en",
+      "occurrences": 1,
+      "source_pages": [
+        1
+      ],
+      "source_term": "Du Junzhi",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:Courier-en:2903605d5cdd"
+    },
+    {
+      "document_id": "Courier-en",
+      "occurrences": 0,
+      "source_pages": [],
+      "source_term": "CourierT H E UNESCO",
+      "status": "N_A_ZERO_SOURCE_OCCURRENCE",
+      "term_id": "term:Courier-en:29eba4f6b273"
+    },
+    {
+      "document_id": "Courier-en",
+      "occurrences": 1,
+      "source_pages": [
+        1
+      ],
+      "source_term": "Ora Marek-Martinez",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:Courier-en:301c9e2e3d99"
+    },
+    {
+      "document_id": "Courier-en",
+      "occurrences": 2,
+      "source_pages": [
+        1,
+        5
+      ],
+      "source_term": "Marcelo Silva de Sousa",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:Courier-en:53a7493849f6"
+    },
+    {
+      "document_id": "Courier-en",
+      "occurrences": 2,
+      "source_pages": [
+        1,
+        7
+      ],
+      "source_term": "David Jefferson",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:Courier-en:53e8f64ec3cb"
+    },
+    {
+      "document_id": "Courier-en",
+      "occurrences": 1,
+      "source_pages": [
+        1
+      ],
+      "source_term": "Sisco Auala",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:Courier-en:71a088cbbb82"
+    },
+    {
+      "document_id": "Courier-en",
+      "occurrences": 1,
+      "source_pages": [
+        1
+      ],
+      "source_term": "Chimamanda Ngozi Adichie",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:Courier-en:72eb3847e211"
+    },
+    {
+      "document_id": "Courier-en",
+      "occurrences": 1,
+      "source_pages": [
+        1
+      ],
+      "source_term": "Jim Al-Khalili",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:Courier-en:a275eebfefb6"
+    },
+    {
+      "document_id": "Courier-en",
+      "occurrences": 1,
+      "source_pages": [
+        1
+      ],
+      "source_term": "Yang Sha",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:Courier-en:aad87d86651b"
+    },
+    {
+      "document_id": "Courier-en",
+      "occurrences": 2,
+      "source_pages": [
+        1,
+        2
+      ],
+      "source_term": "Lagipoiva Cherelle Jackson",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:Courier-en:c858fe6a01ee"
+    },
+    {
+      "document_id": "Courier-en",
+      "occurrences": 2,
+      "source_pages": [
+        1,
+        7
+      ],
+      "source_term": "Daniel Robinson",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:Courier-en:eb64ce33f160"
+    },
+    {
+      "document_id": "Courier-en",
+      "occurrences": 0,
+      "source_pages": [],
+      "source_term": "Katerina Markelova",
+      "status": "N_A_ZERO_SOURCE_OCCURRENCE",
+      "term_id": "term:Courier-en:fcadf5e225f8"
+    },
+    {
+      "document_id": "FD-en-v2",
+      "occurrences": 1,
+      "source_pages": [
+        5
+      ],
+      "source_term": "S M Ali Abbas",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:FD-en-v2:0d265286889e"
+    },
+    {
+      "document_id": "FD-en-v2",
+      "occurrences": 1,
+      "source_pages": [
+        5
+      ],
+      "source_term": "Masthead",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:FD-en-v2:5012b3daf537"
+    },
+    {
+      "document_id": "FD-en-v2",
+      "occurrences": 1,
+      "source_pages": [
+        5
+      ],
+      "source_term": "Huong (Vanessa) Le",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:FD-en-v2:71ca635ce663"
+    },
+    {
+      "document_id": "FD-en-v2",
+      "occurrences": 10,
+      "source_pages": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "source_term": "F&D",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:FD-en-v2:7c527d7acdce"
+    },
+    {
+      "document_id": "FD-en-v2",
+      "occurrences": 1,
+      "source_pages": [
+        5
+      ],
+      "source_term": "2communiqué",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:FD-en-v2:b697e9845de3"
+    },
+    {
+      "document_id": "HuaweiTech-zh",
+      "occurrences": 2,
+      "source_pages": [
+        1,
+        4
+      ],
+      "source_term": "中国电信",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:HuaweiTech-zh:0684c4f2a2f9"
+    },
+    {
+      "document_id": "HuaweiTech-zh",
+      "occurrences": 5,
+      "source_pages": [
+        1
+      ],
+      "source_term": "华为技术有限公司",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:HuaweiTech-zh:4ef9ef9358b4"
+    },
+    {
+      "document_id": "HuaweiTech-zh",
+      "occurrences": 8,
+      "source_pages": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "source_term": "HuaweiTech",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:HuaweiTech-zh:623b110e2122"
+    },
+    {
+      "document_id": "HuaweiTech-zh",
+      "occurrences": 2,
+      "source_pages": [
+        2,
+        4
+      ],
+      "source_term": "中国联通",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:HuaweiTech-zh:7b88db321092"
+    },
+    {
+      "document_id": "HuaweiTech-zh",
+      "occurrences": 15,
+      "source_pages": [
+        1,
+        2
+      ],
+      "source_term": "华为",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:HuaweiTech-zh:82eaaba81d9d"
+    },
+    {
+      "document_id": "HuaweiTech-zh",
+      "occurrences": 1,
+      "source_pages": [
+        4
+      ],
+      "source_term": "中国信通院",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:HuaweiTech-zh:89654a489e0a"
+    },
+    {
+      "document_id": "HuaweiTech-zh",
+      "occurrences": 2,
+      "source_pages": [
+        2,
+        4
+      ],
+      "source_term": "中国移动",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:HuaweiTech-zh:8d0fc70cea91"
+    },
+    {
+      "document_id": "HuaweiTech-zh",
+      "occurrences": 3,
+      "source_pages": [
+        2,
+        4,
+        5
+      ],
+      "source_term": "中国信息通信研究院",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:HuaweiTech-zh:9c319a3a8dd2"
+    },
+    {
+      "document_id": "HuaweiTech-zh",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "中国通信学会",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:HuaweiTech-zh:b244ea4495ac"
+    },
+    {
+      "document_id": "ITU-zh",
+      "occurrences": 1,
+      "source_pages": [
+        4
+      ],
+      "source_term": "阿卜杜勒·法塔赫·塞西",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:ITU-zh:271d89da206f"
+    },
+    {
+      "document_id": "ITU-zh",
+      "occurrences": 1,
+      "source_pages": [
+        4
+      ],
+      "source_term": "安东尼奥·古特雷斯",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:ITU-zh:39163014f29b"
+    },
+    {
+      "document_id": "ITU-zh",
+      "occurrences": 4,
+      "source_pages": [
+        2,
+        3,
+        6
+      ],
+      "source_term": "国际电联无线电通信局",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:ITU-zh:46c593bcfd66"
+    },
+    {
+      "document_id": "ITU-zh",
+      "occurrences": 24,
+      "source_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "source_term": "国际电联",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:ITU-zh:4fb4f7ec6458"
+    },
+    {
+      "document_id": "ITU-zh",
+      "occurrences": 5,
+      "source_pages": [
+        1,
+        2,
+        3,
+        7
+      ],
+      "source_term": "世界无线电通信大会",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:ITU-zh:702f9259cc94"
+    },
+    {
+      "document_id": "ITU-zh",
+      "occurrences": 1,
+      "source_pages": [
+        8
+      ],
+      "source_term": "马尼维奇",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:ITU-zh:773c03f20244"
+    },
+    {
+      "document_id": "ITU-zh",
+      "occurrences": 3,
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_term": "马里奥·马尼维奇",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:ITU-zh:a13dc2dd58f1"
+    },
+    {
+      "document_id": "ITU-zh",
+      "occurrences": 4,
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_term": "马里奥•马尼维奇",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:ITU-zh:babc5749000d"
+    },
+    {
+      "document_id": "ITU-zh",
+      "occurrences": 7,
+      "source_pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "source_term": "国际电联新闻杂志",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:ITU-zh:e19e86666250"
+    },
+    {
+      "document_id": "ITU-zh",
+      "occurrences": 1,
+      "source_pages": [
+        7
+      ],
+      "source_term": "无线电规则",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:ITU-zh:ece96e9d18d9"
+    },
+    {
+      "document_id": "ITU-zh",
+      "occurrences": 0,
+      "source_pages": [],
+      "source_term": "埃及通信和信息技术部",
+      "status": "N_A_ZERO_SOURCE_OCCURRENCE",
+      "term_id": "term:ITU-zh:efa7625604f5"
+    },
+    {
+      "document_id": "Vogue-en",
+      "occurrences": 0,
+      "source_pages": [],
+      "source_term": "VO GU E",
+      "status": "N_A_ZERO_SOURCE_OCCURRENCE",
+      "term_id": "term:Vogue-en:3639f2df24cf"
+    },
+    {
+      "document_id": "Vogue-en",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "Yohana Lebasi",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:Vogue-en:54fc3daaa29b"
+    },
+    {
+      "document_id": "Vogue-en",
+      "occurrences": 2,
+      "source_pages": [
+        3
+      ],
+      "source_term": "Gabby Thomas",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:Vogue-en:7c17cc1a607f"
+    },
+    {
+      "document_id": "Vogue-en",
+      "occurrences": 2,
+      "source_pages": [
+        3
+      ],
+      "source_term": "Angel Reese",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:Vogue-en:d2fc88b99a8d"
+    },
+    {
+      "document_id": "Vogue-en",
+      "occurrences": 0,
+      "source_pages": [],
+      "source_term": "Norman Jean Roy",
+      "status": "N_A_ZERO_SOURCE_OCCURRENCE",
+      "term_id": "term:Vogue-en:ddac842820fe"
+    },
+    {
+      "document_id": "Vogue-en",
+      "occurrences": 2,
+      "source_pages": [
+        3
+      ],
+      "source_term": "Julia Sarr-Jamois",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:Vogue-en:f2fbee1320ab"
+    },
+    {
+      "document_id": "WIPO-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "东加勒比音乐版权集体组织",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:WIPO-zh:09c17ac1a718"
+    },
+    {
+      "document_id": "WIPO-zh",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "世界知识产权组织",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:WIPO-zh:13bee7361e5d"
+    },
+    {
+      "document_id": "WIPO-zh",
+      "occurrences": 2,
+      "source_pages": [
+        3,
+        5
+      ],
+      "source_term": "WIPO杂志",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:WIPO-zh:7e3c8b7ef788"
+    },
+    {
+      "document_id": "WIPO-zh",
+      "occurrences": 2,
+      "source_pages": [
+        5,
+        6
+      ],
+      "source_term": "泰勒•斯威夫特",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:WIPO-zh:857b3bba6c66"
+    },
+    {
+      "document_id": "WIPO-zh",
+      "occurrences": 1,
+      "source_pages": [
+        1
+      ],
+      "source_term": "知识产权青年大使",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:WIPO-zh:a032066ee58e"
+    },
+    {
+      "document_id": "WIPO-zh",
+      "occurrences": 4,
+      "source_pages": [
+        1,
+        2
+      ],
+      "source_term": "产权组织",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:WIPO-zh:a31b5db849b4"
+    },
+    {
+      "document_id": "WIPO-zh",
+      "occurrences": 2,
+      "source_pages": [
+        2
+      ],
+      "source_term": "维珍唱片",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:WIPO-zh:aef6eda23ad8"
+    },
+    {
+      "document_id": "WIPO-zh",
+      "occurrences": 1,
+      "source_pages": [
+        5
+      ],
+      "source_term": "蕾哈娜",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:WIPO-zh:b29ec1b7cca3"
+    },
+    {
+      "document_id": "WIPO-zh",
+      "occurrences": 6,
+      "source_pages": [
+        1,
+        2
+      ],
+      "source_term": "索卡",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:WIPO-zh:c3baa49c4551"
+    },
+    {
+      "document_id": "WIPO-zh",
+      "occurrences": 1,
+      "source_pages": [
+        6
+      ],
+      "source_term": "布鲁内尔大学",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:WIPO-zh:f73236812300"
+    },
+    {
+      "document_id": "bull-zh",
+      "occurrences": 0,
+      "source_pages": [],
+      "source_term": "不扩散核武器条约",
+      "status": "N_A_ZERO_SOURCE_OCCURRENCE",
+      "term_id": "term:bull-zh:236926cbb71b"
+    },
+    {
+      "document_id": "bull-zh",
+      "occurrences": 0,
+      "source_pages": [],
+      "source_term": "阿布杜斯·萨拉姆国际理论物理中心",
+      "status": "N_A_ZERO_SOURCE_OCCURRENCE",
+      "term_id": "term:bull-zh:30215dea6077"
+    },
+    {
+      "document_id": "bull-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "拉斐尔·马里亚诺·格罗西",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:bull-zh:3b2352dfd1eb"
+    },
+    {
+      "document_id": "bull-zh",
+      "occurrences": 15,
+      "source_pages": [
+        3,
+        8,
+        9
+      ],
+      "source_term": "核安保综合支助计划",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:bull-zh:3f9b5c9e48fe"
+    },
+    {
+      "document_id": "bull-zh",
+      "occurrences": 1,
+      "source_pages": [
+        4
+      ],
+      "source_term": "中国国家核安保技术中心",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:bull-zh:6658ca8328e9"
+    },
+    {
+      "document_id": "bull-zh",
+      "occurrences": 2,
+      "source_pages": [
+        2
+      ],
+      "source_term": "维也纳国际中心",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:bull-zh:671e58ec1221"
+    },
+    {
+      "document_id": "bull-zh",
+      "occurrences": 20,
+      "source_pages": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        9
+      ],
+      "source_term": "国际原子能机构",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:bull-zh:70a85a294075"
+    },
+    {
+      "document_id": "bull-zh",
+      "occurrences": 12,
+      "source_pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "source_term": "国际原子能机构通报",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:bull-zh:9077e1cf42d5"
+    },
+    {
+      "document_id": "bull-zh",
+      "occurrences": 2,
+      "source_pages": [
+        2,
+        9
+      ],
+      "source_term": "核安保丛书",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:bull-zh:b14a426a5292"
+    },
+    {
+      "document_id": "bull-zh",
+      "occurrences": 28,
+      "source_pages": [
+        2,
+        3,
+        9
+      ],
+      "source_term": "原子能机构",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:bull-zh:e2c3f5407fc7"
+    },
+    {
+      "document_id": "bull-zh",
+      "occurrences": 1,
+      "source_pages": [
+        9
+      ],
+      "source_term": "核材料实物保护公约",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:bull-zh:ee4a069d1b4c"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 3,
+      "source_pages": [
+        2,
+        3,
+        4
+      ],
+      "source_term": "罗曼·杜瓦尔",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:fd-zh:085e066d1ba7"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "乔吉娅·切基纳托",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:0a90380beeb8"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "玛利亚·约瓦诺维奇",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:140266a8f71c"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        5
+      ],
+      "source_term": "雷曼兄弟",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:21853baabe55"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "克莉丝汀·福布斯",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:28e3c666cbcc"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "布拉德福德·德隆",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:299dd283eade"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "戴安·科伊尔",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:2eb08d13c6eb"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "尼古拉斯·克拉夫茨",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:38ebcaa89ad3"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "乔尔·莫基尔",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:3cd9f1265b78"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "马丁·奇哈克",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:400133729731"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "卡米拉·伦德·安德森",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:40196d0bb35b"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "阿道尔夫·巴拉加斯",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:4259959b5afe"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 0,
+      "source_pages": [],
+      "source_term": "托马斯·科西马诺",
+      "status": "N_A_ZERO_SOURCE_OCCURRENCE",
+      "term_id": "term:fd-zh:42b20347d8eb"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "拉特纳·萨海",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:489b344a6907"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 8,
+      "source_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_term": "金融与发展",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:fd-zh:53d4c087c69e"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "埃斯瓦尔·普拉萨德",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:5409161c11af"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "艾伦·格林斯潘",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:58f77cfbb0ab"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "塞利娜·罗雄",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:65bf3df8bd37"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "弗朗西丝·西摩",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:67850fca5ca6"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "埃里克·D. 古尔德",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:6ce50e1864db"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "J. 布拉德福德·德隆",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:73d35d72f107"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 0,
+      "source_pages": [],
+      "source_term": "塞巴斯蒂安·马拉比",
+      "status": "N_A_ZERO_SOURCE_OCCURRENCE",
+      "term_id": "term:fd-zh:7bbf92c2cfdd"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "黛安·科伊尔",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:7e568cd4f195"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "阿提世·雷克斯·戈什",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:87d53e7fbca3"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 3,
+      "source_pages": [
+        2,
+        3,
+        4
+      ],
+      "source_term": "古斯塔沃·阿德勒",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:fd-zh:892fb752b924"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 2,
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_term": "安德鲁·梅森",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:fd-zh:8bfd3f54465c"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "夏威夷大学马诺阿分校",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:9a8963570be6"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "康奈尔·富伦坎普",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:9aaba92c37a8"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "华威大学",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:9f448ec10e6a"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "拉尔夫·恰米",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:a1fd18a553d3"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "乔纳·布施",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:a5b06b3a7c70"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 0,
+      "source_pages": [],
+      "source_term": "加州大学伯克利分校",
+      "status": "N_A_ZERO_SOURCE_OCCURRENCE",
+      "term_id": "term:fd-zh:a9035804ff59"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 2,
+      "source_pages": [
+        5
+      ],
+      "source_term": "佩恩表",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:b799fc9a3614"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "尼古拉斯• 克拉夫茨",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:b8f04130123a"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "彼得·特敏",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:c0762ac9f7ef"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "亚历山大·海曾",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:c1fd59a5ef26"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "玛丽·布尔西夸特",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:c35063c86cb0"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "约翰·B. 泰勒",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:c67fd632b5f6"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        6
+      ],
+      "source_term": "雷曼",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:c97ddb1d8001"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "詹姆斯·卡斯特",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:ce41d48d7f90"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "国际货币基金组织",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:d2c3d08c5295"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        4
+      ],
+      "source_term": "罗伯特·索洛",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:d75c958f248d"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 0,
+      "source_pages": [],
+      "source_term": "曼切斯特大学",
+      "status": "N_A_ZERO_SOURCE_OCCURRENCE",
+      "term_id": "term:fd-zh:dbc5aaa34ccb"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 2,
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_term": "罗纳德·李",
+      "status": "CROSS_PAGE_ELIGIBLE",
+      "term_id": "term:fd-zh:f7a5eec277ff"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        2
+      ],
+      "source_term": "鲁德·德穆伊",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:f8351e73c8ea"
+    },
+    {
+      "document_id": "fd-zh",
+      "occurrences": 1,
+      "source_pages": [
+        3
+      ],
+      "source_term": "大卫·曼利",
+      "status": "N_A_NO_CROSS_PAGE_PAIR",
+      "term_id": "term:fd-zh:fb6d3386d28e"
+    }
+  ],
+  "authority": "CURRENT_T5_DECISIONS",
+  "decision_files": [
+    {
+      "decision_file": "examples/ci/output_T5/ABB-zh.decisions.json",
+      "decision_file_sha256": "00f738e39e8e10bcbd76fd027a40547925e8a40abbe345f191a1ed0eddbe9578",
+      "document_id": "ABB-zh",
+      "drop_cap_count": 0,
+      "hitl_applied_decisions_sha256": "00f738e39e8e10bcbd76fd027a40547925e8a40abbe345f191a1ed0eddbe9578",
+      "identity_status": "IDENTITY_PASS",
+      "manifest_decision_sha256": "00f738e39e8e10bcbd76fd027a40547925e8a40abbe345f191a1ed0eddbe9578",
+      "page_kind_count": 9,
+      "schema_errors": [],
+      "schema_status": "VALID",
+      "term_count": 1
+    },
+    {
+      "decision_file": "examples/ci/output_T5/AramcoWorld-en-v2.decisions.json",
+      "decision_file_sha256": "4eaf28a299fc5baa58f62338a2a11da8855670594a6465ece6215fe09376ca53",
+      "document_id": "AramcoWorld-en-v2",
+      "drop_cap_count": 0,
+      "hitl_applied_decisions_sha256": "4eaf28a299fc5baa58f62338a2a11da8855670594a6465ece6215fe09376ca53",
+      "identity_status": "IDENTITY_PASS",
+      "manifest_decision_sha256": "4eaf28a299fc5baa58f62338a2a11da8855670594a6465ece6215fe09376ca53",
+      "page_kind_count": 0,
+      "schema_errors": [],
+      "schema_status": "VALID",
+      "term_count": 10
+    },
+    {
+      "decision_file": "examples/ci/output_T5/bull-zh.decisions.json",
+      "decision_file_sha256": "de3bb6e48389d21ed57df6c107fc5084047e934d32fb742a46ceeed59466c6f2",
+      "document_id": "bull-zh",
+      "drop_cap_count": 2,
+      "hitl_applied_decisions_sha256": "de3bb6e48389d21ed57df6c107fc5084047e934d32fb742a46ceeed59466c6f2",
+      "identity_status": "IDENTITY_PASS",
+      "manifest_decision_sha256": "de3bb6e48389d21ed57df6c107fc5084047e934d32fb742a46ceeed59466c6f2",
+      "page_kind_count": 9,
+      "schema_errors": [],
+      "schema_status": "VALID",
+      "term_count": 11
+    },
+    {
+      "decision_file": "examples/ci/output_T5/CERNCourier-en.decisions.json",
+      "decision_file_sha256": "1a270c6b07745141ff2e17e2dbb462d2ade6aadc440ee18cb493fc289fef9983",
+      "document_id": "CERNCourier-en",
+      "drop_cap_count": 0,
+      "hitl_applied_decisions_sha256": "1a270c6b07745141ff2e17e2dbb462d2ade6aadc440ee18cb493fc289fef9983",
+      "identity_status": "IDENTITY_PASS",
+      "manifest_decision_sha256": "1a270c6b07745141ff2e17e2dbb462d2ade6aadc440ee18cb493fc289fef9983",
+      "page_kind_count": 1,
+      "schema_errors": [],
+      "schema_status": "VALID",
+      "term_count": 14
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Courier-en.decisions.json",
+      "decision_file_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "document_id": "Courier-en",
+      "drop_cap_count": 3,
+      "hitl_applied_decisions_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "identity_status": "IDENTITY_PASS",
+      "manifest_decision_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "page_kind_count": 1,
+      "schema_errors": [],
+      "schema_status": "VALID",
+      "term_count": 14
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Courier-zh.decisions.json",
+      "decision_file_sha256": "93339f5dc36b42abda36945b55de07336fc3cd52f3868240f071d1261398fbda",
+      "document_id": "Courier-zh",
+      "drop_cap_count": 0,
+      "hitl_applied_decisions_sha256": "93339f5dc36b42abda36945b55de07336fc3cd52f3868240f071d1261398fbda",
+      "identity_status": "IDENTITY_PASS",
+      "manifest_decision_sha256": "93339f5dc36b42abda36945b55de07336fc3cd52f3868240f071d1261398fbda",
+      "page_kind_count": 8,
+      "schema_errors": [],
+      "schema_status": "VALID",
+      "term_count": 0
+    },
+    {
+      "decision_file": "examples/ci/output_T5/FD-en-v2.decisions.json",
+      "decision_file_sha256": "c15c46cd23455a0facff1912451bb1cc1263b1d9b390d96a32d402e2f638e17a",
+      "document_id": "FD-en-v2",
+      "drop_cap_count": 1,
+      "hitl_applied_decisions_sha256": "c15c46cd23455a0facff1912451bb1cc1263b1d9b390d96a32d402e2f638e17a",
+      "identity_status": "IDENTITY_PASS",
+      "manifest_decision_sha256": "c15c46cd23455a0facff1912451bb1cc1263b1d9b390d96a32d402e2f638e17a",
+      "page_kind_count": 1,
+      "schema_errors": [],
+      "schema_status": "VALID",
+      "term_count": 5
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "document_id": "fd-zh",
+      "drop_cap_count": 0,
+      "hitl_applied_decisions_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "identity_status": "IDENTITY_PASS",
+      "manifest_decision_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "page_kind_count": 6,
+      "schema_errors": [],
+      "schema_status": "VALID",
+      "term_count": 46
+    },
+    {
+      "decision_file": "examples/ci/output_T5/HuaweiTech-zh.decisions.json",
+      "decision_file_sha256": "68ee0daa9db4fd135ed4d1a8bfb1e9476657d4b7443bab8b1e0398c51c903b18",
+      "document_id": "HuaweiTech-zh",
+      "drop_cap_count": 0,
+      "hitl_applied_decisions_sha256": "68ee0daa9db4fd135ed4d1a8bfb1e9476657d4b7443bab8b1e0398c51c903b18",
+      "identity_status": "IDENTITY_PASS",
+      "manifest_decision_sha256": "68ee0daa9db4fd135ed4d1a8bfb1e9476657d4b7443bab8b1e0398c51c903b18",
+      "page_kind_count": 6,
+      "schema_errors": [],
+      "schema_status": "VALID",
+      "term_count": 9
+    },
+    {
+      "decision_file": "examples/ci/output_T5/ITU-zh.decisions.json",
+      "decision_file_sha256": "d23fcaada0b4b80cf50af8bb74d1d93a5eb810cdaaff040fd18fad841b3254b6",
+      "document_id": "ITU-zh",
+      "drop_cap_count": 0,
+      "hitl_applied_decisions_sha256": "d23fcaada0b4b80cf50af8bb74d1d93a5eb810cdaaff040fd18fad841b3254b6",
+      "identity_status": "IDENTITY_PASS",
+      "manifest_decision_sha256": "d23fcaada0b4b80cf50af8bb74d1d93a5eb810cdaaff040fd18fad841b3254b6",
+      "page_kind_count": 8,
+      "schema_errors": [],
+      "schema_status": "VALID",
+      "term_count": 11
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Vogue-en.decisions.json",
+      "decision_file_sha256": "21109eedcbbffa499e85d24334a7e8d297e8b98c1efb09b6a5ff2e9842e71006",
+      "document_id": "Vogue-en",
+      "drop_cap_count": 0,
+      "hitl_applied_decisions_sha256": "21109eedcbbffa499e85d24334a7e8d297e8b98c1efb09b6a5ff2e9842e71006",
+      "identity_status": "IDENTITY_PASS",
+      "manifest_decision_sha256": "21109eedcbbffa499e85d24334a7e8d297e8b98c1efb09b6a5ff2e9842e71006",
+      "page_kind_count": 0,
+      "schema_errors": [],
+      "schema_status": "VALID",
+      "term_count": 6
+    },
+    {
+      "decision_file": "examples/ci/output_T5/WIPO-zh.decisions.json",
+      "decision_file_sha256": "57f43cf3301cc48a9cb3008088e6db65d0afd653c7bc40705de6284bfa4b61c5",
+      "document_id": "WIPO-zh",
+      "drop_cap_count": 0,
+      "hitl_applied_decisions_sha256": "57f43cf3301cc48a9cb3008088e6db65d0afd653c7bc40705de6284bfa4b61c5",
+      "identity_status": "IDENTITY_PASS",
+      "manifest_decision_sha256": "57f43cf3301cc48a9cb3008088e6db65d0afd653c7bc40705de6284bfa4b61c5",
+      "page_kind_count": 6,
+      "schema_errors": [],
+      "schema_status": "VALID",
+      "term_count": 10
+    }
+  ],
+  "normalization": "NFKC_REMOVE_SOFT_HYPHEN_COLLAPSE_WHITESPACE_CASEFOLD_ENGLISH_SOURCE",
+  "schema_version": 1,
+  "terms": [
+    {
+      "decision_file": "examples/ci/output_T5/ABB-zh.decisions.json",
+      "decision_file_sha256": "00f738e39e8e10bcbd76fd027a40547925e8a40abbe345f191a1ed0eddbe9578",
+      "direction": "ZH_TO_EN",
+      "document_id": "ABB-zh",
+      "normalized_source_term": "ABB 评论",
+      "prescribed_target": "ABB Review",
+      "source_pdf_sha256": "e8249e884bea2f35239f708247367105aac029e1b758d1905eda6d5f90802f97",
+      "source_term": "ABB 评论",
+      "term_id": "term:ABB-zh:e20dcbf91c00"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/AramcoWorld-en-v2.decisions.json",
+      "decision_file_sha256": "4eaf28a299fc5baa58f62338a2a11da8855670594a6465ece6215fe09376ca53",
+      "direction": "EN_TO_ZH",
+      "document_id": "AramcoWorld-en-v2",
+      "normalized_source_term": "hagia sophia",
+      "prescribed_target": "圣索菲亚大教堂",
+      "source_pdf_sha256": "174cf0480ded6fb10bbbaa6368dc6b578bfd54835e2d2ff886073a23ae873663",
+      "source_term": "Hagia Sophia",
+      "term_id": "term:AramcoWorld-en-v2:2d4f7cec053a"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/AramcoWorld-en-v2.decisions.json",
+      "decision_file_sha256": "4eaf28a299fc5baa58f62338a2a11da8855670594a6465ece6215fe09376ca53",
+      "direction": "EN_TO_ZH",
+      "document_id": "AramcoWorld-en-v2",
+      "normalized_source_term": "adil zhan anay",
+      "prescribed_target": "阿迪勒赞·阿奈",
+      "source_pdf_sha256": "174cf0480ded6fb10bbbaa6368dc6b578bfd54835e2d2ff886073a23ae873663",
+      "source_term": "ADIL ZHAN ANAY",
+      "term_id": "term:AramcoWorld-en-v2:3cdc44982b6f"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/AramcoWorld-en-v2.decisions.json",
+      "decision_file_sha256": "4eaf28a299fc5baa58f62338a2a11da8855670594a6465ece6215fe09376ca53",
+      "direction": "EN_TO_ZH",
+      "document_id": "AramcoWorld-en-v2",
+      "normalized_source_term": "al juhani",
+      "prescribed_target": "阿尔·朱哈尼",
+      "source_pdf_sha256": "174cf0480ded6fb10bbbaa6368dc6b578bfd54835e2d2ff886073a23ae873663",
+      "source_term": "Al Juhani",
+      "term_id": "term:AramcoWorld-en-v2:53bc5c2728d3"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/AramcoWorld-en-v2.decisions.json",
+      "decision_file_sha256": "4eaf28a299fc5baa58f62338a2a11da8855670594a6465ece6215fe09376ca53",
+      "direction": "EN_TO_ZH",
+      "document_id": "AramcoWorld-en-v2",
+      "normalized_source_term": "b a k h o d i r b a ltay e v",
+      "prescribed_target": "巴霍迪尔·巴尔塔耶夫",
+      "source_pdf_sha256": "174cf0480ded6fb10bbbaa6368dc6b578bfd54835e2d2ff886073a23ae873663",
+      "source_term": "B A K H O D I R B A LTAY E V",
+      "term_id": "term:AramcoWorld-en-v2:7d530dfb3341"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/AramcoWorld-en-v2.decisions.json",
+      "decision_file_sha256": "4eaf28a299fc5baa58f62338a2a11da8855670594a6465ece6215fe09376ca53",
+      "direction": "EN_TO_ZH",
+      "document_id": "AramcoWorld-en-v2",
+      "normalized_source_term": "david s. powers",
+      "prescribed_target": "大卫·S·鲍尔斯",
+      "source_pdf_sha256": "174cf0480ded6fb10bbbaa6368dc6b578bfd54835e2d2ff886073a23ae873663",
+      "source_term": "David S. Powers",
+      "term_id": "term:AramcoWorld-en-v2:84eac5f425b2"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/AramcoWorld-en-v2.decisions.json",
+      "decision_file_sha256": "4eaf28a299fc5baa58f62338a2a11da8855670594a6465ece6215fe09376ca53",
+      "direction": "EN_TO_ZH",
+      "document_id": "AramcoWorld-en-v2",
+      "normalized_source_term": "islamic ecumene",
+      "prescribed_target": "伊斯兰普世文明圈",
+      "source_pdf_sha256": "174cf0480ded6fb10bbbaa6368dc6b578bfd54835e2d2ff886073a23ae873663",
+      "source_term": "Islamic Ecumene",
+      "term_id": "term:AramcoWorld-en-v2:bd69a6ddc041"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/AramcoWorld-en-v2.decisions.json",
+      "decision_file_sha256": "4eaf28a299fc5baa58f62338a2a11da8855670594a6465ece6215fe09376ca53",
+      "direction": "EN_TO_ZH",
+      "document_id": "AramcoWorld-en-v2",
+      "normalized_source_term": "registan",
+      "prescribed_target": "雷吉斯坦",
+      "source_pdf_sha256": "174cf0480ded6fb10bbbaa6368dc6b578bfd54835e2d2ff886073a23ae873663",
+      "source_term": "Registan",
+      "term_id": "term:AramcoWorld-en-v2:c64b6e0ee0fb"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/AramcoWorld-en-v2.decisions.json",
+      "decision_file_sha256": "4eaf28a299fc5baa58f62338a2a11da8855670594a6465ece6215fe09376ca53",
+      "direction": "EN_TO_ZH",
+      "document_id": "AramcoWorld-en-v2",
+      "normalized_source_term": "the hejaz railway",
+      "prescribed_target": "希贾兹铁路",
+      "source_pdf_sha256": "174cf0480ded6fb10bbbaa6368dc6b578bfd54835e2d2ff886073a23ae873663",
+      "source_term": "The Hejaz Railway",
+      "term_id": "term:AramcoWorld-en-v2:c818b467c700"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/AramcoWorld-en-v2.decisions.json",
+      "decision_file_sha256": "4eaf28a299fc5baa58f62338a2a11da8855670594a6465ece6215fe09376ca53",
+      "direction": "EN_TO_ZH",
+      "document_id": "AramcoWorld-en-v2",
+      "normalized_source_term": "eric tagliacozzo",
+      "prescribed_target": "埃里克·塔利亚科佐",
+      "source_pdf_sha256": "174cf0480ded6fb10bbbaa6368dc6b578bfd54835e2d2ff886073a23ae873663",
+      "source_term": "Eric Tagliacozzo",
+      "term_id": "term:AramcoWorld-en-v2:d3939f703aa2"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/AramcoWorld-en-v2.decisions.json",
+      "decision_file_sha256": "4eaf28a299fc5baa58f62338a2a11da8855670594a6465ece6215fe09376ca53",
+      "direction": "EN_TO_ZH",
+      "document_id": "AramcoWorld-en-v2",
+      "normalized_source_term": "bear & company",
+      "prescribed_target": "Bear & Company",
+      "source_pdf_sha256": "174cf0480ded6fb10bbbaa6368dc6b578bfd54835e2d2ff886073a23ae873663",
+      "source_term": "Bear & Company",
+      "term_id": "term:AramcoWorld-en-v2:f44c026c9dd0"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/CERNCourier-en.decisions.json",
+      "decision_file_sha256": "1a270c6b07745141ff2e17e2dbb462d2ade6aadc440ee18cb493fc289fef9983",
+      "direction": "EN_TO_ZH",
+      "document_id": "CERNCourier-en",
+      "normalized_source_term": "slac",
+      "prescribed_target": "SLAC国家加速器实验室",
+      "source_pdf_sha256": "c099e0094adf0782bd45746860c95cef6934e919f4cc7c527f48bd01a4eb0929",
+      "source_term": "SLAC",
+      "term_id": "term:CERNCourier-en:0ede38339e19"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/CERNCourier-en.decisions.json",
+      "decision_file_sha256": "1a270c6b07745141ff2e17e2dbb462d2ade6aadc440ee18cb493fc289fef9983",
+      "direction": "EN_TO_ZH",
+      "document_id": "CERNCourier-en",
+      "normalized_source_term": "hanna dahl",
+      "prescribed_target": "汉娜·达尔",
+      "source_pdf_sha256": "c099e0094adf0782bd45746860c95cef6934e919f4cc7c527f48bd01a4eb0929",
+      "source_term": "Hanna Dahl",
+      "term_id": "term:CERNCourier-en:124885912c03"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/CERNCourier-en.decisions.json",
+      "decision_file_sha256": "1a270c6b07745141ff2e17e2dbb462d2ade6aadc440ee18cb493fc289fef9983",
+      "direction": "EN_TO_ZH",
+      "document_id": "CERNCourier-en",
+      "normalized_source_term": "tonia batten",
+      "prescribed_target": "托尼娅·巴滕",
+      "source_pdf_sha256": "c099e0094adf0782bd45746860c95cef6934e919f4cc7c527f48bd01a4eb0929",
+      "source_term": "Tonia Batten",
+      "term_id": "term:CERNCourier-en:145ef13f3380"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/CERNCourier-en.decisions.json",
+      "decision_file_sha256": "1a270c6b07745141ff2e17e2dbb462d2ade6aadc440ee18cb493fc289fef9983",
+      "direction": "EN_TO_ZH",
+      "document_id": "CERNCourier-en",
+      "normalized_source_term": "quark–gluon plasma",
+      "prescribed_target": "夸克-胶子等离子体",
+      "source_pdf_sha256": "c099e0094adf0782bd45746860c95cef6934e919f4cc7c527f48bd01a4eb0929",
+      "source_term": "quark–gluon plasma",
+      "term_id": "term:CERNCourier-en:21c4ad1a7c4e"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/CERNCourier-en.decisions.json",
+      "decision_file_sha256": "1a270c6b07745141ff2e17e2dbb462d2ade6aadc440ee18cb493fc289fef9983",
+      "direction": "EN_TO_ZH",
+      "document_id": "CERNCourier-en",
+      "normalized_source_term": "chloe beaumier-martin",
+      "prescribed_target": "克洛伊·博米耶-马丁",
+      "source_pdf_sha256": "c099e0094adf0782bd45746860c95cef6934e919f4cc7c527f48bd01a4eb0929",
+      "source_term": "Chloe Beaumier-Martin",
+      "term_id": "term:CERNCourier-en:4529d5949590"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/CERNCourier-en.decisions.json",
+      "decision_file_sha256": "1a270c6b07745141ff2e17e2dbb462d2ade6aadc440ee18cb493fc289fef9983",
+      "direction": "EN_TO_ZH",
+      "document_id": "CERNCourier-en",
+      "normalized_source_term": "barbara storaci",
+      "prescribed_target": "芭芭拉·斯托拉奇",
+      "source_pdf_sha256": "c099e0094adf0782bd45746860c95cef6934e919f4cc7c527f48bd01a4eb0929",
+      "source_term": "Barbara Storaci",
+      "term_id": "term:CERNCourier-en:4e622309b561"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/CERNCourier-en.decisions.json",
+      "decision_file_sha256": "1a270c6b07745141ff2e17e2dbb462d2ade6aadc440ee18cb493fc289fef9983",
+      "direction": "EN_TO_ZH",
+      "document_id": "CERNCourier-en",
+      "normalized_source_term": "davide de biasio",
+      "prescribed_target": "达维德·德·比亚西奥",
+      "source_pdf_sha256": "c099e0094adf0782bd45746860c95cef6934e919f4cc7c527f48bd01a4eb0929",
+      "source_term": "Davide De Biasio",
+      "term_id": "term:CERNCourier-en:5615e3bd09df"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/CERNCourier-en.decisions.json",
+      "decision_file_sha256": "1a270c6b07745141ff2e17e2dbb462d2ade6aadc440ee18cb493fc289fef9983",
+      "direction": "EN_TO_ZH",
+      "document_id": "CERNCourier-en",
+      "normalized_source_term": "tiffany angus",
+      "prescribed_target": "蒂芙尼·安格斯",
+      "source_pdf_sha256": "c099e0094adf0782bd45746860c95cef6934e919f4cc7c527f48bd01a4eb0929",
+      "source_term": "Tiffany Angus",
+      "term_id": "term:CERNCourier-en:79318eb97cc6"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/CERNCourier-en.decisions.json",
+      "decision_file_sha256": "1a270c6b07745141ff2e17e2dbb462d2ade6aadc440ee18cb493fc289fef9983",
+      "direction": "EN_TO_ZH",
+      "document_id": "CERNCourier-en",
+      "normalized_source_term": "cerncourier",
+      "prescribed_target": "CERNCOURIER",
+      "source_pdf_sha256": "c099e0094adf0782bd45746860c95cef6934e919f4cc7c527f48bd01a4eb0929",
+      "source_term": "CERNCOURIER",
+      "term_id": "term:CERNCourier-en:b82236c6b0d5"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/CERNCourier-en.decisions.json",
+      "decision_file_sha256": "1a270c6b07745141ff2e17e2dbb462d2ade6aadc440ee18cb493fc289fef9983",
+      "direction": "EN_TO_ZH",
+      "document_id": "CERNCourier-en",
+      "normalized_source_term": "paul dirksen",
+      "prescribed_target": "保罗·德克森",
+      "source_pdf_sha256": "c099e0094adf0782bd45746860c95cef6934e919f4cc7c527f48bd01a4eb0929",
+      "source_term": "Paul Dirksen",
+      "term_id": "term:CERNCourier-en:bf3fa328c0cd"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/CERNCourier-en.decisions.json",
+      "decision_file_sha256": "1a270c6b07745141ff2e17e2dbb462d2ade6aadc440ee18cb493fc289fef9983",
+      "direction": "EN_TO_ZH",
+      "document_id": "CERNCourier-en",
+      "normalized_source_term": "hera",
+      "prescribed_target": "HERA",
+      "source_pdf_sha256": "c099e0094adf0782bd45746860c95cef6934e919f4cc7c527f48bd01a4eb0929",
+      "source_term": "HERA",
+      "term_id": "term:CERNCourier-en:c7bd0733df86"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/CERNCourier-en.decisions.json",
+      "decision_file_sha256": "1a270c6b07745141ff2e17e2dbb462d2ade6aadc440ee18cb493fc289fef9983",
+      "direction": "EN_TO_ZH",
+      "document_id": "CERNCourier-en",
+      "normalized_source_term": "marco marchetto",
+      "prescribed_target": "马尔科·马尔凯托",
+      "source_pdf_sha256": "c099e0094adf0782bd45746860c95cef6934e919f4cc7c527f48bd01a4eb0929",
+      "source_term": "Marco Marchetto",
+      "term_id": "term:CERNCourier-en:cc2ba6bd4724"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/CERNCourier-en.decisions.json",
+      "decision_file_sha256": "1a270c6b07745141ff2e17e2dbb462d2ade6aadc440ee18cb493fc289fef9983",
+      "direction": "EN_TO_ZH",
+      "document_id": "CERNCourier-en",
+      "normalized_source_term": "erncourier",
+      "prescribed_target": "ERNCOURIER",
+      "source_pdf_sha256": "c099e0094adf0782bd45746860c95cef6934e919f4cc7c527f48bd01a4eb0929",
+      "source_term": "ERNCOURIER",
+      "term_id": "term:CERNCourier-en:ef9d21056efe"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/CERNCourier-en.decisions.json",
+      "decision_file_sha256": "1a270c6b07745141ff2e17e2dbb462d2ade6aadc440ee18cb493fc289fef9983",
+      "direction": "EN_TO_ZH",
+      "document_id": "CERNCourier-en",
+      "normalized_source_term": "isabelle",
+      "prescribed_target": "ISABELLE",
+      "source_pdf_sha256": "c099e0094adf0782bd45746860c95cef6934e919f4cc7c527f48bd01a4eb0929",
+      "source_term": "ISABELLE",
+      "term_id": "term:CERNCourier-en:fa88de024364"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Courier-en.decisions.json",
+      "decision_file_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "direction": "EN_TO_ZH",
+      "document_id": "Courier-en",
+      "normalized_source_term": "the unesco courier",
+      "prescribed_target": "联合国教科文组织《信使》",
+      "source_pdf_sha256": "9fcb6b5e7d5a51972d766b98518554c64ef39080371ec98b4d04570402ea275a",
+      "source_term": "The UNESCO Courier",
+      "term_id": "term:Courier-en:112e584f7651"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Courier-en.decisions.json",
+      "decision_file_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "direction": "EN_TO_ZH",
+      "document_id": "Courier-en",
+      "normalized_source_term": "anna ruohonen",
+      "prescribed_target": "安娜·罗霍宁",
+      "source_pdf_sha256": "9fcb6b5e7d5a51972d766b98518554c64ef39080371ec98b4d04570402ea275a",
+      "source_term": "Anna Ruohonen",
+      "term_id": "term:Courier-en:1c4bef8cc9d6"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Courier-en.decisions.json",
+      "decision_file_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "direction": "EN_TO_ZH",
+      "document_id": "Courier-en",
+      "normalized_source_term": "du junzhi",
+      "prescribed_target": "杜俊志",
+      "source_pdf_sha256": "9fcb6b5e7d5a51972d766b98518554c64ef39080371ec98b4d04570402ea275a",
+      "source_term": "Du Junzhi",
+      "term_id": "term:Courier-en:2903605d5cdd"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Courier-en.decisions.json",
+      "decision_file_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "direction": "EN_TO_ZH",
+      "document_id": "Courier-en",
+      "normalized_source_term": "couriert h e unesco",
+      "prescribed_target": "联合国教科文组织《信使》",
+      "source_pdf_sha256": "9fcb6b5e7d5a51972d766b98518554c64ef39080371ec98b4d04570402ea275a",
+      "source_term": "CourierT H E UNESCO",
+      "term_id": "term:Courier-en:29eba4f6b273"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Courier-en.decisions.json",
+      "decision_file_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "direction": "EN_TO_ZH",
+      "document_id": "Courier-en",
+      "normalized_source_term": "ora marek-martinez",
+      "prescribed_target": "奥拉·马雷克-马丁内斯",
+      "source_pdf_sha256": "9fcb6b5e7d5a51972d766b98518554c64ef39080371ec98b4d04570402ea275a",
+      "source_term": "Ora Marek-Martinez",
+      "term_id": "term:Courier-en:301c9e2e3d99"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Courier-en.decisions.json",
+      "decision_file_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "direction": "EN_TO_ZH",
+      "document_id": "Courier-en",
+      "normalized_source_term": "marcelo silva de sousa",
+      "prescribed_target": "马塞洛·席尔瓦·德·索萨",
+      "source_pdf_sha256": "9fcb6b5e7d5a51972d766b98518554c64ef39080371ec98b4d04570402ea275a",
+      "source_term": "Marcelo Silva de Sousa",
+      "term_id": "term:Courier-en:53a7493849f6"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Courier-en.decisions.json",
+      "decision_file_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "direction": "EN_TO_ZH",
+      "document_id": "Courier-en",
+      "normalized_source_term": "david jefferson",
+      "prescribed_target": "大卫·杰斐逊",
+      "source_pdf_sha256": "9fcb6b5e7d5a51972d766b98518554c64ef39080371ec98b4d04570402ea275a",
+      "source_term": "David Jefferson",
+      "term_id": "term:Courier-en:53e8f64ec3cb"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Courier-en.decisions.json",
+      "decision_file_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "direction": "EN_TO_ZH",
+      "document_id": "Courier-en",
+      "normalized_source_term": "sisco auala",
+      "prescribed_target": "西斯科·阿瓦拉",
+      "source_pdf_sha256": "9fcb6b5e7d5a51972d766b98518554c64ef39080371ec98b4d04570402ea275a",
+      "source_term": "Sisco Auala",
+      "term_id": "term:Courier-en:71a088cbbb82"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Courier-en.decisions.json",
+      "decision_file_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "direction": "EN_TO_ZH",
+      "document_id": "Courier-en",
+      "normalized_source_term": "chimamanda ngozi adichie",
+      "prescribed_target": "奇玛曼达·恩戈兹·阿迪契",
+      "source_pdf_sha256": "9fcb6b5e7d5a51972d766b98518554c64ef39080371ec98b4d04570402ea275a",
+      "source_term": "Chimamanda Ngozi Adichie",
+      "term_id": "term:Courier-en:72eb3847e211"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Courier-en.decisions.json",
+      "decision_file_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "direction": "EN_TO_ZH",
+      "document_id": "Courier-en",
+      "normalized_source_term": "jim al-khalili",
+      "prescribed_target": "吉姆·艾尔-哈利利",
+      "source_pdf_sha256": "9fcb6b5e7d5a51972d766b98518554c64ef39080371ec98b4d04570402ea275a",
+      "source_term": "Jim Al-Khalili",
+      "term_id": "term:Courier-en:a275eebfefb6"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Courier-en.decisions.json",
+      "decision_file_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "direction": "EN_TO_ZH",
+      "document_id": "Courier-en",
+      "normalized_source_term": "yang sha",
+      "prescribed_target": "杨沙",
+      "source_pdf_sha256": "9fcb6b5e7d5a51972d766b98518554c64ef39080371ec98b4d04570402ea275a",
+      "source_term": "Yang Sha",
+      "term_id": "term:Courier-en:aad87d86651b"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Courier-en.decisions.json",
+      "decision_file_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "direction": "EN_TO_ZH",
+      "document_id": "Courier-en",
+      "normalized_source_term": "lagipoiva cherelle jackson",
+      "prescribed_target": "拉吉波伊瓦·谢雷尔·杰克逊",
+      "source_pdf_sha256": "9fcb6b5e7d5a51972d766b98518554c64ef39080371ec98b4d04570402ea275a",
+      "source_term": "Lagipoiva Cherelle Jackson",
+      "term_id": "term:Courier-en:c858fe6a01ee"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Courier-en.decisions.json",
+      "decision_file_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "direction": "EN_TO_ZH",
+      "document_id": "Courier-en",
+      "normalized_source_term": "daniel robinson",
+      "prescribed_target": "丹尼尔·罗宾逊",
+      "source_pdf_sha256": "9fcb6b5e7d5a51972d766b98518554c64ef39080371ec98b4d04570402ea275a",
+      "source_term": "Daniel Robinson",
+      "term_id": "term:Courier-en:eb64ce33f160"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Courier-en.decisions.json",
+      "decision_file_sha256": "6d54f7ba41da9dff19b8f41a2fa38ecde0dc1b3822eb8786314b96ca7a543ef6",
+      "direction": "EN_TO_ZH",
+      "document_id": "Courier-en",
+      "normalized_source_term": "katerina markelova",
+      "prescribed_target": "卡特琳娜·马尔可洛娃",
+      "source_pdf_sha256": "9fcb6b5e7d5a51972d766b98518554c64ef39080371ec98b4d04570402ea275a",
+      "source_term": "Katerina Markelova",
+      "term_id": "term:Courier-en:fcadf5e225f8"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/FD-en-v2.decisions.json",
+      "decision_file_sha256": "c15c46cd23455a0facff1912451bb1cc1263b1d9b390d96a32d402e2f638e17a",
+      "direction": "EN_TO_ZH",
+      "document_id": "FD-en-v2",
+      "normalized_source_term": "s m ali abbas",
+      "prescribed_target": "S·M·阿里·阿巴斯",
+      "source_pdf_sha256": "15e00ca85f0ee3ad9e3ae7a71af8808b57da6bb57f63708943b2a6b9dad4d622",
+      "source_term": "S M Ali Abbas",
+      "term_id": "term:FD-en-v2:0d265286889e"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/FD-en-v2.decisions.json",
+      "decision_file_sha256": "c15c46cd23455a0facff1912451bb1cc1263b1d9b390d96a32d402e2f638e17a",
+      "direction": "EN_TO_ZH",
+      "document_id": "FD-en-v2",
+      "normalized_source_term": "masthead",
+      "prescribed_target": "报头",
+      "source_pdf_sha256": "15e00ca85f0ee3ad9e3ae7a71af8808b57da6bb57f63708943b2a6b9dad4d622",
+      "source_term": "Masthead",
+      "term_id": "term:FD-en-v2:5012b3daf537"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/FD-en-v2.decisions.json",
+      "decision_file_sha256": "c15c46cd23455a0facff1912451bb1cc1263b1d9b390d96a32d402e2f638e17a",
+      "direction": "EN_TO_ZH",
+      "document_id": "FD-en-v2",
+      "normalized_source_term": "huong (vanessa) le",
+      "prescribed_target": "香（凡妮莎）·黎",
+      "source_pdf_sha256": "15e00ca85f0ee3ad9e3ae7a71af8808b57da6bb57f63708943b2a6b9dad4d622",
+      "source_term": "Huong (Vanessa) Le",
+      "term_id": "term:FD-en-v2:71ca635ce663"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/FD-en-v2.decisions.json",
+      "decision_file_sha256": "c15c46cd23455a0facff1912451bb1cc1263b1d9b390d96a32d402e2f638e17a",
+      "direction": "EN_TO_ZH",
+      "document_id": "FD-en-v2",
+      "normalized_source_term": "f&d",
+      "prescribed_target": "F&D",
+      "source_pdf_sha256": "15e00ca85f0ee3ad9e3ae7a71af8808b57da6bb57f63708943b2a6b9dad4d622",
+      "source_term": "F&D",
+      "term_id": "term:FD-en-v2:7c527d7acdce"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/FD-en-v2.decisions.json",
+      "decision_file_sha256": "c15c46cd23455a0facff1912451bb1cc1263b1d9b390d96a32d402e2f638e17a",
+      "direction": "EN_TO_ZH",
+      "document_id": "FD-en-v2",
+      "normalized_source_term": "2communiqué",
+      "prescribed_target": "二号公报",
+      "source_pdf_sha256": "15e00ca85f0ee3ad9e3ae7a71af8808b57da6bb57f63708943b2a6b9dad4d622",
+      "source_term": "2communiqué",
+      "term_id": "term:FD-en-v2:b697e9845de3"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/HuaweiTech-zh.decisions.json",
+      "decision_file_sha256": "68ee0daa9db4fd135ed4d1a8bfb1e9476657d4b7443bab8b1e0398c51c903b18",
+      "direction": "ZH_TO_EN",
+      "document_id": "HuaweiTech-zh",
+      "normalized_source_term": "中国电信",
+      "prescribed_target": "China Telecom",
+      "source_pdf_sha256": "2b94ce0595b233eefe12b3baa2dbcee83ae18843ace427bcd6e70cdbe6876633",
+      "source_term": "中国电信",
+      "term_id": "term:HuaweiTech-zh:0684c4f2a2f9"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/HuaweiTech-zh.decisions.json",
+      "decision_file_sha256": "68ee0daa9db4fd135ed4d1a8bfb1e9476657d4b7443bab8b1e0398c51c903b18",
+      "direction": "ZH_TO_EN",
+      "document_id": "HuaweiTech-zh",
+      "normalized_source_term": "华为技术有限公司",
+      "prescribed_target": "Huawei Technologies Co., Ltd.",
+      "source_pdf_sha256": "2b94ce0595b233eefe12b3baa2dbcee83ae18843ace427bcd6e70cdbe6876633",
+      "source_term": "华为技术有限公司",
+      "term_id": "term:HuaweiTech-zh:4ef9ef9358b4"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/HuaweiTech-zh.decisions.json",
+      "decision_file_sha256": "68ee0daa9db4fd135ed4d1a8bfb1e9476657d4b7443bab8b1e0398c51c903b18",
+      "direction": "ZH_TO_EN",
+      "document_id": "HuaweiTech-zh",
+      "normalized_source_term": "HuaweiTech",
+      "prescribed_target": "HuaweiTech",
+      "source_pdf_sha256": "2b94ce0595b233eefe12b3baa2dbcee83ae18843ace427bcd6e70cdbe6876633",
+      "source_term": "HuaweiTech",
+      "term_id": "term:HuaweiTech-zh:623b110e2122"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/HuaweiTech-zh.decisions.json",
+      "decision_file_sha256": "68ee0daa9db4fd135ed4d1a8bfb1e9476657d4b7443bab8b1e0398c51c903b18",
+      "direction": "ZH_TO_EN",
+      "document_id": "HuaweiTech-zh",
+      "normalized_source_term": "中国联通",
+      "prescribed_target": "China Unicom",
+      "source_pdf_sha256": "2b94ce0595b233eefe12b3baa2dbcee83ae18843ace427bcd6e70cdbe6876633",
+      "source_term": "中国联通",
+      "term_id": "term:HuaweiTech-zh:7b88db321092"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/HuaweiTech-zh.decisions.json",
+      "decision_file_sha256": "68ee0daa9db4fd135ed4d1a8bfb1e9476657d4b7443bab8b1e0398c51c903b18",
+      "direction": "ZH_TO_EN",
+      "document_id": "HuaweiTech-zh",
+      "normalized_source_term": "华为",
+      "prescribed_target": "Huawei",
+      "source_pdf_sha256": "2b94ce0595b233eefe12b3baa2dbcee83ae18843ace427bcd6e70cdbe6876633",
+      "source_term": "华为",
+      "term_id": "term:HuaweiTech-zh:82eaaba81d9d"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/HuaweiTech-zh.decisions.json",
+      "decision_file_sha256": "68ee0daa9db4fd135ed4d1a8bfb1e9476657d4b7443bab8b1e0398c51c903b18",
+      "direction": "ZH_TO_EN",
+      "document_id": "HuaweiTech-zh",
+      "normalized_source_term": "中国信通院",
+      "prescribed_target": "CAICT",
+      "source_pdf_sha256": "2b94ce0595b233eefe12b3baa2dbcee83ae18843ace427bcd6e70cdbe6876633",
+      "source_term": "中国信通院",
+      "term_id": "term:HuaweiTech-zh:89654a489e0a"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/HuaweiTech-zh.decisions.json",
+      "decision_file_sha256": "68ee0daa9db4fd135ed4d1a8bfb1e9476657d4b7443bab8b1e0398c51c903b18",
+      "direction": "ZH_TO_EN",
+      "document_id": "HuaweiTech-zh",
+      "normalized_source_term": "中国移动",
+      "prescribed_target": "China Mobile",
+      "source_pdf_sha256": "2b94ce0595b233eefe12b3baa2dbcee83ae18843ace427bcd6e70cdbe6876633",
+      "source_term": "中国移动",
+      "term_id": "term:HuaweiTech-zh:8d0fc70cea91"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/HuaweiTech-zh.decisions.json",
+      "decision_file_sha256": "68ee0daa9db4fd135ed4d1a8bfb1e9476657d4b7443bab8b1e0398c51c903b18",
+      "direction": "ZH_TO_EN",
+      "document_id": "HuaweiTech-zh",
+      "normalized_source_term": "中国信息通信研究院",
+      "prescribed_target": "China Academy of Information and Communications Technology",
+      "source_pdf_sha256": "2b94ce0595b233eefe12b3baa2dbcee83ae18843ace427bcd6e70cdbe6876633",
+      "source_term": "中国信息通信研究院",
+      "term_id": "term:HuaweiTech-zh:9c319a3a8dd2"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/HuaweiTech-zh.decisions.json",
+      "decision_file_sha256": "68ee0daa9db4fd135ed4d1a8bfb1e9476657d4b7443bab8b1e0398c51c903b18",
+      "direction": "ZH_TO_EN",
+      "document_id": "HuaweiTech-zh",
+      "normalized_source_term": "中国通信学会",
+      "prescribed_target": "China Institute of Communications",
+      "source_pdf_sha256": "2b94ce0595b233eefe12b3baa2dbcee83ae18843ace427bcd6e70cdbe6876633",
+      "source_term": "中国通信学会",
+      "term_id": "term:HuaweiTech-zh:b244ea4495ac"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/ITU-zh.decisions.json",
+      "decision_file_sha256": "d23fcaada0b4b80cf50af8bb74d1d93a5eb810cdaaff040fd18fad841b3254b6",
+      "direction": "ZH_TO_EN",
+      "document_id": "ITU-zh",
+      "normalized_source_term": "阿卜杜勒·法塔赫·塞西",
+      "prescribed_target": "Abdel Fattah el-Sisi",
+      "source_pdf_sha256": "7439fda916c675e26b57b11fdcf66b4aa8f15324bf48f8cc980afa66a75c25f3",
+      "source_term": "阿卜杜勒·法塔赫·塞西",
+      "term_id": "term:ITU-zh:271d89da206f"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/ITU-zh.decisions.json",
+      "decision_file_sha256": "d23fcaada0b4b80cf50af8bb74d1d93a5eb810cdaaff040fd18fad841b3254b6",
+      "direction": "ZH_TO_EN",
+      "document_id": "ITU-zh",
+      "normalized_source_term": "安东尼奥·古特雷斯",
+      "prescribed_target": "António Guterres",
+      "source_pdf_sha256": "7439fda916c675e26b57b11fdcf66b4aa8f15324bf48f8cc980afa66a75c25f3",
+      "source_term": "安东尼奥·古特雷斯",
+      "term_id": "term:ITU-zh:39163014f29b"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/ITU-zh.decisions.json",
+      "decision_file_sha256": "d23fcaada0b4b80cf50af8bb74d1d93a5eb810cdaaff040fd18fad841b3254b6",
+      "direction": "ZH_TO_EN",
+      "document_id": "ITU-zh",
+      "normalized_source_term": "国际电联无线电通信局",
+      "prescribed_target": "the ITU Radiocommunication Bureau",
+      "source_pdf_sha256": "7439fda916c675e26b57b11fdcf66b4aa8f15324bf48f8cc980afa66a75c25f3",
+      "source_term": "国际电联无线电通信局",
+      "term_id": "term:ITU-zh:46c593bcfd66"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/ITU-zh.decisions.json",
+      "decision_file_sha256": "d23fcaada0b4b80cf50af8bb74d1d93a5eb810cdaaff040fd18fad841b3254b6",
+      "direction": "ZH_TO_EN",
+      "document_id": "ITU-zh",
+      "normalized_source_term": "国际电联",
+      "prescribed_target": "ITU",
+      "source_pdf_sha256": "7439fda916c675e26b57b11fdcf66b4aa8f15324bf48f8cc980afa66a75c25f3",
+      "source_term": "国际电联",
+      "term_id": "term:ITU-zh:4fb4f7ec6458"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/ITU-zh.decisions.json",
+      "decision_file_sha256": "d23fcaada0b4b80cf50af8bb74d1d93a5eb810cdaaff040fd18fad841b3254b6",
+      "direction": "ZH_TO_EN",
+      "document_id": "ITU-zh",
+      "normalized_source_term": "世界无线电通信大会",
+      "prescribed_target": "World Radiocommunication Conference",
+      "source_pdf_sha256": "7439fda916c675e26b57b11fdcf66b4aa8f15324bf48f8cc980afa66a75c25f3",
+      "source_term": "世界无线电通信大会",
+      "term_id": "term:ITU-zh:702f9259cc94"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/ITU-zh.decisions.json",
+      "decision_file_sha256": "d23fcaada0b4b80cf50af8bb74d1d93a5eb810cdaaff040fd18fad841b3254b6",
+      "direction": "ZH_TO_EN",
+      "document_id": "ITU-zh",
+      "normalized_source_term": "马尼维奇",
+      "prescribed_target": "Maniewicz",
+      "source_pdf_sha256": "7439fda916c675e26b57b11fdcf66b4aa8f15324bf48f8cc980afa66a75c25f3",
+      "source_term": "马尼维奇",
+      "term_id": "term:ITU-zh:773c03f20244"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/ITU-zh.decisions.json",
+      "decision_file_sha256": "d23fcaada0b4b80cf50af8bb74d1d93a5eb810cdaaff040fd18fad841b3254b6",
+      "direction": "ZH_TO_EN",
+      "document_id": "ITU-zh",
+      "normalized_source_term": "马里奥·马尼维奇",
+      "prescribed_target": "Mario Maniewicz",
+      "source_pdf_sha256": "7439fda916c675e26b57b11fdcf66b4aa8f15324bf48f8cc980afa66a75c25f3",
+      "source_term": "马里奥·马尼维奇",
+      "term_id": "term:ITU-zh:a13dc2dd58f1"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/ITU-zh.decisions.json",
+      "decision_file_sha256": "d23fcaada0b4b80cf50af8bb74d1d93a5eb810cdaaff040fd18fad841b3254b6",
+      "direction": "ZH_TO_EN",
+      "document_id": "ITU-zh",
+      "normalized_source_term": "马里奥•马尼维奇",
+      "prescribed_target": "Mario Maniewicz",
+      "source_pdf_sha256": "7439fda916c675e26b57b11fdcf66b4aa8f15324bf48f8cc980afa66a75c25f3",
+      "source_term": "马里奥•马尼维奇",
+      "term_id": "term:ITU-zh:babc5749000d"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/ITU-zh.decisions.json",
+      "decision_file_sha256": "d23fcaada0b4b80cf50af8bb74d1d93a5eb810cdaaff040fd18fad841b3254b6",
+      "direction": "ZH_TO_EN",
+      "document_id": "ITU-zh",
+      "normalized_source_term": "国际电联新闻杂志",
+      "prescribed_target": "ITU News Magazine",
+      "source_pdf_sha256": "7439fda916c675e26b57b11fdcf66b4aa8f15324bf48f8cc980afa66a75c25f3",
+      "source_term": "国际电联新闻杂志",
+      "term_id": "term:ITU-zh:e19e86666250"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/ITU-zh.decisions.json",
+      "decision_file_sha256": "d23fcaada0b4b80cf50af8bb74d1d93a5eb810cdaaff040fd18fad841b3254b6",
+      "direction": "ZH_TO_EN",
+      "document_id": "ITU-zh",
+      "normalized_source_term": "无线电规则",
+      "prescribed_target": "Radio Regulations",
+      "source_pdf_sha256": "7439fda916c675e26b57b11fdcf66b4aa8f15324bf48f8cc980afa66a75c25f3",
+      "source_term": "无线电规则",
+      "term_id": "term:ITU-zh:ece96e9d18d9"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/ITU-zh.decisions.json",
+      "decision_file_sha256": "d23fcaada0b4b80cf50af8bb74d1d93a5eb810cdaaff040fd18fad841b3254b6",
+      "direction": "ZH_TO_EN",
+      "document_id": "ITU-zh",
+      "normalized_source_term": "埃及通信和信息技术部",
+      "prescribed_target": "the Egyptian Ministry of Communications and Information Technology",
+      "source_pdf_sha256": "7439fda916c675e26b57b11fdcf66b4aa8f15324bf48f8cc980afa66a75c25f3",
+      "source_term": "埃及通信和信息技术部",
+      "term_id": "term:ITU-zh:efa7625604f5"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Vogue-en.decisions.json",
+      "decision_file_sha256": "21109eedcbbffa499e85d24334a7e8d297e8b98c1efb09b6a5ff2e9842e71006",
+      "direction": "EN_TO_ZH",
+      "document_id": "Vogue-en",
+      "normalized_source_term": "vo gu e",
+      "prescribed_target": "VOGUE",
+      "source_pdf_sha256": "d1bfee53834180de22e3c890a08a7f7fc7cc708024189a7df265248a4f9024d9",
+      "source_term": "VO GU E",
+      "term_id": "term:Vogue-en:3639f2df24cf"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Vogue-en.decisions.json",
+      "decision_file_sha256": "21109eedcbbffa499e85d24334a7e8d297e8b98c1efb09b6a5ff2e9842e71006",
+      "direction": "EN_TO_ZH",
+      "document_id": "Vogue-en",
+      "normalized_source_term": "yohana lebasi",
+      "prescribed_target": "约哈娜·勒巴西",
+      "source_pdf_sha256": "d1bfee53834180de22e3c890a08a7f7fc7cc708024189a7df265248a4f9024d9",
+      "source_term": "Yohana Lebasi",
+      "term_id": "term:Vogue-en:54fc3daaa29b"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Vogue-en.decisions.json",
+      "decision_file_sha256": "21109eedcbbffa499e85d24334a7e8d297e8b98c1efb09b6a5ff2e9842e71006",
+      "direction": "EN_TO_ZH",
+      "document_id": "Vogue-en",
+      "normalized_source_term": "gabby thomas",
+      "prescribed_target": "加比·托马斯",
+      "source_pdf_sha256": "d1bfee53834180de22e3c890a08a7f7fc7cc708024189a7df265248a4f9024d9",
+      "source_term": "Gabby Thomas",
+      "term_id": "term:Vogue-en:7c17cc1a607f"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Vogue-en.decisions.json",
+      "decision_file_sha256": "21109eedcbbffa499e85d24334a7e8d297e8b98c1efb09b6a5ff2e9842e71006",
+      "direction": "EN_TO_ZH",
+      "document_id": "Vogue-en",
+      "normalized_source_term": "angel reese",
+      "prescribed_target": "安吉尔·里斯",
+      "source_pdf_sha256": "d1bfee53834180de22e3c890a08a7f7fc7cc708024189a7df265248a4f9024d9",
+      "source_term": "Angel Reese",
+      "term_id": "term:Vogue-en:d2fc88b99a8d"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Vogue-en.decisions.json",
+      "decision_file_sha256": "21109eedcbbffa499e85d24334a7e8d297e8b98c1efb09b6a5ff2e9842e71006",
+      "direction": "EN_TO_ZH",
+      "document_id": "Vogue-en",
+      "normalized_source_term": "norman jean roy",
+      "prescribed_target": "诺曼·让·罗伊",
+      "source_pdf_sha256": "d1bfee53834180de22e3c890a08a7f7fc7cc708024189a7df265248a4f9024d9",
+      "source_term": "Norman Jean Roy",
+      "term_id": "term:Vogue-en:ddac842820fe"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/Vogue-en.decisions.json",
+      "decision_file_sha256": "21109eedcbbffa499e85d24334a7e8d297e8b98c1efb09b6a5ff2e9842e71006",
+      "direction": "EN_TO_ZH",
+      "document_id": "Vogue-en",
+      "normalized_source_term": "julia sarr-jamois",
+      "prescribed_target": "朱莉娅·萨尔-雅莫瓦",
+      "source_pdf_sha256": "d1bfee53834180de22e3c890a08a7f7fc7cc708024189a7df265248a4f9024d9",
+      "source_term": "Julia Sarr-Jamois",
+      "term_id": "term:Vogue-en:f2fbee1320ab"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/WIPO-zh.decisions.json",
+      "decision_file_sha256": "57f43cf3301cc48a9cb3008088e6db65d0afd653c7bc40705de6284bfa4b61c5",
+      "direction": "ZH_TO_EN",
+      "document_id": "WIPO-zh",
+      "normalized_source_term": "东加勒比音乐版权集体组织",
+      "prescribed_target": "Eastern Caribbean Collective Organisation for Music Rights",
+      "source_pdf_sha256": "7f3d8f31f17aab47464690c7d1c4aaaa3970525ed006ffaeec579214e3562800",
+      "source_term": "东加勒比音乐版权集体组织",
+      "term_id": "term:WIPO-zh:09c17ac1a718"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/WIPO-zh.decisions.json",
+      "decision_file_sha256": "57f43cf3301cc48a9cb3008088e6db65d0afd653c7bc40705de6284bfa4b61c5",
+      "direction": "ZH_TO_EN",
+      "document_id": "WIPO-zh",
+      "normalized_source_term": "世界知识产权组织",
+      "prescribed_target": "World Intellectual Property Organization",
+      "source_pdf_sha256": "7f3d8f31f17aab47464690c7d1c4aaaa3970525ed006ffaeec579214e3562800",
+      "source_term": "世界知识产权组织",
+      "term_id": "term:WIPO-zh:13bee7361e5d"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/WIPO-zh.decisions.json",
+      "decision_file_sha256": "57f43cf3301cc48a9cb3008088e6db65d0afd653c7bc40705de6284bfa4b61c5",
+      "direction": "ZH_TO_EN",
+      "document_id": "WIPO-zh",
+      "normalized_source_term": "WIPO杂志",
+      "prescribed_target": "WIPO Magazine",
+      "source_pdf_sha256": "7f3d8f31f17aab47464690c7d1c4aaaa3970525ed006ffaeec579214e3562800",
+      "source_term": "WIPO杂志",
+      "term_id": "term:WIPO-zh:7e3c8b7ef788"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/WIPO-zh.decisions.json",
+      "decision_file_sha256": "57f43cf3301cc48a9cb3008088e6db65d0afd653c7bc40705de6284bfa4b61c5",
+      "direction": "ZH_TO_EN",
+      "document_id": "WIPO-zh",
+      "normalized_source_term": "泰勒•斯威夫特",
+      "prescribed_target": "Taylor Swift",
+      "source_pdf_sha256": "7f3d8f31f17aab47464690c7d1c4aaaa3970525ed006ffaeec579214e3562800",
+      "source_term": "泰勒•斯威夫特",
+      "term_id": "term:WIPO-zh:857b3bba6c66"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/WIPO-zh.decisions.json",
+      "decision_file_sha256": "57f43cf3301cc48a9cb3008088e6db65d0afd653c7bc40705de6284bfa4b61c5",
+      "direction": "ZH_TO_EN",
+      "document_id": "WIPO-zh",
+      "normalized_source_term": "知识产权青年大使",
+      "prescribed_target": "IP Youth Ambassador",
+      "source_pdf_sha256": "7f3d8f31f17aab47464690c7d1c4aaaa3970525ed006ffaeec579214e3562800",
+      "source_term": "知识产权青年大使",
+      "term_id": "term:WIPO-zh:a032066ee58e"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/WIPO-zh.decisions.json",
+      "decision_file_sha256": "57f43cf3301cc48a9cb3008088e6db65d0afd653c7bc40705de6284bfa4b61c5",
+      "direction": "ZH_TO_EN",
+      "document_id": "WIPO-zh",
+      "normalized_source_term": "产权组织",
+      "prescribed_target": "WIPO",
+      "source_pdf_sha256": "7f3d8f31f17aab47464690c7d1c4aaaa3970525ed006ffaeec579214e3562800",
+      "source_term": "产权组织",
+      "term_id": "term:WIPO-zh:a31b5db849b4"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/WIPO-zh.decisions.json",
+      "decision_file_sha256": "57f43cf3301cc48a9cb3008088e6db65d0afd653c7bc40705de6284bfa4b61c5",
+      "direction": "ZH_TO_EN",
+      "document_id": "WIPO-zh",
+      "normalized_source_term": "维珍唱片",
+      "prescribed_target": "Virgin Records",
+      "source_pdf_sha256": "7f3d8f31f17aab47464690c7d1c4aaaa3970525ed006ffaeec579214e3562800",
+      "source_term": "维珍唱片",
+      "term_id": "term:WIPO-zh:aef6eda23ad8"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/WIPO-zh.decisions.json",
+      "decision_file_sha256": "57f43cf3301cc48a9cb3008088e6db65d0afd653c7bc40705de6284bfa4b61c5",
+      "direction": "ZH_TO_EN",
+      "document_id": "WIPO-zh",
+      "normalized_source_term": "蕾哈娜",
+      "prescribed_target": "Rihanna",
+      "source_pdf_sha256": "7f3d8f31f17aab47464690c7d1c4aaaa3970525ed006ffaeec579214e3562800",
+      "source_term": "蕾哈娜",
+      "term_id": "term:WIPO-zh:b29ec1b7cca3"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/WIPO-zh.decisions.json",
+      "decision_file_sha256": "57f43cf3301cc48a9cb3008088e6db65d0afd653c7bc40705de6284bfa4b61c5",
+      "direction": "ZH_TO_EN",
+      "document_id": "WIPO-zh",
+      "normalized_source_term": "索卡",
+      "prescribed_target": "soca",
+      "source_pdf_sha256": "7f3d8f31f17aab47464690c7d1c4aaaa3970525ed006ffaeec579214e3562800",
+      "source_term": "索卡",
+      "term_id": "term:WIPO-zh:c3baa49c4551"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/WIPO-zh.decisions.json",
+      "decision_file_sha256": "57f43cf3301cc48a9cb3008088e6db65d0afd653c7bc40705de6284bfa4b61c5",
+      "direction": "ZH_TO_EN",
+      "document_id": "WIPO-zh",
+      "normalized_source_term": "布鲁内尔大学",
+      "prescribed_target": "Brunel University London",
+      "source_pdf_sha256": "7f3d8f31f17aab47464690c7d1c4aaaa3970525ed006ffaeec579214e3562800",
+      "source_term": "布鲁内尔大学",
+      "term_id": "term:WIPO-zh:f73236812300"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/bull-zh.decisions.json",
+      "decision_file_sha256": "de3bb6e48389d21ed57df6c107fc5084047e934d32fb742a46ceeed59466c6f2",
+      "direction": "ZH_TO_EN",
+      "document_id": "bull-zh",
+      "normalized_source_term": "不扩散核武器条约",
+      "prescribed_target": "Treaty on the Non-Proliferation of Nuclear Weapons",
+      "source_pdf_sha256": "c558d56210f59d35ef6ab52a7ae8e995ba7e7c82c2e400ecbf64033fe7970ce5",
+      "source_term": "不扩散核武器条约",
+      "term_id": "term:bull-zh:236926cbb71b"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/bull-zh.decisions.json",
+      "decision_file_sha256": "de3bb6e48389d21ed57df6c107fc5084047e934d32fb742a46ceeed59466c6f2",
+      "direction": "ZH_TO_EN",
+      "document_id": "bull-zh",
+      "normalized_source_term": "阿布杜斯·萨拉姆国际理论物理中心",
+      "prescribed_target": "Abdus Salam International Centre for Theoretical Physics",
+      "source_pdf_sha256": "c558d56210f59d35ef6ab52a7ae8e995ba7e7c82c2e400ecbf64033fe7970ce5",
+      "source_term": "阿布杜斯·萨拉姆国际理论物理中心",
+      "term_id": "term:bull-zh:30215dea6077"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/bull-zh.decisions.json",
+      "decision_file_sha256": "de3bb6e48389d21ed57df6c107fc5084047e934d32fb742a46ceeed59466c6f2",
+      "direction": "ZH_TO_EN",
+      "document_id": "bull-zh",
+      "normalized_source_term": "拉斐尔·马里亚诺·格罗西",
+      "prescribed_target": "Rafael Mariano Grossi",
+      "source_pdf_sha256": "c558d56210f59d35ef6ab52a7ae8e995ba7e7c82c2e400ecbf64033fe7970ce5",
+      "source_term": "拉斐尔·马里亚诺·格罗西",
+      "term_id": "term:bull-zh:3b2352dfd1eb"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/bull-zh.decisions.json",
+      "decision_file_sha256": "de3bb6e48389d21ed57df6c107fc5084047e934d32fb742a46ceeed59466c6f2",
+      "direction": "ZH_TO_EN",
+      "document_id": "bull-zh",
+      "normalized_source_term": "核安保综合支助计划",
+      "prescribed_target": "Integrated Nuclear Security Support Plan",
+      "source_pdf_sha256": "c558d56210f59d35ef6ab52a7ae8e995ba7e7c82c2e400ecbf64033fe7970ce5",
+      "source_term": "核安保综合支助计划",
+      "term_id": "term:bull-zh:3f9b5c9e48fe"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/bull-zh.decisions.json",
+      "decision_file_sha256": "de3bb6e48389d21ed57df6c107fc5084047e934d32fb742a46ceeed59466c6f2",
+      "direction": "ZH_TO_EN",
+      "document_id": "bull-zh",
+      "normalized_source_term": "中国国家核安保技术中心",
+      "prescribed_target": "State Nuclear Security Technology Center",
+      "source_pdf_sha256": "c558d56210f59d35ef6ab52a7ae8e995ba7e7c82c2e400ecbf64033fe7970ce5",
+      "source_term": "中国国家核安保技术中心",
+      "term_id": "term:bull-zh:6658ca8328e9"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/bull-zh.decisions.json",
+      "decision_file_sha256": "de3bb6e48389d21ed57df6c107fc5084047e934d32fb742a46ceeed59466c6f2",
+      "direction": "ZH_TO_EN",
+      "document_id": "bull-zh",
+      "normalized_source_term": "维也纳国际中心",
+      "prescribed_target": "Vienna International Centre",
+      "source_pdf_sha256": "c558d56210f59d35ef6ab52a7ae8e995ba7e7c82c2e400ecbf64033fe7970ce5",
+      "source_term": "维也纳国际中心",
+      "term_id": "term:bull-zh:671e58ec1221"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/bull-zh.decisions.json",
+      "decision_file_sha256": "de3bb6e48389d21ed57df6c107fc5084047e934d32fb742a46ceeed59466c6f2",
+      "direction": "ZH_TO_EN",
+      "document_id": "bull-zh",
+      "normalized_source_term": "国际原子能机构",
+      "prescribed_target": "International Atomic Energy Agency",
+      "source_pdf_sha256": "c558d56210f59d35ef6ab52a7ae8e995ba7e7c82c2e400ecbf64033fe7970ce5",
+      "source_term": "国际原子能机构",
+      "term_id": "term:bull-zh:70a85a294075"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/bull-zh.decisions.json",
+      "decision_file_sha256": "de3bb6e48389d21ed57df6c107fc5084047e934d32fb742a46ceeed59466c6f2",
+      "direction": "ZH_TO_EN",
+      "document_id": "bull-zh",
+      "normalized_source_term": "国际原子能机构通报",
+      "prescribed_target": "IAEA Bulletin",
+      "source_pdf_sha256": "c558d56210f59d35ef6ab52a7ae8e995ba7e7c82c2e400ecbf64033fe7970ce5",
+      "source_term": "国际原子能机构通报",
+      "term_id": "term:bull-zh:9077e1cf42d5"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/bull-zh.decisions.json",
+      "decision_file_sha256": "de3bb6e48389d21ed57df6c107fc5084047e934d32fb742a46ceeed59466c6f2",
+      "direction": "ZH_TO_EN",
+      "document_id": "bull-zh",
+      "normalized_source_term": "核安保丛书",
+      "prescribed_target": "Nuclear Security Series",
+      "source_pdf_sha256": "c558d56210f59d35ef6ab52a7ae8e995ba7e7c82c2e400ecbf64033fe7970ce5",
+      "source_term": "核安保丛书",
+      "term_id": "term:bull-zh:b14a426a5292"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/bull-zh.decisions.json",
+      "decision_file_sha256": "de3bb6e48389d21ed57df6c107fc5084047e934d32fb742a46ceeed59466c6f2",
+      "direction": "ZH_TO_EN",
+      "document_id": "bull-zh",
+      "normalized_source_term": "原子能机构",
+      "prescribed_target": "IAEA",
+      "source_pdf_sha256": "c558d56210f59d35ef6ab52a7ae8e995ba7e7c82c2e400ecbf64033fe7970ce5",
+      "source_term": "原子能机构",
+      "term_id": "term:bull-zh:e2c3f5407fc7"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/bull-zh.decisions.json",
+      "decision_file_sha256": "de3bb6e48389d21ed57df6c107fc5084047e934d32fb742a46ceeed59466c6f2",
+      "direction": "ZH_TO_EN",
+      "document_id": "bull-zh",
+      "normalized_source_term": "核材料实物保护公约",
+      "prescribed_target": "Convention on the Physical Protection of Nuclear Material",
+      "source_pdf_sha256": "c558d56210f59d35ef6ab52a7ae8e995ba7e7c82c2e400ecbf64033fe7970ce5",
+      "source_term": "核材料实物保护公约",
+      "term_id": "term:bull-zh:ee4a069d1b4c"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "罗曼·杜瓦尔",
+      "prescribed_target": "Romain Duval",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "罗曼·杜瓦尔",
+      "term_id": "term:fd-zh:085e066d1ba7"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "乔吉娅·切基纳托",
+      "prescribed_target": "Giorgia Cecchinato",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "乔吉娅·切基纳托",
+      "term_id": "term:fd-zh:0a90380beeb8"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "玛利亚·约瓦诺维奇",
+      "prescribed_target": "Maria Jovanović",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "玛利亚·约瓦诺维奇",
+      "term_id": "term:fd-zh:140266a8f71c"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "雷曼兄弟",
+      "prescribed_target": "Lehman Brothers",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "雷曼兄弟",
+      "term_id": "term:fd-zh:21853baabe55"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "克莉丝汀·福布斯",
+      "prescribed_target": "Kristin Forbes",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "克莉丝汀·福布斯",
+      "term_id": "term:fd-zh:28e3c666cbcc"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "布拉德福德·德隆",
+      "prescribed_target": "Bradford DeLong",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "布拉德福德·德隆",
+      "term_id": "term:fd-zh:299dd283eade"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "戴安·科伊尔",
+      "prescribed_target": "Diane Coyle",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "戴安·科伊尔",
+      "term_id": "term:fd-zh:2eb08d13c6eb"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "尼古拉斯·克拉夫茨",
+      "prescribed_target": "Nicholas Crafts",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "尼古拉斯·克拉夫茨",
+      "term_id": "term:fd-zh:38ebcaa89ad3"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "乔尔·莫基尔",
+      "prescribed_target": "Joel Mokyr",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "乔尔·莫基尔",
+      "term_id": "term:fd-zh:3cd9f1265b78"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "马丁·奇哈克",
+      "prescribed_target": "Martin Čihák",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "马丁·奇哈克",
+      "term_id": "term:fd-zh:400133729731"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "卡米拉·伦德·安德森",
+      "prescribed_target": "Camilla Lund Andersen",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "卡米拉·伦德·安德森",
+      "term_id": "term:fd-zh:40196d0bb35b"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "阿道尔夫·巴拉加斯",
+      "prescribed_target": "Adolfo Barajas",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "阿道尔夫·巴拉加斯",
+      "term_id": "term:fd-zh:4259959b5afe"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "托马斯·科西马诺",
+      "prescribed_target": "Thomas Cosimano",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "托马斯·科西马诺",
+      "term_id": "term:fd-zh:42b20347d8eb"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "拉特纳·萨海",
+      "prescribed_target": "Ratna Sahay",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "拉特纳·萨海",
+      "term_id": "term:fd-zh:489b344a6907"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "金融与发展",
+      "prescribed_target": "Finance & Development",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "金融与发展",
+      "term_id": "term:fd-zh:53d4c087c69e"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "埃斯瓦尔·普拉萨德",
+      "prescribed_target": "Eswar Prasad",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "埃斯瓦尔·普拉萨德",
+      "term_id": "term:fd-zh:5409161c11af"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "艾伦·格林斯潘",
+      "prescribed_target": "Alan Greenspan",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "艾伦·格林斯潘",
+      "term_id": "term:fd-zh:58f77cfbb0ab"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "塞利娜·罗雄",
+      "prescribed_target": "Céline Rochon",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "塞利娜·罗雄",
+      "term_id": "term:fd-zh:65bf3df8bd37"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "弗朗西丝·西摩",
+      "prescribed_target": "Frances Seymour",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "弗朗西丝·西摩",
+      "term_id": "term:fd-zh:67850fca5ca6"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "埃里克·D. 古尔德",
+      "prescribed_target": "Eric D. Gould",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "埃里克·D. 古尔德",
+      "term_id": "term:fd-zh:6ce50e1864db"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "J. 布拉德福德·德隆",
+      "prescribed_target": "J. Bradford DeLong",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "J. 布拉德福德·德隆",
+      "term_id": "term:fd-zh:73d35d72f107"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "塞巴斯蒂安·马拉比",
+      "prescribed_target": "Sebastian Mallaby",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "塞巴斯蒂安·马拉比",
+      "term_id": "term:fd-zh:7bbf92c2cfdd"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "黛安·科伊尔",
+      "prescribed_target": "Diane Coyle",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "黛安·科伊尔",
+      "term_id": "term:fd-zh:7e568cd4f195"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "阿提世·雷克斯·戈什",
+      "prescribed_target": "Atish Rex Ghosh",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "阿提世·雷克斯·戈什",
+      "term_id": "term:fd-zh:87d53e7fbca3"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "古斯塔沃·阿德勒",
+      "prescribed_target": "Gustavo Adler",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "古斯塔沃·阿德勒",
+      "term_id": "term:fd-zh:892fb752b924"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "安德鲁·梅森",
+      "prescribed_target": "Andrew Mason",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "安德鲁·梅森",
+      "term_id": "term:fd-zh:8bfd3f54465c"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "夏威夷大学马诺阿分校",
+      "prescribed_target": "the University of Hawaii at Manoa",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "夏威夷大学马诺阿分校",
+      "term_id": "term:fd-zh:9a8963570be6"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "康奈尔·富伦坎普",
+      "prescribed_target": "Connel Fullenkamp",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "康奈尔·富伦坎普",
+      "term_id": "term:fd-zh:9aaba92c37a8"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "华威大学",
+      "prescribed_target": "the University of Warwick",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "华威大学",
+      "term_id": "term:fd-zh:9f448ec10e6a"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "拉尔夫·恰米",
+      "prescribed_target": "Ralph Chami",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "拉尔夫·恰米",
+      "term_id": "term:fd-zh:a1fd18a553d3"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "乔纳·布施",
+      "prescribed_target": "Jonah Busch",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "乔纳·布施",
+      "term_id": "term:fd-zh:a5b06b3a7c70"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "加州大学伯克利分校",
+      "prescribed_target": "the University of California, Berkeley",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "加州大学伯克利分校",
+      "term_id": "term:fd-zh:a9035804ff59"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "佩恩表",
+      "prescribed_target": "Penn World Table",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "佩恩表",
+      "term_id": "term:fd-zh:b799fc9a3614"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "尼古拉斯• 克拉夫茨",
+      "prescribed_target": "Nicholas Crafts",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "尼古拉斯• 克拉夫茨",
+      "term_id": "term:fd-zh:b8f04130123a"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "彼得·特敏",
+      "prescribed_target": "Peter Temin",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "彼得·特敏",
+      "term_id": "term:fd-zh:c0762ac9f7ef"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "亚历山大·海曾",
+      "prescribed_target": "Alexander Hijzen",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "亚历山大·海曾",
+      "term_id": "term:fd-zh:c1fd59a5ef26"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "玛丽·布尔西夸特",
+      "prescribed_target": "Marie Boursiquot",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "玛丽·布尔西夸特",
+      "term_id": "term:fd-zh:c35063c86cb0"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "约翰·B. 泰勒",
+      "prescribed_target": "John B. Taylor",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "约翰·B. 泰勒",
+      "term_id": "term:fd-zh:c67fd632b5f6"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "雷曼",
+      "prescribed_target": "Lehman",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "雷曼",
+      "term_id": "term:fd-zh:c97ddb1d8001"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "詹姆斯·卡斯特",
+      "prescribed_target": "James Cust",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "詹姆斯·卡斯特",
+      "term_id": "term:fd-zh:ce41d48d7f90"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "国际货币基金组织",
+      "prescribed_target": "International Monetary Fund",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "国际货币基金组织",
+      "term_id": "term:fd-zh:d2c3d08c5295"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "罗伯特·索洛",
+      "prescribed_target": "Robert Solow",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "罗伯特·索洛",
+      "term_id": "term:fd-zh:d75c958f248d"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "曼切斯特大学",
+      "prescribed_target": "the University of Manchester",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "曼切斯特大学",
+      "term_id": "term:fd-zh:dbc5aaa34ccb"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "罗纳德·李",
+      "prescribed_target": "Ronald Lee",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "罗纳德·李",
+      "term_id": "term:fd-zh:f7a5eec277ff"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "鲁德·德穆伊",
+      "prescribed_target": "Ruud de Mooij",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "鲁德·德穆伊",
+      "term_id": "term:fd-zh:f8351e73c8ea"
+    },
+    {
+      "decision_file": "examples/ci/output_T5/fd-zh.decisions.json",
+      "decision_file_sha256": "9f9797b391c9800b06c28f61243900f1dfcd831e59a5c6d63a3f91a733e2e85e",
+      "direction": "ZH_TO_EN",
+      "document_id": "fd-zh",
+      "normalized_source_term": "大卫·曼利",
+      "prescribed_target": "David Manley",
+      "source_pdf_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d",
+      "source_term": "大卫·曼利",
+      "term_id": "term:fd-zh:fb6d3386d28e"
+    }
+  ]
+}
