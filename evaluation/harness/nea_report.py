@@ -175,7 +175,8 @@ def _term_rows(
             baseline_alignment.get("alignment_provenance", {}).get("tracking_record"),
         )
         prescribed = str(term["prescribed_target"])
-        prescribed_norm = normalize_observed(prescribed, "en-zh")
+        direction = str(occurrence["direction"])
+        prescribed_norm = normalize_observed(prescribed, direction)
         decision = decision_items.get(occurrence_id, {})
         values: dict[str, dict[str, Any]] = {}
         for arm, alignment, record, loaded in (
@@ -200,7 +201,7 @@ def _term_rows(
                 ),
                 "final_strict_compliance": int(
                     alignment.get("status") == "ALIGNED"
-                    and normalize_observed(observed, "en-zh") == prescribed_norm
+                    and normalize_observed(observed, direction) == prescribed_norm
                 ),
                 "status": alignment.get("status"),
                 "observed_target_span": observed,
@@ -852,7 +853,11 @@ def write_nea_reports(
     baseline_out = run_root / "baseline"
     baseline_final = baseline_out / "final"
     comparison_dir = run_root / "comparison"
-    baseline_runtime = read_json(run_root / "baseline_translation/run_manifest.json")
+    baseline_identity = read_json(baseline_internal / "baseline_identity.json")
+    baseline_manifest_path = Path(str(baseline_identity["baseline_manifest"]))
+    if not baseline_manifest_path.is_absolute():
+        baseline_manifest_path = repo_root(run_dir) / baseline_manifest_path
+    baseline_runtime = read_json(baseline_manifest_path)
     manifest = read_json(run_dir / "input_manifest.json")
     label = run_label(manifest)
     direction = str(

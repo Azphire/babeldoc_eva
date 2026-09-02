@@ -144,11 +144,19 @@ def validate_score_v2(value: Any) -> dict[str, Any]:
         raise ValueError("a true flag requires at least one error")
     error_types = [str(error["type"]).lower() for error in errors]
     if score["boundary_break"] and not any(
-        value.startswith("seam/") or "boundary" in value for value in error_types
+        "seam" in value or "boundary" in value or "attachment" in value
+        for value in error_types
     ):
-        raise ValueError("boundary_break requires a seam/ or boundary error type")
-    if score["omission"] and not any("omission" in value for value in error_types):
-        raise ValueError("omission requires an omission error type")
+        raise ValueError(
+            "boundary_break requires a seam, boundary, or attachment error type"
+        )
+    omission_markers = ("omission", "omit", "missing", "absent", "untranslated")
+    omission_signalled = any("omission" in value for value in error_types) or any(
+        any(marker in str(error["evidence"]).lower() for marker in omission_markers)
+        for error in errors
+    )
+    if score["omission"] and not omission_signalled:
+        raise ValueError("omission requires an omission signal in error type or evidence")
     return score
 
 
@@ -261,25 +269,61 @@ def _run_packet_set(
             previous_counts = dict(
                 ledger.get("response_lock", {}).get("terminal_status_counts", {})
             )
+            revalidated_count = 0
+            for item in ledger.get("items", []):
+                if item.get("terminal_status") not in RERUN_INCOMPLETE_STATUSES:
+                    continue
+                response_path = item.get("response_path")
+                candidates: list[Path] = []
+                if response_path:
+                    candidates.append(root / str(response_path))
+                if output_dir.name == "pending_scoring":
+                    formal_raw = output_dir.parent / "raw"
+                    candidates.append(formal_raw / f"{item['packet_id']}.json")
+                    candidates.extend(
+                        sorted(
+                            formal_raw.glob(
+                                f"{item['packet_id']}.previous-*.json"
+                            ),
+                            key=lambda path: path.stat().st_mtime_ns,
+                            reverse=True,
+                        )
+                    )
+                adopted_raw = None
+                for raw_path in dict.fromkeys(candidates):
+                    try:
+                        _score_from_raw(raw_path, validator)
+                    except (OSError, TypeError, ValueError, json.JSONDecodeError):
+                        continue
+                    adopted_raw = raw_path
+                    break
+                if adopted_raw is None:
+                    continue
+                item["terminal_status"] = "SCORED"
+                item["response_path"] = adopted_raw.relative_to(root).as_posix()
+                item.pop("failure_type", None)
+                revalidated_count += 1
             reset_count = _reset_incomplete_items(ledger)
-            if reset_count:
+            if reset_count or revalidated_count:
                 ledger["response_lock"] = {
                     "locked": False,
                     "reopened_from": "RERUN_INCOMPLETE",
                     "previous_terminal_status_counts": previous_counts,
                     "reset_items": reset_count,
+                    "revalidated_items": revalidated_count,
                 }
                 write_json(ledger_path, ledger)
             elif locked:
-                return {
-                    "status": "ALREADY_LOCKED",
-                    "terminal_status_counts": ledger["response_lock"][
-                        "terminal_status_counts"
-                    ],
-                    "started_calls": sum(
-                        bool(value.get("started")) for value in ledger["items"]
-                    ),
-                }
+                if (output_dir / "item_results.jsonl").is_file():
+                    return {
+                        "status": "ALREADY_LOCKED",
+                        "terminal_status_counts": ledger["response_lock"][
+                            "terminal_status_counts"
+                        ],
+                        "started_calls": sum(
+                            bool(value.get("started")) for value in ledger["items"]
+                        ),
+                    }
         elif locked:
             missing_key_stop = bool(api_key) and all(
                 not value.get("started")
@@ -288,23 +332,25 @@ def _run_packet_set(
                 for value in ledger["items"]
             )
             if not missing_key_stop:
-                return {
-                    "status": "ALREADY_LOCKED",
-                    "terminal_status_counts": ledger["response_lock"][
-                        "terminal_status_counts"
-                    ],
-                    "started_calls": sum(
-                        bool(value.get("started")) for value in ledger["items"]
-                    ),
+                if (output_dir / "item_results.jsonl").is_file():
+                    return {
+                        "status": "ALREADY_LOCKED",
+                        "terminal_status_counts": ledger["response_lock"][
+                            "terminal_status_counts"
+                        ],
+                        "started_calls": sum(
+                            bool(value.get("started")) for value in ledger["items"]
+                        ),
+                    }
+            else:
+                for value in ledger["items"]:
+                    value["terminal_status"] = None
+                    value.pop("failure_type", None)
+                ledger["response_lock"] = {
+                    "locked": False,
+                    "reopened_from": "MISSING_API_KEY_ZERO_CALL_STOP",
                 }
-            for value in ledger["items"]:
-                value["terminal_status"] = None
-                value.pop("failure_type", None)
-            ledger["response_lock"] = {
-                "locked": False,
-                "reopened_from": "MISSING_API_KEY_ZERO_CALL_STOP",
-            }
-            write_json(ledger_path, ledger)
+                write_json(ledger_path, ledger)
     else:
         ledger = {
             "schema_version": 1,

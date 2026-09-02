@@ -1,0 +1,824 @@
+arm,family,item_id,metric_id,status,reason
+project,metric,page:12:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+project,metric,page:12:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+project,metric,page:12:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+project,metric,page:14:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+project,metric,page:14:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+project,metric,page:14:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+project,metric,page:16:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+project,metric,page:16:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+project,metric,page:16:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+project,metric,page:19:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+project,metric,page:19:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+project,metric,page:19:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+project,metric,page:20:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+project,metric,page:20:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+project,metric,page:20:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+project,metric,page:22:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+project,metric,page:22:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+project,metric,page:22:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+project,metric,page:24:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+project,metric,page:24:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+project,metric,page:24:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+project,metric,page:31:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+project,metric,page:31:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+project,metric,page:31:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+project,metric,page:35,layout.overlap,NOT_EVALUABLE,target page has no eligible text box
+project,metric,page:35,layout.alignment,NOT_EVALUABLE,alignment requires at least two eligible boxes
+project,metric,page:35,text_layer.selectable,NOT_EVALUABLE,target page has no visible character denominator
+project,metric,page:35:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+project,metric,page:35:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+project,metric,page:35:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+project,metric,document,conservation.formula_placeholder,N_A_NO_CASE,source lock declares no formula or placeholder case
+project,metric,document,conservation.reading_order,N_A_NO_CASE,source lock declares no determinable reading-order edge
+project,metric,document,layout.primary_grid_preservation,N_A_NO_CASE,source lock declares no unique primary-grid case
+project,metric,p3#6,conservation.source_handling_coverage,NOT_EVALUABLE,unknown demo coverage final_status: 'duplicate_ordinary_outcome'
+project,metric,p3#7,conservation.source_handling_coverage,NOT_EVALUABLE,unknown demo coverage final_status: 'duplicate_ordinary_outcome'
+project,metric,p4#4,conservation.source_handling_coverage,NOT_EVALUABLE,unknown demo coverage final_status: 'empty_target'
+project,metric,p5#5,conservation.source_handling_coverage,NOT_EVALUABLE,unknown demo coverage final_status: 'empty_target'
+project,metric,term:009,ltcr.cross_page,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:009,ltcr.document,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:011,ltcr.cross_page,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:011,ltcr.document,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:012,ltcr.cross_page,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:012,ltcr.document,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:013,ltcr.cross_page,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:013,ltcr.document,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:022,ltcr.cross_page,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:022,ltcr.document,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:023,ltcr.cross_page,N_A_NO_CASE,no eligible reliable occurrence pair
+project,metric,term:025,ltcr.cross_page,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:025,ltcr.document,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:027,ltcr.cross_page,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,term:027,ltcr.document,NOT_EVALUABLE,no reliable occurrence translation mapping
+project,metric,chain-cee67ed82f1902147461cbbf88523769893ad8e6d89ac63126d1f0af21fb27c5,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-cee67ed82f1902147461cbbf88523769893ad8e6d89ac63126d1f0af21fb27c5,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-2e159ededb5742069c9e0ce54fc89b2fcd29189c1adff51207c7bba306e7f95c,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-2e159ededb5742069c9e0ce54fc89b2fcd29189c1adff51207c7bba306e7f95c,mid_unit_page_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-f43acaf2934cbf674a409e3daad952012f6e457170fe4d40697a59bd5b9aba0c,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-f43acaf2934cbf674a409e3daad952012f6e457170fe4d40697a59bd5b9aba0c,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-78e1aee64cc5e533da8b3f1c4df851c240f1e3c2d563690d9f9cbb62a7a01dc0,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-78e1aee64cc5e533da8b3f1c4df851c240f1e3c2d563690d9f9cbb62a7a01dc0,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-8a2c92045b6aa970e88ab421ed563f48ef3cd2f9ca1bddcbc66f3a040faf91b5,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-8a2c92045b6aa970e88ab421ed563f48ef3cd2f9ca1bddcbc66f3a040faf91b5,mid_unit_page_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-ee64c068dae515fd9920f2dd2e4784c65e32e1f226f7fac0b8ba574fb7a78f50,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-ee64c068dae515fd9920f2dd2e4784c65e32e1f226f7fac0b8ba574fb7a78f50,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-82e2b7d47bcc4b687d8d6624536bb0158ad216d1a5a4641437ec28315423f79b,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-82e2b7d47bcc4b687d8d6624536bb0158ad216d1a5a4641437ec28315423f79b,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-53a70103ae6a6fac928a0d9c159653737640579a548c19fb28976af47f689ada,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-53a70103ae6a6fac928a0d9c159653737640579a548c19fb28976af47f689ada,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-6e33045db1188ed9bd84afc070630ea0430bdfa577fd4db9b924d4d39850c217,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-6e33045db1188ed9bd84afc070630ea0430bdfa577fd4db9b924d4d39850c217,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-6a3aa01c02421e0cedb10c8cd7eb3cc2d332e2fe5b9148adc300a7f3379cef0d,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-6a3aa01c02421e0cedb10c8cd7eb3cc2d332e2fe5b9148adc300a7f3379cef0d,mid_unit_page_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-467f697b96286070ceba644c6db909989e63b302f42a185506916a7755713782,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-467f697b96286070ceba644c6db909989e63b302f42a185506916a7755713782,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-58a6817325a93042812a6596d935d67e1ecaab13fe2f521a2644aa9267424755,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-58a6817325a93042812a6596d935d67e1ecaab13fe2f521a2644aa9267424755,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-aefcd55a1d557cc857ccdc78adebb202a0eaaf83bca23c24f1662ee387feada9,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-aefcd55a1d557cc857ccdc78adebb202a0eaaf83bca23c24f1662ee387feada9,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,chain-aad1c6d04a08a506e686b315cfca004a19088d60a550d4ca62fbd56e996cd905,seam.capture,NOT_EVALUABLE,tracking does not uniquely map all seam members
+project,metric,chain-aad1c6d04a08a506e686b315cfca004a19088d60a550d4ca62fbd56e996cd905,mid_unit_column_break_rate,NOT_EVALUABLE,final boundary break cannot be uniquely determined
+project,metric,page:35,layout.reference_free_overlap,NOT_EVALUABLE,target page has no eligible text or visible image box
+project,metric,page:35,layout.reference_free_alignment,NOT_EVALUABLE,alignment requires at least two eligible boxes
+project,metric,document,project_trace.article_flow.placement_success,N_A_NO_CASE,no article-flow segment or placement was present
+project,metric,term:013,project_trace.terms.occurrence_prompt_delivery,N_A_NO_CASE,decision source term is absent from the source
+project,metric,term:013,project_trace.terms.raw_strict,N_A_NO_CASE,decision source term is absent from the source
+project,metric,term:013,project_trace.terms.final_strict,N_A_NO_CASE,decision source term is absent from the source
+project,metric,document,project_trace.repair.accepted_action_effectiveness,N_A_NO_CASE,no repair action was accepted
+project,metric,page:1,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:1,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:1,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:1,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:1,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:2,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:2,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:2,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:2,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:2,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:3,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:3,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:3,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:3,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:3,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:4,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:4,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:4,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:4,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:4,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:5,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:5,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:5,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:5,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:5,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:6,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:6,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:6,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:6,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:6,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:7,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:7,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:7,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:7,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:7,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:8,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:8,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:8,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:8,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:8,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:9,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:9,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:9,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:9,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:9,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:10,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:10,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:10,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:10,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:10,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:11,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:11,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:11,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:11,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:11,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:12,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:12,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:12,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:12,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:12,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:13,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:13,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:13,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:13,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:13,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:14,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:14,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:14,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:14,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:14,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:15,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:15,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:15,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:15,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:15,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:16,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:16,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:16,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:16,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:16,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:17,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:17,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:17,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:17,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:17,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:18,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:18,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:18,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:18,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:18,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:19,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:19,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:19,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:19,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:19,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:20,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:20,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:20,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:20,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:20,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:21,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:21,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:21,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:21,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:21,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:22,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:22,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:22,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:22,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:22,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:23,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:23,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:23,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:23,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:23,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:24,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:24,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:24,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:24,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:24,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:25,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:25,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:25,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:25,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:25,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:26,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:26,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:26,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:26,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:26,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:27,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:27,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:27,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:27,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:27,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:28,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:28,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:28,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:28,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:28,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:29,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:29,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:29,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:29,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:29,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:30,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:30,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:30,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:30,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:30,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:31,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:31,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:31,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:31,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:31,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:32,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:32,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:32,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:32,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:32,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:33,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:33,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:33,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:33,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:33,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:34,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:34,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:34,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:34,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:34,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:35,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:35,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:35,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:35,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:35,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:36,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:36,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:36,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:36,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page:36,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p1#1,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p1#2,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p1#3,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p10#1,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p10#2,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p10#3,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p10#4,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p10#5,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p10#6,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p10#7,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p10#8,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p10#9,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p11#1,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p11#10,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p11#11,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p11#2,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p11#9,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p12#1,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p12#11,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p12#3,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p12#6,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p12#8,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p12#9,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p14#1,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p14#13,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p14#2,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p14#4,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p14#9,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p15#2,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p16#1,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p16#3,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p17#4,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p17#5,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p2#6,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p2#7,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p2#8,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p20#1,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p20#13,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p20#3,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p20#8,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p20#9,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p21#1,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p21#3,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p21#4,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p22#1,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p22#3,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p22#8,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p22#9,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p24#1,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p24#13,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p24#4,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p24#8,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p24#9,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p25#1,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p25#3,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p25#4,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p26#1,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p26#10,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p26#16,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p26#17,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p26#2,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p26#9,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p27#15,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p27#16,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p28#1,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p28#4,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p28#5,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p28#9,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p29#9,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p3#3,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p3#6,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p3#7,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p30#3,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p30#5,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p30#6,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p30#9,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p31#1,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p31#3,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p32#3,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p32#4,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p32#8,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p32#9,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p34#9,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p4#11,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p6#12,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p6#16,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p6#18,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p6#20,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p7#21,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p7#26,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p7#28,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p7#29,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p8#3,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p8#4,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p9#13,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p9#5,agent_proxy.element_role.accuracy,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:1,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:2,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:3,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:4,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:5,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:6,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:7,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:8,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:9,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:10,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:11,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:12,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:13,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:14,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:15,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:16,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:17,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:18,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:19,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:20,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:21,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:22,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:23,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:24,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:25,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:26,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:27,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:28,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:29,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:30,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:31,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:32,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:33,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:34,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:35,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,page-kind:36,agent_proxy.page_kind.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p10#1,agent_proxy.typography_visual.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p12#1,agent_proxy.typography_visual.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p14#1,agent_proxy.typography_visual.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p16#1,agent_proxy.typography_visual.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p20#1,agent_proxy.typography_visual.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p22#1,agent_proxy.typography_visual.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p24#1,agent_proxy.typography_visual.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p26#1,agent_proxy.typography_visual.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p28#9,agent_proxy.typography_visual.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p32#9,agent_proxy.typography_visual.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,toc-page,agent_proxy.typography_visual.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p3#3,agent_proxy.drop_cap.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p10#3,agent_proxy.drop_cap.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p12#3,agent_proxy.drop_cap.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p14#4,agent_proxy.drop_cap.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p16#3,agent_proxy.drop_cap.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p20#3,agent_proxy.drop_cap.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p22#3,agent_proxy.drop_cap.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,p24#4,agent_proxy.drop_cap.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,chain_conservation:p3:p3#6+p3#7:aoyBz,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,chain_conservation:p6:p6#12+p6#18:re3eZ,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,chain_conservation:p6:p6#16+p6#20:jZEL8,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,chain_conservation:p7:p7#21+p7#26:KVLC1,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,chain_conservation:p30:p30#5+p30#6:KHYd7,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,chain_conservation:p30:p30#9+p31#1:tWFeD,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p2:低浓铀+->LEU+:p2:term_adoption:低浓铀+->LEU+:p2,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p4:国际原子能机构->International Atomic Energy Agency:p4:term_adoption:国际原子能机构->International Atomic Energy Agency:p4,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p5:原子能机构->IAEA:p5:term_adoption:原子能机构->IAEA:p5,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p5:国际原子能机构通报->IAEA Bulletin:p5:term_adoption:国际原子能机构通报->IAEA Bulletin:p5,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p6:低浓铀->low enriched uranium (LEU):p6:term_adoption:低浓铀->low enriched uranium (LEU):p6,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p6:后处理->reprocessing:p6:term_adoption:后处理->reprocessing:p6,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p6:混合氧化物->mixed oxide (MOX):p6:term_adoption:混合氧化物->mixed oxide (MOX):p6,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p6:耐事故 / 先 进技术燃料->accident tolerant/advanced technology fuels (ATFs):p6:term_adoption:耐事故 / 先 进技术燃料->accident tolerant/advanced technology fuels (ATFs):p6,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p6:高丰度低浓铀->high assay low enriched uranium (HALEU):p6:term_adoption:高丰度低浓铀->high assay low enriched uranium (HALEU):p6,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p8:国际原子能机构->International Atomic Energy Agency:p8:term_adoption:国际原子能机构->International Atomic Energy Agency:p8,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p9:低浓铀->low enriched uranium (LEU):p9:term_adoption:低浓铀->low enriched uranium (LEU):p9,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p10:高浓铀->high enriched uranium (HEU):p10:term_adoption:高浓铀->high enriched uranium (HEU):p10,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p11:国际原子能机构->International Atomic Energy Agency:p11:term_adoption:国际原子能机构->International Atomic Energy Agency:p11,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p11:小型模块堆->small modular reactor (SMR):p11:term_adoption:小型模块堆->small modular reactor (SMR):p11,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p11:高浓铀->high enriched uranium (HEU):p11:term_adoption:高浓铀->high enriched uranium (HEU):p11,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p12:低浓铀+->LEU+:p12:term_adoption:低浓铀+->LEU+:p12,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p12:国际原子能机构->International Atomic Energy Agency:p12:term_adoption:国际原子能机构->International Atomic Energy Agency:p12,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p13:国际原子能机构->International Atomic Energy Agency:p13:term_adoption:国际原子能机构->International Atomic Energy Agency:p13,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p13:高丰度低浓铀->high assay low enriched uranium (HALEU):p13:term_adoption:高丰度低浓铀->high assay low enriched uranium (HALEU):p13,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p14:国际原子能机构->International Atomic Energy Agency:p14:term_adoption:国际原子能机构->International Atomic Energy Agency:p14,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p15:国际原子能机构->International Atomic Energy Agency:p15:term_adoption:国际原子能机构->International Atomic Energy Agency:p15,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p16:国际原子能机构->International Atomic Energy Agency:p16:term_adoption:国际原子能机构->International Atomic Energy Agency:p16,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p17:国际原子能机构->International Atomic Energy Agency:p17:term_adoption:国际原子能机构->International Atomic Energy Agency:p17,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p18:国际原子能机构->International Atomic Energy Agency:p18:term_adoption:国际原子能机构->International Atomic Energy Agency:p18,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p20:国际原子能机构->International Atomic Energy Agency:p20:term_adoption:国际原子能机构->International Atomic Energy Agency:p20,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p20:地质处置设施->geological disposal facility:p20:term_adoption:地质处置设施->geological disposal facility:p20,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p22:可合理达到的尽量低水平->as low as reasonably achievable (ALARA):p22:term_adoption:可合理达到的尽量低水平->as low as reasonably achievable (ALARA):p22,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p23:国际原子能机构->International Atomic Energy Agency:p23:term_adoption:国际原子能机构->International Atomic Energy Agency:p23,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p25:国际原子能机构->International Atomic Energy Agency:p25:term_adoption:国际原子能机构->International Atomic Energy Agency:p25,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p29:国际原子能机构->International Atomic Energy Agency:p29:term_adoption:国际原子能机构->International Atomic Energy Agency:p29,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p30:国际原子能机构->International Atomic Energy Agency:p30:term_adoption:国际原子能机构->International Atomic Energy Agency:p30,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p31:国际原子能机构->International Atomic Energy Agency:p31:term_adoption:国际原子能机构->International Atomic Energy Agency:p31,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p33:国际原子能机构->International Atomic Energy Agency:p33:term_adoption:国际原子能机构->International Atomic Energy Agency:p33,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p34:低浓铀->low enriched uranium (LEU):p34:term_adoption:低浓铀->low enriched uranium (LEU):p34,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,instruction_compliance:p34:高丰度低浓铀->high assay low enriched uranium (HALEU):p34:term_adoption:高丰度低浓铀->high assay low enriched uranium (HALEU):p34,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,out_of_page:p2:p2#20,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,out_of_page:p4:p4#5,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,out_of_page:p4:p4#6,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,out_of_page:p4:p4#7,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,out_of_page:p4:p4#8,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,out_of_page:p5:p5#0,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,out_of_page:p5:p5#1,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,out_of_page:p5:p5#2,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,out_of_page:p5:p5#3,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,out_of_page:p5:p5#5,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,out_of_page:p11:p11#13,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,out_of_page:p11:p11#14,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,untranslated_residue:p2:p2#0,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,untranslated_residue:p6:p6#3,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,untranslated_residue:p7:p7#13,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,untranslated_residue:p7:p7#28,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,untranslated_residue:p7:p7#29,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,untranslated_residue:p13:p13#6,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,untranslated_residue:p19:p19#10,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,untranslated_residue:p19:p19#11,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,untranslated_residue:p19:p19#12,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,untranslated_residue:p19:p19#13,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,untranslated_residue:p19:p19#14,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,untranslated_residue:p19:p19#15,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,untranslated_residue:p19:p19#7,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,untranslated_residue:p19:p19#8,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,untranslated_residue:p19:p19#9,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,untranslated_residue:p28:p28#10,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,untranslated_residue:p30:p30#11,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,fragment_cluster:p18:p18#8+p18#9+p18#10+p18#11+p18#12+p18#13,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,text_figure_overlap:p19:p19#14,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,text_figure_overlap:p19:p19#15,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,text_figure_overlap:p19:p19#31,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,text_figure_overlap:p34:p34#9,agent_proxy.repair_residual.visible_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:001,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:002,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:005,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:006,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:007,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:008,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:009,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:010,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:011,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:012,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:014,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:015,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:016,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:019,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:021,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:022,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:023,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:024,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:025,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:026,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+project,metric,term:027,agent_proxy.final_variant.compliance,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:12:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:12:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:12:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:14:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:14:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:14:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:16:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:16:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:16:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:19:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:19:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:19:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:20:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:20:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:20:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:22:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:22:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:22:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:24:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:24:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:24:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:31:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:31:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:31:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:35,layout.overlap,NOT_EVALUABLE,target page has no eligible text box
+baseline,metric,page:35,layout.alignment,NOT_EVALUABLE,alignment requires at least two eligible boxes
+baseline,metric,page:35,text_layer.selectable,NOT_EVALUABLE,target page has no visible character denominator
+baseline,metric,page:35:images,layout.fixed_image_iou,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:35:images,layout.fixed_asset_position,N_A_NO_CASE,source page has no fixed image
+baseline,metric,page:35:images,conservation.fixed_asset_presence,N_A_NO_CASE,source page has no fixed image
+baseline,metric,tracking,conservation.source_to_translation,N_A_UNSUPPORTED,upstream tracking sidecar is absent
+baseline,metric,document,conservation.formula_placeholder,N_A_NO_CASE,source lock declares no formula or placeholder case
+baseline,metric,document,conservation.reading_order,N_A_NO_CASE,source lock declares no determinable reading-order edge
+baseline,metric,document,layout.primary_grid_preservation,N_A_NO_CASE,source lock declares no unique primary-grid case
+baseline,metric,document,glossary.loader_delivery,N_A_NO_CASE,source lock declares no human glossary term
+baseline,metric,document,glossary.prompt_delivery,N_A_NO_CASE,source lock declares no human glossary term
+baseline,metric,document,glossary.raw_strict_compliance,N_A_NO_CASE,source lock declares no human glossary term
+baseline,metric,document,glossary.final_pdf_strict_compliance,N_A_NO_CASE,source lock declares no human glossary term
+baseline,metric,document,ltcr.cross_page,N_A_NO_CASE,source lock declares no human glossary term
+baseline,metric,document,ltcr.document,N_A_NO_CASE,source lock declares no human glossary term
+baseline,metric,document,project_trace.article_ir.coverage,N_A_UNSUPPORTED,baseline has no same-contract project sidecar operand
+baseline,metric,document,project_trace.chain.completeness,N_A_UNSUPPORTED,baseline has no same-contract project sidecar operand
+baseline,metric,document,project_trace.classification.element_coverage,N_A_UNSUPPORTED,baseline has no same-contract project sidecar operand
+baseline,metric,document,project_trace.drop_cap.compliance,N_A_UNSUPPORTED,baseline has no same-contract project sidecar operand
+baseline,metric,document,project_trace.repair.issue_reduction,N_A_UNSUPPORTED,baseline has no same-contract project sidecar operand
+baseline,metric,document,project_trace.terms.decision_delivery,N_A_UNSUPPORTED,baseline has no same-contract project sidecar operand
+baseline,metric,document,project_trace.typography.compliance,N_A_UNSUPPORTED,baseline has no same-contract project sidecar operand
+baseline,metric,page:35,layout.reference_free_overlap,NOT_EVALUABLE,target page has no eligible text or visible image box
+baseline,metric,page:35,layout.reference_free_alignment,NOT_EVALUABLE,alignment requires at least two eligible boxes
+baseline,metric,page:1,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:1,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:1,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:1,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:1,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:2,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:2,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:2,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:2,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:2,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:3,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:3,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:3,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:3,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:3,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:4,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:4,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:4,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:4,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:4,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:5,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:5,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:5,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:5,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:5,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:6,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:6,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:6,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:6,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:6,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:7,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:7,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:7,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:7,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:7,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:8,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:8,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:8,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:8,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:8,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:9,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:9,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:9,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:9,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:9,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:10,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:10,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:10,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:10,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:10,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:11,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:11,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:11,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:11,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:11,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:12,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:12,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:12,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:12,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:12,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:13,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:13,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:13,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:13,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:13,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:14,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:14,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:14,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:14,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:14,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:15,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:15,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:15,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:15,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:15,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:16,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:16,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:16,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:16,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:16,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:17,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:17,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:17,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:17,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:17,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:18,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:18,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:18,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:18,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:18,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:19,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:19,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:19,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:19,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:19,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:20,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:20,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:20,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:20,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:20,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:21,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:21,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:21,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:21,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:21,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:22,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:22,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:22,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:22,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:22,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:23,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:23,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:23,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:23,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:23,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:24,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:24,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:24,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:24,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:24,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:25,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:25,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:25,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:25,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:25,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:26,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:26,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:26,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:26,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:26,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:27,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:27,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:27,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:27,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:27,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:28,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:28,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:28,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:28,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:28,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:29,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:29,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:29,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:29,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:29,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:30,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:30,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:30,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:30,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:30,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:31,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:31,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:31,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:31,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:31,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:32,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:32,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:32,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:32,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:32,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:33,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:33,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:33,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:33,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:33,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:34,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:34,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:34,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:34,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:34,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:35,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:35,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:35,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:35,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:35,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:36,agent_proxy.page_visual.layout_quality,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:36,agent_proxy.page_visual.abnormal_whitespace_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:36,agent_proxy.page_visual.fragments_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:36,agent_proxy.page_visual.overflow_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,metric,page:36,agent_proxy.page_visual.overlap_rate,N_A_EXCLUDED_BY_PLAN,visual review excluded by rebaseline plan
+baseline,mqm_mapping,chain-8a2c92045b6aa970e88ab421ed563f48ef3cd2f9ca1bddcbc66f3a040faf91b5:member_1,mqm.same_seam,FAILED,no source match on mapped baseline page
+project,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:e6ed5c4a9fd6:occurrence:0001,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0002,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:0821e6376e8d:occurrence:0002,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:60f68a557b7a:occurrence:0001,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:41a1a360d552:occurrence:0003,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:41a1a360d552:occurrence:0004,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:b6e8c8cdf96a:occurrence:0001,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:e2c3f5407fc7:occurrence:0002,term.final_strict_compliance,OMITTED,OMITTED
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:ccabcaae36ce:occurrence:0003,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:694020edcd89:occurrence:0006,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:694020edcd89:occurrence:0010,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0006,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0007,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0008,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0009,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0010,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0011,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:b6e8c8cdf96a:occurrence:0004,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+project,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0012,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0012,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0014,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:b6e8c8cdf96a:occurrence:0006,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0015,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2321889143fb:occurrence:0008,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2321889143fb:occurrence:0009,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:41a1a360d552:occurrence:0011,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:694020edcd89:occurrence:0018,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+project,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:41a1a360d552:occurrence:0022,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:41a1a360d552:occurrence:0024,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:41a1a360d552:occurrence:0025,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:ccabcaae36ce:occurrence:0004,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0020,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0021,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:b6e8c8cdf96a:occurrence:0010,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0022,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0023,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:b6e8c8cdf96a:occurrence:0011,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0024,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0025,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:694020edcd89:occurrence:0024,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:7d46c0c745e2:occurrence:0003,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0033,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:7d46c0c745e2:occurrence:0004,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0034,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:694020edcd89:occurrence:0026,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:a0bc5e0d37a2:occurrence:0004,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0036,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:0821e6376e8d:occurrence:0007,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:e2c3f5407fc7:occurrence:0019,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:60f68a557b7a:occurrence:0008,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:60f68a557b7a:occurrence:0009,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:e2c3f5407fc7:occurrence:0020,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:e2c3f5407fc7:occurrence:0021,term.final_strict_compliance,OMITTED,OMITTED
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:a15684dd2fb5:occurrence:0009,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0038,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:b6e8c8cdf96a:occurrence:0017,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:a15684dd2fb5:occurrence:0013,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:a15684dd2fb5:occurrence:0014,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:e2c3f5407fc7:occurrence:0030,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:0cb397e13cd9:occurrence:0002,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:e2c3f5407fc7:occurrence:0036,term.final_strict_compliance,OMITTED,OMITTED
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:e2c3f5407fc7:occurrence:0037,term.final_strict_compliance,OMITTED,OMITTED
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:e2c3f5407fc7:occurrence:0038,term.final_strict_compliance,OMITTED,OMITTED
+project,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2b3d0c94b503:occurrence:0002,term.final_strict_compliance,OMITTED,OMITTED
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2b3d0c94b503:occurrence:0002,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:694020edcd89:occurrence:0041,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:029d0bddc600:occurrence:0003,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:694020edcd89:occurrence:0043,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:e2c3f5407fc7:occurrence:0044,term.final_strict_compliance,OMITTED,OMITTED
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0039,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:b6e8c8cdf96a:occurrence:0018,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0040,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:b6e8c8cdf96a:occurrence:0019,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:524303ee7a4b:occurrence:0007,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:2a9f53ff1168:occurrence:0041,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:e2c3f5407fc7:occurrence:0054,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:029d0bddc600:occurrence:0004,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+project,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:70a85a294075:occurrence:0034,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE
+baseline,term_alignment,term:nuclear-fuel-cycle-bulletin-zh:9077e1cf42d5:occurrence:0038,term.final_strict_compliance,NOT_SCORABLE,NOT_SCORABLE

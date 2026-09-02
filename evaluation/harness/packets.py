@@ -10,7 +10,9 @@ from typing import Any
 
 from evaluation.e01.p07 import RUBRICS as E01_RUBRICS
 
+from . import atomic_result
 from . import write_json
+from . import write_jsonl
 from .manifest import repo_root
 from .manifest import run_label
 from .manifest import sha256_file
@@ -143,6 +145,8 @@ def build_packets(
     manifest: dict[str, Any],
     trace_outputs: dict[str, list[dict[str, Any]]],
     run_dir: Path,
+    *,
+    exclude_vlm: bool = False,
 ) -> dict[str, Any]:
     root = repo_root(run_dir)
     run_id = str(manifest["run_id"])
@@ -233,6 +237,7 @@ def build_packets(
         packet: dict[str, Any],
         png_paths: list[str] | None = None,
         automated: bool = False,
+        proxy_review: bool = True,
     ) -> str:
         packet_id = _packet_id(
             family,
@@ -247,21 +252,23 @@ def build_packets(
             "family": family,
             **packet,
         }
-        family_dir = proxy_root / family
-        family_dir.mkdir(parents=True, exist_ok=True)
-        write_json(family_dir / f"{packet_id}.json", payload)
+        if proxy_review:
+            family_dir = proxy_root / family
+            family_dir.mkdir(parents=True, exist_ok=True)
+            write_json(family_dir / f"{packet_id}.json", payload)
         if automated:
             write_json(automatic_root / f"{packet_id}.json", payload)
-        paths = png_paths or []
-        tasks.append(
-            {
-                "packet_id": packet_id,
-                "family": family,
-                "packet": payload,
-                "png_paths": paths,
-                "reviewers_required": ["A", "B"],
-            }
-        )
+        if proxy_review:
+            paths = png_paths or []
+            tasks.append(
+                {
+                    "packet_id": packet_id,
+                    "family": family,
+                    "packet": payload,
+                    "png_paths": paths,
+                    "reviewers_required": ["A", "B"],
+                }
+            )
         blind[packet_id] = {
             "document_id": document_id,
             "item_id": item_id,
@@ -296,7 +303,168 @@ def build_packets(
                     "target_members": target_members,
                 },
                 automated=True,
+                proxy_review=not exclude_vlm,
             )
+
+    if exclude_vlm:
+        excluded: list[dict[str, Any]] = []
+
+        def exclude(
+            metric_id: str, document_id: str, item_id: str, family: str
+        ) -> None:
+            excluded.append(
+                atomic_result(
+                    metric_id,
+                    str(manifest["arm_id"]),
+                    document_id,
+                    item_id,
+                    "N_A_EXCLUDED_BY_PLAN",
+                    reason="visual review excluded by rebaseline plan",
+                    evidence={"family": family, "exclude_vlm": True},
+                )
+            )
+
+        page_metrics = (
+            "agent_proxy.page_visual.layout_quality",
+            "agent_proxy.page_visual.abnormal_whitespace_rate",
+            "agent_proxy.page_visual.fragments_rate",
+            "agent_proxy.page_visual.overflow_rate",
+            "agent_proxy.page_visual.overlap_rate",
+        )
+        for document_id, document in documents.items():
+            for page_number in range(1, int(document["target_pages"]) + 1):
+                for metric_id in page_metrics:
+                    exclude(metric_id, document_id, f"page:{page_number}", "page_visual")
+
+        for value in trace_outputs["classification_metrics.json"]:
+            document_id = str(value["document_id"])
+            for item in value.get("review_set", []):
+                exclude(
+                    "agent_proxy.element_role.accuracy",
+                    document_id,
+                    str(item["source_ref"]),
+                    "element_role",
+                )
+        for value in trace_outputs["typography_metrics.json"]:
+            document_id = str(value["document_id"])
+            for decision in value.get("page_kind_decisions", []):
+                page_number = int(decision["page"])
+                exclude(
+                    "agent_proxy.page_kind.compliance",
+                    document_id,
+                    f"page-kind:{page_number}",
+                    "page_kind",
+                )
+            visual_cases = [
+                (str(item["source_ref"]), int(item["page"]))
+                for item in value.get("titles", [])
+                if item.get("page")
+            ]
+            if value.get("toc_elements"):
+                visual_cases.append(("toc-page", 1))
+            for item_id, _page_number in sorted(set(visual_cases)):
+                exclude(
+                    "agent_proxy.typography_visual.compliance",
+                    document_id,
+                    item_id,
+                    "typography_visual",
+                )
+        for value in trace_outputs["drop_cap_metrics.json"]:
+            document_id = str(value["document_id"])
+            for item in value.get("items", []):
+                exclude(
+                    "agent_proxy.drop_cap.compliance",
+                    document_id,
+                    str(item["source_ref"]),
+                    "drop_cap",
+                )
+        for value in trace_outputs["repair_metrics.json"]:
+            document_id = str(value["document_id"])
+            for issue in value.get("review_set", []):
+                exclude(
+                    "agent_proxy.repair_residual.visible_rate",
+                    document_id,
+                    str(issue.get("id")),
+                    "repair_residual",
+                )
+        for value in trace_outputs["decision_compliance.json"]:
+            document_id = str(value["document_id"])
+            for row in value.get("rows", []):
+                if row.get("variant_review_required"):
+                    exclude(
+                        "agent_proxy.final_variant.compliance",
+                        document_id,
+                        str(row["term_id"]),
+                        "final_variant",
+                    )
+
+        proxy_dir = run_dir / "agent_proxy"
+        write_json(
+            proxy_dir / "dispatch.json",
+            {
+                "schema_version": 1,
+                "review_type": "AGENT_PROXY",
+                "excluded_by_plan": True,
+                "items": [],
+            },
+        )
+        write_json(
+            proxy_dir / "tasks.json",
+            {
+                "schema_version": 1,
+                "review_type": "AGENT_PROXY",
+                "excluded_by_plan": True,
+                "family_counts": {},
+                "task_count": 0,
+                "tasks": [],
+            },
+        )
+        write_json(
+            proxy_dir / "blind_map.json", {"schema_version": 1, "items": blind}
+        )
+        write_jsonl(proxy_dir / "adjudicated.jsonl", [])
+        write_json(
+            proxy_dir / "agreement.json",
+            {
+                "schema_version": 1,
+                "review_type": "AGENT_PROXY",
+                "excluded_by_plan": True,
+                "task_count": 0,
+                "families": {},
+                "element_role": {
+                    "items": 0,
+                    "macro_f1": None,
+                    "per_role": {},
+                    "coverage": None,
+                },
+                "review_failed": 0,
+            },
+        )
+        write_json(
+            proxy_dir / "metric_rows.json",
+            {
+                "schema_version": 1,
+                "review_type": "AGENT_PROXY",
+                "excluded_by_plan": True,
+                "atomic_results": excluded,
+                "element_role": {
+                    "items": 0,
+                    "macro_f1": None,
+                    "per_role": {},
+                    "coverage": None,
+                },
+            },
+        )
+        write_json(
+            proxy_dir / "rendered_assets.json",
+            {"schema_version": 1, "excluded_by_plan": True, "assets": []},
+        )
+        return {
+            "task_count": 0,
+            "family_counts": {},
+            "automated_packets": len(list(automatic_root.glob("*.json"))),
+            "excluded_vlm_rows": len(excluded),
+        }
 
     for document_id, document in documents.items():
         for page_number in range(1, int(document["target_pages"]) + 1):

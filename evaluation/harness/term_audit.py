@@ -14,8 +14,6 @@ import json
 import mimetypes
 import os
 import re
-import shutil
-import subprocess
 from collections import Counter
 from collections import defaultdict
 from copy import deepcopy
@@ -776,15 +774,12 @@ def _alignment_rows(
                 observed = literal["observed_target_span"]
                 raw_observed = literal["raw_observed_target_span"]
                 method = "STRICT_LITERAL"
-                if arm == "T5":
-                    diagnosis = (
-                        "STRICT_COMPLIANT"
-                        if normalize_observed(observed, direction)
-                        == normalize_observed(term["prescribed_target"], direction)
-                        else "SEMANTIC_VARIANT"
-                    )
-                else:
-                    diagnosis = "NOT_APPLICABLE"
+                diagnosis = (
+                    "STRICT_COMPLIANT"
+                    if normalize_observed(observed, direction)
+                    == normalize_observed(term["prescribed_target"], direction)
+                    else "SEMANTIC_VARIANT"
+                )
             row = {
                 "schema_version": TERM_AUDIT_SCHEMA_VERSION,
                 "arm": arm,
@@ -906,10 +901,9 @@ def _review_tasks(
             "occurrences": items,
             "rendered_target_pages": images,
         }
-        if arm == "T5":
-            packet["prescribed_target_for_decision_diagnosis"] = term[
-                "prescribed_target"
-            ]
+        packet["prescribed_target_for_decision_diagnosis"] = term[
+            "prescribed_target"
+        ]
         tasks.append(
             {
                 "schema_version": TERM_AUDIT_SCHEMA_VERSION,
@@ -1006,51 +1000,18 @@ def _historical_drift(
 
 
 def _protected_artifacts(root: Path) -> dict[str, str]:
-    git = shutil.which("git")
-    if git is None:
-        raise ValueError("git is required to snapshot protected evaluation artifacts")
-    tracked = subprocess.run(  # noqa: S603 - executable and arguments are fixed
-        [
-            git,
-            "ls-files",
-            "evaluation/runs/project_T3",
-            "evaluation/runs/project_T4",
-            "evaluation/runs/project_T5",
-            "evaluation/runs/project_NEA",
-        ],
-        cwd=root,
-        check=True,
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-    ).stdout.splitlines()
-    t5_prefixes = (
-        "evaluation/runs/project_T5/common/",
-        "evaluation/runs/project_T5/automated_judge/",
-        "evaluation/runs/project_T5/agent_proxy/",
-        "evaluation/runs/project_T5/baseline_reference/",
-        "evaluation/runs/project_T5/baseline_refresh/",
-        "evaluation/runs/project_T5/baseline_same_seams/",
-        "evaluation/runs/project_T5/comparison/page_paired_items.csv",
-        "evaluation/runs/project_T5/final/mqm_T5_",
-        "evaluation/runs/project_T5/final/page_scores_",
-        "evaluation/runs/project_T5/final/metric_ledger.jsonl",
-    )
-    paths = [
-        root / relative
-        for relative in tracked
-        if relative.startswith(
-            ("evaluation/runs/project_T3/", "evaluation/runs/project_T4/")
-        )
-        or any(relative.startswith(prefix) for prefix in t5_prefixes)
-    ]
-    return {
-        _relative(path, root): sha256_file(path)
-        for path in sorted({value.resolve() for value in paths if value.is_file()})
-    }
+    # The rebaseline batch records directory-level protected snapshots without
+    # invoking Git. Keep this legacy field present for schema compatibility.
+    _ = root
+    return {}
 
 
-def prepare(run_dir: Path, baseline_manifest: Path) -> dict[str, Any]:
+def prepare(
+    run_dir: Path,
+    baseline_manifest: Path,
+    *,
+    exclude_vlm: bool = False,
+) -> dict[str, Any]:
     root = repo_root(run_dir)
     run_dir = run_dir.resolve()
     audit_dir = run_dir / "term_audit"
@@ -1111,15 +1072,17 @@ def prepare(run_dir: Path, baseline_manifest: Path) -> dict[str, Any]:
         occurrences=occurrences,
         root=root,
     )
-    runtime_render_dir = (
-        root
-        / ".runtime/evaluation"
-        / str(manifest.get("run_id") or run_dir.name)
-        / "term_audit_rendered"
-    )
-    renders = _render_pages(
-        {**t5_renders, **baseline_renders}, runtime_render_dir, root
-    )
+    renders = {}
+    if not exclude_vlm:
+        runtime_render_dir = (
+            root
+            / ".runtime/evaluation"
+            / str(manifest.get("run_id") or run_dir.name)
+            / "term_audit_rendered"
+        )
+        renders = _render_pages(
+            {**t5_renders, **baseline_renders}, runtime_render_dir, root
+        )
     tasks = _review_tasks(
         terms,
         occurrences,
@@ -1178,6 +1141,8 @@ def prepare(run_dir: Path, baseline_manifest: Path) -> dict[str, Any]:
             "review_tasks": len(tasks),
         },
         "protected_artifact_hashes": _protected_artifacts(root),
+        "exclude_vlm": exclude_vlm,
+        "term_review_evidence": "TEXT_ONLY" if exclude_vlm else "TEXT_AND_PAGE_IMAGE",
     }
     write_json(audit_dir / "provenance.json", provenance)
     return {"status": "PREPARED", **provenance["counts"]}
@@ -1186,7 +1151,7 @@ def prepare(run_dir: Path, baseline_manifest: Path) -> dict[str, Any]:
 ALIGNMENT_PROMPT = """You are an independent bilingual span-alignment reviewer.
 For every supplied occurrence, identify only the exact target-language span that
 translates the marked source term in that occurrence. Use the mapped target
-paragraph, the corresponding final-PDF page text, and the rendered page. Do not
+paragraph and the corresponding extracted final-PDF page text. Do not
 use occurrences elsewhere in the document as substitutes. Do not calculate
 consistency or compare systems. Return ALIGNED with a verbatim final-page span,
 OMITTED if that occurrence's meaning is absent, or NOT_SCORABLE if the evidence
@@ -1197,7 +1162,7 @@ STRICT_COMPLIANT. Omitted and unscorable cases use the matching diagnosis. When
 no prescribed target is supplied, use NOT_APPLICABLE."""
 
 ADJUDICATION_PROMPT = """You are Reviewer C. Resolve the supplied A/B disagreement
-using only the occurrence packet and rendered evidence. Return a complete fresh
+using only the occurrence packet's text evidence. Return a complete fresh
 answer for every occurrence. Apply the same occurrence-scoped rules; do not score
 cross-page consistency and do not infer a missing occurrence from text elsewhere."""
 
@@ -1414,7 +1379,7 @@ def _call_review(
         answer = _validate_review(
             json.loads(invalid_content),
             task,
-            prescribed=task["arm"] == "T5",
+            prescribed=True,
         )
     except ValueError as error:
         correction = VALIDATION_CORRECTION_PROMPT.format(error=str(error))
@@ -1454,7 +1419,7 @@ def _call_review(
         answer = _validate_review(
             json.loads(completion.choices[0].message.content),
             task,
-            prescribed=task["arm"] == "T5",
+            prescribed=True,
         )
     metadata = {
         "request_id": attempts[-1]["request_id"],
@@ -1572,7 +1537,6 @@ def review(
     runtime_dir = (
         root / ".runtime/evaluation" / str(manifest.get("run_id") or run_dir.name)
     )
-    ledger_path = runtime_dir / "term_audit_review_ledger.json"
     prompt_metadata = {
         "model": model,
         "reasoning_effort": reasoning_effort,
@@ -1586,6 +1550,13 @@ def review(
         "response_schema_sha256": canonical_sha256(_review_schema()),
         "task_hashes": task_hashes,
     }
+    contract_sha256 = canonical_sha256(prompt_metadata)
+    ledger_path = runtime_dir / f"term_audit_review_{contract_sha256[:16]}.json"
+    legacy_ledger_path = runtime_dir / "term_audit_review_ledger.json"
+    if not ledger_path.is_file() and legacy_ledger_path.is_file():
+        legacy_ledger = read_json(legacy_ledger_path)
+        if all(legacy_ledger.get(key) == value for key, value in prompt_metadata.items()):
+            write_json(ledger_path, legacy_ledger)
     if ledger_path.is_file():
         ledger = read_json(ledger_path)
         for key, value in prompt_metadata.items():

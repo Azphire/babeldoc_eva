@@ -849,6 +849,7 @@ def finalize(run_dir: Path) -> dict[str, Any]:
                 "N_A_UNSUPPORTED": counts.get("N_A_UNSUPPORTED", 0),
                 "N_A_NO_CASE": counts.get("N_A_NO_CASE", 0),
                 "N_A_NO_CHAIN": counts.get("N_A_NO_CHAIN", 0),
+                "N_A_EXCLUDED_BY_PLAN": counts.get("N_A_EXCLUDED_BY_PLAN", 0),
                 "NOT_EVALUABLE": counts.get("NOT_EVALUABLE", 0),
                 "RUNTIME_FAILED": counts.get("RUNTIME_FAILED", 0),
             }

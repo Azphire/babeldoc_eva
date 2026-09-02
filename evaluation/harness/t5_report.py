@@ -107,6 +107,27 @@ def _review_index(arm_dir: Path) -> dict[tuple[str, int], dict[str, Any]]:
             "review_resolution": row.get("resolution"),
             "review_rationale": " | ".join(rationales),
         }
+    metric_rows_path = arm_dir / "agent_proxy/metric_rows.json"
+    if metric_rows_path.is_file():
+        for value in read_json(metric_rows_path).get("atomic_results", []):
+            if (
+                value.get("metric_id")
+                != "agent_proxy.page_visual.layout_quality"
+                or value.get("status") != "N_A_EXCLUDED_BY_PLAN"
+            ):
+                continue
+            item_id = str(value.get("item_id", ""))
+            if not item_id.startswith("page:"):
+                continue
+            result[(str(value["document_id"]), int(item_id.split(":", 1)[1]))] = {
+                "layout_quality": None,
+                "page_visual_status": "EXCLUDED_BY_PLAN",
+                "defects": {},
+                "review_packet_id": None,
+                "reviewers": None,
+                "review_resolution": "excluded_by_plan",
+                "review_rationale": value.get("reason"),
+            }
     return result
 
 

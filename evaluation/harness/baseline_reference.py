@@ -54,7 +54,12 @@ def _empty_trace() -> dict[str, list[dict[str, Any]]]:
     }
 
 
-def prepare(run_dir: Path, baseline_manifest_path: Path) -> dict[str, Any]:
+def prepare(
+    run_dir: Path,
+    baseline_manifest_path: Path,
+    *,
+    exclude_vlm: bool = False,
+) -> dict[str, Any]:
     run_dir = run_dir.resolve()
     root = repo_root(run_dir)
     manifest = read_json(run_dir / "input_manifest.json")
@@ -91,19 +96,11 @@ def prepare(run_dir: Path, baseline_manifest_path: Path) -> dict[str, Any]:
                 f"{document_id}: source SHA mismatch before baseline evaluation; "
                 f"T5={source.get('source_sha256')}; baseline={frozen_source_hash}"
             )
-        target_language = str(source["direction"]).split("-", 1)[1]
-        target = (
-            _resolve(str(sample.get("output_pdf", "")), root)
-            if is_single
-            else root
-            / "examples/ci/output_baseline/pdf"
-            / document_id
-            / f"{document_id}.no_watermark.{target_language}.mono.pdf"
-        )
+        target = _resolve(str(sample.get("output_pdf", "")), root)
         if not target.is_file():
             raise ValueError(f"{document_id}: missing baseline PDF {target}")
         actual_target_sha = sha256_file(target)
-        if is_single and actual_target_sha != sample.get("output_pdf_sha256"):
+        if actual_target_sha != sample.get("output_pdf_sha256"):
             raise ValueError(
                 f"{document_id}: baseline target differs from its run manifest"
             )
@@ -151,11 +148,7 @@ def prepare(run_dir: Path, baseline_manifest_path: Path) -> dict[str, Any]:
             "baseline_manifest": baseline_manifest_path.relative_to(root).as_posix(),
             "documents": identities,
             "source_gate": "EXACT_SHA256",
-            "target_policy": (
-                "authoritative single-run manifest output_pdf"
-                if is_single
-                else "examples/ci/output_baseline/pdf/<document>/<document>.no_watermark.<lang>.mono.pdf"
-            ),
+            "target_policy": "authoritative baseline run manifest output_pdf",
         },
     )
     write_json(
@@ -164,10 +157,11 @@ def prepare(run_dir: Path, baseline_manifest_path: Path) -> dict[str, Any]:
             root,
             (
                 str(manifest["protected_input_root"]),
-                (
-                    str(Path(identities[0]["baseline_target_pdf"]).parent)
-                    if is_single
-                    else "examples/ci/output_baseline"
+                *sorted(
+                    {
+                        str(Path(value["baseline_target_pdf"]).parent)
+                        for value in identities
+                    }
                 ),
                 *PROTECTED_ROOTS,
             ),
@@ -233,7 +227,9 @@ def prepare(run_dir: Path, baseline_manifest_path: Path) -> dict[str, Any]:
     )
     write_json(common_dir / "coverage.json", _coverage(all_common))
     write_jsonl(common_dir / "layout_box_inventory.jsonl", inventory)
-    packet_summary = build_packets(payload, _empty_trace(), output_dir)
+    packet_summary = build_packets(
+        payload, _empty_trace(), output_dir, exclude_vlm=exclude_vlm
+    )
     summary = {
         "schema_version": 1,
         "status": "PREPARED",
@@ -246,6 +242,7 @@ def prepare(run_dir: Path, baseline_manifest_path: Path) -> dict[str, Any]:
         "common_atomic_results": len(all_common),
         "strict_layout_pages": len(inventory),
         **packet_summary,
+        "exclude_vlm": exclude_vlm,
     }
     write_json(output_dir / "prepare_summary.json", summary)
     return summary

@@ -71,7 +71,9 @@ def _coverage(records: list[dict[str, Any]]) -> dict[str, Any]:
     return {"schema_version": 1, "metrics": rows}
 
 
-def prepare(manifest: dict[str, Any], run_dir: Path) -> dict[str, Any]:
+def prepare(
+    manifest: dict[str, Any], run_dir: Path, *, exclude_vlm: bool = False
+) -> dict[str, Any]:
     root = repo_root(run_dir)
     arm = str(manifest["arm_id"])
     runtime_dir = root / ".runtime/evaluation" / str(manifest["run_id"])
@@ -153,7 +155,9 @@ def prepare(manifest: dict[str, Any], run_dir: Path) -> dict[str, Any]:
     )
     write_json(common_dir / "coverage.json", _coverage(all_common))
     write_jsonl(common_dir / "layout_box_inventory.jsonl", inventory)
-    packet_summary = build_packets(manifest, trace_outputs, run_dir)
+    packet_summary = build_packets(
+        manifest, trace_outputs, run_dir, exclude_vlm=exclude_vlm
+    )
     summary = {
         "schema_version": 1,
         "run_id": manifest["run_id"],
@@ -167,6 +171,7 @@ def prepare(manifest: dict[str, Any], run_dir: Path) -> dict[str, Any]:
         "baseline_documents": baseline_manifest["ready_documents"],
         "baseline_layout_atomic_results": len(baseline_results),
         **packet_summary,
+        "exclude_vlm": exclude_vlm,
     }
     write_json(run_dir / "prepare_summary.json", summary)
     return summary

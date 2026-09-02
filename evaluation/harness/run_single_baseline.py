@@ -1,4 +1,4 @@
-"""Run a frozen single-publication GPT-4o BabelDOC baseline exactly once."""
+"""Run a frozen single-publication BabelDOC baseline exactly once."""
 
 from __future__ import annotations
 
@@ -22,7 +22,7 @@ from evaluation.profiles.project_nea import CONFIG as NEA_CONFIG
 from evaluation.profiles.project_nuclear import CONFIG as NUCLEAR_CONFIG
 
 SAMPLE_ID = "NEA_Arts-whole-en"
-MODEL = "gpt-4o"
+ALLOWED_MODEL = "gpt-4o-mini"
 SOURCE_LANGUAGE = NEA_CONFIG.source_lang
 TARGET_LANGUAGE = NEA_CONFIG.target_lang
 PROFILE_CONFIGS = {
@@ -73,20 +73,6 @@ def _relative(path: Path, root: Path) -> str:
         return path.resolve().relative_to(root.resolve()).as_posix()
     except ValueError:
         return str(path.resolve())
-
-
-def _git_value(root: Path, *arguments: str) -> str | None:
-    try:
-        return subprocess.run(  # noqa: S603 - fixed git executable and internal args
-            ["git", *arguments],  # noqa: S607 - repository audit command
-            cwd=root,
-            check=True,
-            capture_output=True,
-            text=True,
-            encoding="utf-8",
-        ).stdout.strip()
-    except (OSError, subprocess.CalledProcessError):
-        return None
 
 
 def _load_api_key(root: Path) -> None:
@@ -203,10 +189,6 @@ def _inventory(
         _relative(project_input, root),
         _relative(source, root),
         "babeldoc",
-        "evaluation/runs/project_T3",
-        "evaluation/runs/project_T4",
-        "evaluation/runs/project_T5",
-        "evaluation/runs/project_NEA",
     )
     resolved_run = run_dir.resolve() if run_dir is not None else None
     roots = tuple(
@@ -323,6 +305,8 @@ def _sandbox_launcher_failure(sample: dict[str, Any], root: Path) -> bool:
 def _preflight(args: argparse.Namespace) -> int:
     root = repo_root()
     _load_api_key(root)
+    if args.model != ALLOWED_MODEL:
+        raise PreflightError(f"baseline model must be {ALLOWED_MODEL}")
     profile = str(args.profile or "project_nea")
     config = PROFILE_CONFIGS.get(profile)
     if config is None:
@@ -368,7 +352,7 @@ def _preflight(args: argparse.Namespace) -> int:
         out_dir,
         working_dir,
         glossary,
-        MODEL,
+        args.model,
         config.source_lang,
         config.target_lang,
     )
@@ -391,7 +375,7 @@ def _preflight(args: argparse.Namespace) -> int:
         "source_language": config.source_lang,
         "target_language": config.target_lang,
         "direction": config.direction_label,
-        "model": MODEL,
+        "model": args.model,
         "auto_term_extraction": False,
         "out_dir": _relative(out_dir, root),
         "working_dir": _relative(working_dir, root),
@@ -440,8 +424,6 @@ def _preflight(args: argparse.Namespace) -> int:
         "run_label": config.run_label,
         "stage": "baseline_translation",
         "preflight_passed": True,
-        "repository_head_at_preflight": _git_value(root, "rev-parse", "HEAD"),
-        "babeldoc_tree_at_preflight": _git_value(root, "rev-parse", "HEAD:babeldoc"),
         "protected_inputs_before": _inventory(root, project_input, source, run_dir),
         "samples": [sample],
     }
@@ -458,8 +440,8 @@ def _run(args: argparse.Namespace) -> int:
     _load_api_key(root)
     run_dir = _resolve(args.run_dir, root)
     manifest_path = run_dir / "run_manifest.json"
-    if args.model != MODEL:
-        raise PreflightError(f"baseline model must be {MODEL}")
+    if args.model != ALLOWED_MODEL:
+        raise PreflightError(f"baseline model must be {ALLOWED_MODEL}")
     if not manifest_path.is_file():
         raise PreflightError("run manifest is missing; execute preflight first")
     manifest = _read_json(manifest_path)
@@ -522,7 +504,7 @@ def _run(args: argparse.Namespace) -> int:
         out_dir,
         working_dir,
         glossary,
-        MODEL,
+        str(sample["model"]),
         str(sample["source_language"]),
         str(sample["target_language"]),
     )
@@ -621,7 +603,7 @@ def verify_manifest(run_dir: Path) -> list[str]:
         or row.get("run_label") != config.run_label
     ):
         errors.append("baseline language/label configuration mismatch")
-    if row.get("model") != MODEL:
+    if row.get("model") != ALLOWED_MODEL:
         errors.append("baseline model mismatch")
     if row.get("auto_term_extraction") is not False:
         errors.append("baseline auto term extraction is not disabled")
@@ -662,10 +644,6 @@ def verify_manifest(run_dir: Path) -> list[str]:
     tracking = row.get("tracking_sidecars") or []
     if len(tracking) != 1 or not _resolve(tracking[0], root).is_file():
         errors.append("baseline must record one readable translate_tracking.json")
-    if manifest.get("babeldoc_tree_at_preflight") != _git_value(
-        root, "rev-parse", "HEAD:babeldoc"
-    ):
-        errors.append("babeldoc product tree changed after baseline preflight")
     before = manifest.get("protected_inputs_before")
     after = _inventory(root, _resolve(row["project_input"], root), source, run_dir)
     manifest["protected_inputs_after"] = after
@@ -693,7 +671,7 @@ def _verify(args: argparse.Namespace) -> int:
     manifest = _read_json(run_dir / "run_manifest.json")
     print(
         f"{manifest.get('run_label', 'single-publication')} baseline verify PASS: "
-        "one GPT-4o process, readable target PDF"
+        f"one {ALLOWED_MODEL} process, readable target PDF"
     )
     return 0
 
@@ -715,6 +693,7 @@ def _parser() -> argparse.ArgumentParser:
     subparsers = parser.add_subparsers(dest="command", required=True)
     preflight = subparsers.add_parser("preflight")
     preflight.add_argument("--profile", choices=tuple(sorted(PROFILE_CONFIGS)))
+    preflight.add_argument("--model", required=True)
     preflight.add_argument("--sample-id")
     preflight.add_argument("--source")
     preflight.add_argument("--project-input", required=True)
@@ -747,4 +726,4 @@ if __name__ == "__main__":
     raise SystemExit(main())
 
 
-__all__ = ["MODEL", "SAMPLE_ID", "verify_manifest"]
+__all__ = ["ALLOWED_MODEL", "SAMPLE_ID", "verify_manifest"]

@@ -58,6 +58,7 @@ def _parser() -> argparse.ArgumentParser:
     prepare.add_argument("--input", type=Path)
     prepare.add_argument("--run-id")
     prepare.add_argument("--out", type=Path, required=True)
+    prepare.add_argument("--exclude-vlm", action="store_true")
 
     automated = subparsers.add_parser(
         "automated-mqm", help="run frozen E01 automated MQM over dynamic packets"
@@ -90,6 +91,7 @@ def _parser() -> argparse.ArgumentParser:
     )
     baseline_reference.add_argument("--run", type=Path, required=True)
     baseline_reference.add_argument("--baseline-manifest", type=Path, required=True)
+    baseline_reference.add_argument("--exclude-vlm", action="store_true")
 
     baseline_run = subparsers.add_parser(
         "baseline-seam-mqm-run",
@@ -113,6 +115,7 @@ def _parser() -> argparse.ArgumentParser:
     )
     term_prepare.add_argument("--run", type=Path, required=True)
     term_prepare.add_argument("--baseline-manifest", type=Path, required=True)
+    term_prepare.add_argument("--exclude-vlm", action="store_true")
 
     term_review = subparsers.add_parser(
         "term-audit-review",
@@ -202,7 +205,7 @@ def _prepare(args: argparse.Namespace) -> dict[str, Any]:
     out.mkdir(parents=True, exist_ok=True)
     write_m0_records(manifest, out.parent, root)
     write_json(out / "input_manifest.json", manifest)
-    return prepare_run(manifest, out)
+    return prepare_run(manifest, out, exclude_vlm=args.exclude_vlm)
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -238,7 +241,11 @@ def main(argv: list[str] | None = None) -> int:
             reuse_root=args.reuse_root,
         )
     elif args.command == "baseline-reference-prepare":
-        result = prepare_baseline_reference(args.run.resolve(), args.baseline_manifest)
+        result = prepare_baseline_reference(
+            args.run.resolve(),
+            args.baseline_manifest,
+            exclude_vlm=args.exclude_vlm,
+        )
     elif args.command == "baseline-seam-mqm-run":
         result = run_baseline_seam_mqm(
             args.run.resolve(),
@@ -269,6 +276,7 @@ def main(argv: list[str] | None = None) -> int:
         result = prepare_term_audit(
             args.run.resolve(),
             args.baseline_manifest,
+            exclude_vlm=args.exclude_vlm,
         )
     elif args.command == "term-audit-review":
         result = review_term_audit(

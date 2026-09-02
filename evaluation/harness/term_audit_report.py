@@ -161,6 +161,21 @@ def _ltcr_outputs(
         occurrence_fields,
     )
     pair_rows = build_pair_rows(pairs, t5_rows, baseline_rows)
+    for row in pair_rows:
+        prescribed = terms_by_id[row["term_id"]]["prescribed_target"]
+        prescribed_norm = normalize_observed(prescribed, row["direction"])
+        for arm in ARMS:
+            both_prescribed = bool(
+                row[f"{arm}_scorable"]
+                and prescribed_norm
+                and normalize_observed(row[f"{arm}_span_i"], row["direction"])
+                == prescribed_norm
+                and normalize_observed(row[f"{arm}_span_j"], row["direction"])
+                == prescribed_norm
+            )
+            row[f"{arm}_both_prescribed"] = (
+                int(both_prescribed) if row[f"{arm}_scorable"] else None
+            )
     pair_fields = [
         "pair_id",
         "document_id",
@@ -176,12 +191,14 @@ def _ltcr_outputs(
         "T5_span_j",
         "T5_scorable",
         "T5_consistent",
+        "T5_both_prescribed",
         "baseline_status_i",
         "baseline_status_j",
         "baseline_span_i",
         "baseline_span_j",
         "baseline_scorable",
         "baseline_consistent",
+        "baseline_both_prescribed",
         "paired_scorable",
         "paired_delta",
         "paired_outcome",
@@ -225,6 +242,16 @@ def _ltcr_outputs(
                     f"{arm}_scorable_pairs": len(scorable),
                     f"{arm}_LTCR": _score(numerator, len(scorable)),
                     f"{arm}_coverage": _score(len(scorable), len(term_pairs)),
+                    f"{arm}_both_prescribed_pairs": sum(
+                        int(value[f"{arm}_both_prescribed"]) for value in scorable
+                    ),
+                    f"{arm}_both_prescribed_rate": _score(
+                        sum(
+                            int(value[f"{arm}_both_prescribed"])
+                            for value in scorable
+                        ),
+                        len(scorable),
+                    ),
                     f"{arm}_omissions": sum(
                         value["status"] == "OMITTED" for value in aligned_occurrences
                     ),
@@ -289,12 +316,16 @@ def _ltcr_outputs(
         "T5_scorable_pairs",
         "T5_LTCR",
         "T5_coverage",
+        "T5_both_prescribed_pairs",
+        "T5_both_prescribed_rate",
         "T5_omissions",
         "T5_not_scorable",
         "baseline_numerator",
         "baseline_scorable_pairs",
         "baseline_LTCR",
         "baseline_coverage",
+        "baseline_both_prescribed_pairs",
+        "baseline_both_prescribed_rate",
         "baseline_omissions",
         "baseline_not_scorable",
         "paired_pairs",
@@ -337,10 +368,14 @@ def _ltcr_outputs(
         "T5_scorable_pairs",
         "T5_LTCR",
         "T5_coverage",
+        "T5_both_prescribed_pairs",
+        "T5_both_prescribed_rate",
         "baseline_numerator",
         "baseline_scorable_pairs",
         "baseline_LTCR",
         "baseline_coverage",
+        "baseline_both_prescribed_pairs",
+        "baseline_both_prescribed_rate",
         "paired_pairs",
         "T5_paired_numerator",
         "baseline_paired_numerator",
@@ -383,6 +418,16 @@ def _aggregate_ltcr_group(
                 f"{arm}_scorable_pairs": len(scorable),
                 f"{arm}_LTCR": _score(numerator, len(scorable)),
                 f"{arm}_coverage": _score(len(scorable), len(pair_rows)),
+                f"{arm}_both_prescribed_pairs": sum(
+                    int(value[f"{arm}_both_prescribed"]) for value in scorable
+                ),
+                f"{arm}_both_prescribed_rate": _score(
+                    sum(
+                        int(value[f"{arm}_both_prescribed"])
+                        for value in scorable
+                    ),
+                    len(scorable),
+                ),
             }
         )
     t5_paired = sum(int(value["T5_consistent"]) for value in paired)
@@ -431,18 +476,20 @@ def _write_ltcr_markdown(
     lines = [
         "# T5 vs baseline cross-page LTCR",
         "",
-        "LTCR below measures only equality of observed target spans across frozen cross-page source-occurrence pairs. Prescribed-target compliance is reported separately.",
+        "LTCR below measures only equality of observed target spans across frozen cross-page source-occurrence pairs. The both-prescribed rates diagnose whether both occurrences also use the human-prescribed target; they never replace LTCR.",
         "",
         "## Document micro results",
         "",
-        "| document | direction | frozen | T5 scorable | T5 LTCR | baseline scorable | baseline LTCR | paired | paired delta | W/T/L |",
-        "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|",
+        "| document | direction | frozen | T5 scorable | T5 LTCR | T5 both prescribed | baseline scorable | baseline LTCR | baseline both prescribed | paired | paired delta | W/T/L |",
+        "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
     ]
     for row in document_rows:
         lines.append(
             f"| {row['document_id']} | {row['direction']} | {row['frozen_pairs']} | "
             f"{row['T5_scorable_pairs']} | {_fmt(row['T5_LTCR'])} | "
+            f"{_fmt(row['T5_both_prescribed_rate'])} | "
             f"{row['baseline_scorable_pairs']} | {_fmt(row['baseline_LTCR'])} | "
+            f"{_fmt(row['baseline_both_prescribed_rate'])} | "
             f"{row['paired_pairs']} | {_fmt(row['paired_delta'])} | "
             f"{row['win']}/{row['tie']}/{row['loss']} |"
         )
@@ -1241,6 +1288,7 @@ def _comparison_rows(
     decision_items: list[dict[str, Any]],
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     atomic = _atomic_comparison_items(run_dir, manifest, pair_rows)
+    exclude_vlm = bool(read_json(run_dir / "prepare_summary.json").get("exclude_vlm"))
     documents = [str(value["sample_id"]) for value in manifest["documents"]]
     direction_by_document = {
         str(value["sample_id"]): _direction(value.get("direction"))
@@ -1279,6 +1327,8 @@ def _comparison_rows(
                     "unit": unit,
                     "status": "SCORED"
                     if selected
+                    else "N_A_EXCLUDED_BY_PLAN"
+                    if exclude_vlm and metric_id.startswith("agent_proxy.")
                     else "N_A_NO_CHAIN"
                     if metric_id.startswith("mqm.")
                     else "N_A_NO_PAIRED_ITEM",
@@ -1371,7 +1421,11 @@ def _comparison_rows(
                     "direction": direction,
                     "metric_id": metric_id,
                     "unit": unit,
-                    "status": "SCORED" if selected else "N_A_NO_PAIRED_ITEM",
+                    "status": "SCORED"
+                    if selected
+                    else "N_A_EXCLUDED_BY_PLAN"
+                    if exclude_vlm and metric_id.startswith("agent_proxy.")
+                    else "N_A_NO_PAIRED_ITEM",
                     "T5_numerator": t5_sum if selected else None,
                     "T5_denominator": denominator,
                     "T5_score": _score(t5_sum, denominator),

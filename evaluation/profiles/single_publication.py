@@ -5,7 +5,6 @@ from __future__ import annotations
 import hashlib
 import json
 import re
-import subprocess
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -60,20 +59,6 @@ def _path(path: Path, root: Path) -> str:
         return path.resolve().relative_to(root.resolve()).as_posix()
     except ValueError:
         return str(path.resolve())
-
-
-def _git_value(root: Path, *arguments: str) -> str | None:
-    try:
-        return subprocess.run(  # noqa: S603 - fixed git audit command
-            ["git", *arguments],  # noqa: S607 - repository executable
-            cwd=root,
-            check=True,
-            capture_output=True,
-            text=True,
-            encoding="utf-8",
-        ).stdout.strip()
-    except (OSError, subprocess.CalledProcessError):
-        return None
 
 
 def pdf_content_identity(path: Path) -> dict[str, Any]:
@@ -376,8 +361,6 @@ def discover_single_publication(
         "expected_documents": [sample_id],
         "discovered_documents": 1,
         "excluded_documents": [],
-        "repository_head_at_prepare": _git_value(repo_root, "rev-parse", "HEAD"),
-        "babeldoc_tree_at_prepare": _git_value(repo_root, "rev-parse", "HEAD:babeldoc"),
         "documents": [document],
     }
     enriched = enrich_manifest(payload, repo_root, root=repo_root)

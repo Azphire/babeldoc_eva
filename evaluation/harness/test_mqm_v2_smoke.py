@@ -129,11 +129,38 @@ class MqmV2SmokeTests(unittest.TestCase):
                         {
                             "type": "accuracy",
                             "severity": "major",
-                            "evidence": "missing text",
+                            "evidence": "the translated fact is wrong",
                         }
                     ],
                 )
             )
+        seam_omission = _score(
+            adequacy=2,
+            coherence=2,
+            omission=True,
+            boundary_break=True,
+            errors=[
+                {
+                    "type": "accuracy/seam-attachment",
+                    "severity": "major",
+                    "evidence": "The broken attachment omits a source clause.",
+                }
+            ],
+        )
+        self.assertEqual(validate_score_v2(seam_omission), seam_omission)
+        role_attachment = _score(
+            adequacy=2,
+            coherence=2,
+            boundary_break=True,
+            errors=[
+                {
+                    "type": "accuracy/role-attachment",
+                    "severity": "major",
+                    "evidence": "The subject is attached to the wrong action.",
+                }
+            ],
+        )
+        self.assertEqual(validate_score_v2(role_attachment), role_attachment)
         valid = _score(
             adequacy=2,
             coherence=3,

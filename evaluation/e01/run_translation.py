@@ -1,4 +1,4 @@
-"""Run the E01/P04 GPT-4o translation arm exactly once per sample."""
+"""Run the E01/P04 BabelDOC baseline exactly once per sample."""
 
 from __future__ import annotations
 
@@ -12,7 +12,6 @@ import sys
 from collections import Counter
 from pathlib import Path
 from typing import Any
-
 
 EXPECTED_ORDER = [
     "Courier-en",
@@ -28,14 +27,7 @@ EXPECTED_ORDER = [
     "ITU-zh",
     "WIPO-zh",
 ]
-MODEL = "gpt-4o"
-RUN_MANIFEST = Path(".runtime/e01/translation/run_manifest.json")
-RESULT_PATH = Path(".runtime/e01/stages/P04/result.json")
-TRACKING_NAMES = {
-    "term_extractor_freq.json",
-    "term_extractor_tracking.json",
-    "translate_tracking.json",
-}
+ALLOWED_MODEL = "gpt-4o-mini"
 TERMINAL_STATUSES = {
     "SUCCESS",
     "PROCESS_FAILED",
@@ -72,7 +64,7 @@ def _write_json(path: Path, value: dict[str, Any]) -> None:
     with temporary.open("w", encoding="utf-8", newline="\n") as handle:
         json.dump(value, handle, ensure_ascii=False, indent=2)
         handle.write("\n")
-    os.replace(temporary, path)
+    temporary.replace(path)
 
 
 def _load_api_key(repo_root: Path) -> None:
@@ -166,12 +158,16 @@ def _validate_output_scope(out_root: Path, prior: dict[str, Any] | None) -> None
 def _preflight(args: argparse.Namespace) -> int:
     repo_root = Path.cwd().resolve()
     _load_api_key(repo_root)
+    if args.model != ALLOWED_MODEL:
+        raise PreflightError(f"P04 model must be {ALLOWED_MODEL}")
     manifest_path = Path(args.manifest)
     out_root = Path(args.out_root)
-    working_root = RUN_MANIFEST.parent / "working"
+    run_dir = Path(args.run_dir)
+    run_manifest_path = run_dir / "run_manifest.json"
+    working_root = run_dir / "working"
     documents = _documents(manifest_path)
 
-    prior = _read_json(RUN_MANIFEST) if RUN_MANIFEST.is_file() else None
+    prior = _read_json(run_manifest_path) if run_manifest_path.is_file() else None
     _validate_output_scope(out_root, prior)
 
     from babeldoc.glossary import Glossary
@@ -200,14 +196,14 @@ def _preflight(args: argparse.Namespace) -> int:
             if not loaded.entries:
                 raise PreflightError(f"Glossary has no applicable entries: {sample}")
 
-        argv = _process_argv(document, out_root, working_root, MODEL)
+        argv = _process_argv(document, out_root, working_root, args.model)
         previous = prior_by_sample.get(sample)
         if previous is not None:
             immutable = {
                 "source_sha256": source_sha,
                 "glossary_sha256": glossary_sha,
                 "direction": document["direction"],
-                "model": MODEL,
+                "model": args.model,
                 "argv_redacted": argv,
             }
             for key, expected in immutable.items():
@@ -222,7 +218,7 @@ def _preflight(args: argparse.Namespace) -> int:
                 "source_sha256": source_sha,
                 "glossary_sha256": glossary_sha,
                 "direction": document["direction"],
-                "model": MODEL,
+                "model": args.model,
                 "argv_redacted": argv,
                 "started": False,
                 "process_start_count": 0,
@@ -231,6 +227,7 @@ def _preflight(args: argparse.Namespace) -> int:
                 "output_pdf": None,
                 "output_pdf_sha256": None,
                 "page_count": None,
+                "working_sidecars": [],
                 "tracking_sidecars": [],
                 "log_paths": [],
             }
@@ -242,15 +239,16 @@ def _preflight(args: argparse.Namespace) -> int:
         "schema_version": 1,
         "experiment": "E01",
         "stage": "P04",
-        "arm": "gpt4o_terms_once_v1",
-        "model": MODEL,
+        "arm": "gpt4omini_terms_once_v1",
+        "model": args.model,
         "source_manifest": str(manifest_path),
         "out_root": str(out_root),
+        "run_dir": str(run_dir),
         "preflight_passed": True,
         "external_stop": (prior or {}).get("external_stop"),
         "samples": rows,
     }
-    _write_json(RUN_MANIFEST, run_manifest)
+    _write_json(run_manifest_path, run_manifest)
     print("P04 preflight PASS: 12 samples, 0 secrets displayed")
     return 0
 
@@ -279,7 +277,7 @@ def _sidecars(sample: str, working_root: Path) -> list[str]:
     root = working_root / sample
     if not root.is_dir():
         return []
-    return sorted(str(path) for path in root.rglob("*") if path.is_file() and path.name in TRACKING_NAMES)
+    return sorted(str(path) for path in root.rglob("*") if path.is_file())
 
 
 def _external_block_reason(stdout_path: Path, stderr_path: Path) -> str | None:
@@ -356,23 +354,25 @@ def _finalize_unstarted_after_external_stop(
 
 
 def _run(args: argparse.Namespace) -> int:
-    if args.model != MODEL:
-        raise PreflightError(f"P04 model must be {MODEL}")
+    if args.model != ALLOWED_MODEL:
+        raise PreflightError(f"P04 model must be {ALLOWED_MODEL}")
     repo_root = Path.cwd().resolve()
     _load_api_key(repo_root)
-    if not RUN_MANIFEST.is_file():
+    run_dir = Path(args.run_dir)
+    run_manifest_path = run_dir / "run_manifest.json"
+    if not run_manifest_path.is_file():
         raise PreflightError("Run manifest is missing; execute preflight first")
-    manifest = _read_json(RUN_MANIFEST)
+    manifest = _read_json(run_manifest_path)
     if not manifest.get("preflight_passed"):
         raise PreflightError("Run manifest has no successful preflight")
-    if manifest.get("model") != MODEL or Path(manifest.get("out_root", "")) != Path(
+    if manifest.get("model") != args.model or Path(manifest.get("out_root", "")) != Path(
         args.out_root
     ):
         raise PreflightError("Run arguments do not match preflight")
     documents = {row["sample"]: row for row in _documents(Path(args.manifest))}
     out_root = Path(args.out_root)
-    working_root = RUN_MANIFEST.parent / "working"
-    log_root = RUN_MANIFEST.parent / "logs"
+    working_root = run_dir / "working"
+    log_root = run_dir / "logs"
     log_root.mkdir(parents=True, exist_ok=True)
 
     if manifest.get("external_stop") is not None:
@@ -384,21 +384,21 @@ def _run(args: argparse.Namespace) -> int:
         if row["started"]:
             if row["terminal_status"] is None:
                 row["terminal_status"] = "START_AMBIGUOUS"
-                _write_json(RUN_MANIFEST, manifest)
+                _write_json(run_manifest_path, manifest)
             print(f"{sample}: skipped (already started)")
             continue
         if row["terminal_status"] == "NOT_STARTED_EXTERNAL_STOP":
             continue
 
         document = documents[sample]
-        expected_argv = _process_argv(document, out_root, working_root, MODEL)
+        expected_argv = _process_argv(document, out_root, working_root, args.model)
         if row["argv_redacted"] != expected_argv:
             raise PreflightError(f"Exact argv changed after preflight: {sample}")
         stdout_path = log_root / f"{sample}.stdout.log"
         stderr_path = log_root / f"{sample}.stderr.log"
         row["started"] = True
         row["log_paths"] = [str(stdout_path), str(stderr_path)]
-        _write_json(RUN_MANIFEST, manifest)
+        _write_json(run_manifest_path, manifest)
 
         child_env = os.environ.copy()
         child_env["PYTHONUTF8"] = "1"
@@ -406,7 +406,7 @@ def _run(args: argparse.Namespace) -> int:
         try:
             with stdout_path.open("w", encoding="utf-8", newline="\n") as stdout_handle:
                 with stderr_path.open("w", encoding="utf-8", newline="\n") as stderr_handle:
-                    process = subprocess.Popen(
+                    process = subprocess.Popen(  # noqa: S603 - frozen audited argv
                         expected_argv,
                         cwd=repo_root,
                         env=child_env,
@@ -415,13 +415,18 @@ def _run(args: argparse.Namespace) -> int:
                         stderr=stderr_handle,
                     )
                     row["process_start_count"] = 1
-                    _write_json(RUN_MANIFEST, manifest)
+                    _write_json(run_manifest_path, manifest)
                     exit_code = process.wait()
         except OSError:
             row["exit_code"] = None
             row["terminal_status"] = "PROCESS_FAILED"
-            row["tracking_sidecars"] = _sidecars(sample, working_root)
-            _write_json(RUN_MANIFEST, manifest)
+            row["working_sidecars"] = _sidecars(sample, working_root)
+            row["tracking_sidecars"] = [
+                value
+                for value in row["working_sidecars"]
+                if Path(value).name == "translate_tracking.json"
+            ]
+            _write_json(run_manifest_path, manifest)
             print(f"{sample}: PROCESS_FAILED (process creation error)")
             continue
 
@@ -430,28 +435,33 @@ def _run(args: argparse.Namespace) -> int:
         row["output_pdf"] = output
         row["output_pdf_sha256"] = output_sha
         row["page_count"] = page_count
-        row["tracking_sidecars"] = _sidecars(sample, working_root)
+        row["working_sidecars"] = _sidecars(sample, working_root)
+        row["tracking_sidecars"] = [
+            value
+            for value in row["working_sidecars"]
+            if Path(value).name == "translate_tracking.json"
+        ]
         if exit_code != 0:
             row["terminal_status"] = "PROCESS_FAILED"
         elif output_error is not None:
             row["terminal_status"] = output_error
         else:
             row["terminal_status"] = "SUCCESS"
-        _write_json(RUN_MANIFEST, manifest)
+        _write_json(run_manifest_path, manifest)
         print(f"{sample}: {row['terminal_status']} (exit={exit_code})")
 
         if row["terminal_status"] != "SUCCESS":
             block_reason = _external_block_reason(stdout_path, stderr_path)
             if block_reason is not None:
                 _finalize_unstarted_after_external_stop(manifest, block_reason, sample)
-                _write_json(RUN_MANIFEST, manifest)
+                _write_json(run_manifest_path, manifest)
                 print(f"P04 external stop: {block_reason}")
                 break
     return 0
 
 
 def _verify(args: argparse.Namespace) -> int:
-    run_manifest_path = Path(args.run_manifest)
+    run_manifest_path = Path(args.run_manifest).resolve()
     manifest = _read_json(run_manifest_path)
     rows = manifest.get("samples")
     errors: list[str] = []
@@ -493,7 +503,14 @@ def _verify(args: argparse.Namespace) -> int:
             if fresh_pages != row.get("page_count"):
                 errors.append(f"{sample}: page count evidence changed")
         expected_sidecars = _sidecars(sample, working_root)
-        if row.get("tracking_sidecars") != expected_sidecars:
+        if row.get("working_sidecars") != expected_sidecars:
+            errors.append(f"{sample}: working sidecar evidence changed")
+        expected_tracking = [
+            value
+            for value in expected_sidecars
+            if Path(value).name == "translate_tracking.json"
+        ]
+        if row.get("tracking_sidecars") != expected_tracking:
             errors.append(f"{sample}: tracking sidecar evidence changed")
 
     external_stop = manifest.get("external_stop")
@@ -514,13 +531,13 @@ def _verify(args: argparse.Namespace) -> int:
         "stage": "P04",
         "status": status,
         "baseline_commit": "bbc250ec806f00bd1a5298bbf5c6f5205ebee8b4",
-        "arm": "gpt4o_terms_once_v1",
-        "model": MODEL,
+        "arm": "gpt4omini_terms_once_v1",
+        "model": manifest.get("model"),
         "implementation": "evaluation/e01/run_translation.py",
         "outputs": [
             manifest.get("out_root"),
             str(run_manifest_path),
-            str(RESULT_PATH),
+            str(run_manifest_path.parent / "result.json"),
         ],
         "verification": [
             {
@@ -545,7 +562,7 @@ def _verify(args: argparse.Namespace) -> int:
             "next_stage_started": False,
         },
     }
-    _write_json(RESULT_PATH, result)
+    _write_json(run_manifest_path.parent / "result.json", result)
     if errors:
         for error in errors:
             print(f"VERIFY ERROR: {error}", file=sys.stderr)
@@ -572,14 +589,17 @@ def _parser() -> argparse.ArgumentParser:
     subparsers = parser.add_subparsers(dest="command", required=True)
 
     preflight = subparsers.add_parser("preflight")
+    preflight.add_argument("--model", required=True)
     preflight.add_argument("--manifest", required=True)
     preflight.add_argument("--out-root", required=True)
+    preflight.add_argument("--run-dir", required=True)
     preflight.set_defaults(handler=_preflight)
 
     run = subparsers.add_parser("run")
     run.add_argument("--model", required=True)
     run.add_argument("--manifest", required=True)
     run.add_argument("--out-root", required=True)
+    run.add_argument("--run-dir", required=True)
     run.set_defaults(handler=_run)
 
     verify = subparsers.add_parser("verify")
@@ -588,10 +608,11 @@ def _parser() -> argparse.ArgumentParser:
     return parser
 
 
-def main() -> int:
-    if len(sys.argv) > 1 and sys.argv[1] == "_upstream":
-        return _upstream(sys.argv[2:])
-    args = _parser().parse_args()
+def main(argv: list[str] | None = None) -> int:
+    raw = list(sys.argv[1:] if argv is None else argv)
+    if raw and raw[0] == "_upstream":
+        return _upstream(raw[1:])
+    args = _parser().parse_args(raw)
     try:
         return args.handler(args)
     except (OSError, ValueError, PreflightError) as error:

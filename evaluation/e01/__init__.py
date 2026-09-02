@@ -11,6 +11,8 @@ STATUSES = frozenset(
         "SCORED",
         "N_A_UNSUPPORTED",
         "N_A_NO_CASE",
+        "N_A_NO_CHAIN",
+        "N_A_EXCLUDED_BY_PLAN",
         "NOT_EVALUABLE",
         "RUNTIME_FAILED",
     }
