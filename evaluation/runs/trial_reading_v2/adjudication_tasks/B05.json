@@ -1,0 +1,2443 @@
+{
+  "batch_id": "B05",
+  "candidate_image_hashes": {
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_0300e083\\page_001.png": "0703c539223a91d1932241f1d13c820775dbb3093e33bbb42705693aa517f562",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_0300e083\\page_002.png": "86fb92d0dbe86dae6bbfbd39b29786ee888f0ea969d345da21206303aa7fcc00",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_0300e083\\page_003.png": "7e2ad06a12d60d560d4a884d251072d48de6740f70798158f923de1a8aa3411c",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_0300e083\\page_004.png": "8a672ccd1695b6f8db36257b2fb25eff9cf70d4579903d6160d4647f574580ed",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_0300e083\\page_005.png": "836948cf879bd8bd202d1a6ae532fe582ee572a66a9804de99fa83e5f4518725",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_0300e083\\page_006.png": "8c711e71822ef399c44ad7bdfa2fe90f221ae0136672bb1cf3024648422959fe",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_96d097be\\page_001.png": "367b44f456d1c1fde5d2356f90fd71481bd31dea67ca155e54514ef43c720582",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_96d097be\\page_002.png": "5ad4e967b6c1a1b6b8f908f913b9695537a7a5ff48a6e90316f1e324d2e10082",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_96d097be\\page_003.png": "394f57b0ed8f37f57aaec623d530ef9cdf38c12a59dfe7cb7fe58b6310cb889b",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_96d097be\\page_004.png": "13fa7ff649a80e6ef46b0f4b2d07880f6c0899cb1e556aa9e82bf01b2a4c2f9b",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_96d097be\\page_005.png": "4c97c554defbae6edddcb61d9ec7f90ab72077d61773b3184329a1987e08f0f9",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_96d097be\\page_006.png": "d14273da519c67adcaf0e767b6e9f8576436a93e32b64684a1144a67bd72f333",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_50e92485\\page_001.png": "4620396deaee5d1ecc9f1a2e5e07423a04f495c19777ee214e90eb3a65fb3996",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_50e92485\\page_002.png": "db8b24cd4f0a5c124ef566a050eeac9b38090f76d73fedd3ff01bbc1e4ab2c59",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_50e92485\\page_003.png": "a9f6890942c5e5ffe0ddcaa19340918206ee0f86eabd2021d50a6968b8f1e8ab",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_50e92485\\page_004.png": "293d3d6fd3e6a7edc04d16190f6e173e3e7831d009656ce3249df5244448cfc8",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_50e92485\\page_005.png": "e2fb52382d86cb537b9b7407964fa20da6dadceedb9bbfb6176739129f30aff1",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_50e92485\\page_006.png": "94adf29bc86e604d9055cd88118e697ebde8f3fd9d27e91c278f7e73d1c87001",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_531a7186\\page_001.png": "55f9251e66b3009d1b1e9e93cbbc1ad50eb30064395096eaf245c81adc2e3cbb",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_531a7186\\page_002.png": "77ecdc2f7c20db9952145a7589bf49f27bcbb0318e8b8bb5f44d8affb2e0c89b",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_531a7186\\page_003.png": "32eb98801b097bfc9ff6bace8b70c620a760bd96c6eb6686fd7bc8e1ed9ca9c7",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_531a7186\\page_004.png": "293d3d6fd3e6a7edc04d16190f6e173e3e7831d009656ce3249df5244448cfc8",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_531a7186\\page_005.png": "921bfd9b8c75e815a274d1563a89a2c072d6fe06e449fcc455b77a03f1547c23",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_531a7186\\page_006.png": "265ce15ebf00a8bbc9560bde2e6a29ec881c9d23c4da8ab3a6d55f3a1bf90606",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_33f0b929\\page_001.png": "a5ec09a85b905bc686c8d4065de2c0fa59705c21a7f78cf765292292fadce605",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_33f0b929\\page_002.png": "5a54eb7f1f72d9889d8ee39093824f324429a43dfc516f8a1482fb9f25b5e2e4",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_33f0b929\\page_003.png": "e0318b0106326add25638ca2f488d69e22272d306ce2645c4b3d56b4fe9d4946",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_33f0b929\\page_004.png": "d85b81adc732446e3d6c5b441ef5821ae4efdb78c016bf7bd6ea94b959dbca0f",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_33f0b929\\page_005.png": "0f65b44a8928cba296e72d8ea58000dfad061305cba3bee98cecbd5f852afb48",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_33f0b929\\page_006.png": "41fe7a1a7d13cf533194c461f5517278775b5879971b7e6594fe985b5fc9f392",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_ca8fbd41\\page_001.png": "2897b6cbb83478d23d1f37089271d20fcdc2ceb990dd914614985bc29f4538b7",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_ca8fbd41\\page_002.png": "3cc340ec3880c1a557b2d2ba907f6315c971e17e928b8c9e66952460dd0d2120",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_ca8fbd41\\page_003.png": "6ae13d73c6850b89254fa7315b81b6ddf498c9ea1d9c71047913d19d93eb8f09",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_ca8fbd41\\page_004.png": "05c3dcdf86d421a33a7297a7a01ce32fd256781da72388e262bdacac006fa555",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_ca8fbd41\\page_005.png": "e9f52f19129d10c02d0b483dca66fd56cd791eb11a479826213965ac4821e266",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_ca8fbd41\\page_006.png": "55ed3bfacce885d12c0ae58e16f48f322907c86d450f57599058397efb119b2a"
+  },
+  "documents": [
+    {
+      "candidate_labels": {
+        "A": "candidate_ca8fbd41",
+        "B": "candidate_33f0b929"
+      },
+      "candidates": {
+        "A": {
+          "candidate_token": "candidate_ca8fbd41",
+          "publication_pages": [
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_ca8fbd41\\page_001.png",
+              "image_sha256": "2897b6cbb83478d23d1f37089271d20fcdc2ceb990dd914614985bc29f4538b7",
+              "page": 1,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_ca8fbd41\\page_001.text.json",
+              "text_layer_sha256": "ff177002f4be9998637321006a6440a4d97099a7ff72dd6d4fc0ac1f10f12752"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_ca8fbd41\\page_002.png",
+              "image_sha256": "3cc340ec3880c1a557b2d2ba907f6315c971e17e928b8c9e66952460dd0d2120",
+              "page": 2,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_ca8fbd41\\page_002.text.json",
+              "text_layer_sha256": "da9ff08692d99332c7ad64688e2e1551f072ab2576b2a9e96f048835716592b5"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_ca8fbd41\\page_003.png",
+              "image_sha256": "6ae13d73c6850b89254fa7315b81b6ddf498c9ea1d9c71047913d19d93eb8f09",
+              "page": 3,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_ca8fbd41\\page_003.text.json",
+              "text_layer_sha256": "b3b1bd12895f6a992f23da4bb030e63012912091125814ab5a5b6e428ba74d29"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_ca8fbd41\\page_004.png",
+              "image_sha256": "05c3dcdf86d421a33a7297a7a01ce32fd256781da72388e262bdacac006fa555",
+              "page": 4,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_ca8fbd41\\page_004.text.json",
+              "text_layer_sha256": "3c83ccc15e7dab69096d27bb794c3b497f5d078ec992a099597c34f410438303"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_ca8fbd41\\page_005.png",
+              "image_sha256": "e9f52f19129d10c02d0b483dca66fd56cd791eb11a479826213965ac4821e266",
+              "page": 5,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_ca8fbd41\\page_005.text.json",
+              "text_layer_sha256": "6a43d1b9f406db00934f59c8a12e54dda50859f8f2fd9eea378474e42c95d4d9"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_ca8fbd41\\page_006.png",
+              "image_sha256": "55ed3bfacce885d12c0ae58e16f48f322907c86d450f57599058397efb119b2a",
+              "page": 6,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_ca8fbd41\\page_006.text.json",
+              "text_layer_sha256": "05737cfadfaa231d30e0041e2e6f6d401876ad99abcca7fbf01f8181bf39cd10"
+            }
+          ]
+        },
+        "B": {
+          "candidate_token": "candidate_33f0b929",
+          "publication_pages": [
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_33f0b929\\page_001.png",
+              "image_sha256": "a5ec09a85b905bc686c8d4065de2c0fa59705c21a7f78cf765292292fadce605",
+              "page": 1,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_33f0b929\\page_001.text.json",
+              "text_layer_sha256": "c078759c5abc5dc873cc2022c00b5c52711260e35995aab6fd48e532de1fb57b"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_33f0b929\\page_002.png",
+              "image_sha256": "5a54eb7f1f72d9889d8ee39093824f324429a43dfc516f8a1482fb9f25b5e2e4",
+              "page": 2,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_33f0b929\\page_002.text.json",
+              "text_layer_sha256": "2daf899b004f2cc22896314ff44b91419367da7fcf10429409662cc61c641b1b"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_33f0b929\\page_003.png",
+              "image_sha256": "e0318b0106326add25638ca2f488d69e22272d306ce2645c4b3d56b4fe9d4946",
+              "page": 3,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_33f0b929\\page_003.text.json",
+              "text_layer_sha256": "97be0d9620c67be985b29ee63529db269af8f5573d43bccd17bfad9fed62caa8"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_33f0b929\\page_004.png",
+              "image_sha256": "d85b81adc732446e3d6c5b441ef5821ae4efdb78c016bf7bd6ea94b959dbca0f",
+              "page": 4,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_33f0b929\\page_004.text.json",
+              "text_layer_sha256": "499970f831864f39e25dc9fe281a21a6d28a619ae103ca8cb02c95aa5b36ff32"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_33f0b929\\page_005.png",
+              "image_sha256": "0f65b44a8928cba296e72d8ea58000dfad061305cba3bee98cecbd5f852afb48",
+              "page": 5,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_33f0b929\\page_005.text.json",
+              "text_layer_sha256": "706c39aed4133ffe61fb3bf92d67722ded511acfa839e72730e46b902f01f2b4"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_33f0b929\\page_006.png",
+              "image_sha256": "41fe7a1a7d13cf533194c461f5517278775b5879971b7e6594fe985b5fc9f392",
+              "page": 6,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_db565897b52f\\candidate_33f0b929\\page_006.text.json",
+              "text_layer_sha256": "e03bf4bbc75f57a05940ba078f887b6657c964835cb301b75704b7d9ed6a7e8a"
+            }
+          ]
+        }
+      },
+      "document_token": "doc_db565897b52f",
+      "page_count": 6,
+      "reset_context_before_document": true,
+      "scoring_items": [
+        {
+          "context_window_pages": [
+            1,
+            2
+          ],
+          "dispute": {
+            "page": 1,
+            "required_fields": [
+              "key_defects:candidate_33f0b929"
+            ],
+            "reviewer_r1": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [],
+                  "editorial_integration": 5,
+                  "legibility_comfort": 5,
+                  "local_language_readability": 5,
+                  "navigation_reading_order": 5,
+                  "observable_evidence": [
+                    "The English masthead, issue line, title 'Growth Dilemma,' and organization footer are crisp, well spaced, and clearly layered over the cover art."
+                  ],
+                  "overall_readability": 5
+                },
+                "B": {
+                  "defects": [
+                    "anomalous_source_language_text",
+                    "awkward_line_break",
+                    "overlay_text"
+                  ],
+                  "editorial_integration": 3,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The cover remains readable, but a Chinese BabelDOC notice crosses the top artwork and the issue line breaks awkwardly into 'I' and 'ssue.'"
+                  ],
+                  "overall_readability": 3
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": null,
+                "observable_evidence": [
+                  "This is the document start, so there is no inbound page transition to score."
+                ],
+                "source_boundary_label": "document_start",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "A",
+              "page": 1,
+              "preference_reason": "A presents an uninterrupted, finished English cover, while B adds a conspicuous Chinese overlay and an awkwardly split issue label.",
+              "source_page_label": "reading_content"
+            },
+            "reviewer_r2": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "visible_source_language_notice",
+                    "awkward_line_break"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 5,
+                  "observable_evidence": [
+                    "The cover title and issue identity are prominent and easy to enter, but a faint Chinese BabelDOC notice runs across the upper artwork and the issue line wraps awkwardly as 'I/ssue'."
+                  ],
+                  "overall_readability": 4
+                },
+                "B": {
+                  "defects": [],
+                  "editorial_integration": 5,
+                  "legibility_comfort": 5,
+                  "local_language_readability": 5,
+                  "navigation_reading_order": 5,
+                  "observable_evidence": [
+                    "The English masthead, issue line, main title, and publisher line are crisp, well separated, and integrated cleanly with the full-page illustration."
+                  ],
+                  "overall_readability": 5
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": null,
+                "observable_evidence": [
+                  "This is the document start, so no inbound continuity is applicable."
+                ],
+                "source_boundary_label": "document_start",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "B",
+              "page": 1,
+              "preference_reason": "B is a finished, effortless cover; A remains readable but has an intrusive Chinese production notice and a broken issue-label wrap.",
+              "source_page_label": "reading_content"
+            }
+          },
+          "inbound_boundary": {
+            "from_page": null,
+            "source_boundary_label": "document_start"
+          },
+          "page": 1,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            1,
+            2,
+            3
+          ],
+          "dispute": {
+            "page": 2,
+            "required_fields": [
+              "key_defects:candidate_33f0b929",
+              "key_defects:candidate_ca8fbd41"
+            ],
+            "reviewer_r1": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "crowded_text",
+                    "missing_spaces",
+                    "weak_entry_separation"
+                  ],
+                  "editorial_integration": 3,
+                  "legibility_comfort": 3,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 3,
+                  "observable_evidence": [
+                    "The contents page is readable but several entries and staff names run together, including 'EditorBar Ahmed' and the dense sequence around pages 16–26."
+                  ],
+                  "overall_readability": 3
+                },
+                "B": {
+                  "defects": [
+                    "anomalous_source_language_text",
+                    "crowded_text",
+                    "missing_spaces",
+                    "weak_hierarchy"
+                  ],
+                  "editorial_integration": 2,
+                  "legibility_comfort": 2,
+                  "local_language_readability": 2,
+                  "navigation_reading_order": 2,
+                  "observable_evidence": [
+                    "Chinese section headings appear in the English publication, while many English titles, descriptions, and names are concatenated into long undifferentiated blocks."
+                  ],
+                  "overall_readability": 2
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": 1,
+                "observable_evidence": [
+                  "The supplied boundary label is new_article_or_section, so continuity is not scored."
+                ],
+                "source_boundary_label": "new_article_or_section",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "A",
+              "page": 2,
+              "preference_reason": "A is still crowded, but its contents structure and English labeling are materially easier to scan than B's mixed-language, run-together entries.",
+              "source_page_label": "reading_content"
+            },
+            "reviewer_r2": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "visible_source_language_text",
+                    "merged_words",
+                    "unclear_contents_hierarchy"
+                  ],
+                  "editorial_integration": 2,
+                  "legibility_comfort": 2,
+                  "local_language_readability": 2,
+                  "navigation_reading_order": 2,
+                  "observable_evidence": [
+                    "The contents spread mixes Chinese section labels with English, merges entries and bylines such as 'StagnationTo' and 'Coyle20', and leaves irregular indents that obscure item boundaries."
+                  ],
+                  "overall_readability": 2
+                },
+                "B": {
+                  "defects": [
+                    "merged_contents_entries",
+                    "crowded_credits"
+                  ],
+                  "editorial_integration": 3,
+                  "legibility_comfort": 3,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 3,
+                  "observable_evidence": [
+                    "All major contents labels are English and the imagery/page numbers remain useful, but long entries still run together and the credits column has crowded role/name groupings."
+                  ],
+                  "overall_readability": 3
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": 1,
+                "observable_evidence": [
+                  "The source boundary marks a new article or section, so continuity is not scored."
+                ],
+                "source_boundary_label": "new_article_or_section",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "B",
+              "page": 2,
+              "preference_reason": "B provides a more usable English contents page, though it still has dense, merged entries; A's mixed-language labels and heavier collisions make navigation difficult.",
+              "source_page_label": "reading_content"
+            }
+          },
+          "inbound_boundary": {
+            "from_page": 1,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 2,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            2,
+            3,
+            4
+          ],
+          "dispute": {
+            "page": 3,
+            "required_fields": [
+              "key_defects:candidate_33f0b929",
+              "key_defects:candidate_ca8fbd41"
+            ],
+            "reviewer_r1": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "minor_punctuation_artifacts"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The contents continuation and Editor's Note are visually separated and readable in English, with a clear headline and stable body column despite a few stray centered dots."
+                  ],
+                  "overall_readability": 4
+                },
+                "B": {
+                  "defects": [
+                    "anomalous_source_language_text",
+                    "broken_words",
+                    "text_clipping",
+                    "irregular_alignment"
+                  ],
+                  "editorial_integration": 2,
+                  "legibility_comfort": 2,
+                  "local_language_readability": 2,
+                  "navigation_reading_order": 3,
+                  "observable_evidence": [
+                    "Chinese headings remain visible and the Editor's Note contains severe internal word breaks such as 'gro / wth,' clipped line starts, and broken names at the signature."
+                  ],
+                  "overall_readability": 2
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": 2,
+                "observable_evidence": [
+                  "The supplied boundary label is new_article_or_section, so continuity is not scored."
+                ],
+                "source_boundary_label": "new_article_or_section",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "A",
+              "page": 3,
+              "preference_reason": "A offers a coherent English note with clear hierarchy; B's mixed-language headings and visibly fractured lines repeatedly interrupt reading.",
+              "source_page_label": "reading_content"
+            },
+            "reviewer_r2": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "visible_source_language_text",
+                    "midword_line_breaks"
+                  ],
+                  "editorial_integration": 3,
+                  "legibility_comfort": 3,
+                  "local_language_readability": 2,
+                  "navigation_reading_order": 3,
+                  "observable_evidence": [
+                    "The editor's page and facing contents material remain readable, but Chinese headings are prominent, the headline breaks inside 'gro/wth', and several lines split words at the right edge."
+                  ],
+                  "overall_readability": 3
+                },
+                "B": {
+                  "defects": [
+                    "minor_prose_awkwardness"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The English 'Editor's Note' heading, question headline, body paragraphs, contents items, and images form a coherent two-page reading hierarchy with only minor density and occasional awkward phrasing."
+                  ],
+                  "overall_readability": 4
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": 2,
+                "observable_evidence": [
+                  "The source boundary marks a new article or section, so continuity is not scored."
+                ],
+                "source_boundary_label": "new_article_or_section",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "B",
+              "page": 3,
+              "preference_reason": "B reads as a coherent English editorial spread, while A's Chinese labels and visibly broken words repeatedly interrupt reading.",
+              "source_page_label": "reading_content"
+            }
+          },
+          "inbound_boundary": {
+            "from_page": 2,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 3,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            3,
+            4,
+            5
+          ],
+          "dispute": {
+            "page": 4,
+            "required_fields": [
+              "key_defects:candidate_33f0b929",
+              "key_defects:candidate_ca8fbd41"
+            ],
+            "reviewer_r1": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "minor_translation_awkwardness"
+                  ],
+                  "editorial_integration": 5,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 5,
+                  "observable_evidence": [
+                    "The large 'Stagnation' title, standfirst, author line, two body columns, and dockworker photograph establish an immediately understandable article opening."
+                  ],
+                  "overall_readability": 4
+                },
+                "B": {
+                  "defects": [
+                    "anomalous_source_language_text",
+                    "punctuation_artifacts",
+                    "awkward_prose"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The article layout and photograph remain strong, but the main headline is Chinese and the English body includes intrusive centered dots and a weaker final fragment, 'it will weaken.'"
+                  ],
+                  "overall_readability": 3
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": 3,
+                "observable_evidence": [
+                  "The supplied boundary label is new_article_or_section, so continuity is not scored."
+                ],
+                "source_boundary_label": "new_article_or_section",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "A",
+              "page": 4,
+              "preference_reason": "A keeps the prominent article entry fully in English and reads more naturally, while B's Chinese headline is a major visible anomaly for the target-language reader.",
+              "source_page_label": "reading_content"
+            },
+            "reviewer_r2": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "visible_source_language_headline",
+                    "incomplete_visible_sentence"
+                  ],
+                  "editorial_integration": 3,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "Body columns and the photograph/caption are clear, but the dominant headline is Chinese ('停滞不前') and the last right-column sentence is an awkwardly incomplete thought ('it will weaken')."
+                  ],
+                  "overall_readability": 3
+                },
+                "B": {
+                  "defects": [
+                    "incomplete_visible_sentence"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The large English 'Stagnation' headline, deck, author line, three text areas, photograph, and caption are visually distinct and easy to follow, despite a final incomplete clause."
+                  ],
+                  "overall_readability": 4
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": 3,
+                "observable_evidence": [
+                  "The source boundary marks a new article or section, so continuity is not scored."
+                ],
+                "source_boundary_label": "new_article_or_section",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "B",
+              "page": 4,
+              "preference_reason": "B preserves the same strong visual structure while presenting the article identity in English and with fewer language interruptions.",
+              "source_page_label": "reading_content"
+            }
+          },
+          "inbound_boundary": {
+            "from_page": 3,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 4,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            4,
+            5,
+            6
+          ],
+          "dispute": {
+            "page": 5,
+            "required_fields": [
+              "continuity_winner",
+              "key_defects:candidate_33f0b929",
+              "key_defects:candidate_ca8fbd41"
+            ],
+            "reviewer_r1": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "dense_layout",
+                    "small_text",
+                    "ambiguous_reading_order",
+                    "awkward_heading_fragment"
+                  ],
+                  "editorial_integration": 3,
+                  "legibility_comfort": 3,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 3,
+                  "observable_evidence": [
+                    "Charts and body text are visible, but the dense two-column construction, small notes, and isolated heading-like words 'recession. productivity?' make the flow noticeably difficult."
+                  ],
+                  "overall_readability": 3
+                },
+                "B": {
+                  "defects": [
+                    "anomalous_source_language_text",
+                    "broken_words",
+                    "dense_layout",
+                    "weak_reading_order"
+                  ],
+                  "editorial_integration": 2,
+                  "legibility_comfort": 2,
+                  "local_language_readability": 2,
+                  "navigation_reading_order": 2,
+                  "observable_evidence": [
+                    "Chinese chart labels and running-head text are mixed with English, and right-column words visibly split across lines, including 'f / orces' and 'gr / owth.'"
+                  ],
+                  "overall_readability": 2
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": 3,
+                  "B": 3
+                },
+                "from_page": 4,
+                "observable_evidence": [
+                  "Both versions remain on the productivity-stagnation topic, but the continuation from the prior page is hard to locate among figures and separated text blocks; neither transition is effortless."
+                ],
+                "source_boundary_label": "same_article",
+                "status": "SCORED",
+                "winner": "tie"
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "A",
+              "page": 5,
+              "preference_reason": "Both pages are dense, but A avoids B's repeated Chinese labels and severe internal word splitting.",
+              "source_page_label": "reading_content"
+            },
+            "reviewer_r2": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "visible_source_language_chart_labels",
+                    "midword_line_breaks"
+                  ],
+                  "editorial_integration": 3,
+                  "legibility_comfort": 3,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 3,
+                  "observable_evidence": [
+                    "The charts and two-column article are readable, but Chinese chart labels remain and right-column words visibly split across lines ('f/orces', 'pri/mary', 'gr/owth'), creating frequent friction."
+                  ],
+                  "overall_readability": 3
+                },
+                "B": {
+                  "defects": [
+                    "unclear_column_transition",
+                    "orphaned_text_fragment"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 3,
+                  "observable_evidence": [
+                    "Chart titles and labels are English and most prose is cleanly set, but the isolated sequence 'recession.' followed by 'productivity?' makes the column transition unclear."
+                  ],
+                  "overall_readability": 4
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": 4,
+                  "B": 2
+                },
+                "from_page": 4,
+                "observable_evidence": [
+                  "A moves from the preceding discussion into 'Additionally' and related causes without visible repetition; B's previous page ends on 'the weakness' and this page does not supply a grammatical completion before starting 'Causes include...'."
+                ],
+                "source_boundary_label": "same_article",
+                "status": "SCORED",
+                "winner": "A"
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "B",
+              "page": 5,
+              "preference_reason": "B is visually and linguistically cleaner overall, even though one conspicuous orphaned fragment disrupts the reading order.",
+              "source_page_label": "reading_content"
+            }
+          },
+          "inbound_boundary": {
+            "from_page": 4,
+            "source_boundary_label": "same_article"
+          },
+          "page": 5,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            5,
+            6
+          ],
+          "dispute": {
+            "page": 6,
+            "required_fields": [
+              "continuity_score:candidate_33f0b929",
+              "continuity_winner",
+              "key_defects:candidate_33f0b929"
+            ],
+            "reviewer_r1": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "dense_body_text"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The figure, section label 'Structural Forces,' pull quote, and two columns remain distinct and readable, with no major clipping or language intrusion."
+                  ],
+                  "overall_readability": 4
+                },
+                "B": {
+                  "defects": [
+                    "anomalous_source_language_text",
+                    "broken_words",
+                    "dense_body_text"
+                  ],
+                  "editorial_integration": 3,
+                  "legibility_comfort": 3,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 3,
+                  "observable_evidence": [
+                    "The overall structure is usable, but Chinese figure labels and conspicuous splits such as 't / o,' 'econo / my,' and 'see / ms' recur through the body."
+                  ],
+                  "overall_readability": 3
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": 4,
+                  "B": 3
+                },
+                "from_page": 5,
+                "observable_evidence": [
+                  "Both versions continue the same analysis and visual system from page 5, but A resumes with intact English paragraphs whereas B's continuation is disrupted by broken words and mixed-language figure labels."
+                ],
+                "source_boundary_label": "same_article",
+                "status": "SCORED",
+                "winner": "A"
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "A",
+              "page": 6,
+              "preference_reason": "A preserves smoother English typography and cleaner chart labeling; B remains readable but repeatedly fractures words and inserts Chinese labels.",
+              "source_page_label": "reading_content"
+            },
+            "reviewer_r2": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "visible_source_language_chart_labels",
+                    "midword_line_breaks"
+                  ],
+                  "editorial_integration": 3,
+                  "legibility_comfort": 3,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 3,
+                  "observable_evidence": [
+                    "The Figure 3 panel and two-column continuation are understandable, but Chinese legend text and recurring midword breaks such as 'see/ms' and 'econo/my's' make the page feel unfinished."
+                  ],
+                  "overall_readability": 3
+                },
+                "B": {
+                  "defects": [
+                    "dense_body_text"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The English figure labels, red subsection heading, pull quote, and balanced columns create a clear continuation; body prose is dense but consistently legible."
+                  ],
+                  "overall_readability": 4
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": 5,
+                  "B": 5
+                },
+                "from_page": 5,
+                "observable_evidence": [
+                  "Both candidates continue the productivity discussion with Figure 3 and related analysis, without repetition, loss of topic, or an unjoinable opening."
+                ],
+                "source_boundary_label": "same_article",
+                "status": "SCORED",
+                "winner": "tie"
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "B",
+              "page": 6,
+              "preference_reason": "B is the more finished English reading page, with cleaner labels and fewer disruptive word splits.",
+              "source_page_label": "reading_content"
+            }
+          },
+          "inbound_boundary": {
+            "from_page": 5,
+            "source_boundary_label": "same_article"
+          },
+          "page": 6,
+          "source_page_label": "reading_content"
+        }
+      ],
+      "target_language": "English"
+    },
+    {
+      "candidate_labels": {
+        "A": "candidate_0300e083",
+        "B": "candidate_96d097be"
+      },
+      "candidates": {
+        "A": {
+          "candidate_token": "candidate_0300e083",
+          "publication_pages": [
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_0300e083\\page_001.png",
+              "image_sha256": "0703c539223a91d1932241f1d13c820775dbb3093e33bbb42705693aa517f562",
+              "page": 1,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_0300e083\\page_001.text.json",
+              "text_layer_sha256": "cf013926b8c71dd97d367d67ebad0b009411ecdbbf11e82c00aee2257ba9d9fd"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_0300e083\\page_002.png",
+              "image_sha256": "86fb92d0dbe86dae6bbfbd39b29786ee888f0ea969d345da21206303aa7fcc00",
+              "page": 2,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_0300e083\\page_002.text.json",
+              "text_layer_sha256": "dee96f5b5234a364d37c5b46bc97ee07fe114557674bed2695d4e0871f63f6ab"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_0300e083\\page_003.png",
+              "image_sha256": "7e2ad06a12d60d560d4a884d251072d48de6740f70798158f923de1a8aa3411c",
+              "page": 3,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_0300e083\\page_003.text.json",
+              "text_layer_sha256": "1964c88d5f639356cdfe6dbd895587b0e6c6829acc2f5eb41e3c14254292e094"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_0300e083\\page_004.png",
+              "image_sha256": "8a672ccd1695b6f8db36257b2fb25eff9cf70d4579903d6160d4647f574580ed",
+              "page": 4,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_0300e083\\page_004.text.json",
+              "text_layer_sha256": "3207efe0d75e24201cbb6e8a23a06bfcbeb79d89b05925692b16900cb2f097c2"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_0300e083\\page_005.png",
+              "image_sha256": "836948cf879bd8bd202d1a6ae532fe582ee572a66a9804de99fa83e5f4518725",
+              "page": 5,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_0300e083\\page_005.text.json",
+              "text_layer_sha256": "af789e3d65c830adc5eef2ee3b7f00cc5109c2585998b16a006ccda4935efa3b"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_0300e083\\page_006.png",
+              "image_sha256": "8c711e71822ef399c44ad7bdfa2fe90f221ae0136672bb1cf3024648422959fe",
+              "page": 6,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_0300e083\\page_006.text.json",
+              "text_layer_sha256": "1993fbc728bbef4684b752cfd985261d2b03d800d0c0ce88ee880c667e24354a"
+            }
+          ]
+        },
+        "B": {
+          "candidate_token": "candidate_96d097be",
+          "publication_pages": [
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_96d097be\\page_001.png",
+              "image_sha256": "367b44f456d1c1fde5d2356f90fd71481bd31dea67ca155e54514ef43c720582",
+              "page": 1,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_96d097be\\page_001.text.json",
+              "text_layer_sha256": "9cf63439c7aae2ec8bbabfe35e4e26b10926c9a4aeff2aca40f9dec8e2e39157"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_96d097be\\page_002.png",
+              "image_sha256": "5ad4e967b6c1a1b6b8f908f913b9695537a7a5ff48a6e90316f1e324d2e10082",
+              "page": 2,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_96d097be\\page_002.text.json",
+              "text_layer_sha256": "76988ea44ffdb6cae83e545e20ab71e19c6f65e32642d46b1b3cf941f9957043"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_96d097be\\page_003.png",
+              "image_sha256": "394f57b0ed8f37f57aaec623d530ef9cdf38c12a59dfe7cb7fe58b6310cb889b",
+              "page": 3,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_96d097be\\page_003.text.json",
+              "text_layer_sha256": "ff5b6b10a97fddc282d2fc88d8cb8ed53acac5b5bdfa66b16c32ebaa1df8eff0"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_96d097be\\page_004.png",
+              "image_sha256": "13fa7ff649a80e6ef46b0f4b2d07880f6c0899cb1e556aa9e82bf01b2a4c2f9b",
+              "page": 4,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_96d097be\\page_004.text.json",
+              "text_layer_sha256": "6c4d3077abc7eb43436c18256ab527fc9cead0a065dc957d93e82a2a68e97b42"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_96d097be\\page_005.png",
+              "image_sha256": "4c97c554defbae6edddcb61d9ec7f90ab72077d61773b3184329a1987e08f0f9",
+              "page": 5,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_96d097be\\page_005.text.json",
+              "text_layer_sha256": "317bc15462728b8970e7dd97cd0e691f7e89d1880ef26bb94bebe77261c44acf"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_96d097be\\page_006.png",
+              "image_sha256": "d14273da519c67adcaf0e767b6e9f8576436a93e32b64684a1144a67bd72f333",
+              "page": 6,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_94097712bbfa\\candidate_96d097be\\page_006.text.json",
+              "text_layer_sha256": "8e1075f79135cb9bc9823c944c33f32c3c5f163693df4932505930a4857559a9"
+            }
+          ]
+        }
+      },
+      "document_token": "doc_94097712bbfa",
+      "page_count": 6,
+      "reset_context_before_document": true,
+      "scoring_items": [
+        {
+          "context_window_pages": [
+            1,
+            2
+          ],
+          "dispute": {
+            "page": 1,
+            "required_fields": [
+              "key_defects:candidate_0300e083",
+              "key_defects:candidate_96d097be",
+              "score:candidate_96d097be:local_language_readability"
+            ],
+            "reviewer_r1": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "anomalous_source_language_text",
+                    "small_text",
+                    "overlay_text"
+                  ],
+                  "editorial_integration": 3,
+                  "legibility_comfort": 3,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The gray publication-information page has a stable two-column footer and QR block, but much type is small and a Chinese BabelDOC notice spans the top."
+                  ],
+                  "overall_readability": 3
+                },
+                "B": {
+                  "defects": [
+                    "small_text"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 5,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The English publication information, QR caption, contact details, copyright, and disclaimer are cleanly separated without the top-page overlay seen in A."
+                  ],
+                  "overall_readability": 4
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": null,
+                "observable_evidence": [
+                  "This is the document start, so there is no inbound page transition to score."
+                ],
+                "source_boundary_label": "document_start",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "B",
+              "page": 1,
+              "preference_reason": "B removes A's conspicuous Chinese overlay and presents the informational page as a cleaner English publication page.",
+              "source_page_label": "reading_content"
+            },
+            "reviewer_r2": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "run_together_words",
+                    "awkward_technical_prose"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The back-cover information and foreword form a polished spread with a clear headline and portrait, but the English body contains run-together technical strings such as '+Network+security...' and compressed number-unit spacing."
+                  ],
+                  "overall_readability": 4
+                },
+                "B": {
+                  "defects": [
+                    "visible_source_language_text",
+                    "run_together_words"
+                  ],
+                  "editorial_integration": 3,
+                  "legibility_comfort": 3,
+                  "local_language_readability": 2,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The foreword structure is clear, but a Chinese production notice crosses the top, the section label and author name remain Chinese, and technical prose repeatedly merges tokens and numbers."
+                  ],
+                  "overall_readability": 3
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": null,
+                "observable_evidence": [
+                  "This is the document start, so no inbound continuity is applicable."
+                ],
+                "source_boundary_label": "document_start",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "A",
+              "page": 1,
+              "preference_reason": "A retains the strong spread design while avoiding B's prominent Chinese remnants and is easier to read continuously.",
+              "source_page_label": "reading_content"
+            }
+          },
+          "inbound_boundary": {
+            "from_page": null,
+            "source_boundary_label": "document_start"
+          },
+          "page": 1,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            1,
+            2,
+            3
+          ],
+          "dispute": {
+            "page": 2,
+            "required_fields": [
+              "key_defects:candidate_0300e083",
+              "key_defects:candidate_96d097be"
+            ],
+            "reviewer_r1": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "anomalous_source_language_text",
+                    "missing_spaces",
+                    "small_body_text"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 3,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The foreword has a clear title and portrait, but Chinese labels remain visible and the right column contains run-together strings such as '+Network+security+applications/intelligent agents.'"
+                  ],
+                  "overall_readability": 3
+                },
+                "B": {
+                  "defects": [
+                    "small_body_text"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The English 'Foreword,' title, author name, portrait, and balanced body columns create a coherent entry, with only very small body type limiting comfort."
+                  ],
+                  "overall_readability": 4
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": 1,
+                "observable_evidence": [
+                  "The supplied boundary label is new_article_or_section, so continuity is not scored."
+                ],
+                "source_boundary_label": "new_article_or_section",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "B",
+              "page": 2,
+              "preference_reason": "B keeps all prominent labels in English and avoids A's run-together technical strings.",
+              "source_page_label": "reading_content"
+            },
+            "reviewer_r2": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "awkward_contents_wording"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "Color-coded section headings, large page numbers, and four broad contents columns make navigation clear, though several titles and roles contain unnatural wording and letter-by-letter text-layer fragmentation."
+                  ],
+                  "overall_readability": 4
+                },
+                "B": {
+                  "defects": [
+                    "visible_source_language_names",
+                    "merged_contents_entries"
+                  ],
+                  "editorial_integration": 3,
+                  "legibility_comfort": 3,
+                  "local_language_readability": 2,
+                  "navigation_reading_order": 3,
+                  "observable_evidence": [
+                    "The section colors and page numbers remain useful, but Chinese personal names are visible and entries collide or merge, including 'TheAIMonetization' and '13Omdia TelecomB2BSolutions'."
+                  ],
+                  "overall_readability": 3
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": 1,
+                "observable_evidence": [
+                  "The source boundary marks a new article or section, so continuity is not scored."
+                ],
+                "source_boundary_label": "new_article_or_section",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "A",
+              "page": 2,
+              "preference_reason": "A's contents page is substantially easier to scan and navigate; B has more merged entry text and visible non-English remnants.",
+              "source_page_label": "reading_content"
+            }
+          },
+          "inbound_boundary": {
+            "from_page": 1,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 2,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            2,
+            3,
+            4
+          ],
+          "dispute": {
+            "page": 3,
+            "required_fields": [
+              "key_defects:candidate_0300e083",
+              "key_defects:candidate_96d097be"
+            ],
+            "reviewer_r1": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "missing_spaces",
+                    "anomalous_source_language_text",
+                    "small_text",
+                    "crowded_entries"
+                  ],
+                  "editorial_integration": 3,
+                  "legibility_comfort": 3,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 3,
+                  "observable_evidence": [
+                    "The color-coded contents groups are visible, but many titles fuse words or labels, and several Chinese names remain amid the English entries."
+                  ],
+                  "overall_readability": 3
+                },
+                "B": {
+                  "defects": [
+                    "small_text",
+                    "minor_spacing_irregularities"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The four color-coded contents groups, page numbers, titles, descriptions, and author lines are consistently aligned and mostly natural in English."
+                  ],
+                  "overall_readability": 4
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": 2,
+                "observable_evidence": [
+                  "The supplied boundary label is new_article_or_section, so continuity is not scored."
+                ],
+                "source_boundary_label": "new_article_or_section",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "B",
+              "page": 3,
+              "preference_reason": "B is markedly easier to scan because its English entries preserve spacing and hierarchy more consistently than A.",
+              "source_page_label": "reading_content"
+            },
+            "reviewer_r2": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "minor_headline_awkwardness"
+                  ],
+                  "editorial_integration": 5,
+                  "legibility_comfort": 5,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 5,
+                  "observable_evidence": [
+                    "The orange full-page opener has a clean '01.' marker, a large coherent English title, strong contrast, and an unobtrusive image-assistance credit."
+                  ],
+                  "overall_readability": 5
+                },
+                "B": {
+                  "defects": [
+                    "midword_line_break"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The same strong orange opener is visually clear, but the title breaks the word 'in' across two lines as 'i/n', interrupting an otherwise simple page."
+                  ],
+                  "overall_readability": 4
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": 2,
+                "observable_evidence": [
+                  "The source boundary marks a new article or section, so continuity is not scored."
+                ],
+                "source_boundary_label": "new_article_or_section",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "A",
+              "page": 3,
+              "preference_reason": "A presents the section title as one coherent headline; B introduces a conspicuous midword break.",
+              "source_page_label": "reading_content"
+            }
+          },
+          "inbound_boundary": {
+            "from_page": 2,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 3,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            3,
+            4,
+            5
+          ],
+          "dispute": {
+            "page": 4,
+            "required_fields": [
+              "key_defects:candidate_0300e083",
+              "key_defects:candidate_96d097be",
+              "score:candidate_0300e083:editorial_integration",
+              "score:candidate_0300e083:legibility_comfort",
+              "score:candidate_0300e083:navigation_reading_order"
+            ],
+            "reviewer_r1": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "anomalous_source_language_text",
+                    "orphan_heading_word",
+                    "small_body_text"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The spread has a strong photograph, article title, author block, and clear columns, but a Chinese phrase intrudes above the large orange 'The' at the start of the right-page body."
+                  ],
+                  "overall_readability": 3
+                },
+                "B": {
+                  "defects": [
+                    "small_body_text"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The article title, standfirst, author block, and three right-page text sections are cleanly presented in English around the wide city-and-AI image."
+                  ],
+                  "overall_readability": 4
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": 3,
+                "observable_evidence": [
+                  "The supplied boundary label is new_article_or_section, so continuity is not scored."
+                ],
+                "source_boundary_label": "new_article_or_section",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "B",
+              "page": 4,
+              "preference_reason": "B retains the same strong magazine structure while avoiding A's visible Chinese intrusion and orphaned opening word.",
+              "source_page_label": "reading_content"
+            },
+            "reviewer_r2": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "small_body_type"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The article opener combines a panoramic AI image, strong English title/deck, portrait, abstract, and two readable body columns with clear orange subsection cues."
+                  ],
+                  "overall_readability": 4
+                },
+                "B": {
+                  "defects": [
+                    "visible_source_language_text",
+                    "overlapping_text",
+                    "orphaned_word"
+                  ],
+                  "editorial_integration": 2,
+                  "legibility_comfort": 2,
+                  "local_language_readability": 2,
+                  "navigation_reading_order": 2,
+                  "observable_evidence": [
+                    "A large orphaned 'The' overlaps Chinese source text at the body entry, the author name remains Chinese, and the mixed-language fragment disrupts the opening column despite an otherwise intact layout."
+                  ],
+                  "overall_readability": 2
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": 3,
+                "observable_evidence": [
+                  "The source boundary marks a new article or section, so continuity is not scored."
+                ],
+                "source_boundary_label": "new_article_or_section",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "A",
+              "page": 4,
+              "preference_reason": "A is a coherent English article opener; B's overlapping Chinese/English opening and orphaned word create a serious first-read obstacle.",
+              "source_page_label": "reading_content"
+            }
+          },
+          "inbound_boundary": {
+            "from_page": 3,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 4,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            4,
+            5,
+            6
+          ],
+          "dispute": {
+            "page": 5,
+            "required_fields": [
+              "continuity_score:candidate_0300e083",
+              "continuity_score:candidate_96d097be",
+              "continuity_winner",
+              "key_defects:candidate_0300e083",
+              "key_defects:candidate_96d097be",
+              "overall_preference"
+            ],
+            "reviewer_r1": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "small_body_text",
+                    "broken_words",
+                    "dense_layout"
+                  ],
+                  "editorial_integration": 3,
+                  "legibility_comfort": 3,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 3,
+                  "observable_evidence": [
+                    "The orange headings and two-page column grid are recognizable, but dense small text and multiple clipped or broken lines make sustained reading tiring."
+                  ],
+                  "overall_readability": 3
+                },
+                "B": {
+                  "defects": [
+                    "small_body_text",
+                    "dense_layout"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "Subheadings, numbered sections, body columns, references, and the lower city image remain visually organized, with fewer disruptive line breaks than A."
+                  ],
+                  "overall_readability": 4
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": 4,
+                  "B": 5
+                },
+                "from_page": 4,
+                "observable_evidence": [
+                  "Both versions continue the AltoB article with matching running heads and relevant subsections, but B's page-5 entry is cleaner and easier to locate after page 4."
+                ],
+                "source_boundary_label": "same_article",
+                "status": "SCORED",
+                "winner": "B"
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "B",
+              "page": 5,
+              "preference_reason": "B's dense spread is still orderly and readable, while A has more visible word fragmentation and crowding.",
+              "source_page_label": "reading_content"
+            },
+            "reviewer_r2": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "awkward_prose",
+                    "malformed_footer"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The four-column continuation and orange subsection headings are orderly, but several phrases are awkward ('Agent driven') and the footer wording is malformed ('2026year issue1period')."
+                  ],
+                  "overall_readability": 4
+                },
+                "B": {
+                  "defects": [
+                    "midword_line_breaks"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The page maintains a clear four-column hierarchy and consistent orange cues; a few headings split words such as 'fi/eld' and 'E/mpowerment', but the English prose remains generally readable."
+                  ],
+                  "overall_readability": 4
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": 2,
+                  "B": 2
+                },
+                "from_page": 4,
+                "observable_evidence": [
+                  "A's prior page ends on '[2], people' and B's on '[2], human'; neither page 5 supplies a grammatical completion before moving into later subsections, so both show a missing continuation."
+                ],
+                "source_boundary_label": "same_article",
+                "status": "SCORED",
+                "winner": "tie"
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "tie",
+              "page": 5,
+              "preference_reason": "Both are dense but usable continuations: A has somewhat more awkward English and footer text, while B has more visible midword heading breaks.",
+              "source_page_label": "reading_content"
+            }
+          },
+          "inbound_boundary": {
+            "from_page": 4,
+            "source_boundary_label": "same_article"
+          },
+          "page": 5,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            5,
+            6
+          ],
+          "dispute": {
+            "page": 6,
+            "required_fields": [
+              "key_defects:candidate_0300e083",
+              "key_defects:candidate_96d097be"
+            ],
+            "reviewer_r1": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "anomalous_source_language_text",
+                    "orphan_heading_word",
+                    "mixed_language_chart",
+                    "small_body_text"
+                  ],
+                  "editorial_integration": 3,
+                  "legibility_comfort": 3,
+                  "local_language_readability": 2,
+                  "navigation_reading_order": 3,
+                  "observable_evidence": [
+                    "The new article has a clear headline and charts, but the opening contains a Chinese line beside an oversized orphan 'Through,' and the chart retains Chinese labels."
+                  ],
+                  "overall_readability": 3
+                },
+                "B": {
+                  "defects": [
+                    "small_body_text"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The headline, author portrait, introductory paragraph, bullet list, bar chart, and application diagram are presented in consistent English with a clear spread-level hierarchy."
+                  ],
+                  "overall_readability": 4
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": 5,
+                "observable_evidence": [
+                  "The supplied boundary label is new_article_or_section, so continuity is not scored."
+                ],
+                "source_boundary_label": "new_article_or_section",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "B",
+              "page": 6,
+              "preference_reason": "B is a coherent English article spread; A's Chinese remnants and isolated 'Through' create an immediately confusing page entry.",
+              "source_page_label": "reading_content"
+            },
+            "reviewer_r2": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "small_dense_body_type"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The large article title, portrait/byline, two-column body, orange headings, chart, and caption create a polished new article, with only dense small type and minor wording issues."
+                  ],
+                  "overall_readability": 4
+                },
+                "B": {
+                  "defects": [
+                    "visible_source_language_text",
+                    "orphaned_heading_fragment",
+                    "midword_line_breaks"
+                  ],
+                  "editorial_integration": 2,
+                  "legibility_comfort": 2,
+                  "local_language_readability": 2,
+                  "navigation_reading_order": 2,
+                  "observable_evidence": [
+                    "A huge isolated 'Through' and adjacent Chinese source sentence interrupt the left-column entry, several chart labels remain Chinese, and words split visibly across lines and columns."
+                  ],
+                  "overall_readability": 2
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": 5,
+                "observable_evidence": [
+                  "The source boundary marks a new article or section, so continuity is not scored."
+                ],
+                "source_boundary_label": "new_article_or_section",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "A",
+              "page": 6,
+              "preference_reason": "A reads as a complete professional feature spread; B's Chinese remnants and oversized orphaned 'Through' severely damage entry and reading order.",
+              "source_page_label": "reading_content"
+            }
+          },
+          "inbound_boundary": {
+            "from_page": 5,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 6,
+          "source_page_label": "reading_content"
+        }
+      ],
+      "target_language": "English"
+    },
+    {
+      "candidate_labels": {
+        "A": "candidate_531a7186",
+        "B": "candidate_50e92485"
+      },
+      "candidates": {
+        "A": {
+          "candidate_token": "candidate_531a7186",
+          "publication_pages": [
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_531a7186\\page_001.png",
+              "image_sha256": "55f9251e66b3009d1b1e9e93cbbc1ad50eb30064395096eaf245c81adc2e3cbb",
+              "page": 1,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_531a7186\\page_001.text.json",
+              "text_layer_sha256": "afac83fc7674d6c889051ee66ac686f47dcf09aa6b5007efbe5358568ecd6d60"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_531a7186\\page_002.png",
+              "image_sha256": "77ecdc2f7c20db9952145a7589bf49f27bcbb0318e8b8bb5f44d8affb2e0c89b",
+              "page": 2,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_531a7186\\page_002.text.json",
+              "text_layer_sha256": "9acc08c5ad6dd5d7970b156d19c885ed26e0c25b8c3be11e3837d9bcded91520"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_531a7186\\page_003.png",
+              "image_sha256": "32eb98801b097bfc9ff6bace8b70c620a760bd96c6eb6686fd7bc8e1ed9ca9c7",
+              "page": 3,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_531a7186\\page_003.text.json",
+              "text_layer_sha256": "e218eea249770c9b265b62289de99c84ce76425d689b0fa10c089c31cba3b6e2"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_531a7186\\page_004.png",
+              "image_sha256": "293d3d6fd3e6a7edc04d16190f6e173e3e7831d009656ce3249df5244448cfc8",
+              "page": 4,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_531a7186\\page_004.text.json",
+              "text_layer_sha256": "4f14baf11c35b533b992e9e34028f62375691f2cc6a9ba7f574467afd7e73cf9"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_531a7186\\page_005.png",
+              "image_sha256": "921bfd9b8c75e815a274d1563a89a2c072d6fe06e449fcc455b77a03f1547c23",
+              "page": 5,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_531a7186\\page_005.text.json",
+              "text_layer_sha256": "2fb0fba978204c2022421fa16983a6d636640b7df6453e3965a2490e647ec9ac"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_531a7186\\page_006.png",
+              "image_sha256": "265ce15ebf00a8bbc9560bde2e6a29ec881c9d23c4da8ab3a6d55f3a1bf90606",
+              "page": 6,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_531a7186\\page_006.text.json",
+              "text_layer_sha256": "9357e6464ece809def23559ad760d094ac2ab30428e5fd46032fa8df9261a2f3"
+            }
+          ]
+        },
+        "B": {
+          "candidate_token": "candidate_50e92485",
+          "publication_pages": [
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_50e92485\\page_001.png",
+              "image_sha256": "4620396deaee5d1ecc9f1a2e5e07423a04f495c19777ee214e90eb3a65fb3996",
+              "page": 1,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_50e92485\\page_001.text.json",
+              "text_layer_sha256": "f6b3d1337125709a1af5c9838d214940ea939c7d4fc1eebee7552dd9a72e92e4"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_50e92485\\page_002.png",
+              "image_sha256": "db8b24cd4f0a5c124ef566a050eeac9b38090f76d73fedd3ff01bbc1e4ab2c59",
+              "page": 2,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_50e92485\\page_002.text.json",
+              "text_layer_sha256": "fc3c86c0c3d5e16f827d6fd3cb70afcea4ac6cdf5c9e7fc834c82f0e3068718f"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_50e92485\\page_003.png",
+              "image_sha256": "a9f6890942c5e5ffe0ddcaa19340918206ee0f86eabd2021d50a6968b8f1e8ab",
+              "page": 3,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_50e92485\\page_003.text.json",
+              "text_layer_sha256": "881f16820804a64ff9371950131fa5cdb3456a1e86ce655c33755004722d305a"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_50e92485\\page_004.png",
+              "image_sha256": "293d3d6fd3e6a7edc04d16190f6e173e3e7831d009656ce3249df5244448cfc8",
+              "page": 4,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_50e92485\\page_004.text.json",
+              "text_layer_sha256": "4f14baf11c35b533b992e9e34028f62375691f2cc6a9ba7f574467afd7e73cf9"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_50e92485\\page_005.png",
+              "image_sha256": "e2fb52382d86cb537b9b7407964fa20da6dadceedb9bbfb6176739129f30aff1",
+              "page": 5,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_50e92485\\page_005.text.json",
+              "text_layer_sha256": "0dc330de90f84e88224bc2bb8e6a19be7e732029133c3f8443c35c9f9c6279ae"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_50e92485\\page_006.png",
+              "image_sha256": "94adf29bc86e604d9055cd88118e697ebde8f3fd9d27e91c278f7e73d1c87001",
+              "page": 6,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_cd8939ebff94\\candidate_50e92485\\page_006.text.json",
+              "text_layer_sha256": "6301da6baf28ecc33689d17b1ba50d24f93dfb65e3ba630627dcfc510a783fac"
+            }
+          ]
+        }
+      },
+      "document_token": "doc_cd8939ebff94",
+      "page_count": 6,
+      "reset_context_before_document": true,
+      "scoring_items": [
+        {
+          "context_window_pages": [
+            1,
+            2
+          ],
+          "dispute": {
+            "page": 1,
+            "required_fields": [
+              "key_defects:candidate_50e92485"
+            ],
+            "reviewer_r1": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [],
+                  "editorial_integration": 5,
+                  "legibility_comfort": 5,
+                  "local_language_readability": 5,
+                  "navigation_reading_order": 5,
+                  "observable_evidence": [
+                    "The large English profile headline, author credit, concise deck, pastel field, and halftone portrait form a polished and effortless article opener."
+                  ],
+                  "overall_readability": 5
+                },
+                "B": {
+                  "defects": [
+                    "anomalous_source_language_text",
+                    "overlay_text",
+                    "broken_name"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The page remains attractive and readable, but a Chinese BabelDOC notice crosses the top and the deck breaks the name as 'V’ / ghn.'"
+                  ],
+                  "overall_readability": 4
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": null,
+                "observable_evidence": [
+                  "This is the document start, so there is no inbound page transition to score."
+                ],
+                "source_boundary_label": "document_start",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "A",
+              "page": 1,
+              "preference_reason": "A presents the same strong opener without B's Chinese overlay or broken proper name.",
+              "source_page_label": "reading_content"
+            },
+            "reviewer_r2": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "visible_source_language_notice",
+                    "awkward_headline"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The portrait, large headline, author line, and introductory deck are well composed, but a Chinese BabelDOC notice crosses the top and the title wording 'The Prince of Grenada Soca Music' is unnatural."
+                  ],
+                  "overall_readability": 3
+                },
+                "B": {
+                  "defects": [],
+                  "editorial_integration": 5,
+                  "legibility_comfort": 5,
+                  "local_language_readability": 5,
+                  "navigation_reading_order": 5,
+                  "observable_evidence": [
+                    "The headline, author credit, introductory deck, pastel background, and halftone portrait form a clean, balanced, fully English article opener."
+                  ],
+                  "overall_readability": 5
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": null,
+                "observable_evidence": [
+                  "This is the document start, so no inbound continuity is applicable."
+                ],
+                "source_boundary_label": "document_start",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "B",
+              "page": 1,
+              "preference_reason": "B is immediately natural and publication-ready; A has a production notice and awkward headline construction.",
+              "source_page_label": "reading_content"
+            }
+          },
+          "inbound_boundary": {
+            "from_page": null,
+            "source_boundary_label": "document_start"
+          },
+          "page": 1,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            1,
+            2,
+            3
+          ],
+          "dispute": {
+            "page": 2,
+            "required_fields": [
+              "key_defects:candidate_50e92485",
+              "key_defects:candidate_531a7186"
+            ],
+            "reviewer_r1": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "minor_reading_order_jump"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The circular performance image and balanced English columns are comfortable to read; a small continuation block high in the right column requires one deliberate reading-order jump."
+                  ],
+                  "overall_readability": 4
+                },
+                "B": {
+                  "defects": [
+                    "anomalous_source_language_text",
+                    "oversized_intrusive_text",
+                    "broken_page_entry",
+                    "weak_hierarchy"
+                  ],
+                  "editorial_integration": 2,
+                  "legibility_comfort": 2,
+                  "local_language_readability": 2,
+                  "navigation_reading_order": 2,
+                  "observable_evidence": [
+                    "A huge unrelated-looking 'Jazz' dominates the left column, followed by a Chinese fragment and an indented English continuation that obscures where the article body begins."
+                  ],
+                  "overall_readability": 2
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": 5,
+                  "B": 3
+                },
+                "from_page": 1,
+                "observable_evidence": [
+                  "A moves naturally from the page-1 deck into the Grenada profile; B stays on topic but its page-2 opening is obscured by the oversized 'Jazz' and mixed-language fragment."
+                ],
+                "source_boundary_label": "same_article",
+                "status": "SCORED",
+                "winner": "A"
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "A",
+              "page": 2,
+              "preference_reason": "A preserves a clear profile narrative, while B's giant 'Jazz' and Chinese fragment make the main reading path difficult to identify.",
+              "source_page_label": "reading_content"
+            },
+            "reviewer_r2": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "visible_source_language_text",
+                    "missing_sentence_start",
+                    "misleading_heading"
+                  ],
+                  "editorial_integration": 3,
+                  "legibility_comfort": 3,
+                  "local_language_readability": 2,
+                  "navigation_reading_order": 2,
+                  "observable_evidence": [
+                    "The page opens with an oversized 'Jazz', followed by a Chinese sentence fragment and then English beginning 'artists from the genres', so the first sentence and intended entry point are visibly broken."
+                  ],
+                  "overall_readability": 2
+                },
+                "B": {
+                  "defects": [
+                    "minor_prose_awkwardness"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "A clear drop cap starts 'Grenada has a rich musical atmosphere', and the two balanced columns, photo, and paragraph spacing support continuous reading with only minor translation stiffness."
+                  ],
+                  "overall_readability": 4
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": 2,
+                  "B": 5
+                },
+                "from_page": 1,
+                "observable_evidence": [
+                  "B moves naturally from the page-1 introduction into biographical detail about Grenada and V'ghn; A's page-2 opening replaces the needed start with Chinese text and joins only at 'artists from the genres'."
+                ],
+                "source_boundary_label": "same_article",
+                "status": "SCORED",
+                "winner": "B"
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "B",
+              "page": 2,
+              "preference_reason": "B offers a clear grammatical page entry and coherent columns, while A begins with a mixed-language, incomplete sentence.",
+              "source_page_label": "reading_content"
+            }
+          },
+          "inbound_boundary": {
+            "from_page": 1,
+            "source_boundary_label": "same_article"
+          },
+          "page": 2,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            2,
+            3,
+            4
+          ],
+          "dispute": {
+            "page": 3,
+            "required_fields": [
+              "continuity_score:candidate_50e92485",
+              "continuity_winner",
+              "key_defects:candidate_50e92485",
+              "key_defects:candidate_531a7186"
+            ],
+            "reviewer_r1": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "minor_column_jump"
+                  ],
+                  "editorial_integration": 5,
+                  "legibility_comfort": 5,
+                  "local_language_readability": 5,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The sparse two-column continuation, quotation styling, pull quote, halftone portrait, and concert photograph are cleanly integrated and fully English."
+                  ],
+                  "overall_readability": 5
+                },
+                "B": {
+                  "defects": [
+                    "anomalous_source_language_text"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The body and pull quote are readable and well spaced, though the Chinese section label at the top is anomalous in the English publication."
+                  ],
+                  "overall_readability": 4
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": 5,
+                  "B": 2
+                },
+                "from_page": 2,
+                "observable_evidence": [
+                  "A joins page 2's ending 'while' directly to page 3's 'streaming revenue accounts for only 15%'; B ends page 2 with a complete brands sentence and opens page 3 with the stranded fragment 'Promoting their products among the audience.'"
+                ],
+                "source_boundary_label": "same_article",
+                "status": "SCORED",
+                "winner": "A"
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "A",
+              "page": 3,
+              "preference_reason": "Both are usable, but A maintains consistent English labeling and a slightly cleaner editorial finish.",
+              "source_page_label": "reading_content"
+            },
+            "reviewer_r2": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "visible_source_language_header",
+                    "quotation_punctuation_issues"
+                  ],
+                  "editorial_integration": 4,
+                  "legibility_comfort": 4,
+                  "local_language_readability": 3,
+                  "navigation_reading_order": 4,
+                  "observable_evidence": [
+                    "The two-column conclusion, pull quote, halftone portrait, and concert photograph are clear, but the running section header remains Chinese and several quotations have inconsistent punctuation."
+                  ],
+                  "overall_readability": 4
+                },
+                "B": {
+                  "defects": [],
+                  "editorial_integration": 5,
+                  "legibility_comfort": 5,
+                  "local_language_readability": 5,
+                  "navigation_reading_order": 5,
+                  "observable_evidence": [
+                    "The English 'Profile' header, cleanly spaced continuation paragraphs, pull quote, and aligned imagery create an effortless magazine conclusion."
+                  ],
+                  "overall_readability": 5
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": 5,
+                  "B": 5
+                },
+                "from_page": 2,
+                "observable_evidence": [
+                  "A continues 'He also collaborates with several brands' with 'Promoting their products...', while B continues 'streaming revenue accounts for only 15%' exactly; both joins are grammatical and topically intact."
+                ],
+                "source_boundary_label": "same_article",
+                "status": "SCORED",
+                "winner": "tie"
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "B",
+              "page": 3,
+              "preference_reason": "B is consistently English and polished; A is still readable but retains a Chinese header and rougher quotation handling.",
+              "source_page_label": "reading_content"
+            }
+          },
+          "inbound_boundary": {
+            "from_page": 2,
+            "source_boundary_label": "same_article"
+          },
+          "page": 3,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            4,
+            5,
+            6
+          ],
+          "dispute": {
+            "page": 5,
+            "required_fields": [
+              "key_defects:candidate_50e92485",
+              "score:candidate_50e92485:editorial_integration",
+              "score:candidate_50e92485:legibility_comfort",
+              "score:candidate_50e92485:local_language_readability",
+              "score:candidate_50e92485:navigation_reading_order",
+              "score:candidate_50e92485:overall_readability"
+            ],
+            "reviewer_r1": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [],
+                  "editorial_integration": 5,
+                  "legibility_comfort": 5,
+                  "local_language_readability": 5,
+                  "navigation_reading_order": 5,
+                  "observable_evidence": [
+                    "The Taylor Swift photograph, 'Music merchandise' kicker, bold English headline, byline, and lower deck establish a spacious, professional article opener."
+                  ],
+                  "overall_readability": 5
+                },
+                "B": {
+                  "defects": [
+                    "severe_text_clipping",
+                    "missing_visible_content",
+                    "destroyed_layout",
+                    "unreadable_page_entry"
+                  ],
+                  "editorial_integration": 1,
+                  "legibility_comfort": 1,
+                  "local_language_readability": 2,
+                  "navigation_reading_order": 1,
+                  "observable_evidence": [
+                    "Only cropped fragments of the headline, byline, and deck are visible in narrow bands; most intended text and the article-opening composition are missing from view."
+                  ],
+                  "overall_readability": 1
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": 4,
+                "observable_evidence": [
+                  "The supplied boundary label is new_article_or_section, so continuity is not scored."
+                ],
+                "source_boundary_label": "new_article_or_section",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "A",
+              "page": 5,
+              "preference_reason": "A is a complete magazine opener, whereas B is reduced to clipped text fragments and is essentially unusable for normal reading.",
+              "source_page_label": "reading_content"
+            },
+            "reviewer_r2": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "stray_interpunct"
+                  ],
+                  "editorial_integration": 5,
+                  "legibility_comfort": 5,
+                  "local_language_readability": 4,
+                  "navigation_reading_order": 5,
+                  "observable_evidence": [
+                    "The Taylor Swift image, large article title, author line, and spacious deck create a polished opener; the deck's 'Taylor • Swift' insertion is a minor typographic-language blemish."
+                  ],
+                  "overall_readability": 4
+                },
+                "B": {
+                  "defects": [],
+                  "editorial_integration": 5,
+                  "legibility_comfort": 5,
+                  "local_language_readability": 5,
+                  "navigation_reading_order": 5,
+                  "observable_evidence": [
+                    "The photo, title, byline, and concise English deck are cleanly separated and read naturally as a finished new-article opener."
+                  ],
+                  "overall_readability": 5
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": null,
+                  "B": null
+                },
+                "from_page": 4,
+                "observable_evidence": [
+                  "The source boundary marks a new article or section, so continuity is not scored."
+                ],
+                "source_boundary_label": "new_article_or_section",
+                "status": "N_A",
+                "winner": null
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "B",
+              "page": 5,
+              "preference_reason": "Both are visually strong, but B's deck and title wording are cleaner and more natural.",
+              "source_page_label": "reading_content"
+            }
+          },
+          "inbound_boundary": {
+            "from_page": 4,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 5,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            5,
+            6
+          ],
+          "dispute": {
+            "page": 6,
+            "required_fields": [
+              "key_defects:candidate_50e92485"
+            ],
+            "reviewer_r1": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [],
+                  "editorial_integration": 5,
+                  "legibility_comfort": 5,
+                  "local_language_readability": 5,
+                  "navigation_reading_order": 5,
+                  "observable_evidence": [
+                    "A large opening drop cap, evenly spaced English paragraphs, Taylor Swift image, halftone musician graphic, and bold pull quote create an effortless article page."
+                  ],
+                  "overall_readability": 5
+                },
+                "B": {
+                  "defects": [
+                    "anomalous_source_language_text",
+                    "oversized_orphan_word",
+                    "broken_words",
+                    "text_clipping"
+                  ],
+                  "editorial_integration": 2,
+                  "legibility_comfort": 2,
+                  "local_language_readability": 2,
+                  "navigation_reading_order": 2,
+                  "observable_evidence": [
+                    "The opening is dominated by the isolated word 'Not' beside a Chinese fragment, several body words split across lines, and the final pull quote loses initial letters ('heir name')."
+                  ],
+                  "overall_readability": 2
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": 5,
+                  "B": 1
+                },
+                "from_page": 5,
+                "observable_evidence": [
+                  "A proceeds naturally from the complete page-5 headline and deck into 'Nothing is more exciting...'; B follows a severely cropped opener with an unjoinable giant 'Not,' Chinese text, and fragmented English."
+                ],
+                "source_boundary_label": "same_article",
+                "status": "SCORED",
+                "winner": "A"
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "A",
+              "page": 6,
+              "preference_reason": "A supplies a fluent, fully composed English continuation; B's malformed opening and clipped text make the article difficult to follow.",
+              "source_page_label": "reading_content"
+            },
+            "reviewer_r2": {
+              "candidate_scores": {
+                "A": {
+                  "defects": [
+                    "visible_source_language_text",
+                    "broken_drop_cap_sentence",
+                    "midword_line_breaks",
+                    "word_omission"
+                  ],
+                  "editorial_integration": 2,
+                  "legibility_comfort": 2,
+                  "local_language_readability": 2,
+                  "navigation_reading_order": 2,
+                  "observable_evidence": [
+                    "A giant isolated 'Not' and a Chinese source fragment precede 'as exciting as before', while body words split as 'strea/ming', 'i/ncreasingly', and 't/heir'; the pull quote also prints 'heir name'."
+                  ],
+                  "overall_readability": 2
+                },
+                "B": {
+                  "defects": [],
+                  "editorial_integration": 5,
+                  "legibility_comfort": 5,
+                  "local_language_readability": 5,
+                  "navigation_reading_order": 5,
+                  "observable_evidence": [
+                    "The drop cap correctly begins 'Nothing is more exciting...', paragraphs are cleanly spaced, and the pull quote and halftone illustration are integrated without clipping or language intrusions."
+                  ],
+                  "overall_readability": 5
+                }
+              },
+              "inbound_boundary": {
+                "candidate_scores": {
+                  "A": 2,
+                  "B": 5
+                },
+                "from_page": 5,
+                "observable_evidence": [
+                  "B cleanly expands the page-5 deck into 'Nothing is more exciting than watching your favorite musicians perform live'; A presents an unjoinable mixed-language opening split between Chinese, 'Not', and 'as exciting as before'."
+                ],
+                "source_boundary_label": "same_article",
+                "status": "SCORED",
+                "winner": "B"
+              },
+              "input_validity": "VALID",
+              "not_scorable_reason": null,
+              "overall_preference": "B",
+              "page": 6,
+              "preference_reason": "B is fluent and publication-ready; A's broken opening, Chinese fragment, and repeated midword splits make normal reading difficult.",
+              "source_page_label": "reading_content"
+            }
+          },
+          "inbound_boundary": {
+            "from_page": 5,
+            "source_boundary_label": "same_article"
+          },
+          "page": 6,
+          "source_page_label": "reading_content"
+        }
+      ],
+      "target_language": "English"
+    }
+  ],
+  "output_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\raw\\adjudicator\\B05.json",
+  "prompt_path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_adjudicator_v1.md",
+  "prompt_sha256": "13be1fd9badfe25f3b056ee7d7166e733b5f19d854e6e7500949504b88c6c8ee",
+  "result_schema_path": "D:\\Codes\\BabelDOC-main\\evaluation\\schemas\\vtr_adjudicator_result_v1.schema.json",
+  "review_task_name": "adjudicator_b05",
+  "reviewer_role": "adjudicator_b05",
+  "schema_version": 1,
+  "task_id": "B05-A",
+  "task_sha256": "c2fa835a64158c74a3af52ca4c5e06a9bc8bbf31403a712f4ff122937aaf2491",
+  "task_type": "adjudication"
+}

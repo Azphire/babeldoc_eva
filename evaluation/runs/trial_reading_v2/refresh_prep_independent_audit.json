@@ -1,0 +1,353 @@
+{
+  "audit_role": "vtr_refresh_audit",
+  "discrepancies": [],
+  "resolved_previous_blockers": [
+    {
+      "evidence": {
+        "command": "python -B -m evaluation.harness.trial_reading verify --all --preparation-only",
+        "exit_code": 0,
+        "run_hash": "9aa771b8d69a438110efad15",
+        "status": "PREPARATION_VALID"
+      },
+      "id": "legacy_default_verify_requires_v2_only_artifacts",
+      "resolution_verified": "_preparation_audit() now returns the common legacy audit before entering refresh-only reader, inventory, delta, import, and token-disjointness checks.",
+      "status": "PASS"
+    },
+    {
+      "evidence": {
+        "git_ls_files_others_exclude_standard": "evaluation/runs/trial_reading_v2/refresh_prep_independent_audit.json",
+        "git_status": "?? evaluation/runs/trial_reading_v2/refresh_prep_independent_audit.json",
+        "unignore_rule": "!refresh_prep_independent_audit.json"
+      },
+      "id": "independent_audit_report_is_git_ignored",
+      "resolution_verified": "The existing report is visible to standard untracked-file enumeration and ordinary staging.",
+      "status": "PASS"
+    }
+  ],
+  "hashes": {
+    "baseline_inventory_sha256": "e5c77933408ba441d16ec816f7411a12c7fc7b94807d53a89ade69cdd491f9bd",
+    "baseline_manifest_sha256": {
+      "NEA": "7e57bcd63e09c3c100e220e0e7d7c58189eaa5370e1a2504e2973ba154661d3f",
+      "T5": "66c65bc888f0c7ca4949d8972a2f63e19452720cc1eea1ee3030fa14e32af2dc",
+      "nuclear": "e8c4b42495168deff09a8ea99c0b104d86352cd03aeaa47646de67f4881b10f1"
+    },
+    "boundary_import_audit_sha256": "e8bfb92d0388ee61ff8fb9f8b549be62dd6798d7279a91edc83b7ce9dd17db24",
+    "boundary_result_sha256": {
+      "B01": "ed193823ff9025a3a7f937c1f9df43aaa7b0bbd3a1801bcb97e6d2fc07be63ea",
+      "B02": "8eabe264a7f944702a1003213784caf6fd14852e98f179c6aee3d3c975bf58b7",
+      "B03": "3dea1856b5d170d8278f5c7a8121aa97d2e42bbf124bc4c5560bf2cb91fa4413",
+      "B04": "8c38d57966cb896f92c12d464a196eb967573932a9020e34b7a8e4463fa779c2",
+      "B05": "2f828105966713b165e7ea2ae4eff303cff6d470068d8c07fe24271f31680977",
+      "B06": "2fdb4612e7d1d1a6aaf9d13514cb52e13ecc7a83ce6d98118bbc5edf8dcffa0a",
+      "B07": "49e86bcae6cb2f35d10ab25277815efb02f5fd418201f2c2f6fb394b254a1078"
+    },
+    "boundary_task_sha256": {
+      "B01": "d8c82f60c816b88607aa350ded8a10dd8ca76be00faa874bd4240f95e0b5f405",
+      "B02": "51c2ed6433e5e0bb30d0f7dd99540c2fa73d97ace81d39a5399917c016e5b44f",
+      "B03": "872d3bbe79b64b172f43f60d1dc0c00368ddf6481160f350173e682977c9b6b4",
+      "B04": "3e709264653a127053e870ea400ce773b7b007417441ce9c12a16c302e5c3f2d",
+      "B05": "ad74c25f2957e3a7de889dff494a972e9dd34df11d475bd7806cbac8230793c7",
+      "B06": "d89a87b9f9c12ecf9ec62f697566a11b3d6727936a147efda980dbdd9d576829",
+      "B07": "ff9eb1f866687df00220bc4844462de6a2f98269596d2f2c7bf84c0bef3f705c"
+    },
+    "candidate_mapping_sha256": "49d5903f072d90a7ed9558a599ff313957bdc5b95bb982fdff058e94acb7f8ab",
+    "controller_ledger_sha256": "1e2d2fcfd37a2826a2f9b9010a57a5fbed34ddbdbb56e33b24bbecddcdaa8ce3",
+    "frozen_inputs_sha256": "4ffa116fe619c3ce9a4b87e47ce7053b52afd6652aaa2bc053a4f5ccab06b643",
+    "harness_sha256": "33ef0543b05e05b42c69b7c6e3bd4ff09055f35693fa2899dadfe70ea369385b",
+    "run_gitignore_sha256": "7e2ea374a2426084163acdf20fe619ded39baf7c5be376e289edf9420d21c5eb",
+    "input_delta_sha256": "23aa185bb5def821423fc5e3d7306f94e0937a07c2873ca290a97fa3ea9c7c6c",
+    "plan_sha256": "00d2133c7446b61b8d24a2ae94be229d7528fcd46369b58998d0d68a206cd4fd",
+    "prep_audit_sha256": "3982ad1ba644527991a6884bdff5f7b1375ff14c3f5eccf24b055a8e38102488",
+    "prompt_sha256": {
+      "vtr_adjudicator_v1.md": "13be1fd9badfe25f3b056ee7d7166e733b5f19d854e6e7500949504b88c6c8ee",
+      "vtr_boundary_v1.md": "c88b01053c00f1ce3cd3597c0498887859c6c8bb8b05a9c034cb8f21d40d6dab",
+      "vtr_reader_v1.md": "c5f3dea2ef3342bfac99be6853b6b3d1bed75e67ca1c0329bf7f9ccd4b165be0"
+    },
+    "resume_checkpoint_sha256": "c3e62de0cb2f57faa0f95e8ae7d137441ab60bd5535df249e3d2487b5207a24b",
+    "review_task_sha256": {
+      "B01-R1": "c9f0eeb96254620f3b697e8de36499dbc7f2804fed1130d3726cbb9298fe7c1e",
+      "B01-R2": "97bee873da75637a674a6cf5f1f7aff231014078ac1a21739632232ec2093a09",
+      "B02-R1": "acd26ebd2810e7f0f2045e425bf3560d1607ef0facf089865cf78ecbb4931ea5",
+      "B02-R2": "ee88c41b089267b10a0992feb5f57114514be797f13aae2b11288cb1c238ae46",
+      "B03-R1": "5222e09d554a3b7c2440e39a6f419dc985785626d837f27aee25521d0dbf14f6",
+      "B03-R2": "2bb745ce132fba2a67450d66109c770ae515b8956d5dd3f2838a743c71f75430",
+      "B04-R1": "78c0a5731f3f598da7e3b2ad92e2aa90518589e83960d9840c8dad4a99a3a4b1",
+      "B04-R2": "16cec5529c46bbf0c826c4affa4d623fc681d7735ffe2886cc0eecba1a7d072d",
+      "B05-R1": "d100b4460a6ce978a9136079f81e943f4977a22889f2e006bd19cdf5714a90ca",
+      "B05-R2": "84f2d1c7b7e6d9182590ddd3e4f5c592fc60e66f20db6354c50bbf266e0b38cf",
+      "B06-R1": "243a7cf591b2887a3f8b117ae2b877ae98262a6cb9847b688fe43dfe8e692095",
+      "B06-R2": "33e87cb1ab05792a2dfa9e06331e4b84d808e97c4506a72c3610cb49bcbf28e0",
+      "B07-R1": "474ce62cacd9450f3b1b855dade2253aa73f45ff5340bf3a9a03e1cb52bae360",
+      "B07-R2": "d6687b222499155d7bdd4dd970433ebc6b675ab8d154294af37098fe289992b6"
+    },
+    "schema_sha256": {
+      "vtr_adjudicator_result_v1.schema.json": "bbd336c2703925c6ecb6bd6c12bc5bc1ae5e9d4234e8d04abe49fd106bbbbfdc",
+      "vtr_reader_result_v1.schema.json": "6410ed7a3920245e1aabcb56290cefc3629b154486391ea5ec438333a15e56c4",
+      "vtr_source_boundary_result_v1.schema.json": "60adaf227414bf669c9562653ae5cec4c2a8166c756e98846111210bd6e18604",
+      "vtr_task_v1.schema.json": "ee6c505f6381a5715f489ad74e9c553ae64217a3ab6fd6c8011afc8b5991747c"
+    },
+    "t6_01_frozen_inputs_sha256": "96978f74147319584e30e381e72d4e056f9d6f423324ddbb98e51f875cb686e5",
+    "t6_01_resume_checkpoint_sha256": "a45f7a944f208007d5ab889264ff6574dc6a06d762f5a574d0131fb6cf839026"
+  },
+  "checks": [
+    {
+      "details": "The complete UTF-8 plan was read before repository inspection.",
+      "name": "plan_ingestion",
+      "status": "PASS"
+    },
+    {
+      "details": "All 14 source/project identities and directions equal the retained T6-01 frozen identities; all current PDF byte hashes, byte counts, page counts, and page sizes match the v2 manifests.",
+      "name": "input_identity",
+      "status": "PASS"
+    },
+    {
+      "details": "The selected set is exactly T5 12/85, NEA 1/24, and nuclear 1/36. All 14 targets are unique final mono PDFs below examples/ci/output_baseline_gpt4omini; no dual PDF is selected and no old/new target hash is unchanged.",
+      "name": "baseline_selection_and_coverage",
+      "status": "PASS"
+    },
+    {
+      "details": "The inventory exactly covers 28 disk PDFs. Independent opening and 3x rendering succeeded for every page of all 28 PDFs (290 pages); finite positive page sizes and recorded pixel hashes matched.",
+      "name": "page_and_render_validity",
+      "status": "PASS"
+    },
+    {
+      "details": "Canonical recomputation produced run_hash a04b4d89266ff4a4e50541ad; mutating a baseline SHA-256 changed the recomputed hash. The only v2 runtime directory is that run hash and it contains the sole candidate mapping.",
+      "name": "run_namespace_and_hash_isolation",
+      "status": "PASS"
+    },
+    {
+      "details": "All 56 v2 document/source/candidate tokens are globally unique and disjoint from T6-01. Reader-visible paths and document metadata contain no arm, model, group, sample-id, or baseline-root disclosure; mapping contents remain only in the runtime namespace.",
+      "name": "anonymous_token_path_and_metadata_non_leakage",
+      "status": "PASS"
+    },
+    {
+      "details": "All 14 R2 tasks reverse A/B for every document relative to R1 while retaining identical document tokens, scoring items, page counts, languages, and evidence sets. Each R1 assignment agrees with the isolated runtime mapping.",
+      "name": "r1_r2_complete_reversal",
+      "status": "PASS"
+    },
+    {
+      "details": "All 14 v2 reader task hashes differ from T6-01, v2 tokens are disjoint, no v2 task references the old run, and reviewer/adjudication output directories contain no JSON result artifacts.",
+      "name": "old_reader_artifact_invalidation_and_non_reuse",
+      "status": "PASS"
+    },
+    {
+      "details": "For all 14 documents, direction, exact source PDF SHA-256, page count, boundary prompt hash, and both boundary schema hashes match T6-01. All 145 old/new 3x source PNG pixel hashes matched. All 145 page label/evidence objects and all 131 adjacent-boundary label/evidence objects are byte-semantically identical after JSON decoding. Old/new task hashes and new result hashes match boundary_import_audit.json.",
+      "name": "source_boundary_migration_preconditions_and_preservation",
+      "status": "PASS"
+    },
+    {
+      "details": "Canonical hashes validate for 7 source-boundary tasks and 14 reader tasks. Every referenced PNG/text JSON file hash matches disk. Direct 3x PDF rendering and direct sorted-block text extraction matched all 145 source plus 290 candidate evidence pages.",
+      "name": "task_and_referenced_evidence_hashes",
+      "status": "PASS"
+    },
+    {
+      "details": "The anonymous tree contains exactly 435 PNG plus 435 text JSON files and no symlinks. It binds exactly to 145 source and 290 candidate pages; reader tasks contain 290 reviewer-page assignments and 290 distinct candidate images.",
+      "name": "physical_evidence_counts_and_binding",
+      "status": "PASS"
+    },
+    {
+      "details": "prep_audit.json independently recomputes as PREPARATION_VALID. resume_checkpoint.json is PREPARED_PENDING_INDEPENDENT_AUDIT, reviewer/adjudication outputs are absent, and no READY file exists. The state is fail-closed pending this audit.",
+      "name": "ready_and_preparation_state",
+      "status": "PASS"
+    },
+    {
+      "details": "Working-tree changes before this report were limited to evaluation/harness/trial_reading.py and evaluation/runs/trial_reading_v2; there was no tracked diff under the T6-01 run or babeldoc. Current source/project PDF identities match the protected T6-01 freeze, and git diff --check passed.",
+      "name": "protected_paths_and_change_scope",
+      "status": "PASS"
+    },
+    {
+      "details": "Default configure_run(None) resolves the legacy roots, live discovery equals T6-01 frozen_inputs.json, and the no-run-name preparation-only verifier returns PREPARATION_VALID with exit 0 and legacy run hash 9aa771b8d69a438110efad15.",
+      "name": "legacy_default_behavior",
+      "status": "PASS"
+    },
+    {
+      "details": "The pre-update report SHA-256 was exactly 4960213456d6d319dc968da36e0880ec6db5833b81eb7707a997933b48d49b42, matching the prior auditor handoff. The new .gitignore exception makes the report visible through git status and git ls-files --others --exclude-standard.",
+      "name": "audit_report_identity_and_trackability",
+      "status": "PASS"
+    },
+    {
+      "details": "The v2 preparation-only verifier was exercised through verify(preparation_only=True) with its record-writing hook disabled for read-only operation. It returned PREPARATION_VALID with exit 0, and prep_audit.json, resume_checkpoint.json, controller_ledger.jsonl, and candidate_mapping.json hashes were unchanged across validation.",
+      "name": "v2_preparation_only_revalidation",
+      "status": "PASS"
+    }
+  ],
+  "counts": {
+    "anonymous_png": 435,
+    "anonymous_text_json": 435,
+    "baseline_inventory_pdfs": 28,
+    "baseline_inventory_rendered_pages": 290,
+    "boundary_import_pixel_hashes_verified": 145,
+    "groups": {
+      "NEA": {
+        "adjacent_boundaries": 23,
+        "documents": 1,
+        "pages": 24
+      },
+      "T5": {
+        "adjacent_boundaries": 73,
+        "direction_pages": {
+          "en-zh": 33,
+          "zh-en": 52
+        },
+        "documents": 12,
+        "pages": 85
+      },
+      "nuclear": {
+        "adjacent_boundaries": 35,
+        "documents": 1,
+        "pages": 36
+      }
+    },
+    "reader_page_assignments": 290,
+    "reader_tasks": 14,
+    "selected_baseline_documents": 14,
+    "source_boundary_labels": 131,
+    "source_page_labels": 145
+  },
+  "document_input_hashes": [
+    {
+      "baseline_sha256": "f1d1d2af14cea9d3666c521458412c2fcd80e7b9cf00851a6c4e5730be18371b",
+      "direction": "en-zh",
+      "document_id": "NEA_Arts-whole-en",
+      "group": "NEA",
+      "pages": 24,
+      "project_sha256": "46c0ada68f60e1f89b8cbf2322bad0b3f694f5230ae774b9670d375acd5c0d9e",
+      "source_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9"
+    },
+    {
+      "baseline_sha256": "de4c96a9d819b7d91473097feee75fcc38bcc23acaf533dd446463a9dacc9758",
+      "direction": "zh-en",
+      "document_id": "nuclear-fuel-cycle-bulletin-zh",
+      "group": "nuclear",
+      "pages": 36,
+      "project_sha256": "79c408a19f01c358a5de95037698698c0336977a2c115adef6ede34f765d6c67",
+      "source_sha256": "189bff3bf92e359c74476514b47a6608f7ef1a07bc585ff8ede77a356d7c363d"
+    },
+    {
+      "baseline_sha256": "5ff6a8488e7398d0c2d9ae7354e2c0b38488916c6c46c2e330b3536ade024380",
+      "direction": "zh-en",
+      "document_id": "ABB-zh",
+      "group": "T5",
+      "pages": 9,
+      "project_sha256": "96d5c606ef2e7bbdbbba01ea0c265d711c25cdb3327b745e4cad312f24915717",
+      "source_sha256": "e8249e884bea2f35239f708247367105aac029e1b758d1905eda6d5f90802f97"
+    },
+    {
+      "baseline_sha256": "f1beeba3fd123478d425a6474e9e7730dc3fabbd6c9c98174ac3862f5cbd67d1",
+      "direction": "en-zh",
+      "document_id": "AramcoWorld-en-v2",
+      "group": "T5",
+      "pages": 9,
+      "project_sha256": "4a1c8586e651f8c8386ed8801a4673d610c7cfef43cb2735c8f4b902756a3c96",
+      "source_sha256": "174cf0480ded6fb10bbbaa6368dc6b578bfd54835e2d2ff886073a23ae873663"
+    },
+    {
+      "baseline_sha256": "fb649966c9456ae775c80210dc6e32b6eed96e609554ff64ab3c6e90c2f37999",
+      "direction": "zh-en",
+      "document_id": "bull-zh",
+      "group": "T5",
+      "pages": 9,
+      "project_sha256": "fae6556fb342ce7057d37ffd80583cebc5f4fd705a3fbd0117fa71110d8af414",
+      "source_sha256": "c558d56210f59d35ef6ab52a7ae8e995ba7e7c82c2e400ecbf64033fe7970ce5"
+    },
+    {
+      "baseline_sha256": "16be4f76ab59d5ce1b22f414152e12ee10b28c3f66ff43290e4573767cf341dc",
+      "direction": "en-zh",
+      "document_id": "CERNCourier-en",
+      "group": "T5",
+      "pages": 4,
+      "project_sha256": "eebc093924173edcb0c5c44f9018f7ed56654ac2192b2ebf3995512c0f44a8d7",
+      "source_sha256": "c099e0094adf0782bd45746860c95cef6934e919f4cc7c527f48bd01a4eb0929"
+    },
+    {
+      "baseline_sha256": "7a91655b1f82d78be0cc88a57f6ef7c8ce64edd74e26100c983c733d6145fdfa",
+      "direction": "en-zh",
+      "document_id": "Courier-en",
+      "group": "T5",
+      "pages": 8,
+      "project_sha256": "267d72b44f18cf086c7547e43325ccfbf7dfa3131d75f19306216b9c93052ec5",
+      "source_sha256": "9fcb6b5e7d5a51972d766b98518554c64ef39080371ec98b4d04570402ea275a"
+    },
+    {
+      "baseline_sha256": "1274456c96bc58c1f434bc0762d5583f10e2b301680fd853b001ffc2a8c16bd5",
+      "direction": "zh-en",
+      "document_id": "Courier-zh",
+      "group": "T5",
+      "pages": 8,
+      "project_sha256": "1d14e6fce48b60470fd6b6bc584654b99a48d435d7c5a8340e4418bb2c8ba424",
+      "source_sha256": "2975c623b0bc604a4deb15f36229de512d295f69e171462f083b3c7d494bbaf1"
+    },
+    {
+      "baseline_sha256": "47c4ea4f5b609d4a2815a4dfbe0fa51bd336517c09c815c660a1c807898c69fb",
+      "direction": "en-zh",
+      "document_id": "FD-en-v2",
+      "group": "T5",
+      "pages": 9,
+      "project_sha256": "9328ad04b8571e20e36c068880b369ad0dd6dbcc9cedca924ff69093f4166b12",
+      "source_sha256": "15e00ca85f0ee3ad9e3ae7a71af8808b57da6bb57f63708943b2a6b9dad4d622"
+    },
+    {
+      "baseline_sha256": "71a7c581f4ff661333b6ff9a08d24dcb068760dd2652448f5e967216a72b00a1",
+      "direction": "zh-en",
+      "document_id": "fd-zh",
+      "group": "T5",
+      "pages": 6,
+      "project_sha256": "25111f79a25a562384f1fdcb2e40d88f9e3f8bc7335b7f0f2c92f2cb3dbd7e94",
+      "source_sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d"
+    },
+    {
+      "baseline_sha256": "4d4d0cd838559cc8eccfd50a971e4c4ca128548f90c2f91664464930ccf8c236",
+      "direction": "zh-en",
+      "document_id": "HuaweiTech-zh",
+      "group": "T5",
+      "pages": 6,
+      "project_sha256": "a855ba0cf6142fbb3a3a496c06caaeb6301c66cb2096fb03ef2c52933ef2b27a",
+      "source_sha256": "2b94ce0595b233eefe12b3baa2dbcee83ae18843ace427bcd6e70cdbe6876633"
+    },
+    {
+      "baseline_sha256": "44fda00303f09fca55f4c4114aaa20722df9872d9c0c4ce05f364502568250fe",
+      "direction": "zh-en",
+      "document_id": "ITU-zh",
+      "group": "T5",
+      "pages": 8,
+      "project_sha256": "052928bbf5b9f1b08e71373dd401da49e567c0ba9929f063b3983beb73414a94",
+      "source_sha256": "7439fda916c675e26b57b11fdcf66b4aa8f15324bf48f8cc980afa66a75c25f3"
+    },
+    {
+      "baseline_sha256": "288b2656f32528e3599cdf2befad3edb61d329bd2853d854964812c4c76f61bd",
+      "direction": "en-zh",
+      "document_id": "Vogue-en",
+      "group": "T5",
+      "pages": 3,
+      "project_sha256": "c2bbab928c806c7f218cd5035b4cdc71b454c74a28676df1ee5dcc2b2b32b7d2",
+      "source_sha256": "d1bfee53834180de22e3c890a08a7f7fc7cc708024189a7df265248a4f9024d9"
+    },
+    {
+      "baseline_sha256": "ac7480c4ef7618cc9b6a377d60ffc496733e25a0062e5a2283d2f4622db118cd",
+      "direction": "zh-en",
+      "document_id": "WIPO-zh",
+      "group": "T5",
+      "pages": 6,
+      "project_sha256": "09ff3f2ba3ce39f333bb38915fbd146093d6c904a221a5422c370af093df4a7f",
+      "source_sha256": "7f3d8f31f17aab47464690c7d1c4aaaa3970525ed006ffaeec579214e3562800"
+    }
+  ],
+  "provenance": {
+    "audit_method": "Initial independent JSON, filesystem, git, PDF-open/render, 3x pixel-hash, text-extraction, canonical-task-hash, and cross-run equality checks, followed by focused read-only re-audit of both reported blockers and protected/change scope. No page was scored or semantically judged.",
+    "built_in_audit_invocation": "Imported evaluation.harness.trial_reading with Python -B, configured run v2, replaced only the in-process _write_preparation_records hook with a no-op, and called verify(preparation_only=True) so the exact validation path ran without modifying preparation artifacts.",
+    "built_in_audit_status": "PREPARATION_VALID",
+    "git_head": "3bd9f943c49a9300b57fa45d45577731e48ca982",
+    "old_run_root": "evaluation/runs/trial_reading",
+    "pre_update_report_sha256": "4960213456d6d319dc968da36e0880ec6db5833b81eb7707a997933b48d49b42",
+    "report_path": "evaluation/runs/trial_reading_v2/refresh_prep_independent_audit.json",
+    "run_hash": "a04b4d89266ff4a4e50541ad",
+    "run_name": "v2",
+    "run_root": "evaluation/runs/trial_reading_v2",
+    "runtime_mapping_path": ".runtime/evaluation/trial_reading_v2/a04b4d89266ff4a4e50541ad/candidate_mapping.json",
+    "validation_artifacts_unchanged_during_reaudit": true
+  },
+  "ready_for_reader_dispatch": true,
+  "schema_version": 1,
+  "status": "PASS",
+  "summary": "Both previously reported blockers are resolved and independently verified. Legacy and v2 preparation-only validations pass, the audit report is trackable, its prior content hash was preserved before this update, and no protected or out-of-scope regression was found."
+}

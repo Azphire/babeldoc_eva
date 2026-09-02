@@ -1,0 +1,1884 @@
+{
+  "baseline_root": "examples/ci/output_baseline_gpt4omini",
+  "declared_translation_model": "gpt-4o-mini",
+  "directory_names": [
+    "NEA",
+    "NUCLEAR",
+    "T5"
+  ],
+  "file_count": 28,
+  "files": [
+    {
+      "bytes": 10709373,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ],
+        [
+          1224.0,
+          792.0
+        ]
+      ],
+      "pages": 24,
+      "relative_path": "NEA/NEA_Arts-whole-en.zh.dual.pdf",
+      "render_pixel_sha256": [
+        "cc817b3d46206fab76be25714304ff51f807cfead826592de89ccf7354844037",
+        "6258a38bd3ead6e6d6991a7786d118c211f70a3736c215dea1b6acdf782af13b",
+        "653783e5e4c18d89107007d27edfb7ca279fc7137ae8cb06e27e24541ab46708",
+        "a7c48f5ff4ce708688298c7d7702fcd19c7a573c7842b0ab11b41a836161d3e3",
+        "17e8759109046752c59255e770db4c52d817d71e174776003f73de60c896860a",
+        "1777df40a143b11909fe3daaf9f5bdb6b28454342bbbda9f2dc0e7516eb3442a",
+        "f3c0e08333668a50ddc73e71e560bb37a48e60cc82e0c73722c10350ef993223",
+        "44526162b9ef4a61dd0e22fb2b0207a7c8dee0b210d9f9b04aa14616e4ae1f36",
+        "952ef79caf3c36a4dd5794e8deb08c2678ef8fde01d1b02f82419738dc44ce1c",
+        "f2452b7abdc91f725fa3544b57ad7af16cb0e261d48dc5f3582bf6f8e6f08f21",
+        "9831d708615bf39704f1e6057cd43ab713df91bea8cb0817c44b10b36ec326f3",
+        "e2b292fd85080b33a5ce01d02889a19928ef04cdd1537d608cea7a0a0640d576",
+        "29bea0708c99ea611a67dfc0c6180b53c6863c75a42d675c2a53b40cce6a8f16",
+        "52d269bb8328f1730346df4eb4089ed54addd94fd2f826f05169912704a13d6c",
+        "aa5c6c21e8255a360703db8e24f1f1ad5f8b20eee6c83d0a4fb7c0ae513d5ac3",
+        "ca6c02541d40f51784bfffe67100451d2cf3c77de2a23a8c25e5eefb46eaad65",
+        "ef6c6e08041baeadc1cc4fd57fb7bffb3f179d5fbfe00488e5ac3c2a86837563",
+        "a68df7866f6e3e0d75cc2da1fd380741efb3bc6ac8c6de3a29210427d3d3da12",
+        "ff4f196085a43a20f52808a781c4d678990a20873d31326f0c9a7ebeccf59f6b",
+        "c92aec696fdd2a911e8b96812ca93ad7d242a94a55c8216e1ae00bc5aae396da",
+        "9638cb829636ef8d8138a8afc8d8abda40bd2574bbd5e5e17876be158bfcf16a",
+        "a3f3d6c2b8d84e2a8a040ea953273efc4ff6fcc8c082919becb6c8d2ecd21311",
+        "a3563db86f3780079d624b783dd98caeff7775a031b4d0a7ef80a830883b4156",
+        "794f9ca343fbfe85907cdd06a4d40548a27672623f594c07a20679c1bfc64ff5"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/NEA/NEA_Arts-whole-en.zh.dual.pdf",
+      "sha256": "d8b698e2fd3519bce1480ac40f66cc6273a7be74928d11c6eacc23537d59a8b2"
+    },
+    {
+      "bytes": 5688087,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ]
+      ],
+      "pages": 24,
+      "relative_path": "NEA/NEA_Arts-whole-en.zh.mono.pdf",
+      "render_pixel_sha256": [
+        "138aa0586979d084bb54584a4af3e16178d84c72a7b659414b0d34fd81943ddb",
+        "2731aa7d3880c14c321c756ddff5826b439821e61dc16d4786f65b47337fd081",
+        "4848bfb9ebf9583f066e5b21a6674dd7df815d1c3f42bf268d12d7b6c46ffe3d",
+        "28d5755ec29a172a4c4b910b7bdfd74eeed0ef3b1a17f1fffeff578d4ed37d9f",
+        "04bc1416339abc2900d1ba9ff3536f3528ec628972678b4754037e10be34cab3",
+        "de756f84a164445d886ec6f057216035aad5ca428aac9a7fb593bd3dd8338445",
+        "193a076804e82a059e24a5cd82303235fe448a621e0dac2a8821d1e24981e772",
+        "97e9a48098e16a54bd9bf35435c595342b518379b89d6e844efd75cd92609f11",
+        "17325a1b9c83951a595c870ee7229b47ca4ace80a1b1b9e1ec96c3d963b0c337",
+        "f89b9f9c34cfb3d2d15c47dc0eb6242fc6e10ecb6d384b7580f6de19e13705d6",
+        "fcb8f4fd9f221c83c192c8f3f62f8705dca3ca88ef1f421236e257fdc7c1cea7",
+        "a880473fa04aef52d68fbfcc12ff8523296c42ffb9f3a2b13377b38b31043696",
+        "e19c945f8a7aac6e821726a7810315572297416fbc9f75a3c8a30e4956e0b8a2",
+        "4ee2d68fde8b3a12e8472a79b752aa9c3f04345ae823b0f5a178e0950bcda1ac",
+        "ce6193034e4ca973c6fb07eb9131e812302d517701528d67a54a2230def51799",
+        "edc05f4805aee4948055c0417a84c6e7e5618e1e8dcc995337e2f0f23e801ece",
+        "4fa682afc6536b26df5a93f5593dce7bfeafbb57dd49d35d56b4b17944621fe0",
+        "7bba978375078a7035ba1e5311e985a25fdb6336f8a5c0de568f158abe8bf642",
+        "ad4fcea5ebbf0ab2974a6ab36bcf9fd1fb68230c1cae08f99e919c70fe57ab23",
+        "d511ad3ebc9f05b8c77577325859e8baaaf42ff02dc0fba8311493cd7cbe2560",
+        "155241ff58ed4ea17800f544176b59f2b08a072408f8dd1487f34d26effdec6d",
+        "8557479af0f53ff5e8343905ab64e1f1e8ed1421c46eb6a65a165708b3eac934",
+        "4b62d41c32b9d3a47bc174c137a68b728dd49eabed454c7446a90ea14377bc16",
+        "a7bc993138b79071650ed9214616d68375ae4e121df16b518a1b6edeb3478ec7"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/NEA/NEA_Arts-whole-en.zh.mono.pdf",
+      "sha256": "f1d1d2af14cea9d3666c521458412c2fcd80e7b9cf00851a6c4e5730be18371b"
+    },
+    {
+      "bytes": 33362602,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ]
+      ],
+      "pages": 36,
+      "relative_path": "NUCLEAR/nuclear-fuel-cycle-bulletin-zh.en.dual.pdf",
+      "render_pixel_sha256": [
+        "8eb86eedf30c4cd91dfbf6b17259a820d17bf73ec4dd72ee687942ad7575477e",
+        "c0c978ca39f22af146e1057151973e9a787c93ea4d76fd5855dbbbefe7109ead",
+        "45a3a5f3221b6e7b8b9f13ffb803c59b84535aba9f0eec5be2de38cd07a9163d",
+        "9fe0553b06a6238f70cf9785fcdb3a13d75cc7d2b44b86969494d99201aba958",
+        "a6627d41ebdbefe16150b256ec5688ea5d2be478e476524ef3df791a81df65cb",
+        "0ea6949ff06405efd981c23fee821e4458a6c856429aee0b86c07e27a2a5f5b9",
+        "d1bf1a129a05c49eb835021bce4bc84645803d14f718fc4d6ca13bff42a5b773",
+        "ccc13e363e8e02c978d81b43f96fdfc827bbe76ea46dfe6c052ebbc6dd6b5eb8",
+        "800949d3f4ca7c99b294c37690a1718c65c914434283ee175d9a631f03c5d414",
+        "24b1a80ca875ca9e922517642ae73197f3c10d30dbc28591775214db600c6cd4",
+        "8548da20dd44d0030cfb4696b8c88cd922a4b9585d35964070a9aa168e227dae",
+        "fd2d28c8868a16893e972d387e8310ee02fc18d2d98bf5d2d8577dbdbcf7df8f",
+        "d3c976ff906efb77ba0329006706a6d6210874d1210729361f144feb2ecb0fbd",
+        "3b4a86462445d3c0cb6da3ff4ad04610800470a6c7f0ade1ef842a83e7738a04",
+        "6c34abe70e0253a87b1ac98f8270011367f8b70a47d0c0a52c61c622091b7ad2",
+        "0d6dbe41b09079022c48b2b9b2703be89b2d4c4e125952ce4caee4e4bff41b0f",
+        "7116365d69e1b1b5184dfb77a0f3ed3327fabcfd96524d2139e8f15de04a51b4",
+        "9e58dce85aee9d881928bde198d821af82c4ef047dba8b5de04256992cfa2926",
+        "1a0a13a99d8a5c94bb8b80d8b71515c94437cbd87cc479c75f23c1d184be1e43",
+        "223b4b3faa4658223f240be72cfe8c6d9126f5f364ec85cc1adfd4317f5c1761",
+        "6bc5c4a99f0ae22140af514b407074f9691daafe5fb4c0b443d324bdc09c6014",
+        "144dd87dddb40844b873fe893d6f44e6a755f597d412606ec02c3c2c3305d9d9",
+        "d4bfff18a8d59b436ff1d3fc1141cda74dfa7ec0fb540adf131c088db57ea113",
+        "08c115782e6ec57814eb0480e37f98156dbad00ce79bdbb09d71e6b39559b08f",
+        "d9967486ffc1656c7e4d470b47f5e280104ced31c74f122d9ea684424f8422ea",
+        "110fc0eba6cb26d215d87c1938c1760e9e79ba371ef85244a043a90bdb74ce2e",
+        "5a61bf352879ebefca47b17fe7de98351c12f665970bc6de4a358c52d23e27fa",
+        "4e623b86d69a231df9644d84807e1648ff27dced1fb7456afa6d324d29cef23a",
+        "94ca25df4e85e709724b73594793d9169ec2e02b22c56a6176df792672c73f01",
+        "70373295dc7d60d71aa5af1c311d103edc58a41d42b0a7287eebde18f8e7f024",
+        "52026178680ae93dd6c6217fe5e2c3a7806a37734715cb14b67d556b44f0481e",
+        "e64ae2958b0328358ad67c75b906026403f6fe0ed3427f06e46676374436d518",
+        "3ae647f2ead00b50071041b17473149da811c6cf78ce0cb3342e0acb2db2f026",
+        "4b0c779058ce4fdb73b55018989dd6b23098ea897047eb740499c703b429e19a",
+        "65e9607b9466ff882898f7f84ca57b0cb3b570bfb853ae79f49e36fbb455bf06",
+        "745e72a72a2483be8ac92390be2fed85cafc353f37e3e84f7c48658aa7150ba5"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/NUCLEAR/nuclear-fuel-cycle-bulletin-zh.en.dual.pdf",
+      "sha256": "f3c6f09d6e4c1c34f34a5f7176149d3b136523f0623e7100a52924419f51c5a3"
+    },
+    {
+      "bytes": 17280122,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ]
+      ],
+      "pages": 36,
+      "relative_path": "NUCLEAR/nuclear-fuel-cycle-bulletin-zh.en.mono.pdf",
+      "render_pixel_sha256": [
+        "936db8807cf090acdde18b0a8643b17b7c1186b629d514abe05c1ba4c43d23a9",
+        "d034422ac2a404939c5566966af3ad61c0264f36be87ee11f51de46f9834c95b",
+        "a6d8f29cd90bc214dcde5171b8d667839a454e7cf7970b752b9dab752c41ec81",
+        "5b464a1f211ffc0cdef48629df6747f3ceca084f27671083be64a4f6fb52e812",
+        "f59c949dd92aeedfe002bc3583d5ce11085388f737d362e079e2815dd52e5a80",
+        "cbf9b3dab72c96958c5726f55aee4fe9a3db6d731d04e1dfc9fd9ef3137e8884",
+        "83259ef8d60b81239f0b49a914802d6ef9dd8c03cb7989e4a3ddf970b651edee",
+        "7426f2605bf649ceaa67c0d824939890da95aa3a99a1aa98152d77ac4def2556",
+        "bbd733d3aa49b21885680a4c60c8ac7d404ccdf9e33058bcf198c0fc1b1ba0bd",
+        "32697a7673f34fb6c082176ca77864e86afe8817cd3c2b231afc3fb8e5c994d6",
+        "8b71b4aaf3387e40b5b4f5d9aca5b851c80038ba3f908bffa22be34a714f8a40",
+        "4f3117510a0b33caf0f224bec48cb880465f7929689903ec338d9d2cce54670f",
+        "b006c54916893411d305d462f862eeffcab0d8e848b8c38a9054f6e23610878d",
+        "c5fbfb5f6e8373ae16c42138c5a16bb1282fbe4c39c96b7fb02e2afd55ae6b68",
+        "e9c07592c81599c61282cfb31c38b2b0879b7eaf5fb414843bfea254120bf7a2",
+        "bdbee720a1304c196d8d55851b536b1f043334ef72503176067a53dd2b7acd32",
+        "b3cfa0b51b152a7a311836d415a892a49449249eacb8b7dbddfe562d76b20e70",
+        "34a0d11d485fd2b59fb2e30188ce7a9a2c0c0ef1714795f0478396ac6164c628",
+        "e92732f3b32c0504ff540f98c8974c276fe644e72cbae65ba826ee80a0136d90",
+        "d0735455ffb17a9fb75aaf1bd01092fc6a209b6d2016cc83c5cb818e0eff316e",
+        "528132372b9beb4dd72291a4755d19503034bacdd5b7ad200471da89b4940e3d",
+        "6d1029d31f960045ad480d8d379e532eb2140461b0ffb0544db30ef05d949ba5",
+        "767b95ffe211152d7eb9b71f001dc6d72707b69a1efcbfc5d00f364c74f4289e",
+        "ff240e25c829941340431ab71d342bf411198f87e9a759bcf0ac342539732332",
+        "04a7ab51d2e3eb0dd5b21b70ba4e98f88bff448c173e7f9235120c8e54dd316a",
+        "254b19d893ab981835eb3b5bfeb7a8bcdf8400e49de087bed3f0056aec15eeae",
+        "455915bfed48fc5a78c2abc6d43ecd6f14b53ac7295c5efe16a9a87b23073743",
+        "955168e83bfb669670b191d840cecc0d8e2b221063d5dce548fdfc0b88c7f728",
+        "3a4f5961d0b4d759bc3b16bab32c1e8a177b09c81c7f4430c881d8332744241f",
+        "d7d8cfdf7e08faed5a0c22f70a6865533f770b4422fbb9995179be6508f7effd",
+        "4299a117a21291bd2dd2cf370bd281612ae424a3b6c6952aecce7b3f87ab0680",
+        "67a385c43b97c5599cd0006f070bfbd89ac18ee4f8f4a588d1ee2693c5258226",
+        "997f24a478b0825d3b2359ffdc60f3777e22c89becc520dde4b1b1cbeb106d8c",
+        "a95ec75d909fc7381d2e61817c8d72f0c25a9143ce7e8a99702a712d29ed9b5d",
+        "eb85f69b2434c080a9e16ab11485cd1d09c1dadef287aa7b6dffde69f98ff08e",
+        "3e5377fb2d1726392bfe1914f2f10a703b4614273ab9b72882f90abae5bc319d"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/NUCLEAR/nuclear-fuel-cycle-bulletin-zh.en.mono.pdf",
+      "sha256": "de4c96a9d819b7d91473097feee75fcc38bcc23acaf533dd446463a9dacc9758"
+    },
+    {
+      "bytes": 2001853,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ]
+      ],
+      "pages": 9,
+      "relative_path": "T5/ABB-zh/ABB-zh.en.dual.pdf",
+      "render_pixel_sha256": [
+        "e0fea650109bec55188be069f951a92199b3a939448e91e2e3797b7ec32c02ff",
+        "4eb3579134786a623870690c960f1070061db50949870bf28befe682a40a8803",
+        "ddf9dd9a0db437d16b2385f0e457418038cbec290a65fc3b8bc16ee34ee01fa9",
+        "976edb258adceea4556ee27e93cffdfa71de4f09466cf71796d8bf9d700428ea",
+        "d16025276eff4694e8f07f4b399b0c33f1a0fc4d40d6eaf24f0963cef9468e98",
+        "8e6d5b1964d53ba661dda530099af0bd5113354088c1b57df57c9841f7ef651b",
+        "69ed3b344dac20c4936998c550892cef2d110c85199372747421b11d676a5ead",
+        "ce0470f1da2d6d298bcab3b2868860fee715e89313e0dcb143e5a4000df19460",
+        "0523619e9a498a6dba0d4590de395cf55dbca57f7f75b47b7725cbf6d4b47706"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/ABB-zh/ABB-zh.en.dual.pdf",
+      "sha256": "23b0b538bfe0a926e5e64b2aa79b9b4f4fa26c6ac397f597451caf15b7c1632d"
+    },
+    {
+      "bytes": 777781,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ]
+      ],
+      "pages": 9,
+      "relative_path": "T5/ABB-zh/ABB-zh.en.mono.pdf",
+      "render_pixel_sha256": [
+        "7eb3db4f6ed9562357443f47d1af977d7637f4e0cd729462c6c5896ad760bbc2",
+        "96dd553e8cd8f6c2f861bd59da8ce1c81039c424cb1fdeb7746e87d370127ac4",
+        "a11d963db3a5b3159936ae2eec075e644df53352fdd542dff01320941e39bd6a",
+        "dad86eafd77414a5a083e78c9f0ea2c72e194cfad3f5d473bd15398b78e530f7",
+        "a90a82813a45cd15468b65fe10687b2325e8eb124dcf19cb754c2bdf2a2275f7",
+        "1a1fbb316d7c57948cb66a3424e54810f9020327f6d81cb86c321bde65d87485",
+        "0afedb39f6765808a0ab1dc9548634f7947db750b0ecf9e69815bce4a994fba9",
+        "bed0dae64eea5523b6761cc78d5e9bd51efd4e2b4a2325ee14f8d809f3005de8",
+        "6627a45d2e6b40a22b554e2f9173c7101b7d53114b8b14e4288425a566651b9d"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/ABB-zh/ABB-zh.en.mono.pdf",
+      "sha256": "5ff6a8488e7398d0c2d9ae7354e2c0b38488916c6c46c2e330b3536ade024380"
+    },
+    {
+      "bytes": 7120624,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          1214.9200439453125,
+          783.0
+        ],
+        [
+          1199.0799560546875,
+          783.0
+        ],
+        [
+          1239.0,
+          807.0
+        ],
+        [
+          1239.0,
+          807.0
+        ],
+        [
+          1239.0,
+          807.0
+        ],
+        [
+          1239.0,
+          807.0
+        ],
+        [
+          1239.0,
+          807.0
+        ],
+        [
+          1239.0,
+          807.0
+        ],
+        [
+          1239.0,
+          807.0
+        ]
+      ],
+      "pages": 9,
+      "relative_path": "T5/AramcoWorld-en-v2/AramcoWorld-en-v2.zh.dual.pdf",
+      "render_pixel_sha256": [
+        "3e4f7082006c151a585b4f326b8e757bceb21557bae83703bdc3b136fe004947",
+        "af24113c6aa344d37cc17431e5f8b3de9e08c194cb71072be49e515da8008c00",
+        "68995d8a81b7d2a18a9f44f3c4a123b5a9721be6b7714972b0b8d657a92fc04c",
+        "b461e4adade26fb885faaed0a4cb0afe3fadde2fc90ac3e011086f403120cf30",
+        "fd8d99cac695f8e4dbb8207e6327559bfa8fce304ca7483e073426b8b916259c",
+        "11a80e847e3150f7a3d283c59c611b84ba451317b82ee417f791bd7f3197ea5a",
+        "80ef7fbd8a9e7c80136bacadeb482dfe7651b001eba3ba363aaa16c77e572f6e",
+        "2dfe298736f752b8a5904328ad3e8539be1f5c27634006a4c5f79ee4dc2f14fd",
+        "37b2598efa957ec9170a4da02efc64c4018216b4e1153243b53e058523f2985a"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/AramcoWorld-en-v2/AramcoWorld-en-v2.zh.dual.pdf",
+      "sha256": "9b2da4a703603f465237a8dd3c50d013f85cf5ea16a055bbbe3592ab2e78dc47"
+    },
+    {
+      "bytes": 3671674,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          607.4600219726562,
+          783.0
+        ],
+        [
+          599.5399780273438,
+          783.0
+        ],
+        [
+          607.5,
+          783.0
+        ],
+        [
+          607.5,
+          783.0
+        ],
+        [
+          607.5,
+          783.0
+        ],
+        [
+          607.5,
+          783.0
+        ],
+        [
+          607.5,
+          783.0
+        ],
+        [
+          607.5,
+          783.0
+        ],
+        [
+          607.5,
+          783.0
+        ]
+      ],
+      "pages": 9,
+      "relative_path": "T5/AramcoWorld-en-v2/AramcoWorld-en-v2.zh.mono.pdf",
+      "render_pixel_sha256": [
+        "794b6e035e86339bdbf2b2a76ebb1c865564562e94d9f2a279e59e87b7227ea0",
+        "6e28d936372179bf30a7a2c47e2dd2ea8b5f47cdd055bdba86e37c9907bda397",
+        "6614ef55bd95ed38e011858c1ef85fc43fd2fd0af368892af06dbe9555709854",
+        "d53fe44f51623c1b2794abdded260f248e7983ae861408800c917088f9160a27",
+        "5777a940483c68e6ea77c6cd4dba8639307c90e719c94fabe3159a73af1d577e",
+        "749c3541b3c0eecf2f9c8bc2331ba5d0f1eba1f3dc02189b19a7f31d850b2be4",
+        "e89bde893f5cf9abfbbcf7f1940120e16b664106bb55d7ae5149649fd0a3abe1",
+        "a26cfc1b9d9b1c2f2e7915b28d9ddc238ebba4692c8254df05ab1100e7067d70",
+        "94137104074349ecb77b898f4c1b46c19c67f17bc5917c1fe03f1c0d70d20b51"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/AramcoWorld-en-v2/AramcoWorld-en-v2.zh.mono.pdf",
+      "sha256": "f1beeba3fd123478d425a6474e9e7730dc3fabbd6c9c98174ac3862f5cbd67d1"
+    },
+    {
+      "bytes": 20161963,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ]
+      ],
+      "pages": 9,
+      "relative_path": "T5/bull-zh/bull-zh.en.dual.pdf",
+      "render_pixel_sha256": [
+        "d53faf00c3e0a0c6f50f631ddb8f71e6b93b8883703f0d59ba53432b2659e02a",
+        "50d873e42f94b1b5fa7ced02870a5ced7ad6287d28250f888bfb68f62e580052",
+        "bda8d917ca5dbd886593e551853c1c7d6a235c55f7411237c07a12dd495f7ac4",
+        "938f424e93f9fd1cfb2a5c15c4730690fe5a30c1e5b1a225e6cbaae81f93e8f3",
+        "72f663ec2833f8c153f6f21b86e8efd156fba207195e6c47f94c67b5ef71f727",
+        "0757b6e087d02fd1dbe1e5020713629efd10952d5cbc0cbfffce8ebdd1436e02",
+        "d6f68cdfcd23c42f50e26e5a4a135e22ff3c88399fddfe8baeeff3c523366880",
+        "591cd5a8844b18a84b648720c8afc5fe9b9e77c8756fdc3c1a682eaac974ad7c",
+        "fc67e6a40408a6b3b63aab65cbd6dc0e8ba617ec223bfc374d0b78c3e6b256e2"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/bull-zh/bull-zh.en.dual.pdf",
+      "sha256": "247dc60f85dde162012af84daf33d8575a810dcff6fba07a51b5465b47b7d5ea"
+    },
+    {
+      "bytes": 9826067,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ]
+      ],
+      "pages": 9,
+      "relative_path": "T5/bull-zh/bull-zh.en.mono.pdf",
+      "render_pixel_sha256": [
+        "b4bdd26eb67165bd38b5523567dcc946decade20be6849069d8be3220870472a",
+        "46e081fdb7215d80506a58c5116ced52030e967f5507d8fa1dbdda74ac3cb3f8",
+        "b0acb02957532157af712c0df2c5979419e8db52f0417626c24a39ac237bcf29",
+        "e94be544d322ad56e4129d7af9ae434d0711e81e0a4cf52ff3911b5f645e8663",
+        "e822e0a6ad1574488aa60ff360cb94a10ccbe583820e975a497525443241a30b",
+        "07ebc2c2709d29fb5c962ed2e38ed56a98e024a63742bc8f60e22d8272e20a5f",
+        "bd4afeae17b03d37701ab6428ed5fd1ed2f432349c652612c6c4ac5c27101bb3",
+        "e5c21deeda3fc1aad315b6974e38ed52bdfe037157f569c13d17e1d4cd72cadc",
+        "0f0cef530c64e5d445ee1f60ea329fbb75994999befee5d4193aa23d931867fd"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/bull-zh/bull-zh.en.mono.pdf",
+      "sha256": "fb649966c9456ae775c80210dc6e32b6eed96e609554ff64ab3c6e90c2f37999"
+    },
+    {
+      "bytes": 3915857,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          2048.0,
+          768.0
+        ],
+        [
+          2048.0,
+          768.0
+        ],
+        [
+          2048.0,
+          768.0
+        ],
+        [
+          2048.0,
+          768.0
+        ]
+      ],
+      "pages": 4,
+      "relative_path": "T5/CERNCourier-en/CERNCourier-en.zh.dual.pdf",
+      "render_pixel_sha256": [
+        "4c609d9ff8af37dc952581df75cd1c242652423e7bc9e18c09330d367719d1ba",
+        "fcf943b5f32cbf05ccfc92aca4fbd0028507cf5268a68d9d2ea5b6fc33e7cc81",
+        "9249c84a81b90df1c1a445ca4a34f0f11f0c3f3115db3ee06f3e005e7412cac9",
+        "6d8edeada11942e6a2f94039542ba8bfca89468b27edf26a15dc9ee8475bb00a"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/CERNCourier-en/CERNCourier-en.zh.dual.pdf",
+      "sha256": "a4d672bed0ca885e8fe4ad28b5b9b610f378e20d8014582e9ab042bd193a26aa"
+    },
+    {
+      "bytes": 2091345,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          1024.0,
+          768.0
+        ],
+        [
+          1024.0,
+          768.0
+        ],
+        [
+          1024.0,
+          768.0
+        ],
+        [
+          1024.0,
+          768.0
+        ]
+      ],
+      "pages": 4,
+      "relative_path": "T5/CERNCourier-en/CERNCourier-en.zh.mono.pdf",
+      "render_pixel_sha256": [
+        "116b477638cff1c0ee25a336e7eca69cbdee7fd569355abae6d6f28a70bd4d82",
+        "aff43414782ab4b83152416cf0eb4034da59b9543d27f042f4dcce6901ff764f",
+        "a466fbb402239c59a12c5a886f3253fba45db3398d30a0ec285749394e8e7690",
+        "2edfbfe0ba290b1371b2f1c99749892394ba5b48857d2de5741d758c214b8bd0"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/CERNCourier-en/CERNCourier-en.zh.mono.pdf",
+      "sha256": "16be4f76ab59d5ce1b22f414152e12ee10b28c3f66ff43290e4573767cf341dc"
+    },
+    {
+      "bytes": 2304503,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ]
+      ],
+      "pages": 8,
+      "relative_path": "T5/Courier-en/Courier-en.zh.dual.pdf",
+      "render_pixel_sha256": [
+        "8f49033483d5c27b817d2a01fda3cdd189107f6f24df7ed1bfd2d24b357a5398",
+        "c1b983961eb388a4735fb773e2463f9502c9ec53d7a9ccbc70f5cc6653a66cd9",
+        "1b0d6457a0d18c1c27d6cc6339079dee820ed13d7520b2117e95320d5d9b7991",
+        "c0498fb49e481a3c9257387d47a561bdd2e7da62b9d540e2f4b61f25c170c8c5",
+        "cbd014425b2a594fba9e1a5707ebf3cf75d733d55ba63bda1135735d9760c4bb",
+        "962a900bd2a392d8bf3b7fe31e7c757feab1f76cf172c0b59dc8086843a55178",
+        "193b6641cd0e3e7dde8144e4a3afc428395bf3140982a064e4ee5ab25ff1d521",
+        "b935e968f8ed03d37462f24ad32a29a1964d2b993cf366ab1ad476e9355923c9"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/Courier-en/Courier-en.zh.dual.pdf",
+      "sha256": "49d65f357d5416edd1a2bfe3dce292540e006852cc369ed8794ee294f27c9c21"
+    },
+    {
+      "bytes": 1396152,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ]
+      ],
+      "pages": 8,
+      "relative_path": "T5/Courier-en/Courier-en.zh.mono.pdf",
+      "render_pixel_sha256": [
+        "3e22f39a35add75678828b2b4afe20b1d91af3b30fd9b92ace796b252840e5f2",
+        "7a17e4f37fc2ef2d829ecd84a6e22c52b6be2fc48bab1fbb894e3f4e6288a60d",
+        "e3e4cacc6959821d3dd90bee3f3b40c3944675ed292a6d43ff72c3db593f9b65",
+        "4f6d719ed8a70cecaf28776553baeb7d2379065b188aa343c2d030b0a53ade55",
+        "0c128b00b8a9e51cef1a094f70ab5cc19fc18719db8ceefe155f2d1272c35d8b",
+        "398ccf8196274b08012af05e9d1a147b6e1ae14cde392a2671d146f25519d984",
+        "c45b00f58c8a4a12cfe3953b0cee50e372c3ed59bd58f5b9005a33e54047e5e5",
+        "ec8820c4825e5a005f00e2a2db2cbccce0fbe51295b7593a9f8d08d56419059c"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/Courier-en/Courier-en.zh.mono.pdf",
+      "sha256": "7a91655b1f82d78be0cc88a57f6ef7c8ce64edd74e26100c983c733d6145fdfa"
+    },
+    {
+      "bytes": 5512844,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ]
+      ],
+      "pages": 8,
+      "relative_path": "T5/Courier-zh/Courier-zh.en.dual.pdf",
+      "render_pixel_sha256": [
+        "f6163f43ea22ceed7af8ed5cf37bfb8f3459ee23ee02931cf7f9f7a1ffff4b2f",
+        "ef77c8048349ba9462a66241699bae3ee9997af9950b348a2f89455ffd9ece58",
+        "30bde0e94f334ce8fabf5661a6c82d629de15e77359fe1cb945707583d4768bb",
+        "e568005b90b129ef4552ce00df8be8944e2a238461d3706bfbea14e409952128",
+        "b97b3ae8fe80ced0752a85d676069b4f767c041afa232dbac9fb8f53756544fb",
+        "8579878b1b6894fef5802a7a8923325f2841b565038b40a2ff9a912341b2e422",
+        "2bc604f637d3384dfd5a26c329d902189b832da1e3c6b080aa127f3e3e711a81",
+        "c0b16dbf9b24d00de320ee9ad5a2da46bea3b0d7d72ade6bd08f950ea2e715c4"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/Courier-zh/Courier-zh.en.dual.pdf",
+      "sha256": "fa49743c4c97e1d0b2d54972fac55d183b00e3ad3986ab4c06947b84f7bc76b9"
+    },
+    {
+      "bytes": 2180245,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ]
+      ],
+      "pages": 8,
+      "relative_path": "T5/Courier-zh/Courier-zh.en.mono.pdf",
+      "render_pixel_sha256": [
+        "1cbed0f6f7a54e31fc5573c2f91cac635b158f4f78d1573a376f30e0c55178fa",
+        "2139a08b366e7b698ee5adeb82d910f42b6c00590ec74909db0da06197f5a089",
+        "8dd0215bf9f487751c39c396afc7317356e3035dfee80e90917165c40e791ed2",
+        "fadf96161a511014e48661659e90c44007853351df8e7aba58b3835f71f43226",
+        "6a53b8d1a23100d89730998b8cd1476bbc95fc9c4f16a6466c61961e682ba0c4",
+        "ac846a27ea7eca611b3b6c19aac813235ec1d893d72ebb6931708d42eb5d8d54",
+        "3fd3b6d30430277422d77403766f04f5de2d3122f6de1cf16cb7d4a59c7837f3",
+        "1044f3427db940e37753ddc305e7fa2bfc4f721a1900ca9010c4c5bf8c0dc151"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/Courier-zh/Courier-zh.en.mono.pdf",
+      "sha256": "1274456c96bc58c1f434bc0762d5583f10e2b301680fd853b001ffc2a8c16bd5"
+    },
+    {
+      "bytes": 4000555,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          1152.0,
+          774.0
+        ],
+        [
+          1152.0,
+          774.0
+        ],
+        [
+          1152.0,
+          774.0
+        ],
+        [
+          1152.0,
+          774.0
+        ],
+        [
+          1152.0,
+          774.0
+        ],
+        [
+          1152.0,
+          774.0
+        ],
+        [
+          1152.0,
+          774.0
+        ],
+        [
+          1152.0,
+          774.0
+        ],
+        [
+          1152.0,
+          774.0
+        ]
+      ],
+      "pages": 9,
+      "relative_path": "T5/FD-en-v2/FD-en-v2.zh.dual.pdf",
+      "render_pixel_sha256": [
+        "d2019f22c195189576b3d134b452075d5b7d6197a267514595b42c87435dce93",
+        "08d52c7334616e15f1d5049e7035934d5f25d7e589a196b7c58bae7e8b9ac11d",
+        "8068e50b4a9d1fb63067f4a5c22c577b6147011213b45c0da079d7a7a939bd9a",
+        "44e2cb9440f61b3c0a6328e46955fb7038e60be474c5e9f41f5fcda56cf90f97",
+        "88da317b1d9792b269170992c17bb3073ba23aa5788ddabadea8c09850987714",
+        "eb1c085fda23b420cd848b443ecd98cbf2a29f5af7ddb5c88695a2bca247433d",
+        "5bc9abddde5f6ad394621d4b42995c91ff671802d5210194c80521104e691e21",
+        "2cd5b0f9d540bdba77486166b8431897de0bf03194adb0a65c663dc936dbaba8",
+        "33b2615ee922567f84d35e3d95aebad493d17f02db9f9a6ddbcd50be1cfb0281"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/FD-en-v2/FD-en-v2.zh.dual.pdf",
+      "sha256": "baf8cb5bd3a3aa24c3837f4fa54b1614ec09996203f50479ad3e0d1cdb615de6"
+    },
+    {
+      "bytes": 2229096,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ],
+        [
+          576.0,
+          774.0
+        ]
+      ],
+      "pages": 9,
+      "relative_path": "T5/FD-en-v2/FD-en-v2.zh.mono.pdf",
+      "render_pixel_sha256": [
+        "34df6026f4a7f4e6c826ed7ab0e41a1806cab1032dbf0cc13e4419e12bb3aa12",
+        "f804abd57561e1bf62cf5ea6d3de71fd4cc1b63ed69ed93f287710bf24678f87",
+        "6e55d3fb7ca04bd7f0f5a31946d70e28bd9cda24d8e4a513e04e948c8233841c",
+        "8b51616b1e1ed35ea1fbe1b65504414a46c7e935de108a703211d6727e07db31",
+        "b7a8799eb07e21f8eaee000f4709bcea95e9a160175ef876c0c7089754910f27",
+        "d3827704845f13906957136e63a1fb25f53f5a338991fd46ce690317872be375",
+        "51d532877f0b0bebd29b0c85b1a4e392a6919b32e47dd81ee7021765fa17d83a",
+        "ed0745a7bb2961fb4055dcb90862626690fef5964d9f0255703a820a778c64e0",
+        "0d2632b6abc4ef20d5e2f06b68b8de6f865617d34bca46ee2e5dceee26e93da1"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/FD-en-v2/FD-en-v2.zh.mono.pdf",
+      "sha256": "47c4ea4f5b609d4a2815a4dfbe0fa51bd336517c09c815c660a1c807898c69fb"
+    },
+    {
+      "bytes": 2346086,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          1162.2039794921875,
+          779.5280151367188
+        ],
+        [
+          1162.2039794921875,
+          779.5280151367188
+        ],
+        [
+          1162.2039794921875,
+          779.5280151367188
+        ],
+        [
+          1162.2039794921875,
+          779.5280151367188
+        ],
+        [
+          1162.2039794921875,
+          779.5280151367188
+        ],
+        [
+          1162.2039794921875,
+          779.5280151367188
+        ]
+      ],
+      "pages": 6,
+      "relative_path": "T5/fd-zh/fd-zh.en.dual.pdf",
+      "render_pixel_sha256": [
+        "88098b208240bf9e5bedfe532cb884c790d12237a0f62e153ac3c594a0a70f2a",
+        "78f64285e40278705e2ed9f0589c74eb9a0e0cdb28a746687d285bbc76e2e243",
+        "9959761973b65194b35c90edb252ccfdf406e3e5bdaf225fb71fcc8708fd2582",
+        "73066cdb927ad6afc97ddd55ce70430dc0d184b277f675ac37a18cc75e3bcbf3",
+        "37ce04a1de87e15086013fce33d2cb48ae8db7243ba3416f85ab17130c00f586",
+        "155fc153a4182b330f7a52bc537b217a13fae9790447171757195e36a339fab4"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/fd-zh/fd-zh.en.dual.pdf",
+      "sha256": "8a30898fd892b1237477f8d4991329b5fe930e0016d33501802f7e0fc4c2af70"
+    },
+    {
+      "bytes": 670057,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          581.1019897460938,
+          779.5280151367188
+        ],
+        [
+          581.1019897460938,
+          779.5280151367188
+        ],
+        [
+          581.1019897460938,
+          779.5280151367188
+        ],
+        [
+          581.1019897460938,
+          779.5280151367188
+        ],
+        [
+          581.1019897460938,
+          779.5280151367188
+        ],
+        [
+          581.1019897460938,
+          779.5280151367188
+        ]
+      ],
+      "pages": 6,
+      "relative_path": "T5/fd-zh/fd-zh.en.mono.pdf",
+      "render_pixel_sha256": [
+        "abea5c0807d670ced97329057dfb9fd6c1b47688dc3e967b3fb74c545230a952",
+        "70fcd2de7efbfe88282689b9d03d76c2a2ddbb77d79a3fb3761a3fad11392f1a",
+        "c2129232f05df8107a110cccdf8b7702c28d448b66c82ad57b52c3abe4acf40c",
+        "402326199c72ff1acee79709b9d2f6e437305df58e2f2462287919451bcdce75",
+        "dbe4626c335bdbf8c2586ba381c60f0f941c34ded1e089f1e6df0943badb5c9d",
+        "373b7d66376e7b06c864d8bd4f3b0712804a84af1c0dee82c5a482ce2a8043d5"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/fd-zh/fd-zh.en.mono.pdf",
+      "sha256": "71a7c581f4ff661333b6ff9a08d24dcb068760dd2652448f5e967216a72b00a1"
+    },
+    {
+      "bytes": 3822180,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          2063.6201171875,
+          728.5040283203125
+        ],
+        [
+          2063.6201171875,
+          728.5040283203125
+        ],
+        [
+          2063.6201171875,
+          728.5040283203125
+        ],
+        [
+          2063.6201171875,
+          728.5040283203125
+        ],
+        [
+          2063.6201171875,
+          728.5040283203125
+        ],
+        [
+          2063.6201171875,
+          728.5040283203125
+        ]
+      ],
+      "pages": 6,
+      "relative_path": "T5/HuaweiTech-zh/HuaweiTech-zh.en.dual.pdf",
+      "render_pixel_sha256": [
+        "0624d10a7771a7f4d407e238a2506eff55ff6e05a9cf6eb2f206b612e41ae69a",
+        "518fe28237f0e6fc4381037806dc759ceb9c0ea8a117cfd65f5a59e9585ae8c9",
+        "e63e33bbd05dc27b28570b368edf25a5099cdbf4e0adad4605e54e537cbb535a",
+        "771d985191397c4f14306a13338aed275e279ae397a96bcc802c082ad407ecd8",
+        "b9d264038e3b43cf584d9a7f1d82178afe8b7ecbf37d9d9ae7ecb7118f71da05",
+        "f41aa4c061646a02df208083086e3e103d9d7c0d013c8f9d77bca798859db6eb"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/HuaweiTech-zh/HuaweiTech-zh.en.dual.pdf",
+      "sha256": "c4b542d563b465cafaedfbbf2e68bb30fb23c508cdd24351308d821668f3d94e"
+    },
+    {
+      "bytes": 1830800,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          1031.81005859375,
+          728.5040283203125
+        ],
+        [
+          1031.81005859375,
+          728.5040283203125
+        ],
+        [
+          1031.81005859375,
+          728.5040283203125
+        ],
+        [
+          1031.81005859375,
+          728.5040283203125
+        ],
+        [
+          1031.81005859375,
+          728.5040283203125
+        ],
+        [
+          1031.81005859375,
+          728.5040283203125
+        ]
+      ],
+      "pages": 6,
+      "relative_path": "T5/HuaweiTech-zh/HuaweiTech-zh.en.mono.pdf",
+      "render_pixel_sha256": [
+        "4656c74d53144f668ee3fc7663003694638c785cb6a38309201e23634017445b",
+        "4f6f326f6981efb71457432b1a131cb4589b9eef39ac18129e6f0af33311a26e",
+        "721a48f9d36e75539f06c64f267d57dd087fd8bdddf52ed258800ac534cf2f04",
+        "efa9fbdb1146f4c25211dd9532bc3687f732506878256265a4eedbcca940237e",
+        "dde017625a21443f48a42f821814d84eaeb3e1dde2dffa18444e78e7b48ffc1c",
+        "d786c32888636851f92f5a5ba1f3a79716a9b5ddad092c406a6d9a8e18212d0b"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/HuaweiTech-zh/HuaweiTech-zh.en.mono.pdf",
+      "sha256": "4d4d0cd838559cc8eccfd50a971e4c4ca128548f90c2f91664464930ccf8c236"
+    },
+    {
+      "bytes": 7416472,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          1218.89794921875,
+          790.8660278320312
+        ],
+        [
+          1218.89794921875,
+          790.8660278320312
+        ],
+        [
+          1218.89794921875,
+          790.8660278320312
+        ],
+        [
+          1218.89794921875,
+          790.8660278320312
+        ],
+        [
+          1218.89794921875,
+          790.8660278320312
+        ],
+        [
+          1218.89794921875,
+          790.8660278320312
+        ],
+        [
+          1218.89794921875,
+          790.8660278320312
+        ],
+        [
+          1218.89794921875,
+          790.8660278320312
+        ]
+      ],
+      "pages": 8,
+      "relative_path": "T5/ITU-zh/ITU-zh.en.dual.pdf",
+      "render_pixel_sha256": [
+        "9b4d78b480469b1d89c3fd5930cf10b13cc26da97e8215bf18a5fea3309394b9",
+        "9b18ef2c7b3c984ef8b044759dd75034cee0cbedb809e53949f6546dcc3c2e77",
+        "3fd6be135e97352e7f9b648c646892a58819d0bb36ca7aab9d16e7c3d5b9872f",
+        "b838537cad22f3b6be78d8ad826d840b85ffa2ec6c95a9a5e7a2b50ade2195f7",
+        "5dea47dafdd010ae4f03ea32a88770a76daf8aa3d523b595db1ec547ddb25b59",
+        "a94e2ee0c1153b79937cb7d700bc364836b95928142660ab760d46ea0e32fd7f",
+        "381cf6e419067eac53d6346dc7a984ae6c5e50b575d7fdab4c2e27b3abf68888",
+        "84e2e42aaa1fc80f7b0bf588eb4c6832c6c2324d221c14dc93275470d3be279d"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/ITU-zh/ITU-zh.en.dual.pdf",
+      "sha256": "465f3195a5a9e68d91babff1e2598784dd9ff287a5f7f98bdc4208b20b7c46cf"
+    },
+    {
+      "bytes": 3544850,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ],
+        [
+          609.448974609375,
+          790.8660278320312
+        ]
+      ],
+      "pages": 8,
+      "relative_path": "T5/ITU-zh/ITU-zh.en.mono.pdf",
+      "render_pixel_sha256": [
+        "8068d9be6e47ce8260a352748c954637bf954bd821f76726f425f4e121d97362",
+        "9bfbfafa9dd160784e41f35346490e1d31f62ba4bde94883e97d3eb3ac85474e",
+        "5299b3c78e67d2ce134ab67bd1bb84307fb0e0c4424a248cffab8114a7e73fb7",
+        "281f4e8cff87d707f65bbd9c71ced4a40ce7289cd2ac639f101d4dd71845693b",
+        "ee06fd3ed5efab93cd0002c5f0a652c454b74e66d98a71431f82334ae4710495",
+        "22372b4a5fa2a6714598a7a5f717848f81ee416ff990a148a1cde4bef34d5f19",
+        "5dc2e88181dbcb1d2d17868a6a7334fad400d0b7fcbc6740c4443a49591f059e",
+        "66510455a2c8527d6a0d1914ca70ba75dcd2c073973ba5775eab99507b4c92a9"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/ITU-zh/ITU-zh.en.mono.pdf",
+      "sha256": "44fda00303f09fca55f4c4114aaa20722df9872d9c0c4ce05f364502568250fe"
+    },
+    {
+      "bytes": 1238385,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          1152.0,
+          783.0
+        ],
+        [
+          1152.0,
+          783.0
+        ],
+        [
+          1152.0,
+          783.0
+        ]
+      ],
+      "pages": 3,
+      "relative_path": "T5/Vogue-en/Vogue-en.zh.dual.pdf",
+      "render_pixel_sha256": [
+        "94f52a514b18e15e1ff7ba7bfbb3c62d7378dcc3ffcdcb4b40d33a41bfd3b7ab",
+        "4cacf16d83b0bb1d6378712debbae16382a23cf6ab59a9777bd8a29f37de308c",
+        "b832e7adebac440413c9fe25c174062d68b841f829e110f58dc7029e3f39a5cd"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/Vogue-en/Vogue-en.zh.dual.pdf",
+      "sha256": "6f9e83793c1fcb5943a24b0163ab64cd2745cef5a22356bc98458099bf181296"
+    },
+    {
+      "bytes": 721720,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          576.0,
+          783.0
+        ],
+        [
+          576.0,
+          783.0
+        ],
+        [
+          576.0,
+          783.0
+        ]
+      ],
+      "pages": 3,
+      "relative_path": "T5/Vogue-en/Vogue-en.zh.mono.pdf",
+      "render_pixel_sha256": [
+        "1de3974b7e70f4b4a05699a93314904c37bdc98d7c8e5d9ada834211265f136d",
+        "7b64a7e84a7cfbdc1aec14916bd76cd89aa7804a99e14adad3375f5c709ee779",
+        "632541be9f8fe87dd83d4072cc6e5f2898dacb9f601076bd1db0facc4b4efe3b"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/Vogue-en/Vogue-en.zh.mono.pdf",
+      "sha256": "288b2656f32528e3599cdf2befad3edb61d329bd2853d854964812c4c76f61bd"
+    },
+    {
+      "bytes": 1948915,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ],
+        [
+          1190.552001953125,
+          841.8900146484375
+        ]
+      ],
+      "pages": 6,
+      "relative_path": "T5/WIPO-zh/WIPO-zh.en.dual.pdf",
+      "render_pixel_sha256": [
+        "42f49584e674acebf504fe35febf37c10348d5c7bea7edf288a1db3db834ac7e",
+        "2d25787d29d16e02d07ab9f36c9dee3cdd2585b3dd518d189c2afe39e378e8f6",
+        "537757c4c449cd7f3e9fd43b2a8def9bf11da129b520d3bd9fda8f06bf43ef15",
+        "cf1133068c664f33c6c78f19024cb5687d632f3d6f512625f04d24367ba33423",
+        "e68525f1c2cd547bdfad68d0cab30ef94fd8caa7feb9d805fda2508108b9edfa",
+        "e8c1367e4f2f610ec73255c5d172f90e0e27e74024fc4d023ab0df474403e1dc"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/WIPO-zh/WIPO-zh.en.dual.pdf",
+      "sha256": "a9a57551373e0634aacf3fa735a0f9810a399e6b0afa9c61a1e0dec283d954d5"
+    },
+    {
+      "bytes": 569353,
+      "error": null,
+      "is_pdf": true,
+      "openable": true,
+      "page_sizes": [
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ]
+      ],
+      "pages": 6,
+      "relative_path": "T5/WIPO-zh/WIPO-zh.en.mono.pdf",
+      "render_pixel_sha256": [
+        "b2a6e90f6b50101f4d5ef7f7889a403b66c98888c269f9aa4bdc732c27a7cd4c",
+        "a2d029905d9792f5849da49daa435876d947f7c6087110c3f2e2d98542c3415a",
+        "c8e1a3a83e20682482de8cac99bd23d76100fc48f42a67ac77543fd629c46997",
+        "158f97327d51aa540273a9f111b6e412333a5a6e4f41bdce3c993f60d6fdea5a",
+        "e94b078cc4a382ed5a2b1b38cb40d6cd07cc793bbe59565888939817d6b65360",
+        "dd517f2136469d542645c5e03f05b311cedd560b0b98ba77b5d094fae0a802ba"
+      ],
+      "renderable": true,
+      "repository_path": "examples/ci/output_baseline_gpt4omini/T5/WIPO-zh/WIPO-zh.en.mono.pdf",
+      "sha256": "ac7480c4ef7618cc9b6a377d60ffc496733e25a0062e5a2283d2f4622db118cd"
+    }
+  ],
+  "model_identity_basis": "run input-source declaration; PDF content was not used to infer the model",
+  "schema_version": 1
+}

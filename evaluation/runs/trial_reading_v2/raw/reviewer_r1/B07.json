@@ -1,0 +1,1902 @@
+{
+  "schema_version": 1,
+  "task_id": "B07-R1",
+  "reviewer_role": "reader_b07_r1",
+  "review_task_name": "reader_b07_r1",
+  "review_status": "COMPLETE",
+  "documents": [
+    {
+      "document_token": "doc_15348c556abe",
+      "target_language": "English",
+      "context_reset_confirmed": true,
+      "pages": [
+        {
+          "page": 1,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 2,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "The cover image and large blue-magenta title remain crisp and immediately navigable.",
+                "A Chinese repository notice and Chinese issue text remain visible, and the all-lowercase cover title makes the English edition feel unfinished."
+              ],
+              "defects": [
+                "visible_source_language_text"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 5,
+              "navigation_reading_order": 5,
+              "local_language_readability": 4,
+              "editorial_integration": 5,
+              "overall_readability": 5,
+              "observable_evidence": [
+                "The cover image and large title are crisp, high contrast, and immediately navigable.",
+                "The Title Case English headline and clean subtitle read naturally; only tiny Chinese issue text remains at the edge."
+              ],
+              "defects": [
+                "residual_source_language_text"
+              ]
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The cover image and large title are crisp, high contrast, and immediately navigable. The Title Case English headline and clean subtitle read naturally; only tiny Chinese issue text remains at the edge.",
+          "inbound_boundary": {
+            "from_page": null,
+            "source_boundary_label": "document_start",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "This is the document start, so there is no prior-page continuity to score."
+            ]
+          }
+        },
+        {
+          "page": 2,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 3,
+              "local_language_readability": 3,
+              "editorial_integration": 3,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "The quiz, three thumbnail captions, and two-column contents are readable, but repeated dots and small crowded entries slow scanning.",
+                "A Chinese parenthetical remains in the contents area, while most surrounding English is understandable."
+              ],
+              "defects": [
+                "visible_source_language_text",
+                "dense_or_unclear_hierarchy"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The quiz, thumbnails, and contents columns are cleanly separated and easy to scan.",
+                "English headings and entries are generally natural, with only a small Chinese parenthetical remaining."
+              ],
+              "defects": [
+                "residual_source_language_text"
+              ]
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The quiz, thumbnails, and contents columns are cleanly separated and easy to scan. English headings and entries are generally natural, with only a small Chinese parenthetical remaining.",
+          "inbound_boundary": {
+            "from_page": 1,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 2 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 3,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 3,
+              "navigation_reading_order": 3,
+              "local_language_readability": 2,
+              "editorial_integration": 3,
+              "overall_readability": 2,
+              "observable_evidence": [
+                "The portrait sidebar is integrated cleanly, but the dense two-column body has awkwardly split lines such as 'the the/me'.",
+                "The opening contains visible Chinese text and phrases such as '2026 year 10 month', making continuous English reading difficult."
+              ],
+              "defects": [
+                "visible_source_language_text",
+                "broken_or_awkward_text_flow",
+                "dense_or_unclear_hierarchy"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The heading, byline, portrait sidebar, and two-column article have a clear finished-magazine hierarchy.",
+                "The opening and body are coherent English with only minor mechanical date phrasing."
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The heading, byline, portrait sidebar, and two-column article have a clear finished-magazine hierarchy. The opening and body are coherent English with only minor mechanical date phrasing.",
+          "inbound_boundary": {
+            "from_page": 2,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 3 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 4,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 3,
+              "navigation_reading_order": 3,
+              "local_language_readability": 2,
+              "editorial_integration": 3,
+              "overall_readability": 2,
+              "observable_evidence": [
+                "The fuel-cycle diagram is attractive, but the title line is crowded by an inserted Chinese sentence and a detached drop-cap fragment.",
+                "Several process labels remain Chinese, so the explanatory sequence is only partly usable for an English reader."
+              ],
+              "defects": [
+                "visible_source_language_text",
+                "broken_or_awkward_text_flow"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The fuel-cycle title, diagram path, callouts, and agency box are well spaced and easy to navigate.",
+                "Nearly all explanatory labels are English and the prose is readable, with only minor punctuation artifacts."
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The fuel-cycle title, diagram path, callouts, and agency box are well spaced and easy to navigate. Nearly all explanatory labels are English and the prose is readable, with only minor punctuation artifacts.",
+          "inbound_boundary": {
+            "from_page": 3,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 4 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 5,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 3,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "The second half of the circular diagram has a clear visual path and well-spaced callouts.",
+                "Chinese labels including the waste-disposal stage remain amid English paragraphs, producing recurring language switches."
+              ],
+              "defects": [
+                "visible_source_language_text"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The circular flow continues clearly through reprocessing, recycling, reactor use, and waste disposal.",
+                "Stage labels and explanations are clean English, with only tiny symbol-font artifacts."
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The circular flow continues clearly through reprocessing, recycling, reactor use, and waste disposal. Stage labels and explanations are clean English, with only tiny symbol-font artifacts.",
+          "inbound_boundary": {
+            "from_page": 4,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 4,
+              "B": 5
+            },
+            "winner": "B",
+            "observable_evidence": [
+              "Both versions continue the fuel-cycle diagram without repetition or loss; B's English stage labels make the join from page 4 easier to follow than A's mixed-language labels."
+            ]
+          }
+        },
+        {
+          "page": 6,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 3,
+              "navigation_reading_order": 3,
+              "local_language_readability": 2,
+              "editorial_integration": 3,
+              "overall_readability": 2,
+              "observable_evidence": [
+                "The two-column fuel taxonomy and bottom data panel are visually organized, but the heading breaks into the stray phrase 'Along with'.",
+                "A Chinese lead fragment, Chinese infographic heading, and uneven terminology materially disrupt the English article."
+              ],
+              "defects": [
+                "visible_source_language_text",
+                "broken_or_awkward_text_flow"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The fuel categories and bottom data panel have clear headings, alignment, and contrast.",
+                "The English title and lead are coherent; one small Chinese uranium glyph remains but does not impede reading."
+              ],
+              "defects": [
+                "residual_source_language_text"
+              ]
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The fuel categories and bottom data panel have clear headings, alignment, and contrast. The English title and lead are coherent; one small Chinese uranium glyph remains but does not impede reading.",
+          "inbound_boundary": {
+            "from_page": 5,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 6 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 7,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 3,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "Body columns and the dark data panel are balanced, though the small type is moderately dense.",
+                "Blue fuel labels and chart labels remain in Chinese, interrupting otherwise understandable English."
+              ],
+              "defects": [
+                "visible_source_language_text"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The two columns and dark data panel are balanced and readable despite compact magazine type.",
+                "Most copy is fluent English, although a few fuel and chart labels remain Chinese."
+              ],
+              "defects": [
+                "residual_source_language_text"
+              ]
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The two columns and dark data panel are balanced and readable despite compact magazine type. Most copy is fluent English, although a few fuel and chart labels remain Chinese.",
+          "inbound_boundary": {
+            "from_page": 6,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 4,
+              "B": 4
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "Both versions continue the fuel-options discussion from page 6 without visible repetition, omission, or an unjoinable opening."
+            ]
+          }
+        },
+        {
+          "page": 8,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The AI image, heading, and two-column article form a clean editorial spread with a clear left-to-right path.",
+                "English is generally fluent, with only minor spacing artifacts such as a split word in 'safe'."
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The AI photograph, heading, and two columns form a clean, easily navigated feature page.",
+                "The English list and concluding paragraph are coherent with only minor spacing defects."
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "tie",
+          "preference_reason": "Candidate tie is preferred because both candidates present essentially the same usable hierarchy and comparable English quality on this page.",
+          "inbound_boundary": {
+            "from_page": 7,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 4,
+              "B": 4
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "Both versions move coherently from the fuel discussion into the AI subsection, and the two-column continuation remains findable."
+            ]
+          }
+        },
+        {
+          "page": 9,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "The uranium-bank feature and publication advertisement are cleanly separated and visually easy to scan.",
+                "Chinese calls to action remain in the promotional panel, so the page is not a fully natural English reading product."
+              ],
+              "defects": [
+                "visible_source_language_text"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 5,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The uranium-bank feature and blue publications advertisement are sharply separated and easy to scan.",
+                "All visible calls to action and promotional copy are clear English."
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The uranium-bank feature and blue publications advertisement are sharply separated and easy to scan. All visible calls to action and promotional copy are clear English.",
+          "inbound_boundary": {
+            "from_page": 8,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 9 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 3,
+              "navigation_reading_order": 3,
+              "local_language_readability": 2,
+              "editorial_integration": 3,
+              "overall_readability": 2,
+              "observable_evidence": [
+                "The headline, two-column article, and plant photograph are recognizable, but a Chinese lead fragment and detached 'expands, t' crowd the opening.",
+                "Broken words and awkward numerical phrasing recur, making the article noticeably difficult to read."
+              ],
+              "defects": [
+                "visible_source_language_text",
+                "broken_or_awkward_text_flow",
+                "dense_or_unclear_hierarchy"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The headline, opening drop cap, two columns, and plant photograph create a clear reading route.",
+                "The English article is coherent and substantially cleaner, with only minor mechanical phrasing."
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The headline, opening drop cap, two columns, and plant photograph create a clear reading route. The English article is coherent and substantially cleaner, with only minor mechanical phrasing.",
+          "inbound_boundary": {
+            "from_page": 9,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 10 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 11,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 3,
+              "navigation_reading_order": 3,
+              "local_language_readability": 3,
+              "editorial_integration": 3,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "The two-column continuation is dense and contains many visibly split words, weakening comfort and reading order.",
+                "English remains understandable but phrases such as 'high abundance low enriched uranium' and irregular dates feel mechanically edited."
+              ],
+              "defects": [
+                "broken_or_awkward_text_flow",
+                "dense_or_unclear_hierarchy"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "Dense two-column text remains evenly aligned with clear blue subheads and comfortable gutters.",
+                "English terminology is consistent and readable, with a few awkward dates and one degree-symbol artifact."
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because Dense two-column text remains evenly aligned with clear blue subheads and comfortable gutters. English terminology is consistent and readable, with a few awkward dates and one degree-symbol artifact.",
+          "inbound_boundary": {
+            "from_page": 10,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 4,
+              "B": 4
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "Both versions continue the HALEU article with a readable opening about TRISO and UK production; no substantive text is repeated or lost at the boundary."
+            ]
+          }
+        },
+        {
+          "page": 12,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 3,
+              "navigation_reading_order": 3,
+              "local_language_readability": 2,
+              "editorial_integration": 3,
+              "overall_readability": 2,
+              "observable_evidence": [
+                "The page retains a strong magazine hierarchy, but the drop-cap lead is replaced by Chinese text and several quoted terms render with broken marks.",
+                "Hyphenation and spacing defects such as 'f uel' and 'uraniu m' recur throughout the dense article."
+              ],
+              "defects": [
+                "visible_source_language_text",
+                "broken_or_awkward_text_flow",
+                "dense_or_unclear_hierarchy"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The headline, byline, drop cap, and blue subsection labels provide clear hierarchy across the two columns.",
+                "English is readable with only minor machine-like wording; the page's mid-sentence ending is visually unclipped and treated neutrally here."
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The headline, byline, drop cap, and blue subsection labels provide clear hierarchy across the two columns. English is readable with only minor machine-like wording; the page's mid-sentence ending is visually unclipped and treated neutrally here.",
+          "inbound_boundary": {
+            "from_page": 11,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 12 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 13,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "The two columns and equipment photograph are well balanced and easy to navigate.",
+                "Broken quotation marks and a Chinese photo credit remain visible, and some phrasing is awkward despite readable body text."
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The continuation columns and equipment photograph are well balanced and easy to navigate.",
+                "English is readable but retains a Chinese image-credit line and some awkward quotation/date phrasing."
+              ],
+              "defects": [
+                "residual_source_language_text",
+                "mechanical_language"
+              ]
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The continuation columns and equipment photograph are well balanced and easy to navigate. English is readable but retains a Chinese image-credit line and some awkward quotation/date phrasing.",
+          "inbound_boundary": {
+            "from_page": 12,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 4,
+              "B": 2
+            },
+            "winner": "A",
+            "observable_evidence": [
+              "A ends page 12 with a complete fuel-performance thought before page 13 starts the next paragraph; B ends with 'before it needs to be' and page 13 starts 'This is driving', leaving an unjoinable gap."
+            ]
+          }
+        },
+        {
+          "page": 14,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 3,
+              "navigation_reading_order": 3,
+              "local_language_readability": 2,
+              "editorial_integration": 3,
+              "overall_readability": 2,
+              "observable_evidence": [
+                "The article is neatly divided into two columns, but the lowercase stacked headline and detached Chinese lead make entry unclear.",
+                "Visible Chinese at the opening and mechanical date expressions reduce local English fluency."
+              ],
+              "defects": [
+                "visible_source_language_text",
+                "broken_or_awkward_text_flow",
+                "dense_or_unclear_hierarchy"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The recycling headline, subtitle, byline, and two-column body are clearly differentiated.",
+                "The page is consistently English and generally fluent, with only minor date-style awkwardness."
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The recycling headline, subtitle, byline, and two-column body are clearly differentiated. The page is consistently English and generally fluent, with only minor date-style awkwardness.",
+          "inbound_boundary": {
+            "from_page": 13,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 14 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 15,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The pool photograph and three lower columns form a polished continuation page with comfortable spacing.",
+                "The English is readable, although date wording such as '2026 3' and a few quotation artifacts remain."
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The full-width pool photograph and lower three-column continuation feel polished and well integrated.",
+                "The English is readable, though the phrase '2026 year 3 month' is noticeably mechanical."
+              ],
+              "defects": [
+                "mechanical_language"
+              ]
+            }
+          },
+          "overall_preference": "tie",
+          "preference_reason": "Candidate tie is preferred because both candidates present essentially the same usable hierarchy and comparable English quality on this page.",
+          "inbound_boundary": {
+            "from_page": 14,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 4,
+              "B": 4
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "Both versions continue the recycling article into the French and Russian program discussion without a topic break or repeated passage."
+            ]
+          }
+        },
+        {
+          "page": 16,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 3,
+              "navigation_reading_order": 3,
+              "local_language_readability": 2,
+              "editorial_integration": 3,
+              "overall_readability": 2,
+              "observable_evidence": [
+                "The title and two-column article are visually clear, but a Chinese sentence is inserted beside the oversized opening word 'Spent'.",
+                "The mixed-language lead and several split words make the English article feel unfinished."
+              ],
+              "defects": [
+                "visible_source_language_text",
+                "broken_or_awkward_text_flow",
+                "dense_or_unclear_hierarchy"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The title, byline, drop cap, and two evenly spaced columns create a clear article entry.",
+                "The English is coherent and free of visible source-language fragments, with only minor punctuation quirks."
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The title, byline, drop cap, and two evenly spaced columns create a clear article entry. The English is coherent and free of visible source-language fragments, with only minor punctuation quirks.",
+          "inbound_boundary": {
+            "from_page": 15,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 16 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 17,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 5,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The full-width underground photograph and three compact lower text blocks are strongly integrated and easy to follow.",
+                "English is coherent with only minor punctuation and date-style awkwardness."
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 5,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The underground photograph and three lower text blocks are strongly integrated and easy to follow.",
+                "English is coherent with only minor punctuation and date-style awkwardness."
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "tie",
+          "preference_reason": "Candidate tie is preferred because both candidates present essentially the same usable hierarchy and comparable English quality on this page.",
+          "inbound_boundary": {
+            "from_page": 16,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 5,
+              "B": 5
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "Both versions carry the disposal article naturally from Finland's implementation milestone into the repository photograph and global-disposal discussion."
+            ]
+          }
+        },
+        {
+          "page": 18,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 2,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "The sparse uranium infographic has excellent contrast and an obvious top-to-bottom path.",
+                "The main labels for uranium and energy density remain Chinese, preventing an effortless English read."
+              ],
+              "defects": [
+                "visible_source_language_text"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 5,
+              "navigation_reading_order": 5,
+              "local_language_readability": 5,
+              "editorial_integration": 5,
+              "overall_readability": 5,
+              "observable_evidence": [
+                "The sparse infographic is exceptionally clear, with strong contrast and a direct top-to-bottom comparison.",
+                "All principal labels and equivalences are natural English."
+              ],
+              "defects": [
+                "residual_source_language_text"
+              ]
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The sparse infographic is exceptionally clear, with strong contrast and a direct top-to-bottom comparison. All principal labels and equivalences are natural English.",
+          "inbound_boundary": {
+            "from_page": 17,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 18 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 19,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 3,
+              "navigation_reading_order": 3,
+              "local_language_readability": 2,
+              "editorial_integration": 3,
+              "overall_readability": 2,
+              "observable_evidence": [
+                "The bar chart is legible at normal view, but several category and unit labels remain Chinese and the lower silhouettes add visual density.",
+                "A stray Chinese sentence fragment appears under the introduction, so the English explanation is incomplete."
+              ],
+              "defects": [
+                "visible_source_language_text",
+                "dense_or_unclear_hierarchy"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "The chart hierarchy and English category labels are clear, though the unit labels remain partly Chinese.",
+                "A stray word 'volume.' and Chinese kilogram units make the page only moderately fluent."
+              ],
+              "defects": [
+                "residual_source_language_text",
+                "mechanical_language"
+              ]
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The chart hierarchy and English category labels are clear, though the unit labels remain partly Chinese. A stray word 'volume.' and Chinese kilogram units make the page only moderately fluent.",
+          "inbound_boundary": {
+            "from_page": 18,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 4,
+              "B": 5
+            },
+            "winner": "B",
+            "observable_evidence": [
+              "Both versions continue the uranium energy comparison as an infographic pair; B preserves English core labels, while A switches several principal labels into Chinese."
+            ]
+          }
+        },
+        {
+          "page": 20,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 3,
+              "navigation_reading_order": 3,
+              "local_language_readability": 2,
+              "editorial_integration": 3,
+              "overall_readability": 2,
+              "observable_evidence": [
+                "The heading and two columns are balanced, but a Chinese lead fragment beside 'There' disrupts entry into the article.",
+                "Awkward sentence construction and split words recur, lowering fluency despite an otherwise coherent topic."
+              ],
+              "defects": [
+                "visible_source_language_text",
+                "broken_or_awkward_text_flow",
+                "dense_or_unclear_hierarchy"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The heading and two-column structure are clear, with blue regional subheads guiding the reader.",
+                "English is mostly coherent but phrases such as 'three nuclear power piles' reveal noticeable machine-like wording."
+              ],
+              "defects": [
+                "mechanical_language"
+              ]
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The heading and two-column structure are clear, with blue regional subheads guiding the reader. English is mostly coherent but phrases such as 'three nuclear power piles' reveal noticeable machine-like wording.",
+          "inbound_boundary": {
+            "from_page": 19,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 20 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 21,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The large photograph and lower two-column continuation have a clear magazine structure.",
+                "The left continuation completes 'helps us identify concerns' as 'and initiate discussions...' and the following IAEA-support section reads coherently."
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 3,
+              "local_language_readability": 3,
+              "editorial_integration": 3,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "The large photograph remains attractive, but two isolated continuation fragments?'the project.' and 'worldwide.'?are separated across the lower row.",
+                "The scattered fragments obscure which of the two page-20 columns each completes, before the IAEA-support section resumes normally."
+              ],
+              "defects": [
+                "fragmented_cross_page_continuation",
+                "unclear_reading_order"
+              ]
+            }
+          },
+          "overall_preference": "A",
+          "preference_reason": "Candidate A is preferred because The large photograph and lower two-column continuation have a clear magazine structure. The left continuation completes 'helps us identify concerns' as 'and initiate discussions...' and the following IAEA-support section reads coherently.",
+          "inbound_boundary": {
+            "from_page": 20,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 4,
+              "B": 2
+            },
+            "winner": "A",
+            "observable_evidence": [
+              "A visibly completes page 20's 'helps us identify concerns' with 'and initiate discussions...' before the next section; B scatters the one-phrase completions 'the project.' and 'worldwide.' across separate lower columns, obscuring both joins."
+            ]
+          }
+        },
+        {
+          "page": 22,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 3,
+              "navigation_reading_order": 3,
+              "local_language_readability": 2,
+              "editorial_integration": 3,
+              "overall_readability": 2,
+              "observable_evidence": [
+                "The safety article is densely but consistently set in two columns with a clear photo handoff to the next page.",
+                "A Chinese opening fragment and repeated split words make the English difficult in several paragraphs."
+              ],
+              "defects": [
+                "visible_source_language_text",
+                "broken_or_awkward_text_flow",
+                "dense_or_unclear_hierarchy"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The safety headline, byline, two columns, subheads, and photograph create a clear professional layout.",
+                "The English is coherent and free of visible Chinese lead text, with only minor punctuation artifacts."
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The safety headline, byline, two columns, subheads, and photograph create a clear professional layout. The English is coherent and free of visible Chinese lead text, with only minor punctuation artifacts.",
+          "inbound_boundary": {
+            "from_page": 21,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 22 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 23,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The upper text columns and lower laboratory photograph are well integrated and navigable.",
+                "English is mostly readable, though a few malformed Romanian characters and mechanical dates remain."
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The continuation columns and lower laboratory photograph are cleanly integrated and easy to navigate.",
+                "English is coherent, with only minor Romanian-character and date-format artifacts."
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The continuation columns and lower laboratory photograph are cleanly integrated and easy to navigate. English is coherent, with only minor Romanian-character and date-format artifacts.",
+          "inbound_boundary": {
+            "from_page": 22,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 4,
+              "B": 4
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "Both versions continue the safety-facilities article into standards, review activity, and the laboratory photograph without repetition or missing topic context."
+            ]
+          }
+        },
+        {
+          "page": 24,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 3,
+              "navigation_reading_order": 3,
+              "local_language_readability": 2,
+              "editorial_integration": 3,
+              "overall_readability": 2,
+              "observable_evidence": [
+                "The safeguards article has a recognizable heading hierarchy, but the lowercase title stack and Chinese lead beside 'Country' impede page entry.",
+                "Visible Chinese and awkward decade/date constructions recur in the body."
+              ],
+              "defects": [
+                "visible_source_language_text",
+                "broken_or_awkward_text_flow",
+                "dense_or_unclear_hierarchy"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The safeguards title, subtitle, byline, and two columns establish a clear hierarchy.",
+                "The page is consistently English, although decade and date expressions remain mechanical."
+              ],
+              "defects": [
+                "mechanical_language"
+              ]
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The safeguards title, subtitle, byline, and two columns establish a clear hierarchy. The page is consistently English, although decade and date expressions remain mechanical.",
+          "inbound_boundary": {
+            "from_page": 23,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 24 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 25,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "Two short text columns sit comfortably above a large laboratory photograph, with a clear continuation path.",
+                "English sentences and quotations are coherent aside from minor punctuation spacing."
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The two upper columns and large laboratory photograph create a clean continuation page.",
+                "English is coherent, and the opening completes the preceding yellowcake sentence before moving to implementation support."
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "tie",
+          "preference_reason": "Candidate tie is preferred because both candidates present essentially the same usable hierarchy and comparable English quality on this page.",
+          "inbound_boundary": {
+            "from_page": 24,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 4,
+              "B": 5
+            },
+            "winner": "B",
+            "observable_evidence": [
+              "Both versions continue the safeguards discussion, but B directly completes page 24's 'chemical form that is quite close to' with 'uranium used for nuclear fuel fabrication or enrichment' before starting the next paragraph."
+            ]
+          }
+        },
+        {
+          "page": 26,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 3,
+              "navigation_reading_order": 3,
+              "local_language_readability": 3,
+              "editorial_integration": 3,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "Portraits, blue name bars, and topical subheads create a usable profile-page hierarchy, though the body is fairly dense.",
+                "The Chinese section label and occasional malformed character interrupt otherwise understandable English."
+              ],
+              "defects": [
+                "visible_source_language_text",
+                "dense_or_unclear_hierarchy"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "Portraits, blue name bars, and topical subheads make the dense profile page easy to navigate.",
+                "All visible section labels and body copy are readable English, with only a minor malformed character."
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because Portraits, blue name bars, and topical subheads make the dense profile page easy to navigate. All visible section labels and body copy are readable English, with only a minor malformed character.",
+          "inbound_boundary": {
+            "from_page": 25,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 26 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 27,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "The name bar, portrait, subheads, and lower photograph are cleanly integrated.",
+                "A repeated Chinese section label and minor character artifacts keep the page from feeling fully finished."
+              ],
+              "defects": [
+                "visible_source_language_text"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The name bar, portrait, subheads, and lower photograph are cleanly integrated.",
+                "The section label and body remain English and coherent, with only minor character artifacts."
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The name bar, portrait, subheads, and lower photograph are cleanly integrated. The section label and body remain English and coherent, with only minor character artifacts.",
+          "inbound_boundary": {
+            "from_page": 26,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 27 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 28,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "The summit photograph, headline, and two-column news article are easy to scan.",
+                "A Chinese image-credit label and several mechanical phrases remain visible in the otherwise readable English."
+              ],
+              "defects": [
+                "visible_source_language_text"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The summit photograph, blue headline, and two-column article are clearly organized and easy to scan.",
+                "English is generally readable, although the image credit remains Chinese and a few phrases are mechanical."
+              ],
+              "defects": [
+                "residual_source_language_text",
+                "mechanical_language"
+              ]
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The summit photograph, blue headline, and two-column article are clearly organized and easy to scan. English is generally readable, although the image credit remains Chinese and a few phrases are mechanical.",
+          "inbound_boundary": {
+            "from_page": 27,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 28 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 29,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "Two news items are separated by blue headings and aligned columns, with the document cover clearly tied to its article.",
+                "Run-together words and awkward date/number expressions make several English sentences noticeably rough."
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "Blue headings and aligned columns clearly separate the radium and transport items, and the document cover is well integrated.",
+                "The prose is understandable but contains run-together words and awkward number/date constructions."
+              ],
+              "defects": [
+                "mechanical_language"
+              ]
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because Blue headings and aligned columns clearly separate the radium and transport items, and the document cover is well integrated. The prose is understandable but contains run-together words and awkward number/date constructions.",
+          "inbound_boundary": {
+            "from_page": 28,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 29 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 30,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "The transport conclusion and lake story are separated clearly, and the two photographs anchor the page.",
+                "Chinese photo credits and awkward phrases such as '1973 years ago' remain, reducing fluency."
+              ],
+              "defects": [
+                "visible_source_language_text"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "The transport conclusion, lake feature, and two photographs have a clear editorial hierarchy.",
+                "Chinese photo credits and phrases such as '1973 years ago' keep the English from reading naturally."
+              ],
+              "defects": [
+                "residual_source_language_text",
+                "mechanical_language"
+              ]
+            }
+          },
+          "overall_preference": "tie",
+          "preference_reason": "Candidate tie is preferred because both candidates present essentially the same usable hierarchy and comparable English quality on this page.",
+          "inbound_boundary": {
+            "from_page": 29,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 5,
+              "B": 5
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "Both versions continue the transport item with the revised-regulations paragraph and then clearly introduce the Lake Tanganyika report; no content gap is visible."
+            ]
+          }
+        },
+        {
+          "page": 31,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "The two-column continuation and new African-reactor item are clearly separated by a blue heading.",
+                "Mechanical date wording and a few split words persist, but the page remains readable."
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "The lake continuation and African-reactor article are separated clearly by column position and a blue heading.",
+                "Mechanical date wording and occasional awkward phrasing remain, though the page is readable."
+              ],
+              "defects": [
+                "mechanical_language"
+              ]
+            }
+          },
+          "overall_preference": "tie",
+          "preference_reason": "Candidate tie is preferred because both candidates present essentially the same usable hierarchy and comparable English quality on this page.",
+          "inbound_boundary": {
+            "from_page": 30,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 5,
+              "B": 5
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "Both versions complete the page-30 oxygen-depth sentence at the top of page 31 and then clearly start the African research-reactor item."
+            ]
+          }
+        },
+        {
+          "page": 32,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The archive photograph, caption, two-column history text, and lower image create a clear chronological feature.",
+                "English is understandable, though '1977 year' and a few malformed characters are noticeable."
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The archive photograph, caption, two-column history text, and lower image form a clear feature layout.",
+                "English is understandable but includes '1977 year' and a few visibly mechanical phrases."
+              ],
+              "defects": [
+                "mechanical_language"
+              ]
+            }
+          },
+          "overall_preference": "tie",
+          "preference_reason": "Candidate tie is preferred because both candidates present essentially the same usable hierarchy and comparable English quality on this page.",
+          "inbound_boundary": {
+            "from_page": 31,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 32 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 33,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 5,
+              "navigation_reading_order": 5,
+              "local_language_readability": 5,
+              "editorial_integration": 5,
+              "overall_readability": 5,
+              "observable_evidence": [
+                "The full-page conference advertisement has crisp high-contrast type, a single focal graphic, and an effortless reading path.",
+                "All visible public-facing copy is concise, natural English."
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 5,
+              "navigation_reading_order": 5,
+              "local_language_readability": 5,
+              "editorial_integration": 5,
+              "overall_readability": 5,
+              "observable_evidence": [
+                "The full-page conference advertisement has crisp type, a single focal graphic, and an effortless reading path.",
+                "All visible copy is concise, natural English."
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "tie",
+          "preference_reason": "Candidate tie is preferred because both candidates present essentially the same usable hierarchy and comparable English quality on this page.",
+          "inbound_boundary": {
+            "from_page": 32,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 33 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 34,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The agency photograph, mission text, social links, and publication details are clearly grouped with ample whitespace.",
+                "The English is readable and the quiz-answer line is legible despite compact imprint text."
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The agency photograph, mission text, links, imprint, and quiz answers are clearly grouped with ample whitespace.",
+                "English is readable throughout, including the compact footer and answer line."
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "tie",
+          "preference_reason": "Candidate tie is preferred because both candidates present essentially the same usable hierarchy and comparable English quality on this page.",
+          "inbound_boundary": {
+            "from_page": 33,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 34 as new_article_or_section, so same-article continuity is not applicable."
+            ]
+          }
+        },
+        {
+          "page": 35,
+          "source_page_label": "intentional_blank_or_nonreading",
+          "input_validity": "NOT_SCORABLE",
+          "not_scorable_reason": "The source label identifies an intentional blank/non-reading page, and both candidate images contain no reading content.",
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": null,
+              "navigation_reading_order": null,
+              "local_language_readability": null,
+              "editorial_integration": null,
+              "overall_readability": null,
+              "observable_evidence": [
+                "Both candidates show an intentional blank page with no reading content."
+              ],
+              "defects": [
+                "intentional_blank_or_nonreading"
+              ]
+            },
+            "B": {
+              "legibility_comfort": null,
+              "navigation_reading_order": null,
+              "local_language_readability": null,
+              "editorial_integration": null,
+              "overall_readability": null,
+              "observable_evidence": [
+                "Both candidates show an intentional blank page with no reading content."
+              ],
+              "defects": [
+                "intentional_blank_or_nonreading"
+              ]
+            }
+          },
+          "overall_preference": null,
+          "preference_reason": "Both candidate images are intentional blank/non-reading pages, so no reading preference can be scored.",
+          "inbound_boundary": {
+            "from_page": 34,
+            "source_boundary_label": "non_reading_or_blank",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The inbound label is non_reading_or_blank and the page contains no reading content."
+            ]
+          }
+        },
+        {
+          "page": 36,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 5,
+              "navigation_reading_order": 5,
+              "local_language_readability": 3,
+              "editorial_integration": 5,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "The collaboration advertisement has excellent contrast, spacing, and a simple top-to-bottom hierarchy.",
+                "Three category labels remain Chinese, creating visible source-language anomalies in an otherwise polished English page."
+              ],
+              "defects": [
+                "visible_source_language_text"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 5,
+              "navigation_reading_order": 5,
+              "local_language_readability": 5,
+              "editorial_integration": 5,
+              "overall_readability": 5,
+              "observable_evidence": [
+                "The collaboration advertisement has excellent contrast, spacing, and a simple top-to-bottom hierarchy.",
+                "All category labels and public-facing copy are natural English."
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "Candidate B is preferred because The collaboration advertisement has excellent contrast, spacing, and a simple top-to-bottom hierarchy. All category labels and public-facing copy are natural English.",
+          "inbound_boundary": {
+            "from_page": 35,
+            "source_boundary_label": "non_reading_or_blank",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "The task labels the boundary into page 36 as non_reading_or_blank, so same-article continuity is not applicable."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "review_backend": "codex_subagent",
+    "model": "gpt-5.6-sol",
+    "reasoning_effort": "high",
+    "prompt_path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_reader_v1.md",
+    "prompt_sha256": "c5f3dea2ef3342bfac99be6853b6b3d1bed75e67ca1c0329bf7f9ccd4b165be0",
+    "task_sha256": "474ce62cacd9450f3b1b855dade2253aa73f45ff5340bf3a9a03e1cb52bae360",
+    "candidate_image_hashes": {
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_001.png": "db50ec2b0abf493a7d817b1519c0536f8a8d9fb5f50172dc1c4cf2001c5aa835",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_002.png": "5f77bb3af2149fcb01ced26c33256adc73b559ceca0197a79f4917ac68b957a5",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_003.png": "bf97c7269790f2d20a5d89d8d5cbe775bf8c517d8b20d83590f419d399ba116b",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_004.png": "c3da9359e0ec91e6479f965a7065ec58391a4c613271b3352fdac1a6a820e8e0",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_005.png": "e1982ffebedef9712b0a530451829723456bae29e7ce4acd18ecfa4e6bf85757",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_006.png": "92bee9e256f91d3958444ff3f1522892f0565a31dfcc8441dc3c47aaadd55f86",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_007.png": "5b20477c735df8fc3a84cb2134ebf67b1eb7f372880457e65b94bd4dcd5536a7",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_008.png": "6651e7bfad7c1a2843eb88a3d1acfad4b3ace91bb6d9d0049743c4c31090b90f",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_009.png": "b0050f85bf6355290d5151b36a97cfd6ac7457181a8daade620c0ec2ee1aca9c",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_010.png": "21a63fee0488d01a55031b2e43030b1ecadc4a17101fd40ea860e6ed0bd7e547",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_011.png": "37c771b203aff3631e1d0fec8c1b971b20ff4f748e19755e19a534f59a1e152d",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_012.png": "3b6aba3ed53d85de917e306e90d53bcc4e650287dc39d511bd2826b32d59f3ef",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_013.png": "4f57a0f532c7274eb80e0d005c667617c064070f123743cf8784adc46488d836",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_014.png": "7aeef8731d03b91139907e1b29d6f650dc1834ea772908e2cda12a11d71d7136",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_015.png": "12b0bd597940bb00fc0b10d391e84fbbb02e8c0326b8fd7288cb2085a9416ee2",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_016.png": "24423846d3f149bb527e2abecc1ae9e910c26e17a83d95ce9489a926805f5bc0",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_017.png": "640d87830ac00b6bb44884a929f6b72f71e4d65d1ddc49bed16dd0b154387478",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_018.png": "6ff8eed3ffbb9ccf41b9bbd94aa00df050f2b9351ab645bb71cf33548af6b9d9",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_019.png": "604d94c742482e83f7f5cc04e6f308a6583b7802cbe9c61319b049b6d09c7922",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_020.png": "ba6ddd8e3ee3d0f5083d9d87c49c3d9a18b1059372d718f38a9177796fdeadba",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_021.png": "3a27137f923efe9e7dcdfe86d5024b3e4919960f594774dfba366a71d0627a1a",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_022.png": "0b87572816d1ad3eb013cf6d862008e0785bc1eaa49b5c485ebf477c5cd9e0ba",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_023.png": "e8b915866489708fdd155b247558f42ad8a9dc1a732eca85cb811f3407d378e6",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_024.png": "64c6c332c7951c9e613b1c739d97abb1627657c930be2cfb850224d2cd79ce3e",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_025.png": "98786b23d781ccda48cd0b307ac63349514e8cbe5ce1c124f074d7004291be9a",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_026.png": "9c384e47f028a45cd109b102a6c6c2856797cb6184aa9515ce721cb325865eaf",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_027.png": "27b5fc6c18db9191e49bfa6af9f79f3dce63de9eac598aca9c1103a1af47c7ca",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_028.png": "97b433ad6b6aa5526cba94f43375190d3630f47447486ea7586d510ea6c07f9b",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_029.png": "ffd4a309fc5b84b6e36a47b40b9060d92047a0c5ba513f09ec71d5aec4ccf340",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_030.png": "188c0fbb2b5202c3a28156dfed8f2c08d29c3cc4ff7987c840364890623a293a",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_031.png": "848ae0d388920792f9979cf179e419488ffd5fa8f0cab5f5d3e870decf984c31",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_032.png": "bf30ff52dbbcd1d08575bb85c1721b52d5d7be2bb71ae524cc5b7f41400cdfd5",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_033.png": "4c108fc0e4cffe14ddc5eee6bc190932c46f9465b89df2ab857fa8dc49cfbb72",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_034.png": "16b8a9f3ccdf9aa196b002d79eb520f90fa6419b9c1eed1b1f8b09fae49ae28d",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_035.png": "d8788420c2e99e6b1a65e2e497af90e96797d30730014f2edcc4c67cd0d2591e",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_036.png": "76243e050c692d2f7f94b47b31bbb63dbac2e675265442b240d5040628d1dca6",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_001.png": "bb4b775877c46842d37286e4a5ead126402c8618736381d5f122ef21f68e4562",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_002.png": "78f4b4b3e51d57d33672265a4b1283161822f2e829aa1a7f88b65c46480c67ec",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_003.png": "e4f124795008ad7415bc84cf2cd92a11861473c9b628e98094a2327074ddde46",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_004.png": "d8a62a34c19b39c4fbf10f3fa38c2078a812e4b8182537f13ea17a0a02454fd0",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_005.png": "3db8df1e683e0b31579526fa73357e0abcef5a81a2b5ed46f7fe31bc83662e07",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_006.png": "5bef11474167659a38769d7b6f93726cfb60bb0f342aa9522a25687a18579ea4",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_007.png": "311822cfe3bc4f2b0e6db5e99651dc270ceb899d4c1ea1f9dfdfa59cf038dcfb",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_008.png": "fddd9ceb879400c85ff9af30aeb2f4e0f56aec9fb1104bf4f2a10d6f11eac925",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_009.png": "488a7b5e847f2d9423eab456de57f2a44725598d7092101fc3a118dfc777c8ca",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_010.png": "f0ace57405c1f09b5b2b03148d5adbcf114a0aacaf503f236ecf7af81120b5bc",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_011.png": "6f2d16b25ac6e23b009ec45bf2721ad1b6f60cf5cd7eac6290aabd3b23b825fb",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_012.png": "8e12d46f6f5e90faa2a140c48e8c185b502b5334c01cd0a009f70e5adfdbd4e0",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_013.png": "eb07a29dcec1a9ec91995e0059da1a28055095678adcc7bd89c0f70b72ec5a50",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_014.png": "4951b2be518557f989db0837362dfc5e30de37cedb687c5fb3d769aae884d707",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_015.png": "0fc705e2670fb79211a71465d5d5da1e82014ebe117083c94ef6948d489769b2",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_016.png": "f6ed08e4ebcb81e221845d6b7f03b14617d30ac26d2a06ed363ec5a706076275",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_017.png": "131853cdb21bf66f926574920a4c7d4888c730930e2b69e8cc83fd30fb1771c4",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_018.png": "103587bc10837c26228e3213c81bb1dace88256297bb3e96aec12dac0f74e45f",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_019.png": "103d7d8ef9318936608027ac96b1dc3cb9d4ae83df00e26c1066a810f7c62a67",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_020.png": "1a49ccc66cd5d12f4b9d63b1624294eee38c8c0e07819bd8d9929450ecfd9159",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_021.png": "2adcfa945f8801730dbdb968f22cf404f573c6c0a2230c19352f76076c4b7bb2",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_022.png": "dc1e7d8d10e4477677ca9aa57f5d80938ba3b1850bff56614f6c9ed00ec4fb5b",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_023.png": "21f751ab100c8416eae7b3b2384ca3c95fee10e57a629f1eb13c1df8f4e38dd9",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_024.png": "3046cfeed376fb1236d5195dd7b4c98173880c039fd44e0482561d8be7ea6a6d",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_025.png": "e8d4e78dcfc3e6ce70edb8331065e1602c9c95fefe62769ab71bf6483339e373",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_026.png": "a5fd9e7c62cdc0eac74fb38c209c4a0875f7f9d4c2fcc5c1317931843339170a",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_027.png": "28c05ae1f747cb33c58a0a2e4f593f5370d5c739f8e5ffa4b8bec39d50459e65",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_028.png": "356686859654b10952000d6230c9a08dec3447a367323dcc5941d81cd9076c90",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_029.png": "1a3bb99dbf00ead2f7f04bb1fa2f3dd8b113a8c0c5fb66038f3b3fa14515ec89",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_030.png": "4690566b05f94af95e631a15537a4719de4a998f95be70404d8c4b2d75c39639",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_031.png": "6b8f2a9bfc76bb8594368a3457d5444c6482592f724f9ee862fe09ad98858f6a",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_032.png": "82ef2f53912512c4060508edda0af90c8527ad76a6a2688df5c48842731f3709",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_033.png": "9886028f61e3092a1c9af497b46a5dbbb6eeda14ade7e5e9fd173854e0f8ac66",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_034.png": "8edd70a792a4947c81a16cd86c59c91864429971e500ddbc3e2f40cc66dfb50f",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_035.png": "d8788420c2e99e6b1a65e2e497af90e96797d30730014f2edcc4c67cd0d2591e",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_036.png": "84acb52f319537a198639727b42bbd76c4ba4540308130ebf53fb52d5f18b325"
+    },
+    "reviewer_role": "reader_b07_r1",
+    "review_task_name": "reader_b07_r1",
+    "source_boundary_label": "per_item",
+    "review_status": "COMPLETE",
+    "adjudication_status": "NOT_APPLICABLE"
+  }
+}

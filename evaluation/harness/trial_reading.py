@@ -10,8 +10,11 @@ from __future__ import annotations
 import argparse
 import copy
 import csv
+import datetime as dt
 import hashlib
 import json
+import math
+import re
 import secrets
 import statistics
 import sys
@@ -26,9 +29,12 @@ from evaluation.harness.manifest import repo_root
 from evaluation.harness.manifest import sha256_file
 
 ROOT = repo_root(Path(__file__))
-RUN_ROOT = ROOT / "evaluation/runs/trial_reading"
+DEFAULT_RUN_ROOT = ROOT / "evaluation/runs/trial_reading"
+DEFAULT_RUNTIME_BASE = ROOT / ".runtime/evaluation/trial_reading"
+RUN_ROOT = DEFAULT_RUN_ROOT
 ANON_ROOT = RUN_ROOT / "anonymous"
-RUNTIME_BASE = ROOT / ".runtime/evaluation/trial_reading"
+RUNTIME_BASE = DEFAULT_RUNTIME_BASE
+RUN_NAME: str | None = None
 PROMPT_ROOT = ROOT / "evaluation/prompts"
 SCHEMA_ROOT = ROOT / "evaluation/schemas"
 SCHEMA_VERSION = 1
@@ -67,7 +73,7 @@ EXPECTED_T5 = {
     "Vogue-en",
     "WIPO-zh",
 }
-GROUPS: dict[str, dict[str, Any]] = {
+BASE_GROUPS: dict[str, dict[str, Any]] = {
     "T5": {
         "project_manifest": "evaluation/runs/project_T5/input_manifest.json",
         "baseline_manifest": (
@@ -106,6 +112,7 @@ GROUPS: dict[str, dict[str, Any]] = {
         ),
     },
 }
+GROUPS: dict[str, dict[str, Any]] = copy.deepcopy(BASE_GROUPS)
 BATCHES: dict[str, list[str]] = {
     "B01": ["ABB-zh", "Courier-en"],
     "B02": ["AramcoWorld-en-v2", "Courier-zh"],
@@ -121,6 +128,44 @@ NUCLEAR_TARGET_HASHES = {
     "baseline": "c8f58730da16676b56c99610e03805bd519030808c9f4194fc8ef68ce2a30814",
 }
 FORBIDDEN_ANON_NAMES = ("project", "baseline", "t5", "nea", "nuclear", "babeldoc")
+REFRESH_BASELINE_MODEL = "gpt-4o-mini"
+OLD_RUN_ROOT = ROOT / "evaluation/runs/trial_reading"
+
+
+def configure_run(run_name: str | None) -> None:
+    """Select an isolated run namespace while preserving every legacy default."""
+    global RUN_NAME, RUN_ROOT, ANON_ROOT, RUNTIME_BASE, GROUPS
+    if run_name is not None and not re.fullmatch(r"[A-Za-z0-9_-]+", run_name):
+        raise VTRValidationError("run name must contain only letters, digits, _ or -")
+    RUN_NAME = run_name
+    if run_name is None:
+        RUN_ROOT = DEFAULT_RUN_ROOT
+        RUNTIME_BASE = DEFAULT_RUNTIME_BASE
+        GROUPS = copy.deepcopy(BASE_GROUPS)
+    else:
+        RUN_ROOT = ROOT / "evaluation/runs" / f"trial_reading_{run_name}"
+        RUNTIME_BASE = ROOT / ".runtime/evaluation" / f"trial_reading_{run_name}"
+        GROUPS = copy.deepcopy(BASE_GROUPS)
+        for group, spec in GROUPS.items():
+            spec["baseline_manifest"] = str(
+                (RUN_ROOT / "input_manifests" / f"{group}_baseline.json")
+                .relative_to(ROOT)
+                .as_posix()
+            )
+        if run_name == "v2":
+            GROUPS["T5"].update(
+                result_root="evaluation/runs/project_T5/trial_reading_gpt4omini",
+                comparison="evaluation/runs/project_T5/comparison/vlm_trial_reading_gpt4omini.md",
+            )
+            GROUPS["NEA"].update(
+                result_root="evaluation/runs/project_NEA/trial_reading_gpt4omini",
+                comparison="evaluation/runs/project_NEA/comparison/vlm_trial_reading_gpt4omini.md",
+            )
+            GROUPS["nuclear"].update(
+                result_root="evaluation/runs/project_nuclear/trial_reading_gpt4omini",
+                comparison="evaluation/runs/project_nuclear/comparison/vlm_trial_reading_gpt4omini.md",
+            )
+    ANON_ROOT = RUN_ROOT / "anonymous"
 
 
 class VTRValidationError(RuntimeError):
@@ -204,6 +249,302 @@ def _manifest_documents(path: Path) -> dict[str, dict[str, Any]]:
     return by_id
 
 
+def _path_under(path: Path, root: Path) -> bool:
+    try:
+        path.resolve().relative_to(root.resolve())
+    except ValueError:
+        return False
+    return True
+
+
+def _inventory_pdf(path: Path, baseline_root: Path) -> dict[str, Any]:
+    row: dict[str, Any] = {
+        "relative_path": path.resolve().relative_to(baseline_root.resolve()).as_posix(),
+        "repository_path": _rel(path),
+        "bytes": path.stat().st_size,
+        "sha256": sha256_file(path),
+        "is_pdf": path.suffix.lower() == ".pdf",
+        "openable": False,
+        "renderable": False,
+        "pages": None,
+        "page_sizes": [],
+        "render_pixel_sha256": [],
+        "error": None,
+    }
+    if not row["is_pdf"]:
+        return row
+    document = None
+    try:
+        document = pymupdf.open(path)
+        if not document.is_pdf or document.needs_pass:
+            raise VTRValidationError("not an unencrypted PDF")
+        row["openable"] = True
+        row["pages"] = len(document)
+        for page in document:
+            width, height = float(page.rect.width), float(page.rect.height)
+            if not all(math.isfinite(value) and value > 0 for value in (width, height)):
+                raise VTRValidationError("page size is non-finite or non-positive")
+            row["page_sizes"].append([width, height])
+            pixmap = page.get_pixmap(matrix=pymupdf.Matrix(3, 3), alpha=False)
+            row["render_pixel_sha256"].append(
+                hashlib.sha256(pixmap.samples).hexdigest()
+            )
+        row["renderable"] = True
+    except Exception as error:
+        row["error"] = str(error)
+    finally:
+        if document is not None:
+            document.close()
+    return row
+
+
+def _baseline_inventory(baseline_root: Path) -> dict[str, Any]:
+    baseline_root = baseline_root.resolve()
+    if not baseline_root.is_dir() or not _path_under(baseline_root, ROOT):
+        raise VTRValidationError(
+            f"baseline root must be an existing repository directory: {baseline_root}"
+        )
+    files = sorted(path for path in baseline_root.rglob("*") if path.is_file())
+    if not files:
+        raise VTRValidationError(f"baseline root is empty: {baseline_root}")
+    rows = [_inventory_pdf(path, baseline_root) for path in files]
+    inventory = {
+        "schema_version": 1,
+        "baseline_root": _rel(baseline_root),
+        "declared_translation_model": REFRESH_BASELINE_MODEL,
+        "model_identity_basis": "run input-source declaration; PDF content was not used to infer the model",
+        "directory_names": sorted(
+            path.name for path in baseline_root.iterdir() if path.is_dir()
+        ),
+        "file_count": len(rows),
+        "files": rows,
+    }
+    _write_json(RUN_ROOT / "baseline_inventory.json", inventory)
+    bad = [
+        row["relative_path"] for row in rows if row["is_pdf"] and not row["renderable"]
+    ]
+    if bad:
+        raise VTRValidationError(f"unopenable/unrenderable baseline PDFs: {bad}")
+    return inventory
+
+
+def _inventory_group_directory(
+    baseline_root: Path, inventory: dict[str, Any], group: str
+) -> tuple[Path, str]:
+    wanted = group.lower()
+    matches = [
+        path
+        for path in baseline_root.iterdir()
+        if path.is_dir() and path.name.lower() == wanted
+    ]
+    if len(matches) != 1:
+        raise VTRValidationError(
+            f"{group}: expected exactly one case-insensitive baseline directory, found {[p.name for p in matches]}"
+        )
+    actual = matches[0]
+    if actual.name not in inventory["directory_names"]:
+        raise VTRValidationError(f"{group}: actual directory absent from inventory")
+    return actual, actual.name
+
+
+def _select_baseline_pdf(
+    group: str,
+    group_dir: Path,
+    sample_id: str,
+    direction: str,
+) -> tuple[Path, str]:
+    language = "en" if direction == "zh-en" else "zh"
+    exact_names = [
+        f"{sample_id}.no_watermark.{language}.mono.pdf",
+        f"{sample_id}.{language}.mono.pdf",
+    ]
+    files = [path for path in group_dir.rglob("*.pdf") if path.is_file()]
+    for index, name in enumerate(exact_names):
+        matches = [path for path in files if path.name == name]
+        if matches:
+            if len(matches) != 1:
+                raise VTRValidationError(
+                    f"{group}/{sample_id}: multiple exact legal candidates for {name}"
+                )
+            method = (
+                "canonical_sample_target_suffix_preferred_no_watermark"
+                if index == 0
+                else "canonical_sample_target_suffix_exact_mono"
+            )
+            return matches[0].resolve(), method
+    raise VTRValidationError(
+        f"{group}/{sample_id}: no exact final mono PDF for target suffix {language}"
+    )
+
+
+def _old_frozen_documents() -> dict[str, dict[str, Any]]:
+    old_path = OLD_RUN_ROOT / "frozen_inputs.json"
+    old = _read_json(old_path)
+    return _all_documents(old)
+
+
+def _write_refresh_manifests(
+    baseline_root: Path, inventory: dict[str, Any]
+) -> tuple[dict[str, Any], list[str]]:
+    inventory_by_repo_path = {row["repository_path"]: row for row in inventory["files"]}
+    old_documents = _old_frozen_documents()
+    deltas: list[dict[str, Any]] = []
+    unchanged: list[str] = []
+    manifest_hashes: dict[str, str] = {}
+    for group, spec in GROUPS.items():
+        group_dir, actual_directory_name = _inventory_group_directory(
+            baseline_root, inventory, group
+        )
+        project_manifest = _abs(spec["project_manifest"])
+        project_rows = _manifest_documents(project_manifest)
+        if set(project_rows) != set(spec["documents"]):
+            raise VTRValidationError(f"{group}: project manifest frozen set mismatch")
+        documents = []
+        for sample_id in sorted(spec["documents"]):
+            project = project_rows[sample_id]
+            old = old_documents[sample_id]
+            direction = project.get("direction")
+            if direction != old["direction"] or direction not in {"zh-en", "en-zh"}:
+                raise VTRValidationError(f"{group}/{sample_id}: direction changed")
+            source = _pdf_identity(_abs(project["source_pdf"]))
+            project_target = _pdf_identity(_abs(project["target_pdf"]))
+            for label, current, prior in (
+                ("source", source, old["source"]),
+                ("project", project_target, old["project"]),
+            ):
+                if (
+                    current["path"] != prior["path"]
+                    or current["sha256"] != prior["sha256"]
+                    or current["pages"] != prior["pages"]
+                ):
+                    raise VTRValidationError(
+                        f"{group}/{sample_id}: protected {label} identity changed since T6-01"
+                    )
+            target_path, discovery_method = _select_baseline_pdf(
+                group, group_dir, sample_id, direction
+            )
+            if not _path_under(target_path, baseline_root):
+                raise VTRValidationError(
+                    f"{group}/{sample_id}: selected target escapes baseline root"
+                )
+            target = inventory_by_repo_path.get(_rel(target_path))
+            if target is None or not target["openable"] or not target["renderable"]:
+                raise VTRValidationError(
+                    f"{group}/{sample_id}: selected target lacks a valid inventory record"
+                )
+            if target["pages"] not in {source["pages"], project_target["pages"]}:
+                raise VTRValidationError(
+                    f"{group}/{sample_id}: source/project/new baseline page counts differ"
+                )
+            if target["sha256"] == old["baseline"]["sha256"]:
+                unchanged.append(sample_id)
+            row = {
+                "sample_id": sample_id,
+                "direction": direction,
+                "source_pdf": source["path"],
+                "target_pdf": target["repository_path"],
+                "source_sha256": source["sha256"],
+                "target_sha256": target["sha256"],
+                "source_pages": source["pages"],
+                "target_pages": target["pages"],
+                "source_bytes": source["bytes"],
+                "target_bytes": target["bytes"],
+                "source_page_sizes": source["page_sizes"],
+                "target_page_sizes": target["page_sizes"],
+                "baseline_translation_model": REFRESH_BASELINE_MODEL,
+                "input_discovery_method": discovery_method,
+            }
+            documents.append(row)
+            deltas.append(
+                {
+                    "group": group,
+                    "sample_id": sample_id,
+                    "old_baseline": {
+                        key: old["baseline"][key]
+                        for key in ("path", "sha256", "bytes", "pages")
+                    },
+                    "new_baseline": {
+                        "path": target["repository_path"],
+                        "sha256": target["sha256"],
+                        "bytes": target["bytes"],
+                        "pages": target["pages"],
+                    },
+                    "unchanged_hash": target["sha256"] == old["baseline"]["sha256"],
+                }
+            )
+        page_count = sum(row["target_pages"] for row in documents)
+        if page_count != spec["pages"]:
+            raise VTRValidationError(
+                f"{group}: expected {spec['pages']} new baseline pages, found {page_count}"
+            )
+        manifest = {
+            "schema_version": 1,
+            "run_name": RUN_NAME,
+            "group": group,
+            "arm_id": "baseline",
+            "baseline_translation_model": REFRESH_BASELINE_MODEL,
+            "baseline_root": _rel(baseline_root),
+            "actual_group_directory": actual_directory_name,
+            "project_manifest": _rel(project_manifest),
+            "document_count": len(documents),
+            "page_count": page_count,
+            "documents": documents,
+        }
+        path = RUN_ROOT / "input_manifests" / f"{group}_baseline.json"
+        _write_json(path, manifest)
+        manifest_hashes[group] = sha256_file(path)
+    delta = {
+        "schema_version": 1,
+        "run_name": RUN_NAME,
+        "old_run": _rel(OLD_RUN_ROOT),
+        "new_baseline_root": _rel(baseline_root),
+        "documents": sorted(deltas, key=lambda row: (row["group"], row["sample_id"])),
+        "unchanged_hash_samples": sorted(unchanged),
+    }
+    _write_json(RUN_ROOT / "input_delta.json", delta)
+    return {"manifest_hashes": manifest_hashes, "input_delta": delta}, unchanged
+
+
+def refresh_prepare(group: str, baseline_root: str) -> None:
+    if RUN_NAME is None:
+        raise VTRValidationError("refresh-prepare requires an explicit --run-name")
+    if RUN_ROOT == OLD_RUN_ROOT:
+        raise VTRValidationError("refresh run may not target the T6-01 run root")
+    RUN_ROOT.mkdir(parents=True, exist_ok=True)
+    legacy_ignores = (OLD_RUN_ROOT / ".gitignore").read_text(encoding="utf-8")
+    refresh_exceptions = """!baseline_inventory.json
+!input_delta.json
+!input_manifests/
+!input_manifests/*.json
+!boundary_import_audit.json
+!prep_audit.json
+!controller_ledger.jsonl
+!refresh_prep_independent_audit.json
+"""
+    _write_text(RUN_ROOT / ".gitignore", legacy_ignores + refresh_exceptions)
+    root = _abs(baseline_root)
+    inventory = _baseline_inventory(root)
+    manifest_status, unchanged = _write_refresh_manifests(root, inventory)
+    if unchanged:
+        raise VTRValidationError(
+            "new baseline target hash equals old baseline for samples requiring confirmation: "
+            + ", ".join(unchanged)
+        )
+    prepare(group)
+    print(
+        json.dumps(
+            {
+                "status": "REFRESH_PREPARED",
+                "group": group,
+                "run_name": RUN_NAME,
+                "baseline_root": _rel(root),
+                **manifest_status,
+            },
+            indent=2,
+        )
+    )
+
+
 def discover_inputs() -> dict[str, Any]:
     """Read and independently verify all six preferred manifests and PDFs."""
     frozen: dict[str, Any] = {"schema_version": SCHEMA_VERSION, "groups": {}}
@@ -216,6 +557,19 @@ def discover_inputs() -> dict[str, Any]:
             )
         project_rows = _manifest_documents(project_manifest)
         baseline_rows = _manifest_documents(baseline_manifest)
+        baseline_manifest_value = _read_json(baseline_manifest)
+        refresh_baseline_root = None
+        if RUN_NAME is not None:
+            if (
+                baseline_manifest_value.get("run_name") != RUN_NAME
+                or baseline_manifest_value.get("group") != group
+                or baseline_manifest_value.get("baseline_translation_model")
+                != REFRESH_BASELINE_MODEL
+            ):
+                raise VTRValidationError(
+                    f"{group}: refresh baseline manifest identity is invalid"
+                )
+            refresh_baseline_root = _abs(baseline_manifest_value["baseline_root"])
         expected = set(spec["documents"])
         if set(project_rows) != expected or set(baseline_rows) != expected:
             raise VTRValidationError(
@@ -238,6 +592,12 @@ def discover_inputs() -> dict[str, Any]:
             baseline_source = _pdf_identity(_abs(baseline["source_pdf"]))
             project_target = _pdf_identity(_abs(project["target_pdf"]))
             baseline_target = _pdf_identity(_abs(baseline["target_pdf"]))
+            if refresh_baseline_root is not None and not _path_under(
+                _abs(baseline["target_pdf"]), refresh_baseline_root
+            ):
+                raise VTRValidationError(
+                    f"{group}/{document_id}: baseline target escapes declared refresh root"
+                )
             manifest_counts = {
                 int(project.get("source_pages", -1)),
                 int(project.get("target_pages", -2)),
@@ -288,6 +648,15 @@ def discover_inputs() -> dict[str, Any]:
                     },
                 }
             )
+            if RUN_NAME is not None:
+                documents[-1].update(
+                    baseline_translation_model=baseline.get(
+                        "baseline_translation_model"
+                    ),
+                    baseline_input_discovery_method=baseline.get(
+                        "input_discovery_method"
+                    ),
+                )
         if total_pages != spec["pages"]:
             raise VTRValidationError(
                 f"{group}: expected {spec['pages']} pages, found {total_pages}"
@@ -296,7 +665,7 @@ def discover_inputs() -> dict[str, Any]:
             raise VTRValidationError(f"{group}: adjacent boundary count mismatch")
         if group == "T5" and directions != Counter({"zh-en": 52, "en-zh": 33}):
             raise VTRValidationError(f"T5: direction counts mismatch: {directions}")
-        if group == "nuclear":
+        if group == "nuclear" and RUN_NAME is None:
             row = documents[0]
             for arm in ("project", "baseline"):
                 if row[arm]["sha256"] != NUCLEAR_TARGET_HASHES[arm]:
@@ -324,6 +693,17 @@ def discover_inputs() -> dict[str, Any]:
         "boundaries": 131,
         "candidate_pdfs": 28,
     }
+    if RUN_NAME is not None:
+        models = {
+            row.get("baseline_translation_model")
+            for group_row in frozen["groups"].values()
+            for row in group_row["documents"]
+        }
+        if models != {REFRESH_BASELINE_MODEL}:
+            raise VTRValidationError(
+                f"refresh manifests must declare only {REFRESH_BASELINE_MODEL}: {models}"
+            )
+        frozen["run_name"] = RUN_NAME
     frozen["prompts"] = {
         name: {"path": path, "sha256": digest}
         for name in ("vtr_boundary_v1.md", "vtr_reader_v1.md", "vtr_adjudicator_v1.md")
@@ -838,6 +1218,239 @@ def validate_boundary_result(task: dict[str, Any], result: Any) -> dict[str, Any
                 raise VTRValidationError(f"{document_id}: invalid boundary label")
             _check_evidence(boundary["evidence"], f"{document_id}/boundary/{pair}")
     return result
+
+
+def _png_pixel_sha256(path: Path) -> str:
+    try:
+        pixmap = pymupdf.Pixmap(path)
+        return hashlib.sha256(pixmap.samples).hexdigest()
+    except Exception as error:
+        raise VTRValidationError(
+            f"cannot hash rendered pixels {path}: {error}"
+        ) from error
+
+
+def _validated_boundary_run(
+    run_root: Path,
+) -> tuple[dict[str, Any], dict[str, dict[str, Any]], dict[str, dict[str, Any]]]:
+    frozen = _read_json(run_root / "frozen_inputs.json")
+    tasks: dict[str, dict[str, Any]] = {}
+    results: dict[str, dict[str, Any]] = {}
+    pages = boundaries = 0
+    document_ids: set[str] = set()
+    for batch_id in BATCHES:
+        task_path = run_root / "source_boundary_tasks" / f"{batch_id}.json"
+        task = _read_json(task_path)
+        validate_task(task)
+        result_path = Path(task["output_path"])
+        result = validate_boundary_result(task, _read_json(result_path))
+        tasks[batch_id] = task
+        results[batch_id] = result
+        pages += sum(len(row["pages"]) for row in result["documents"])
+        boundaries += sum(len(row["boundaries"]) for row in result["documents"])
+        document_ids.update(row["document_id"] for row in result["documents"])
+    if (pages, boundaries, len(document_ids)) != (145, 131, 14):
+        raise VTRValidationError(
+            f"source run totals must be 145/131/14, found {pages}/{boundaries}/{len(document_ids)}"
+        )
+    return frozen, tasks, results
+
+
+def import_boundaries(group: str, from_run: str) -> None:
+    if RUN_NAME is None:
+        raise VTRValidationError("import-boundaries requires an explicit --run-name")
+    source_root = _abs(from_run)
+    if source_root.resolve() == RUN_ROOT.resolve():
+        raise VTRValidationError("boundary source run must differ from destination")
+    old_frozen, old_tasks, old_results = _validated_boundary_run(source_root)
+    new_frozen = discover_inputs()
+    old_documents = _all_documents(old_frozen)
+    new_documents = _all_documents(new_frozen)
+    for name in ("vtr_boundary_v1.md",):
+        if (
+            old_frozen["prompts"][name]["sha256"]
+            != new_frozen["prompts"][name]["sha256"]
+        ):
+            raise VTRValidationError(f"boundary prompt hash changed: {name}")
+    for name in (
+        "vtr_task_v1.schema.json",
+        "vtr_source_boundary_result_v1.schema.json",
+    ):
+        if (
+            old_frozen["schemas"][name]["sha256"]
+            != new_frozen["schemas"][name]["sha256"]
+        ):
+            raise VTRValidationError(f"boundary schema hash changed: {name}")
+    existing_audit_path = RUN_ROOT / "boundary_import_audit.json"
+    audit = (
+        _read_json(existing_audit_path)
+        if existing_audit_path.is_file()
+        else {
+            "schema_version": 1,
+            "run_name": RUN_NAME,
+            "from_run": _rel(source_root),
+            "old_run_hash": old_frozen["run_hash"],
+            "new_run_hash": new_frozen["run_hash"],
+            "old_totals_validated": {
+                "page_labels": 145,
+                "adjacent_boundary_labels": 131,
+            },
+            "prompt_sha256": new_frozen["prompts"]["vtr_boundary_v1.md"]["sha256"],
+            "schema_sha256": {
+                name: new_frozen["schemas"][name]["sha256"]
+                for name in (
+                    "vtr_task_v1.schema.json",
+                    "vtr_source_boundary_result_v1.schema.json",
+                )
+            },
+            "groups": {},
+        }
+    )
+    if (
+        audit.get("from_run") != _rel(source_root)
+        or audit.get("new_run_hash") != new_frozen["run_hash"]
+    ):
+        raise VTRValidationError(
+            "existing boundary import audit belongs to another run"
+        )
+    batch_audits = []
+    group_page_count = group_boundary_count = 0
+    for batch_id in GROUP_BATCHES[group]:
+        old_task = old_tasks[batch_id]
+        old_result = old_results[batch_id]
+        new_task_path = RUN_ROOT / "source_boundary_tasks" / f"{batch_id}.json"
+        new_task = _read_json(new_task_path)
+        validate_task(new_task)
+        if old_task["prompt_sha256"] != new_task["prompt_sha256"]:
+            raise VTRValidationError(f"{batch_id}: boundary task prompt hash differs")
+        old_task_docs = {row["document_id"]: row for row in old_task["documents"]}
+        new_task_docs = {row["document_id"]: row for row in new_task["documents"]}
+        old_result_docs = {row["document_id"]: row for row in old_result["documents"]}
+        expected_ids = BATCHES[batch_id]
+        if set(old_task_docs) != set(expected_ids) or set(new_task_docs) != set(
+            expected_ids
+        ):
+            raise VTRValidationError(f"{batch_id}: old/new batch document sets differ")
+        imported_documents = []
+        document_audits = []
+        for document_id in expected_ids:
+            old_document = old_documents[document_id]
+            new_document = new_documents[document_id]
+            identity_match = all(
+                (
+                    old_document[key] == new_document[key]
+                    if key == "direction"
+                    else old_document["source"][key] == new_document["source"][key]
+                )
+                for key in ("direction", "sha256", "pages")
+            )
+            if not identity_match:
+                raise VTRValidationError(
+                    f"{batch_id}/{document_id}: source identity/direction changed"
+                )
+            old_pages = {
+                row["page"]: row for row in old_task_docs[document_id]["pages"]
+            }
+            new_pages = {
+                row["page"]: row for row in new_task_docs[document_id]["pages"]
+            }
+            if set(old_pages) != set(new_pages):
+                raise VTRValidationError(
+                    f"{batch_id}/{document_id}: source rendered page sets differ"
+                )
+            pixel_rows = []
+            for page in sorted(old_pages):
+                old_pixel = _png_pixel_sha256(Path(old_pages[page]["image_path"]))
+                new_pixel = _png_pixel_sha256(Path(new_pages[page]["image_path"]))
+                matched = old_pixel == new_pixel
+                pixel_rows.append(
+                    {
+                        "page": page,
+                        "old_pixel_sha256": old_pixel,
+                        "new_pixel_sha256": new_pixel,
+                        "match": matched,
+                    }
+                )
+                if not matched:
+                    raise VTRValidationError(
+                        f"{batch_id}/{document_id}/page {page}: 3x source pixels differ"
+                    )
+            source_result = old_result_docs[document_id]
+            imported = {
+                "document_id": document_id,
+                "pages": copy.deepcopy(source_result["pages"]),
+                "boundaries": copy.deepcopy(source_result["boundaries"]),
+            }
+            imported_documents.append(imported)
+            group_page_count += len(imported["pages"])
+            group_boundary_count += len(imported["boundaries"])
+            document_audits.append(
+                {
+                    "document_id": document_id,
+                    "direction_match": True,
+                    "source_sha256_match": True,
+                    "source_page_count_match": True,
+                    "render_matrix": [3, 3],
+                    "page_pixel_hashes": pixel_rows,
+                    "labels_copied_without_rewrite": True,
+                    "page_labels": len(imported["pages"]),
+                    "adjacent_boundary_labels": len(imported["boundaries"]),
+                }
+            )
+        new_result = {
+            "schema_version": 1,
+            "task_id": new_task["task_id"],
+            "reviewer_role": new_task["reviewer_role"],
+            "review_task_name": new_task["review_task_name"],
+            "review_status": "COMPLETE",
+            "documents": imported_documents,
+            "provenance": _provenance_expected(new_task),
+        }
+        validate_boundary_result(new_task, new_result)
+        new_result_path = Path(new_task["output_path"])
+        _write_json(new_result_path, new_result)
+        batch_audits.append(
+            {
+                "batch_id": batch_id,
+                "old_task_path": _rel(
+                    source_root / "source_boundary_tasks" / f"{batch_id}.json"
+                ),
+                "old_task_sha256": old_task["task_sha256"],
+                "new_task_path": _rel(new_task_path),
+                "new_task_sha256": new_task["task_sha256"],
+                "new_result_path": _rel(new_result_path),
+                "new_result_sha256": sha256_file(new_result_path),
+                "documents": document_audits,
+                "validation_status": "IMPORTED_VALID",
+            }
+        )
+    expected = new_frozen["groups"][group]
+    if (group_page_count, group_boundary_count) != (
+        expected["page_count"],
+        expected["boundary_count"],
+    ):
+        raise VTRValidationError(f"{group}: imported label totals are incomplete")
+    audit["groups"][group] = {
+        "status": "IMPORTED_VALID",
+        "page_labels": group_page_count,
+        "adjacent_boundary_labels": group_boundary_count,
+        "batches": batch_audits,
+    }
+    audit["status"] = "COMPLETE" if set(audit["groups"]) == set(GROUPS) else "PARTIAL"
+    _write_json(existing_audit_path, audit)
+    validate_boundaries(group)
+    print(
+        json.dumps(
+            {
+                "status": "BOUNDARIES_IMPORTED",
+                "group": group,
+                "page_labels": group_page_count,
+                "boundary_labels": group_boundary_count,
+                "audit_path": str(existing_audit_path.resolve()),
+            },
+            indent=2,
+        )
+    )
 
 
 def _boundary_indexes(
@@ -2111,9 +2724,12 @@ def _write_overview() -> None:
         ]
     )
     if found:
-        _write_text(
-            ROOT / "evaluation/runs/vlm_trial_reading_overview.md", "\n".join(lines)
+        overview_name = (
+            "vlm_trial_reading_gpt4omini_overview.md"
+            if RUN_NAME == "v2"
+            else "vlm_trial_reading_overview.md"
         )
+        _write_text(ROOT / "evaluation/runs" / overview_name, "\n".join(lines))
 
 
 def finalize(group: str) -> None:
@@ -2206,7 +2822,7 @@ def finalize(group: str) -> None:
     )
 
 
-def _preparation_audit() -> dict[str, Any]:
+def _preparation_audit(*, allow_review_outputs: bool = False) -> dict[str, Any]:
     frozen = discover_inputs()
     frozen_path = RUN_ROOT / "frozen_inputs.json"
     if not frozen_path.is_file() or _read_json(frozen_path) != frozen:
@@ -2252,7 +2868,8 @@ def _preparation_audit() -> dict[str, Any]:
                 image_hashes[row["image_path"]] = row["image_sha256"]
     task_pages = 0
     task_boundaries = 0
-    task_hashes = {}
+    boundary_task_hashes = {}
+    boundary_result_hashes = {}
     for batch_id, expected_documents in BATCHES.items():
         task_path = RUN_ROOT / "source_boundary_tasks" / f"{batch_id}.json"
         if not task_path.is_file():
@@ -2263,7 +2880,27 @@ def _preparation_audit() -> dict[str, Any]:
             raise VTRValidationError(f"{batch_id}: task publication order mismatch")
         task_pages += sum(len(row["pages"]) for row in task["documents"])
         task_boundaries += sum(len(row["boundaries"]) for row in task["documents"])
-        task_hashes[batch_id] = task["task_sha256"]
+        for document in task["documents"]:
+            for page in document["pages"]:
+                image_path = Path(page["image_path"])
+                text_path = Path(page["text_layer_path"])
+                if (
+                    not _path_under(image_path, ANON_ROOT)
+                    or not _path_under(text_path, ANON_ROOT)
+                    or sha256_file(image_path) != page["image_sha256"]
+                    or sha256_file(text_path) != page["text_layer_sha256"]
+                ):
+                    raise VTRValidationError(
+                        f"{batch_id}: source evidence identity mismatch"
+                    )
+        boundary_task_hashes[batch_id] = task["task_sha256"]
+        result_path = Path(task["output_path"])
+        result = validate_boundary_result(task, _read_json(result_path))
+        boundary_result_hashes[batch_id] = sha256_file(result_path)
+        if sum(len(row["pages"]) for row in result["documents"]) != sum(
+            len(row["pages"]) for row in task["documents"]
+        ):
+            raise VTRValidationError(f"{batch_id}: imported page labels incomplete")
     if (source_pages, candidate_pages, text_layers, task_pages, task_boundaries) != (
         145,
         290,
@@ -2281,6 +2918,8 @@ def _preparation_audit() -> dict[str, Any]:
             "anonymous tree must physically contain exactly 435 PNG and 435 text JSON files"
         )
     for path in (*physical_pngs, *physical_text_layers):
+        if path.is_symlink():
+            raise VTRValidationError(f"anonymous evidence may not be a symlink: {path}")
         relative_parts = path.relative_to(ANON_ROOT).parts[:-1]
         if any(
             forbidden in part.lower()
@@ -2290,7 +2929,7 @@ def _preparation_audit() -> dict[str, Any]:
             raise VTRValidationError(
                 f"forbidden identity string in anonymous evidence path: {path}"
             )
-    return {
+    common_audit = {
         "status": "PREPARATION_VALID",
         "run_hash": frozen["run_hash"],
         "frozen_inputs_sha256": sha256_file(frozen_path),
@@ -2305,8 +2944,308 @@ def _preparation_audit() -> dict[str, Any]:
         "physical_anonymous_png_count": len(physical_pngs),
         "physical_anonymous_text_count": len(physical_text_layers),
         "anonymous_image_set_sha256": canonical_sha256(image_hashes),
-        "boundary_task_hashes": task_hashes,
+        "boundary_task_hashes": boundary_task_hashes,
     }
+    if RUN_NAME is None:
+        return common_audit
+    review_task_hashes: dict[str, str] = {}
+    review_task_image_hashes: dict[str, str] = {}
+    review_assignments = 0
+    for batch_id in BATCHES:
+        round_tasks = []
+        for round_number in (1, 2):
+            task_path = RUN_ROOT / "review_tasks" / batch_id / f"R{round_number}.json"
+            task = _read_json(task_path)
+            validate_task(task)
+            if task["task_type"] != "reader":
+                raise VTRValidationError(
+                    f"{batch_id}/R{round_number}: not a reader task"
+                )
+            round_tasks.append(task)
+            review_task_hashes[f"{batch_id}-R{round_number}"] = task["task_sha256"]
+            review_assignments += sum(
+                len(row["scoring_items"]) for row in task["documents"]
+            )
+            for path_string, expected_hash in task["candidate_image_hashes"].items():
+                path = Path(path_string)
+                if not _path_under(path, ANON_ROOT):
+                    raise VTRValidationError(
+                        f"{batch_id}/R{round_number}: candidate image escapes anonymous root"
+                    )
+                if sha256_file(path) != expected_hash:
+                    raise VTRValidationError(
+                        f"{batch_id}/R{round_number}: candidate image hash mismatch"
+                    )
+                prior = review_task_image_hashes.setdefault(path_string, expected_hash)
+                if prior != expected_hash:
+                    raise VTRValidationError(
+                        "inconsistent candidate image hash in tasks"
+                    )
+            for document in task["documents"]:
+                forbidden_values = json.dumps(document, ensure_ascii=False).lower()
+                for forbidden in (
+                    "project",
+                    "baseline",
+                    REFRESH_BASELINE_MODEL,
+                    "output_baseline",
+                ):
+                    if forbidden in forbidden_values:
+                        raise VTRValidationError(
+                            f"{batch_id}/R{round_number}: reader metadata leaks {forbidden}"
+                        )
+                for candidate in document["candidates"].values():
+                    for page in candidate["publication_pages"]:
+                        text_path = Path(page["text_layer_path"])
+                        if (
+                            not _path_under(text_path, ANON_ROOT)
+                            or sha256_file(text_path) != page["text_layer_sha256"]
+                        ):
+                            raise VTRValidationError(
+                                f"{batch_id}/R{round_number}: text-layer identity mismatch"
+                            )
+        docs1 = {row["document_token"]: row for row in round_tasks[0]["documents"]}
+        docs2 = {row["document_token"]: row for row in round_tasks[1]["documents"]}
+        if set(docs1) != set(docs2):
+            raise VTRValidationError(f"{batch_id}: R1/R2 document sets differ")
+        for token in docs1:
+            labels1, labels2 = (
+                docs1[token]["candidate_labels"],
+                docs2[token]["candidate_labels"],
+            )
+            if labels1["A"] != labels2["B"] or labels1["B"] != labels2["A"]:
+                raise VTRValidationError(
+                    f"{batch_id}/{token}: R2 is not a complete reversal"
+                )
+    if review_assignments != 290:
+        raise VTRValidationError(
+            f"reader tasks must contain 290 page assignments, found {review_assignments}"
+        )
+    if len(review_task_image_hashes) != 290:
+        raise VTRValidationError(
+            f"reader tasks must reference 290 distinct candidate images, found {len(review_task_image_hashes)}"
+        )
+    boundary_import_path = RUN_ROOT / "boundary_import_audit.json"
+    boundary_import = _read_json(boundary_import_path)
+    if boundary_import.get("status") != "COMPLETE" or set(
+        boundary_import.get("groups", {})
+    ) != set(GROUPS):
+        raise VTRValidationError("boundary import audit is absent or incomplete")
+    inventory_path = RUN_ROOT / "baseline_inventory.json"
+    delta_path = RUN_ROOT / "input_delta.json"
+    inventory = _read_json(inventory_path)
+    delta = _read_json(delta_path)
+    if delta.get("unchanged_hash_samples"):
+        raise VTRValidationError(
+            "input delta contains unchanged old/new baseline hashes"
+        )
+    if inventory.get("file_count") != len(inventory.get("files", [])):
+        raise VTRValidationError("baseline inventory file count mismatch")
+    if any(
+        row.get("is_pdf") and (not row.get("openable") or not row.get("renderable"))
+        for row in inventory["files"]
+    ):
+        raise VTRValidationError("baseline inventory includes an invalid PDF")
+    inventory_by_path = {row["repository_path"]: row for row in inventory["files"]}
+    delta_by_document = {
+        (row["group"], row["sample_id"]): row for row in delta["documents"]
+    }
+    for group, group_row in frozen["groups"].items():
+        for document in group_row["documents"]:
+            identity = document["baseline"]
+            expected = {
+                "path": identity["path"],
+                "sha256": identity["sha256"],
+                "bytes": identity["bytes"],
+                "pages": identity["pages"],
+            }
+            inventory_row = inventory_by_path.get(identity["path"])
+            if inventory_row is None or any(
+                inventory_row[key] != expected[key]
+                for key in ("sha256", "bytes", "pages")
+            ):
+                raise VTRValidationError(
+                    f"{group}/{document['document_id']}: frozen baseline differs from inventory"
+                )
+            delta_row = delta_by_document.get((group, document["document_id"]))
+            if delta_row is None or delta_row["new_baseline"] != expected:
+                raise VTRValidationError(
+                    f"{group}/{document['document_id']}: frozen baseline differs from input delta"
+                )
+    stale_outputs = [
+        path
+        for directory in (
+            RUN_ROOT / "raw/reviewer_r1",
+            RUN_ROOT / "raw/reviewer_r2",
+            RUN_ROOT / "raw/adjudicator",
+            RUN_ROOT / "adjudication_tasks",
+        )
+        if directory.exists()
+        for path in directory.glob("*.json")
+    ]
+    if stale_outputs and not allow_review_outputs:
+        raise VTRValidationError(
+            f"new run contains reader/adjudication artifacts before review: {stale_outputs}"
+        )
+    old_checkpoint = _read_json(OLD_RUN_ROOT / "resume_checkpoint.json")
+    old_mapping = _read_json(
+        _abs(old_checkpoint["retained_local_evidence"]["candidate_mapping"])
+    )
+    old_tokens = {
+        value
+        for row in old_mapping["documents"].values()
+        for value in (
+            row["document_token"],
+            row["source_token"],
+            *row["candidate_tokens"].values(),
+        )
+    }
+    new_tokens = {
+        value
+        for row in mapping["documents"].values()
+        for value in (
+            row["document_token"],
+            row["source_token"],
+            *row["candidate_tokens"].values(),
+        )
+    }
+    if old_tokens & new_tokens:
+        raise VTRValidationError("v2 anonymous tokens overlap the T6-01 mapping")
+    return {
+        **common_audit,
+        "boundary_result_hashes": boundary_result_hashes,
+        "review_task_hashes": review_task_hashes,
+        "review_page_assignments": review_assignments,
+        "review_distinct_candidate_images": len(review_task_image_hashes),
+        "r2_complete_reversal": True,
+        "anonymous_tokens_disjoint_from_t6_01": True,
+        "old_reader_artifacts_reused": False,
+        "baseline_inventory_file_count": inventory["file_count"],
+        "baseline_inventory_pdf_count": sum(
+            bool(row["is_pdf"]) for row in inventory["files"]
+        ),
+        "selected_new_baseline_documents": len(delta["documents"]),
+        "selected_new_baseline_pages": {
+            group: frozen["groups"][group]["page_count"] for group in GROUPS
+        },
+        "unchanged_hash_samples": delta["unchanged_hash_samples"],
+        "baseline_inventory_sha256": sha256_file(inventory_path),
+        "input_delta_sha256": sha256_file(delta_path),
+        "boundary_import_audit_sha256": sha256_file(boundary_import_path),
+        "baseline_manifest_sha256": {
+            group: sha256_file(_abs(spec["baseline_manifest"]))
+            for group, spec in GROUPS.items()
+        },
+        "prompt_sha256": {
+            name: row["sha256"] for name, row in frozen["prompts"].items()
+        },
+        "schema_sha256": {
+            name: row["sha256"] for name, row in frozen["schemas"].items()
+        },
+        "t6_01_frozen_inputs_sha256": sha256_file(OLD_RUN_ROOT / "frozen_inputs.json"),
+        "t6_01_resume_checkpoint_sha256": sha256_file(
+            OLD_RUN_ROOT / "resume_checkpoint.json"
+        ),
+    }
+
+
+def _write_preparation_records(audit: dict[str, Any]) -> None:
+    prepared_at = dt.datetime.now(dt.timezone.utc).isoformat()
+    prep_path = RUN_ROOT / "prep_audit.json"
+    _write_json(prep_path, audit)
+    ledger_rows = []
+    for batch_id in BATCHES:
+        task_path = RUN_ROOT / "source_boundary_tasks" / f"{batch_id}.json"
+        task = _read_json(task_path)
+        result_path = Path(task["output_path"])
+        ledger_rows.append(
+            {
+                "time": prepared_at,
+                "stage": "boundary_import",
+                "agent_role": "vtr_refresh_prep",
+                "task_path": _rel(task_path),
+                "task_hash": task["task_sha256"],
+                "result_path": _rel(result_path),
+                "result_hash": sha256_file(result_path),
+                "validation_status": "IMPORTED_VALID",
+                "retry_count": 0,
+            }
+        )
+        for round_number in (1, 2):
+            review_path = RUN_ROOT / "review_tasks" / batch_id / f"R{round_number}.json"
+            review_task = _read_json(review_path)
+            ledger_rows.append(
+                {
+                    "time": prepared_at,
+                    "stage": "reader_task_preparation",
+                    "agent_role": "vtr_refresh_prep",
+                    "task_path": _rel(review_path),
+                    "task_hash": review_task["task_sha256"],
+                    "result_path": _rel(Path(review_task["output_path"])),
+                    "result_hash": None,
+                    "validation_status": "PREPARED_VALID",
+                    "retry_count": 0,
+                }
+            )
+    ledger_path = RUN_ROOT / "controller_ledger.jsonl"
+    _jsonl(ledger_path, ledger_rows)
+    checkpoint = {
+        "schema_version": 1,
+        "status": "PREPARED_PENDING_INDEPENDENT_AUDIT",
+        "prepared_at": prepared_at,
+        "run_name": RUN_NAME,
+        "run_hash": audit["run_hash"],
+        "completed_stage": "refresh_inputs_boundary_import_and_reader_tasks_validated",
+        "completed": {
+            "baseline_documents": 14,
+            "pages": 145,
+            "source_boundaries": 131,
+            "boundary_import_batches": 7,
+            "reader_tasks_prepared": 14,
+            "reader_page_assignments": 290,
+        },
+        "pending": {
+            "independent_preparation_audit": True,
+            "reader_tasks": [
+                f"{batch_id}-R{round_number}"
+                for batch_id in BATCHES
+                for round_number in (1, 2)
+            ],
+            "adjudication": "not_prepared",
+            "finalization": "not_started",
+        },
+        "reuse_policy": {
+            "source_boundary_labels": "mechanically imported after source/pixel/prompt/schema identity validation",
+            "old_reader_tasks_and_results": "invalidated and not reused",
+            "candidate_mapping": "new isolated runtime mapping only",
+        },
+        "paths": {
+            "run_root": _rel(RUN_ROOT),
+            "anonymous_root": _rel(ANON_ROOT),
+            "candidate_mapping": _rel(Path(audit["candidate_mapping_path"])),
+            "prep_audit": _rel(prep_path),
+            "controller_ledger": _rel(ledger_path),
+        },
+        "hashes": {
+            "prep_audit_sha256": sha256_file(prep_path),
+            "controller_ledger_sha256": sha256_file(ledger_path),
+            "frozen_inputs_sha256": audit["frozen_inputs_sha256"],
+            "candidate_mapping_sha256": audit["candidate_mapping_sha256"],
+            "baseline_inventory_sha256": audit["baseline_inventory_sha256"],
+            "input_delta_sha256": audit["input_delta_sha256"],
+            "boundary_import_audit_sha256": audit["boundary_import_audit_sha256"],
+            "anonymous_image_set_sha256": audit["anonymous_image_set_sha256"],
+            "baseline_manifest_sha256": audit["baseline_manifest_sha256"],
+            "t6_01_frozen_inputs_sha256": audit["t6_01_frozen_inputs_sha256"],
+            "t6_01_resume_checkpoint_sha256": audit["t6_01_resume_checkpoint_sha256"],
+        },
+        "validation": {
+            "preparation_only": "PREPARATION_VALID",
+            "r2_complete_reversal": True,
+            "anonymous_tokens_disjoint_from_t6_01": True,
+            "old_reader_artifacts_reused": False,
+        },
+    }
+    _write_json(RUN_ROOT / "resume_checkpoint.json", checkpoint)
 
 
 def smoke(group: str) -> None:
@@ -2387,8 +3326,10 @@ def smoke(group: str) -> None:
 
 
 def verify(*, preparation_only: bool) -> None:
-    audit = _preparation_audit()
+    audit = _preparation_audit(allow_review_outputs=not preparation_only)
     if preparation_only:
+        if RUN_NAME is not None:
+            _write_preparation_records(audit)
         print(json.dumps(audit, indent=2))
         return
     missing: list[str] = []
@@ -2422,7 +3363,12 @@ def verify(*, preparation_only: bool) -> None:
         comparison = _abs(GROUPS[group]["comparison"])
         if not comparison.is_file():
             missing.append(f"missing comparison report: {comparison}")
-    if not (ROOT / "evaluation/runs/vlm_trial_reading_overview.md").is_file():
+    overview_name = (
+        "vlm_trial_reading_gpt4omini_overview.md"
+        if RUN_NAME == "v2"
+        else "vlm_trial_reading_overview.md"
+    )
+    if not (ROOT / "evaluation/runs" / overview_name).is_file():
         missing.append("missing overview report")
     if missing:
         raise VTRValidationError(
@@ -2447,16 +3393,31 @@ def _parser() -> argparse.ArgumentParser:
     ):
         child = subparsers.add_parser(command)
         child.add_argument("--group", choices=tuple(GROUPS), required=True)
+        child.add_argument("--run-name")
+    refresh_parser = subparsers.add_parser("refresh-prepare")
+    refresh_parser.add_argument("--group", choices=tuple(GROUPS), required=True)
+    refresh_parser.add_argument("--run-name", required=True)
+    refresh_parser.add_argument("--baseline-root", required=True)
+    import_parser = subparsers.add_parser("import-boundaries")
+    import_parser.add_argument("--group", choices=tuple(GROUPS), required=True)
+    import_parser.add_argument("--run-name", required=True)
+    import_parser.add_argument("--from-run", required=True)
     verify_parser = subparsers.add_parser("verify")
     verify_parser.add_argument("--all", action="store_true", required=True)
     verify_parser.add_argument("--preparation-only", action="store_true")
+    verify_parser.add_argument("--run-name")
     return parser
 
 
 def main(argv: list[str] | None = None) -> int:
     args = _parser().parse_args(argv)
     try:
-        if args.command == "prepare":
+        configure_run(args.run_name)
+        if args.command == "refresh-prepare":
+            refresh_prepare(args.group, args.baseline_root)
+        elif args.command == "import-boundaries":
+            import_boundaries(args.group, args.from_run)
+        elif args.command == "prepare":
             prepare(args.group)
         elif args.command == "validate-boundaries":
             validate_boundaries(args.group)

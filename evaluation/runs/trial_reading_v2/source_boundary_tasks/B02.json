@@ -1,0 +1,1075 @@
+{
+  "batch_id": "B02",
+  "candidate_image_hashes": {},
+  "documents": [
+    {
+      "boundaries": [
+        {
+          "from_page": 1,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "1->2",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 2
+        },
+        {
+          "from_page": 2,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "1->2",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              },
+              {
+                "boundary": "2->3",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "WRITTEN BY RAMIN GANESHRAM, ILLUSTRATEDBY IVY JOHNSON As the United States marks the 250th anniversary of its independence on July 4, scholars note the Founding Fathers enjoyed foods that relied on ingredients carried through trade routes c",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.11499999999999999,
+                "tail_label": "plain text",
+                "tail_text": "and are used with permission."
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 3
+        },
+        {
+          "from_page": 3,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "2->3",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "WRITTEN BY RAMIN GANESHRAM, ILLUSTRATEDBY IVY JOHNSON As the United States marks the 250th anniversary of its independence on July 4, scholars note the Founding Fathers enjoyed foods that relied on ingredients carried through trade routes c",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.11499999999999999,
+                "tail_label": "plain text",
+                "tail_text": "and are used with permission."
+              },
+              {
+                "boundary": "3->4",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "The historic monuments also face constant threats from a buildup of moisture from heavy rains and other factors, and the natural aging of materials. Con- servationists like Khakimov monitor the buildings continuously, often searching for ch",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.25,
+                "tail_label": "plain text",
+                "tail_text": "today’s visions for rail in the region."
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 4
+        },
+        {
+          "from_page": 4,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "3->4",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "The historic monuments also face constant threats from a buildup of moisture from heavy rains and other factors, and the natural aging of materials. Con- servationists like Khakimov monitor the buildings continuously, often searching for ch",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.25,
+                "tail_label": "plain text",
+                "tail_text": "today’s visions for rail in the region."
+              },
+              {
+                "boundary": "4->5",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "cause none of the dials in his battered old SUV worked. He rested one hand on the",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.11499999999999999,
+                "tail_label": "plain text",
+                "tail_text": "though it has always been that way.”"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 5
+        },
+        {
+          "from_page": 5,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "4->5",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "cause none of the dials in his battered old SUV worked. He rested one hand on the",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.11499999999999999,
+                "tail_label": "plain text",
+                "tail_text": "though it has always been that way.”"
+              },
+              {
+                "boundary": "5->6",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "Construction of the Hijaz Railway began on Septem- ber 1, 1900, on the orders of Ottoman Sultan Abdul Hamid II, amid the waning years of the empire. The Ottomans had already lost the Balkans and North Af- rica and were faced with growing in",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.5499999999999999,
+                "tail_label": "plain text",
+                "tail_text": "discussions across the region."
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 6
+        },
+        {
+          "from_page": 6,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "5->6",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "Construction of the Hijaz Railway began on Septem- ber 1, 1900, on the orders of Ottoman Sultan Abdul Hamid II, amid the waning years of the empire. The Ottomans had already lost the Balkans and North Af- rica and were faced with growing in",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.5499999999999999,
+                "tail_label": "plain text",
+                "tail_text": "discussions across the region."
+              },
+              {
+                "boundary": "6->7",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "the route south of the Hauran and a severe shortage of locally available fuel sources.",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "ically, also included a scarcity of water along much of"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 7
+        },
+        {
+          "from_page": 7,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "6->7",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "the route south of the Hauran and a severe shortage of locally available fuel sources.",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "ically, also included a scarcity of water along much of"
+              },
+              {
+                "boundary": "7->8",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "modern Spain, generates often conflicting meanings at the same time— meanings actively constructed and sometimes misread. Edhem Eldem, an Istanbul-based history professor, traces its role in shaping social and cultural identities across imp",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.46499999999999997,
+                "tail_label": "plain text",
+                "tail_text": "Railway Station in downtown Damascus, where a"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 8
+        },
+        {
+          "from_page": 8,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "7->8",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "modern Spain, generates often conflicting meanings at the same time— meanings actively constructed and sometimes misread. Edhem Eldem, an Istanbul-based history professor, traces its role in shaping social and cultural identities across imp",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.46499999999999997,
+                "tail_label": "plain text",
+                "tail_text": "Railway Station in downtown Damascus, where a"
+              },
+              {
+                "boundary": "8->9",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "Islamic Ecumene opens with a firm refusal: Islam cannot be contained within a single geography, tra- dition or political form. Edited by David S. Powers and Eric Tagliacozzo, both professors of history at Cornell University, this collection",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.014999999999999986,
+                "tail_label": "plain text",
+                "tail_text": "Andrew Collins. Bear & Company, 2023."
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 9
+        }
+      ],
+      "document_id": "AramcoWorld-en-v2",
+      "page_count": 9,
+      "pages": [
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_aadb18c8f1d6\\source_4b42a7f3\\page_001.png",
+          "image_sha256": "ba1017ff5e2d56f176124cf7e533155322e65aa45ef5cc419e50daacf3710dbf",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": null,
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "masthead",
+                "final_kind": "masthead"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "front_cover",
+                "final_kind": "front_cover"
+              }
+            }
+          },
+          "page": 1,
+          "pixel_height": 2349,
+          "pixel_width": 1823,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_aadb18c8f1d6\\source_4b42a7f3\\page_001.text.json",
+          "text_layer_sha256": "9c40cf840b74884f4e8f9862d1a0a68b001374057d4adaa91898a4e334917a70"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_aadb18c8f1d6\\source_4b42a7f3\\page_002.png",
+          "image_sha256": "8ce36ab8fa8cb24d47475f05fe15fd97345f00970b72c7228e61d87e09e60f45",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": null,
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "toc",
+                "final_kind": "toc"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "masthead",
+                "final_kind": "masthead"
+              }
+            }
+          },
+          "page": 2,
+          "pixel_height": 2349,
+          "pixel_width": 1799,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_aadb18c8f1d6\\source_4b42a7f3\\page_002.text.json",
+          "text_layer_sha256": "7236957ceacbab84119f9e1a5267791ae551ed74110c711710517c6c03ab2fb1"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_aadb18c8f1d6\\source_4b42a7f3\\page_003.png",
+          "image_sha256": "699843f384cd11d5e1c8812d7ca5c575af4aa74dd7e0503541ec60cfe26b7274",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": null,
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "toc",
+                "final_kind": "toc"
+              }
+            }
+          },
+          "page": 3,
+          "pixel_height": 2349,
+          "pixel_width": 1823,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_aadb18c8f1d6\\source_4b42a7f3\\page_003.text.json",
+          "text_layer_sha256": "e494130a7903a66fc7f8e5780c2b755e00821b6796bc01d87d18f5ed812f8b0c"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_aadb18c8f1d6\\source_4b42a7f3\\page_004.png",
+          "image_sha256": "e8b3930c17c0f39da40d49234f7cf3d25d44802e672c04033778f1e281106186",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-2200a9009a5c9f41878a58bc917586983ee3e6d5f9020141d88c1b9f7d3102d7",
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 4,
+          "pixel_height": 2349,
+          "pixel_width": 1823,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_aadb18c8f1d6\\source_4b42a7f3\\page_004.text.json",
+          "text_layer_sha256": "279b8aa8024102940067750e7cb232d714bc48ccdf2a5bfe84dc5f71568760b0"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_aadb18c8f1d6\\source_4b42a7f3\\page_005.png",
+          "image_sha256": "332b8d1d7f23f26d6cbbc10ac9960063e65bfef92d120c1e10f754357efdb815",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-c259379c72614a88c5aad2ed4d429e4a4152441a46d0fc4650691e3ae736442e",
+              "zero_based": "article-2200a9009a5c9f41878a58bc917586983ee3e6d5f9020141d88c1b9f7d3102d7"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 5,
+          "pixel_height": 2349,
+          "pixel_width": 1823,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_aadb18c8f1d6\\source_4b42a7f3\\page_005.text.json",
+          "text_layer_sha256": "fe140e6af54188403a7c0ad28ca0e55353f0521b6711999a0c425733dd85c550"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_aadb18c8f1d6\\source_4b42a7f3\\page_006.png",
+          "image_sha256": "67113a3463c9426c0b94320b90d29cccb3f65c0a7c7d2e8116ea2731a14e5600",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-c259379c72614a88c5aad2ed4d429e4a4152441a46d0fc4650691e3ae736442e",
+              "zero_based": "article-c259379c72614a88c5aad2ed4d429e4a4152441a46d0fc4650691e3ae736442e"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 6,
+          "pixel_height": 2349,
+          "pixel_width": 1823,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_aadb18c8f1d6\\source_4b42a7f3\\page_006.text.json",
+          "text_layer_sha256": "d8efb56134b0bf212977b59ba26289f4ed476a85aab3037ff13a4717b36a41df"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_aadb18c8f1d6\\source_4b42a7f3\\page_007.png",
+          "image_sha256": "1e941267fe1b6fb53a6bee225e77f9359c0a38170f100e31092b61c0b54faf8c",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-c259379c72614a88c5aad2ed4d429e4a4152441a46d0fc4650691e3ae736442e",
+              "zero_based": "article-c259379c72614a88c5aad2ed4d429e4a4152441a46d0fc4650691e3ae736442e"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 7,
+          "pixel_height": 2349,
+          "pixel_width": 1823,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_aadb18c8f1d6\\source_4b42a7f3\\page_007.text.json",
+          "text_layer_sha256": "34e8d8175b3300fc146470664d72cad610b4684454cbb56e512a1fa4f46b35be"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_aadb18c8f1d6\\source_4b42a7f3\\page_008.png",
+          "image_sha256": "f8e8933181ff9f50cad150ed4b11d78d139146836411c59f1279eff9a88820bd",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-4e322b76a430db24da3158c00e8c1df708a41942bbb9a4c87f03139d8afce69b",
+              "zero_based": "article-c259379c72614a88c5aad2ed4d429e4a4152441a46d0fc4650691e3ae736442e"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 8,
+          "pixel_height": 2349,
+          "pixel_width": 1823,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_aadb18c8f1d6\\source_4b42a7f3\\page_008.text.json",
+          "text_layer_sha256": "f12d4d659c21925ce3758aca2dada14cfb55635abf9cb03b480a42208d78237b"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_aadb18c8f1d6\\source_4b42a7f3\\page_009.png",
+          "image_sha256": "d2827b5782c62dfc7df8e2cd0e12b92cc1f7e2e3e8ea897cb23f8ad444ce71ee",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-5712006db2fd5496ff59aa73113e5876d36cdbe854004e79d6175eff75a4aee1",
+              "zero_based": "article-4e322b76a430db24da3158c00e8c1df708a41942bbb9a4c87f03139d8afce69b"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": null,
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 9,
+          "pixel_height": 2349,
+          "pixel_width": 1823,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_aadb18c8f1d6\\source_4b42a7f3\\page_009.text.json",
+          "text_layer_sha256": "6ad36eeac68e807e5afb867d59b43332b02d90482c6a6ebec75bcd661609d7bd"
+        }
+      ],
+      "source_pdf": "D:\\Codes\\BabelDOC-main\\examples\\ci\\AramcoWorld-en-v2.pdf"
+    },
+    {
+      "boundaries": [
+        {
+          "from_page": 1,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "1->2",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "这位来自萨摩亚的原住民气候记者,长 期为《卫报》(The Guardian)报道 太平洋岛国相关议题,目前担任美国波 特兰州立大学太平洋岛屿研究教授。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.25,
+                "tail_label": "plain text",
+                "tail_text": "文明表达提供包容空间，让绚烂多彩的人类文明之花尽情绽放。"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 2
+        },
+        {
+          "from_page": 2,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "1->2",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "这位来自萨摩亚的原住民气候记者,长 期为《卫报》(The Guardian)报道 太平洋岛国相关议题,目前担任美国波 特兰州立大学太平洋岛屿研究教授。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.25,
+                "tail_label": "plain text",
+                "tail_text": "文明表达提供包容空间，让绚烂多彩的人类文明之花尽情绽放。"
+              },
+              {
+                "boundary": "2->3",
+                "eligible": true,
+                "head_label": "title",
+                "head_text": "土著知识",
+                "linked": true,
+                "pair": "title->title",
+                "reason": null,
+                "score": 0.9500000000000001,
+                "tail_label": "title",
+                "tail_text": "时代变迁背景下的"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 3
+        },
+        {
+          "from_page": 3,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "2->3",
+                "eligible": true,
+                "head_label": "title",
+                "head_text": "土著知识",
+                "linked": true,
+                "pair": "title->title",
+                "reason": null,
+                "score": 0.9500000000000001,
+                "tail_label": "title",
+                "tail_text": "时代变迁背景下的"
+              },
+              {
+                "boundary": "3->4",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 4
+        },
+        {
+          "from_page": 4,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "3->4",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              },
+              {
+                "boundary": "4->5",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "巨骨舌鱼对保马里人的生存至关重要,而该鱼的数量一度急剧减少。为此,亚马孙州的 保马里人参与了一项融合科学知识与传统智慧的物种恢复计划。几年后,普鲁斯河已重 现此种鱼群的身影。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.05,
+                "tail_label": "plain text",
+                "tail_text": "分地纳入土著和地方知识。"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 5
+        },
+        {
+          "from_page": 5,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "4->5",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "巨骨舌鱼对保马里人的生存至关重要,而该鱼的数量一度急剧减少。为此,亚马孙州的 保马里人参与了一项融合科学知识与传统智慧的物种恢复计划。几年后,普鲁斯河已重 现此种鱼群的身影。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.05,
+                "tail_label": "plain text",
+                "tail_text": "分地纳入土著和地方知识。"
+              },
+              {
+                "boundary": "5->6",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "为纪念量子力学诞生 100 周年,联合国宣布将 2025 年定为国际量子科学技术年。 作为该倡议的牵头机构,联合国教科文组织于 2 月 4 日和 5 日在巴黎启动了这项为 期一年的活动,共吸引了1200 多名参与者,其中包括多位诺贝尔奖得主。",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "之时 —这一联盟由巴西最古老的原"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 6
+        },
+        {
+          "from_page": 6,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "5->6",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "为纪念量子力学诞生 100 周年,联合国宣布将 2025 年定为国际量子科学技术年。 作为该倡议的牵头机构,联合国教科文组织于 2 月 4 日和 5 日在巴黎启动了这项为 期一年的活动,共吸引了1200 多名参与者,其中包括多位诺贝尔奖得主。",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "之时 —这一联盟由巴西最古老的原"
+              },
+              {
+                "boundary": "6->7",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "过去 30 年来,国际法规一直致力于限制产业界对土著知识的掠夺性利用,以防 止这类行为以损害当地民众利益为代价。然而,尽管已采取许多举措,不当侵占 土著知识的案例仍屡见不鲜。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.1,
+                "tail_label": "plain text",
+                "tail_text": "术后是否应接受化疗。"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 7
+        },
+        {
+          "from_page": 7,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "6->7",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "过去 30 年来,国际法规一直致力于限制产业界对土著知识的掠夺性利用,以防 止这类行为以损害当地民众利益为代价。然而,尽管已采取许多举措,不当侵占 土著知识的案例仍屡见不鲜。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.1,
+                "tail_label": "plain text",
+                "tail_text": "术后是否应接受化疗。"
+              },
+              {
+                "boundary": "7->8",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "含惠益分享条款。一家衍生企业目前 正利用从三齿稃中提取的纤维素纳米 纤维开发医用凝胶,同时,该草本植 物制成的复合材料也已获得专利。根 据该协议,已实现的惠益分享包括为 第一民族青年提供就业机会,并为澳 大利亚土著群体提供培训与教育相关 的资金支持。",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "研究。双方签订的合作研究协议中包"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 8
+        }
+      ],
+      "document_id": "Courier-zh",
+      "page_count": 8,
+      "pages": [
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_79a60f61aaa2\\source_c1fc68f0\\page_001.png",
+          "image_sha256": "b17d63b25d03a6703178863feee197847a3178694e6f42d6d6fed4805be3e97d",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": null,
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "toc",
+                "final_kind": "toc"
+              }
+            }
+          },
+          "page": 1,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_79a60f61aaa2\\source_c1fc68f0\\page_001.text.json",
+          "text_layer_sha256": "18b6738b391d6f8b0b307f80a6853bd82eb0d7d54484d3353b1b8445bed89bde"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_79a60f61aaa2\\source_c1fc68f0\\page_002.png",
+          "image_sha256": "6e48c506371c7cb2b5eb63b25cfb83808093d4813b14b6156a45b3c381079893",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-5ce89c5cb781b4322d4aaa715b3a341065794819682a979783c95c92cb9b0807",
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 2,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_79a60f61aaa2\\source_c1fc68f0\\page_002.text.json",
+          "text_layer_sha256": "fffeccf4c022024e5943fabe751bdc6018dfd8dec348cf979358597f1d15fc67"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_79a60f61aaa2\\source_c1fc68f0\\page_003.png",
+          "image_sha256": "0fc1745b2f8219bd33dcd5fc51fe8ff709ba383d4b860958d9a2b19dd3f8aff3",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-5ce89c5cb781b4322d4aaa715b3a341065794819682a979783c95c92cb9b0807",
+              "zero_based": "article-5ce89c5cb781b4322d4aaa715b3a341065794819682a979783c95c92cb9b0807"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 3,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_79a60f61aaa2\\source_c1fc68f0\\page_003.text.json",
+          "text_layer_sha256": "a912f15aa65d24a663ce8fd326111d19f31a8d750f4265885a42bd1a8ae3b7c7"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_79a60f61aaa2\\source_c1fc68f0\\page_004.png",
+          "image_sha256": "1884eb8daf57770cd940d03e51f4a5db14f1b6364ebe83bf32d01168a4102037",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-5ce89c5cb781b4322d4aaa715b3a341065794819682a979783c95c92cb9b0807",
+              "zero_based": "article-5ce89c5cb781b4322d4aaa715b3a341065794819682a979783c95c92cb9b0807"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 4,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_79a60f61aaa2\\source_c1fc68f0\\page_004.text.json",
+          "text_layer_sha256": "93c7adcba317baa6d75adb6cce11c18486731ed2348d9145e8300f0cb07dbf58"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_79a60f61aaa2\\source_c1fc68f0\\page_005.png",
+          "image_sha256": "43654e6cb5afab92ac586cf8fb08c1091949d4a8f0c3c2e32f22e634940686fa",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-371da8c3f5266b2fc420e3ff302bc9cd12341119e15aa7fe068050e9f3d7637f",
+              "zero_based": "article-5ce89c5cb781b4322d4aaa715b3a341065794819682a979783c95c92cb9b0807"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 5,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_79a60f61aaa2\\source_c1fc68f0\\page_005.text.json",
+          "text_layer_sha256": "3635a16ba1e8085a5d7b8c5db099770f7ba862f6339f6f72af1034d2a2053666"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_79a60f61aaa2\\source_c1fc68f0\\page_006.png",
+          "image_sha256": "10dec0bacfb453ad8dc44b5ebad0724b537ce657595586377e7914e6c22b0a4b",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-371da8c3f5266b2fc420e3ff302bc9cd12341119e15aa7fe068050e9f3d7637f",
+              "zero_based": "article-371da8c3f5266b2fc420e3ff302bc9cd12341119e15aa7fe068050e9f3d7637f"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 6,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_79a60f61aaa2\\source_c1fc68f0\\page_006.text.json",
+          "text_layer_sha256": "466c57c0abfcae730a071974a39bbe4560b8bcf7eabbf82d0b99f939ca7bc2cb"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_79a60f61aaa2\\source_c1fc68f0\\page_007.png",
+          "image_sha256": "8648961ba43e273b46c7afa25fdb459be5806efb460e76bba4c38fa37538897f",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-c554ca6f18ac71077fa581a01c8d6cf2dae54c98dab09b15942e00d3a74d6541",
+              "zero_based": "article-371da8c3f5266b2fc420e3ff302bc9cd12341119e15aa7fe068050e9f3d7637f"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 7,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_79a60f61aaa2\\source_c1fc68f0\\page_007.text.json",
+          "text_layer_sha256": "7a829aa9c82421483a653913709e33aa5a5c690b96ed14f94e8691ced772f127"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_79a60f61aaa2\\source_c1fc68f0\\page_008.png",
+          "image_sha256": "8bde9e45e402577ce90524afc9a1de06ccf0862d05a1f0f38f86d14dae5fd6bc",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-c554ca6f18ac71077fa581a01c8d6cf2dae54c98dab09b15942e00d3a74d6541",
+              "zero_based": "article-c554ca6f18ac71077fa581a01c8d6cf2dae54c98dab09b15942e00d3a74d6541"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": null,
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 8,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_79a60f61aaa2\\source_c1fc68f0\\page_008.text.json",
+          "text_layer_sha256": "cb0c021a205885888a412ee19993ae19dd0d751fe526b91beee785f151ecffc5"
+        }
+      ],
+      "source_pdf": "D:\\Codes\\BabelDOC-main\\examples\\ci\\Courier-zh.pdf"
+    }
+  ],
+  "output_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\raw\\source_boundary\\B02.json",
+  "prompt_path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_boundary_v1.md",
+  "prompt_sha256": "c88b01053c00f1ce3cd3597c0498887859c6c8bb8b05a9c034cb8f21d40d6dab",
+  "result_schema_path": "D:\\Codes\\BabelDOC-main\\evaluation\\schemas\\vtr_source_boundary_result_v1.schema.json",
+  "review_task_name": "boundary_b02",
+  "reviewer_role": "boundary_b02",
+  "schema_version": 1,
+  "task_id": "B02",
+  "task_sha256": "51c2ed6433e5e0bb30d0f7dd99540c2fa73d97ace81d39a5399917c016e5b44f",
+  "task_type": "source_boundary"
+}

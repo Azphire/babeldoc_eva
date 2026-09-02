@@ -1,0 +1,247 @@
+{
+  "documents": [
+    {
+      "group": "NEA",
+      "new_baseline": {
+        "bytes": 5688087,
+        "pages": 24,
+        "path": "examples/ci/output_baseline_gpt4omini/NEA/NEA_Arts-whole-en.zh.mono.pdf",
+        "sha256": "f1d1d2af14cea9d3666c521458412c2fcd80e7b9cf00851a6c4e5730be18371b"
+      },
+      "old_baseline": {
+        "bytes": 5691177,
+        "pages": 24,
+        "path": "examples/ci/output_NEA_baseline/NEA_Arts-whole-en.zh.mono.pdf",
+        "sha256": "c2f214da6829aaecb4f80dc7fb2530617e6baaeea109c22b260076ecec27b91c"
+      },
+      "sample_id": "NEA_Arts-whole-en",
+      "unchanged_hash": false
+    },
+    {
+      "group": "T5",
+      "new_baseline": {
+        "bytes": 777781,
+        "pages": 9,
+        "path": "examples/ci/output_baseline_gpt4omini/T5/ABB-zh/ABB-zh.en.mono.pdf",
+        "sha256": "5ff6a8488e7398d0c2d9ae7354e2c0b38488916c6c46c2e330b3536ade024380"
+      },
+      "old_baseline": {
+        "bytes": 746233,
+        "pages": 9,
+        "path": "examples/ci/output_baseline/pdf/ABB-zh/ABB-zh.no_watermark.en.mono.pdf",
+        "sha256": "1415895ab3bc2ed46cbd2534dc027d2257d3dee97210ba315fcf37ada4433865"
+      },
+      "sample_id": "ABB-zh",
+      "unchanged_hash": false
+    },
+    {
+      "group": "T5",
+      "new_baseline": {
+        "bytes": 3671674,
+        "pages": 9,
+        "path": "examples/ci/output_baseline_gpt4omini/T5/AramcoWorld-en-v2/AramcoWorld-en-v2.zh.mono.pdf",
+        "sha256": "f1beeba3fd123478d425a6474e9e7730dc3fabbd6c9c98174ac3862f5cbd67d1"
+      },
+      "old_baseline": {
+        "bytes": 3654608,
+        "pages": 9,
+        "path": "examples/ci/output_baseline/pdf/AramcoWorld-en-v2/AramcoWorld-en-v2.no_watermark.zh.mono.pdf",
+        "sha256": "9d45fc58f62a1634c6684f8f341fb3fd6ef725f2f586fd024704ad0c8adf0ba2"
+      },
+      "sample_id": "AramcoWorld-en-v2",
+      "unchanged_hash": false
+    },
+    {
+      "group": "T5",
+      "new_baseline": {
+        "bytes": 2091345,
+        "pages": 4,
+        "path": "examples/ci/output_baseline_gpt4omini/T5/CERNCourier-en/CERNCourier-en.zh.mono.pdf",
+        "sha256": "16be4f76ab59d5ce1b22f414152e12ee10b28c3f66ff43290e4573767cf341dc"
+      },
+      "old_baseline": {
+        "bytes": 2089832,
+        "pages": 4,
+        "path": "examples/ci/output_baseline/pdf/CERNCourier-en/CERNCourier-en.no_watermark.zh.mono.pdf",
+        "sha256": "c78bce91b62018f9162c40c31798e64023f6d65dc2818fe2ac77f5eeacbe6a54"
+      },
+      "sample_id": "CERNCourier-en",
+      "unchanged_hash": false
+    },
+    {
+      "group": "T5",
+      "new_baseline": {
+        "bytes": 1396152,
+        "pages": 8,
+        "path": "examples/ci/output_baseline_gpt4omini/T5/Courier-en/Courier-en.zh.mono.pdf",
+        "sha256": "7a91655b1f82d78be0cc88a57f6ef7c8ce64edd74e26100c983c733d6145fdfa"
+      },
+      "old_baseline": {
+        "bytes": 1394679,
+        "pages": 8,
+        "path": "examples/ci/output_baseline/pdf/Courier-en/Courier-en.no_watermark.zh.mono.pdf",
+        "sha256": "d78d442beb91d63450ffc354a50b04fecb9b24585490bc6f6708734b79faf688"
+      },
+      "sample_id": "Courier-en",
+      "unchanged_hash": false
+    },
+    {
+      "group": "T5",
+      "new_baseline": {
+        "bytes": 2180245,
+        "pages": 8,
+        "path": "examples/ci/output_baseline_gpt4omini/T5/Courier-zh/Courier-zh.en.mono.pdf",
+        "sha256": "1274456c96bc58c1f434bc0762d5583f10e2b301680fd853b001ffc2a8c16bd5"
+      },
+      "old_baseline": {
+        "bytes": 2140367,
+        "pages": 8,
+        "path": "examples/ci/output_baseline/pdf/Courier-zh/Courier-zh.no_watermark.en.mono.pdf",
+        "sha256": "71ca4c37ea0990a4a4dadb3d33db9e85dc5844213bbf371bccdbd7e3e2cd5aeb"
+      },
+      "sample_id": "Courier-zh",
+      "unchanged_hash": false
+    },
+    {
+      "group": "T5",
+      "new_baseline": {
+        "bytes": 2229096,
+        "pages": 9,
+        "path": "examples/ci/output_baseline_gpt4omini/T5/FD-en-v2/FD-en-v2.zh.mono.pdf",
+        "sha256": "47c4ea4f5b609d4a2815a4dfbe0fa51bd336517c09c815c660a1c807898c69fb"
+      },
+      "old_baseline": {
+        "bytes": 2230396,
+        "pages": 9,
+        "path": "examples/ci/output_baseline/pdf/FD-en-v2/FD-en-v2.no_watermark.zh.mono.pdf",
+        "sha256": "7b2d99895be0f37ace61a9879c06142b4d6d9e2d3ce50b16fa2411cbacc6943f"
+      },
+      "sample_id": "FD-en-v2",
+      "unchanged_hash": false
+    },
+    {
+      "group": "T5",
+      "new_baseline": {
+        "bytes": 1830800,
+        "pages": 6,
+        "path": "examples/ci/output_baseline_gpt4omini/T5/HuaweiTech-zh/HuaweiTech-zh.en.mono.pdf",
+        "sha256": "4d4d0cd838559cc8eccfd50a971e4c4ca128548f90c2f91664464930ccf8c236"
+      },
+      "old_baseline": {
+        "bytes": 1799955,
+        "pages": 6,
+        "path": "examples/ci/output_baseline/pdf/HuaweiTech-zh/HuaweiTech-zh.no_watermark.en.mono.pdf",
+        "sha256": "a151a76757724b398f06e1a042fb98c989a4ee7afce6b72ca50a64085863b914"
+      },
+      "sample_id": "HuaweiTech-zh",
+      "unchanged_hash": false
+    },
+    {
+      "group": "T5",
+      "new_baseline": {
+        "bytes": 3544850,
+        "pages": 8,
+        "path": "examples/ci/output_baseline_gpt4omini/T5/ITU-zh/ITU-zh.en.mono.pdf",
+        "sha256": "44fda00303f09fca55f4c4114aaa20722df9872d9c0c4ce05f364502568250fe"
+      },
+      "old_baseline": {
+        "bytes": 3524042,
+        "pages": 8,
+        "path": "examples/ci/output_baseline/pdf/ITU-zh/ITU-zh.no_watermark.en.mono.pdf",
+        "sha256": "b39b78a8c1b3172034404745b918da5888e23fd6c4460b8cc9a304bfcc228156"
+      },
+      "sample_id": "ITU-zh",
+      "unchanged_hash": false
+    },
+    {
+      "group": "T5",
+      "new_baseline": {
+        "bytes": 721720,
+        "pages": 3,
+        "path": "examples/ci/output_baseline_gpt4omini/T5/Vogue-en/Vogue-en.zh.mono.pdf",
+        "sha256": "288b2656f32528e3599cdf2befad3edb61d329bd2853d854964812c4c76f61bd"
+      },
+      "old_baseline": {
+        "bytes": 715144,
+        "pages": 3,
+        "path": "examples/ci/output_baseline/pdf/Vogue-en/Vogue-en.no_watermark.zh.mono.pdf",
+        "sha256": "b4e9ad6dcd9f2928f2cfab6280ee4afcaaab3a6c30554aa1f8f49da3ceebb086"
+      },
+      "sample_id": "Vogue-en",
+      "unchanged_hash": false
+    },
+    {
+      "group": "T5",
+      "new_baseline": {
+        "bytes": 569353,
+        "pages": 6,
+        "path": "examples/ci/output_baseline_gpt4omini/T5/WIPO-zh/WIPO-zh.en.mono.pdf",
+        "sha256": "ac7480c4ef7618cc9b6a377d60ffc496733e25a0062e5a2283d2f4622db118cd"
+      },
+      "old_baseline": {
+        "bytes": 548163,
+        "pages": 6,
+        "path": "examples/ci/output_baseline/pdf/WIPO-zh/WIPO-zh.no_watermark.en.mono.pdf",
+        "sha256": "fb58d4d0a75485406e1a17105e67b7dc18f70116f6b6edfd7f5556e5eb26306f"
+      },
+      "sample_id": "WIPO-zh",
+      "unchanged_hash": false
+    },
+    {
+      "group": "T5",
+      "new_baseline": {
+        "bytes": 9826067,
+        "pages": 9,
+        "path": "examples/ci/output_baseline_gpt4omini/T5/bull-zh/bull-zh.en.mono.pdf",
+        "sha256": "fb649966c9456ae775c80210dc6e32b6eed96e609554ff64ab3c6e90c2f37999"
+      },
+      "old_baseline": {
+        "bytes": 9798061,
+        "pages": 9,
+        "path": "examples/ci/output_baseline/pdf/bull-zh/bull-zh.no_watermark.en.mono.pdf",
+        "sha256": "2699290cd08f1b493a66cd84a349b8d4c8ed49aa3a04e5b42c6b55ab2b830216"
+      },
+      "sample_id": "bull-zh",
+      "unchanged_hash": false
+    },
+    {
+      "group": "T5",
+      "new_baseline": {
+        "bytes": 670057,
+        "pages": 6,
+        "path": "examples/ci/output_baseline_gpt4omini/T5/fd-zh/fd-zh.en.mono.pdf",
+        "sha256": "71a7c581f4ff661333b6ff9a08d24dcb068760dd2652448f5e967216a72b00a1"
+      },
+      "old_baseline": {
+        "bytes": 658654,
+        "pages": 6,
+        "path": "examples/ci/output_baseline/pdf/fd-zh/fd-zh.no_watermark.en.mono.pdf",
+        "sha256": "92224eb3750ef5533a8b5a4b621abd01c40d590549cfbf5482a2c7da122e01eb"
+      },
+      "sample_id": "fd-zh",
+      "unchanged_hash": false
+    },
+    {
+      "group": "nuclear",
+      "new_baseline": {
+        "bytes": 17280122,
+        "pages": 36,
+        "path": "examples/ci/output_baseline_gpt4omini/NUCLEAR/nuclear-fuel-cycle-bulletin-zh.en.mono.pdf",
+        "sha256": "de4c96a9d819b7d91473097feee75fcc38bcc23acaf533dd446463a9dacc9758"
+      },
+      "old_baseline": {
+        "bytes": 17250259,
+        "pages": 36,
+        "path": "examples/ci/output_nuclear_baseline/nuclear-fuel-cycle-bulletin-zh.en.mono.pdf",
+        "sha256": "c8f58730da16676b56c99610e03805bd519030808c9f4194fc8ef68ce2a30814"
+      },
+      "sample_id": "nuclear-fuel-cycle-bulletin-zh",
+      "unchanged_hash": false
+    }
+  ],
+  "new_baseline_root": "examples/ci/output_baseline_gpt4omini",
+  "old_run": "evaluation/runs/trial_reading",
+  "run_name": "v2",
+  "schema_version": 1,
+  "unchanged_hash_samples": []
+}

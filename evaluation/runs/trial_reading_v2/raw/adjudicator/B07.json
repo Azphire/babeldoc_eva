@@ -1,0 +1,1842 @@
+{
+    "schema_version":  1,
+    "task_id":  "B07-A",
+    "reviewer_role":  "adjudicator_b07",
+    "review_task_name":  "adjudicator_b07",
+    "review_status":  "COMPLETE",
+    "documents":  [
+                      {
+                          "document_token":  "doc_15348c556abe",
+                          "target_language":  "English",
+                          "context_reset_confirmed":  true,
+                          "pages":  [
+                                        {
+                                            "page":  1,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  2,
+                                                                               "editorial_integration":  3,
+                                                                               "overall_readability":  3,
+                                                                               "observable_evidence":  [
+                                                                                                           "The cover image and main title remain sharp, but a long source-language production banner crosses the top and source-language issue text remains at the edge."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text",
+                                                                                               "production_banner"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  5,
+                                                                               "navigation_reading_order":  5,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  5,
+                                                                               "overall_readability":  5,
+                                                                               "observable_evidence":  [
+                                                                                                           "The cover is clean and balanced, with a crisp Title Case headline, readable cover lines, and only tiny source-language date text at the edge."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text"
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B presents the cleaner, more publication-ready cover without Candidate A\u0027s conspicuous top banner.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  null,
+                                                                     "source_boundary_label":  "document_start",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027document_start\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  2,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  3,
+                                                                               "navigation_reading_order":  3,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  3,
+                                                                               "overall_readability":  3,
+                                                                               "observable_evidence":  [
+                                                                                                           "The quiz choices and contents entries are visibly compressed, with stacked fragments that slow scanning; some source-language parenthetical text remains."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "crowded_layout",
+                                                                                               "residual_source_language_text"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The quiz and contents structure is easier to follow, although several answer choices still run together and a source-language parenthetical remains."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "crowded_layout",
+                                                                                               "residual_source_language_text"
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B has the clearer quiz and contents hierarchy, despite minor crowding in both candidates.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  1,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  3,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  3,
+                                                                               "navigation_reading_order":  3,
+                                                                               "local_language_readability":  2,
+                                                                               "editorial_integration":  3,
+                                                                               "overall_readability":  2,
+                                                                               "observable_evidence":  [
+                                                                                                           "A source-language insertion interrupts the opening, and the oversized initial breaks the first paragraph into an awkward reading path."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text",
+                                                                                               "disrupted_text_flow"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The English opening, headings, photograph, and columns form a coherent reading path; the numeric date wording is mechanical but understandable."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "mechanical_date_rendering"
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B reads as a coherent English feature page, while Candidate A\u0027s opening is visibly interrupted.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  2,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  4,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  3,
+                                                                               "navigation_reading_order":  3,
+                                                                               "local_language_readability":  2,
+                                                                               "editorial_integration":  3,
+                                                                               "overall_readability":  2,
+                                                                               "observable_evidence":  [
+                                                                                                           "Several infographic labels remain in the source language, and the oversized word at the article opening disrupts the hierarchy and text flow."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text",
+                                                                                               "oversized_drop_cap"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The infographic labels and surrounding prose are in English, with a clear visual path through the fuel-cycle stages despite minor tight spacing."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "minor_spacing_errors"
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B is easier to navigate and read because its labels and opening are integrated into the page.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  3,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  5,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  3,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  2,
+                                                                               "editorial_integration":  3,
+                                                                               "overall_readability":  3,
+                                                                               "observable_evidence":  [
+                                                                                                           "Multiple section labels remain in the source language and several English words split awkwardly around the infographic."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text",
+                                                                                               "awkward_word_splitting"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "English section labels, a clear pull quote, and an intact infographic make the page easy to scan; only small spacing irregularities remain."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "minor_spacing_errors"
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B has clearer English labeling and more polished text integration.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  4,
+                                                                     "source_boundary_label":  "same_article",
+                                                                     "status":  "SCORED",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  4,
+                                                                                              "B":  4
+                                                                                          },
+                                                                     "winner":  "tie",
+                                                                     "observable_evidence":  [
+                                                                                                 "Both pages continue the fuel-cycle discussion through the same quote and infographic without repetition, omission, or an unjoinable transition."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  6,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  3,
+                                                                               "navigation_reading_order":  3,
+                                                                               "local_language_readability":  2,
+                                                                               "editorial_integration":  3,
+                                                                               "overall_readability":  2,
+                                                                               "observable_evidence":  [
+                                                                                                           "The opening and a data label contain source-language text, while broken word spacing makes the narrow columns laborious to follow."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text",
+                                                                                               "awkward_word_splitting"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The introduction and chart labels are presented in English with an intact column sequence; a few labels remain tightly spaced."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "minor_spacing_errors"
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B supplies the more readable English page and clearer infographic navigation.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  5,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  7,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  3,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  3,
+                                                                               "observable_evidence":  [
+                                                                                                           "The full infographic is present, but source-language labels and several broken word forms reduce reading comfort."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text",
+                                                                                               "awkward_word_splitting"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The full infographic and article columns are intact and easier to follow, although a few small labels remain in the source language."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text"
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B is slightly more comfortable and polished while preserving the same visual content.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  6,
+                                                                     "source_boundary_label":  "same_article",
+                                                                     "status":  "SCORED",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  4,
+                                                                                              "B":  4
+                                                                                          },
+                                                                     "winner":  "tie",
+                                                                     "observable_evidence":  [
+                                                                                                 "Both candidates visibly carry the fuel-innovation topic forward from the preceding page with no missing or duplicated continuation."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  8,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The artificial-intelligence illustration, headline, and surrounding text blocks are complete and arranged in a stable magazine hierarchy."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  3,
+                                                                               "navigation_reading_order":  3,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  2,
+                                                                               "overall_readability":  3,
+                                                                               "observable_evidence":  [
+                                                                                                           "The illustration is intact, but an oversized lower-left text fragment dominates the page and weakens the intended balance and reading order."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "oversized_text_fragment",
+                                                                                               "uneven_layout_balance"
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "A",
+                                            "preference_reason":  "Candidate A is more editorially integrated; Candidate B\u0027s oversized fragment visibly disrupts the otherwise complete page.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  7,
+                                                                     "source_boundary_label":  "same_article",
+                                                                     "status":  "SCORED",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  4,
+                                                                                              "B":  4
+                                                                                          },
+                                                                     "winner":  "tie",
+                                                                     "observable_evidence":  [
+                                                                                                 "Both candidates maintain the same topical continuation into artificial-intelligence applications, with no visible repetition or lost reference."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  9,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  3,
+                                                                               "observable_evidence":  [
+                                                                                                           "The uranium-bank photograph and blue publication panel are intact, but source-language labels and awkward word breaks remain visible."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text",
+                                                                                               "awkward_word_splitting"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  5,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The photograph, article columns, and publication panel are complete, and the panel\u0027s calls to action are clearly rendered in English."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B offers cleaner English labeling and more comfortable reading while retaining the full page design.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  8,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  10,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  3,
+                                                                               "navigation_reading_order":  3,
+                                                                               "local_language_readability":  2,
+                                                                               "editorial_integration":  3,
+                                                                               "overall_readability":  2,
+                                                                               "observable_evidence":  [
+                                                                                                           "Source-language text appears in the lead, and a stray fragment beside the drop cap makes the opening paragraph visibly difficult to follow."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text",
+                                                                                               "disrupted_text_flow"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The full-width photograph, English headline, drop cap, and columns form a clear and conventional article opening."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B provides the coherent article opening; Candidate A\u0027s lead is visibly interrupted.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  9,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  11,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  3,
+                                                                               "navigation_reading_order":  3,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  3,
+                                                                               "overall_readability":  3,
+                                                                               "observable_evidence":  [
+                                                                                                           "The continuation is complete, but narrow-column word breaks and uneven spacing make several paragraphs less comfortable to read."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "awkward_word_splitting",
+                                                                                               "uneven_spacing"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The continuation text remains complete and follows a clear multi-column sequence with more even spacing."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B is the more comfortable continuation page because its columns and spacing are cleaner.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  10,
+                                                                     "source_boundary_label":  "same_article",
+                                                                     "status":  "SCORED",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  3,
+                                                                                              "B":  4
+                                                                                          },
+                                                                     "winner":  "B",
+                                                                     "observable_evidence":  [
+                                                                                                 "Both pages continue the preceding article, but Candidate B\u0027s opening lines join and flow more cleanly than Candidate A\u0027s visibly fragmented text."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  12,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  3,
+                                                                               "navigation_reading_order":  3,
+                                                                               "local_language_readability":  2,
+                                                                               "editorial_integration":  3,
+                                                                               "overall_readability":  2,
+                                                                               "observable_evidence":  [
+                                                                                                           "A source-language opening and detached large word interrupt the headline-to-body transition and make the first reading step unclear."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text",
+                                                                                               "disrupted_text_flow"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The portrait, English title, and opening text are integrated into a clear feature-page hierarchy."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B reads as a finished English feature, while Candidate A\u0027s opening remains visibly broken.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  11,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  13,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  3,
+                                                                               "observable_evidence":  [
+                                                                                                           "The portrait and columns are complete, but awkward word splitting and a small source-language credit reduce polish."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "awkward_word_splitting",
+                                                                                               "residual_source_language_text"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The portrait, captions, and article continuation are complete and the English body text is cleanly organized, with only a small source-language credit."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text"
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B has the smoother body text and more comfortable continuation layout.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  12,
+                                                                     "source_boundary_label":  "same_article",
+                                                                     "status":  "SCORED",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  4,
+                                                                                              "B":  4
+                                                                                          },
+                                                                     "winner":  "tie",
+                                                                     "observable_evidence":  [
+                                                                                                 "Both candidates resume the same profile topic coherently, with the photograph and article text providing a clear continuation rather than a missing join."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  14,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  3,
+                                                                               "navigation_reading_order":  3,
+                                                                               "local_language_readability":  2,
+                                                                               "editorial_integration":  3,
+                                                                               "overall_readability":  2,
+                                                                               "observable_evidence":  [
+                                                                                                           "Source-language text interrupts the opening and the English title and body contain conspicuous word splits."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text",
+                                                                                               "awkward_word_splitting"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The English headline, portrait, and opening paragraphs form a clear and readable article start."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B is visibly cleaner and easier to read at the article opening.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  13,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  15,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The full-page photograph and continuation text are intact, though several English words break awkwardly in the columns."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "awkward_word_splitting"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The same photograph and continuation are intact, with cleaner English line breaks and balanced text placement."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B has a small but visible advantage in textual polish and reading comfort.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  14,
+                                                                     "source_boundary_label":  "same_article",
+                                                                     "status":  "SCORED",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  4,
+                                                                                              "B":  4
+                                                                                          },
+                                                                     "winner":  "tie",
+                                                                     "observable_evidence":  [
+                                                                                                 "Both pages continue the profile through the same photograph and text without a visible gap, duplicate, or broken reference."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  16,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  3,
+                                                                               "navigation_reading_order":  3,
+                                                                               "local_language_readability":  2,
+                                                                               "editorial_integration":  3,
+                                                                               "overall_readability":  2,
+                                                                               "observable_evidence":  [
+                                                                                                           "A source-language lead and uneven word spacing interrupt the article opening and weaken the reading sequence."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text",
+                                                                                               "awkward_word_splitting"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The English lead, section heading, and columns are cleanly separated and easy to follow."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B offers the coherent English opening and stronger editorial integration.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  15,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  17,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  5,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The portrait, heading, and two-column continuation are complete and clearly ordered, with only minor spacing irregularities."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "minor_spacing_errors"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  5,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The portrait, heading, and two-column continuation are likewise complete, readable, and well integrated."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "tie",
+                                            "preference_reason":  "Both candidates are fully usable and show no material visible difference in finished-page readability.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  16,
+                                                                     "source_boundary_label":  "same_article",
+                                                                     "status":  "SCORED",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  5,
+                                                                                              "B":  5
+                                                                                          },
+                                                                     "winner":  "tie",
+                                                                     "observable_evidence":  [
+                                                                                                 "Both candidates continue the article coherently from page 16, with no repeated, missing, or unjoinable text visible at the transition."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  18,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  2,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  3,
+                                                                               "observable_evidence":  [
+                                                                                                           "The energy-density infographic is sharp and navigable, but prominent uranium, energy-density, and coal labels remain in the source language."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  5,
+                                                                               "navigation_reading_order":  5,
+                                                                               "local_language_readability":  5,
+                                                                               "editorial_integration":  5,
+                                                                               "overall_readability":  5,
+                                                                               "observable_evidence":  [
+                                                                                                           "The energy-density infographic is sharp, fully labeled in English, and immediately understandable."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B is a complete English infographic, while Candidate A retains several prominent source-language labels.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  17,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  19,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  3,
+                                                                               "navigation_reading_order":  3,
+                                                                               "local_language_readability":  2,
+                                                                               "editorial_integration":  3,
+                                                                               "overall_readability":  2,
+                                                                               "observable_evidence":  [
+                                                                                                           "The chart is complete, but numerous axis, legend, and category labels remain in the source language."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  3,
+                                                                               "observable_evidence":  [
+                                                                                                           "The chart hierarchy and principal category labels are readable in English, though some small unit labels remain in the source language."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text"
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B makes substantially more of the infographic readable in English.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  18,
+                                                                     "source_boundary_label":  "same_article",
+                                                                     "status":  "SCORED",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  4,
+                                                                                              "B":  4
+                                                                                          },
+                                                                     "winner":  "tie",
+                                                                     "observable_evidence":  [
+                                                                                                 "Both candidates present the second infographic as an orderly continuation of the preceding visual explanation, with no missing or duplicated panel."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  20,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  3,
+                                                                               "navigation_reading_order":  3,
+                                                                               "local_language_readability":  2,
+                                                                               "editorial_integration":  3,
+                                                                               "overall_readability":  2,
+                                                                               "observable_evidence":  [
+                                                                                                           "Source-language text appears immediately after the drop cap, and broken fragments disrupt the opening paragraph."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text",
+                                                                                               "disrupted_text_flow"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The photograph, headline, and English lead are clearly integrated; a few phrases remain mechanically worded but readable."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "mechanical_language"
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B provides the readable article opening without Candidate A\u0027s visible language interruption.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  19,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  21,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The photograph and two-column continuation are complete, and the opening line joins the previous page coherently."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The photograph and text continuation are complete; the initial short fragments resolve the prior page\u0027s sentences and remain easy to follow in context."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "tie",
+                                            "preference_reason":  "Both candidates are comparably readable on this page, and their sentence fragments are normal cross-page continuations.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  20,
+                                                                     "source_boundary_label":  "same_article",
+                                                                     "status":  "SCORED",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  4,
+                                                                                              "B":  4
+                                                                                          },
+                                                                     "winner":  "tie",
+                                                                     "observable_evidence":  [
+                                                                                                 "In each candidate, the first lines grammatically complete the sentences begun on page 20; neither shows repetition, omission, or topic loss."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  22,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  3,
+                                                                               "navigation_reading_order":  3,
+                                                                               "local_language_readability":  2,
+                                                                               "editorial_integration":  3,
+                                                                               "overall_readability":  2,
+                                                                               "observable_evidence":  [
+                                                                                                           "A source-language insertion interrupts the first sentence, and the opening text flow is visibly fragmented."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text",
+                                                                                               "disrupted_text_flow"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The large photograph, English heading, and opening columns create a clear feature-page reading path."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B is the coherent English article opening.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  21,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  23,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The full-width photograph and continuation columns are intact, but several English word breaks reduce polish."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "awkward_word_splitting"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The same photograph and continuation text are complete, with cleaner line breaks and comfortable body type."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B is slightly more polished and comfortable to read.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  22,
+                                                                     "source_boundary_label":  "same_article",
+                                                                     "status":  "SCORED",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  4,
+                                                                                              "B":  4
+                                                                                          },
+                                                                     "winner":  "tie",
+                                                                     "observable_evidence":  [
+                                                                                                 "Both candidates continue the same article under the photograph with a clear text sequence and no visible gap or duplicate."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  24,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  3,
+                                                                               "navigation_reading_order":  3,
+                                                                               "local_language_readability":  2,
+                                                                               "editorial_integration":  3,
+                                                                               "overall_readability":  2,
+                                                                               "observable_evidence":  [
+                                                                                                           "A source-language phrase interrupts the opening and multiple split words make the narrow columns difficult to read smoothly."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text",
+                                                                                               "awkward_word_splitting"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The English opening, portrait, and columns are clear; an enlarged final sentence creates a small visual imbalance at the bottom."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "typographic_imbalance"
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B remains clearly more readable despite a minor oversized line near the foot.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  23,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  25,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  3,
+                                                                               "observable_evidence":  [
+                                                                                                           "The photograph and continuation are complete, but broken words and a fragmented opening reduce reading comfort."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "awkward_word_splitting",
+                                                                                               "fragmented_text"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The photograph and English continuation are complete, evenly spaced, and easy to follow."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B has cleaner text flow and stronger overall polish.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  24,
+                                                                     "source_boundary_label":  "same_article",
+                                                                     "status":  "SCORED",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  4,
+                                                                                              "B":  5
+                                                                                          },
+                                                                     "winner":  "B",
+                                                                     "observable_evidence":  [
+                                                                                                 "Both pages continue the profile, but Candidate B\u0027s opening and columns join the prior page more smoothly than Candidate A\u0027s fragmented start."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  26,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  3,
+                                                                               "navigation_reading_order":  3,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  3,
+                                                                               "overall_readability":  3,
+                                                                               "observable_evidence":  [
+                                                                                                           "The vertical profession heading is visibly broken into isolated letters and a source-language aspiration label remains."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "broken_vertical_heading",
+                                                                                               "residual_source_language_text"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The profession heading, portrait, and English section labels form a clear and balanced profile page."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B has the intact heading and cleaner editorial hierarchy.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  25,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  27,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  3,
+                                                                               "observable_evidence":  [
+                                                                                                           "The portrait and columns are complete, but a prominent aspiration label remains in the source language."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The portrait, profile text, and aspiration label are consistently presented in English."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B delivers the more complete target-language page.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  26,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  28,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  3,
+                                                                               "observable_evidence":  [
+                                                                                                           "The summit photograph and headline are complete, but a vertical source-language credit and awkward date wording reduce polish."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text",
+                                                                                               "mechanical_date_rendering"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The summit photograph, English title, and article columns are cleanly organized; only mechanical date wording remains."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "mechanical_date_rendering"
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B has the cleaner presentation and fewer visible target-language intrusions.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  27,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  29,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  3,
+                                                                               "navigation_reading_order":  3,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  3,
+                                                                               "overall_readability":  3,
+                                                                               "observable_evidence":  [
+                                                                                                           "The document-cover image is intact, but a severe collision joins several words into a dense unreadable string."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "text_collision"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The article and document cover are complete; a smaller local collision remains, but the page is generally readable and ordered."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "minor_text_collision"
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B substantially reduces the conspicuous text collision and is more comfortable to read.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  28,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  30,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  3,
+                                                                               "observable_evidence":  [
+                                                                                                           "Both photographs and the continuation are complete, but visible word splitting and source-language photo credits reduce polish."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "awkward_word_splitting",
+                                                                                               "residual_source_language_text"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "Both photographs and the article continuation are complete and well ordered, with only a small source-language credit remaining."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text"
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B has cleaner body text while preserving the full visual sequence.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  29,
+                                                                     "source_boundary_label":  "same_article",
+                                                                     "status":  "SCORED",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  5,
+                                                                                              "B":  5
+                                                                                          },
+                                                                     "winner":  "tie",
+                                                                     "observable_evidence":  [
+                                                                                                 "Both candidates carry the same summit article and image sequence forward from page 29 without a visible discontinuity."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  31,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  3,
+                                                                               "observable_evidence":  [
+                                                                                                           "The two-column continuation is complete and readable, but the issue footer remains in the source language."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The continuation text and footer are presented in English with a clear two-column reading path."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B has the more complete target-language finish.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  30,
+                                                                     "source_boundary_label":  "same_article",
+                                                                     "status":  "SCORED",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  5,
+                                                                                              "B":  5
+                                                                                          },
+                                                                     "winner":  "tie",
+                                                                     "observable_evidence":  [
+                                                                                                 "Both candidates continue the summit discussion in the expected order with no missing or repeated material."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  32,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The archival photographs, headline, and body columns are balanced and easy to scan, despite mechanical date wording."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "mechanical_date_rendering"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  3,
+                                                                               "navigation_reading_order":  3,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  2,
+                                                                               "overall_readability":  3,
+                                                                               "observable_evidence":  [
+                                                                                                           "The archival photographs are intact, but an oversized text fragment at lower left overwhelms the column balance and interrupts the editorial rhythm."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "oversized_text_fragment",
+                                                                                               "uneven_column_balance"
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "A",
+                                            "preference_reason":  "Candidate A has the stronger magazine-page integration; Candidate B\u0027s large fragment visibly disrupts the layout.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  31,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  33,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  5,
+                                                                               "navigation_reading_order":  5,
+                                                                               "local_language_readability":  5,
+                                                                               "editorial_integration":  5,
+                                                                               "overall_readability":  5,
+                                                                               "observable_evidence":  [
+                                                                                                           "The conference poster is crisp, centered, fully legible, and visually complete."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  5,
+                                                                               "navigation_reading_order":  5,
+                                                                               "local_language_readability":  5,
+                                                                               "editorial_integration":  5,
+                                                                               "overall_readability":  5,
+                                                                               "observable_evidence":  [
+                                                                                                           "The conference poster is crisp, centered, fully legible, and visually complete."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "tie",
+                                            "preference_reason":  "The candidates are materially indistinguishable in reading usability on this poster page.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  32,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  34,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  4,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The building photograph, mission statements, logos, and imprint are all present and clearly grouped, with a few awkward word breaks."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "awkward_word_splitting"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  4,
+                                                                               "navigation_reading_order":  4,
+                                                                               "local_language_readability":  4,
+                                                                               "editorial_integration":  3,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The photograph, logos, and mission statements are clear, but the imprint block at lower left is visibly crowded and runs together."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "crowded_imprint"
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "tie",
+                                            "preference_reason":  "Candidate A has the cleaner imprint while Candidate B has slightly cleaner mission text; neither has a decisive overall usability advantage.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  33,
+                                                                     "source_boundary_label":  "new_article_or_section",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027new_article_or_section\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        },
+                                        {
+                                            "page":  36,
+                                            "source_page_label":  "reading_content",
+                                            "input_validity":  "VALID",
+                                            "not_scorable_reason":  null,
+                                            "candidate_scores":  {
+                                                                     "A":  {
+                                                                               "legibility_comfort":  5,
+                                                                               "navigation_reading_order":  5,
+                                                                               "local_language_readability":  3,
+                                                                               "editorial_integration":  5,
+                                                                               "overall_readability":  4,
+                                                                               "observable_evidence":  [
+                                                                                                           "The collaboration graphic is complete and well balanced, but three prominent category labels remain in the source language."
+                                                                                                       ],
+                                                                               "defects":  [
+                                                                                               "residual_source_language_text"
+                                                                                           ]
+                                                                           },
+                                                                     "B":  {
+                                                                               "legibility_comfort":  5,
+                                                                               "navigation_reading_order":  5,
+                                                                               "local_language_readability":  5,
+                                                                               "editorial_integration":  5,
+                                                                               "overall_readability":  5,
+                                                                               "observable_evidence":  [
+                                                                                                           "The collaboration graphic is complete, balanced, and consistently labeled in English across all categories."
+                                                                                                       ],
+                                                                               "defects":  [
+
+                                                                                           ]
+                                                                           }
+                                                                 },
+                                            "overall_preference":  "B",
+                                            "preference_reason":  "Candidate B is the fully target-language version of an otherwise equally complete graphic.",
+                                            "inbound_boundary":  {
+                                                                     "from_page":  35,
+                                                                     "source_boundary_label":  "non_reading_or_blank",
+                                                                     "status":  "N_A",
+                                                                     "candidate_scores":  {
+                                                                                              "A":  null,
+                                                                                              "B":  null
+                                                                                          },
+                                                                     "winner":  null,
+                                                                     "observable_evidence":  [
+                                                                                                 "The task labels this inbound boundary \u0027non_reading_or_blank\u0027, so continuity is not scored."
+                                                                                             ]
+                                                                 }
+                                        }
+                                    ]
+                      }
+                  ],
+    "provenance":  {
+                       "review_backend":  "codex_subagent",
+                       "model":  "gpt-5.6-sol",
+                       "reasoning_effort":  "high",
+                       "prompt_path":  "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_adjudicator_v1.md",
+                       "prompt_sha256":  "13be1fd9badfe25f3b056ee7d7166e733b5f19d854e6e7500949504b88c6c8ee",
+                       "task_sha256":  "163cbd61862b37f555e4896f54b9aad0768761125a64984791c0251c09632519",
+                       "candidate_image_hashes":  {
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_001.png":  "db50ec2b0abf493a7d817b1519c0536f8a8d9fb5f50172dc1c4cf2001c5aa835",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_002.png":  "5f77bb3af2149fcb01ced26c33256adc73b559ceca0197a79f4917ac68b957a5",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_003.png":  "bf97c7269790f2d20a5d89d8d5cbe775bf8c517d8b20d83590f419d399ba116b",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_004.png":  "c3da9359e0ec91e6479f965a7065ec58391a4c613271b3352fdac1a6a820e8e0",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_005.png":  "e1982ffebedef9712b0a530451829723456bae29e7ce4acd18ecfa4e6bf85757",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_006.png":  "92bee9e256f91d3958444ff3f1522892f0565a31dfcc8441dc3c47aaadd55f86",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_007.png":  "5b20477c735df8fc3a84cb2134ebf67b1eb7f372880457e65b94bd4dcd5536a7",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_008.png":  "6651e7bfad7c1a2843eb88a3d1acfad4b3ace91bb6d9d0049743c4c31090b90f",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_009.png":  "b0050f85bf6355290d5151b36a97cfd6ac7457181a8daade620c0ec2ee1aca9c",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_010.png":  "21a63fee0488d01a55031b2e43030b1ecadc4a17101fd40ea860e6ed0bd7e547",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_011.png":  "37c771b203aff3631e1d0fec8c1b971b20ff4f748e19755e19a534f59a1e152d",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_012.png":  "3b6aba3ed53d85de917e306e90d53bcc4e650287dc39d511bd2826b32d59f3ef",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_013.png":  "4f57a0f532c7274eb80e0d005c667617c064070f123743cf8784adc46488d836",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_014.png":  "7aeef8731d03b91139907e1b29d6f650dc1834ea772908e2cda12a11d71d7136",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_015.png":  "12b0bd597940bb00fc0b10d391e84fbbb02e8c0326b8fd7288cb2085a9416ee2",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_016.png":  "24423846d3f149bb527e2abecc1ae9e910c26e17a83d95ce9489a926805f5bc0",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_017.png":  "640d87830ac00b6bb44884a929f6b72f71e4d65d1ddc49bed16dd0b154387478",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_018.png":  "6ff8eed3ffbb9ccf41b9bbd94aa00df050f2b9351ab645bb71cf33548af6b9d9",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_019.png":  "604d94c742482e83f7f5cc04e6f308a6583b7802cbe9c61319b049b6d09c7922",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_020.png":  "ba6ddd8e3ee3d0f5083d9d87c49c3d9a18b1059372d718f38a9177796fdeadba",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_021.png":  "3a27137f923efe9e7dcdfe86d5024b3e4919960f594774dfba366a71d0627a1a",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_022.png":  "0b87572816d1ad3eb013cf6d862008e0785bc1eaa49b5c485ebf477c5cd9e0ba",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_023.png":  "e8b915866489708fdd155b247558f42ad8a9dc1a732eca85cb811f3407d378e6",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_024.png":  "64c6c332c7951c9e613b1c739d97abb1627657c930be2cfb850224d2cd79ce3e",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_025.png":  "98786b23d781ccda48cd0b307ac63349514e8cbe5ce1c124f074d7004291be9a",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_026.png":  "9c384e47f028a45cd109b102a6c6c2856797cb6184aa9515ce721cb325865eaf",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_027.png":  "27b5fc6c18db9191e49bfa6af9f79f3dce63de9eac598aca9c1103a1af47c7ca",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_028.png":  "97b433ad6b6aa5526cba94f43375190d3630f47447486ea7586d510ea6c07f9b",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_029.png":  "ffd4a309fc5b84b6e36a47b40b9060d92047a0c5ba513f09ec71d5aec4ccf340",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_030.png":  "188c0fbb2b5202c3a28156dfed8f2c08d29c3cc4ff7987c840364890623a293a",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_031.png":  "848ae0d388920792f9979cf179e419488ffd5fa8f0cab5f5d3e870decf984c31",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_032.png":  "bf30ff52dbbcd1d08575bb85c1721b52d5d7be2bb71ae524cc5b7f41400cdfd5",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_033.png":  "4c108fc0e4cffe14ddc5eee6bc190932c46f9465b89df2ab857fa8dc49cfbb72",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_034.png":  "16b8a9f3ccdf9aa196b002d79eb520f90fa6419b9c1eed1b1f8b09fae49ae28d",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_035.png":  "d8788420c2e99e6b1a65e2e497af90e96797d30730014f2edcc4c67cd0d2591e",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_04f7d503\\page_036.png":  "76243e050c692d2f7f94b47b31bbb63dbac2e675265442b240d5040628d1dca6",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_001.png":  "bb4b775877c46842d37286e4a5ead126402c8618736381d5f122ef21f68e4562",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_002.png":  "78f4b4b3e51d57d33672265a4b1283161822f2e829aa1a7f88b65c46480c67ec",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_003.png":  "e4f124795008ad7415bc84cf2cd92a11861473c9b628e98094a2327074ddde46",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_004.png":  "d8a62a34c19b39c4fbf10f3fa38c2078a812e4b8182537f13ea17a0a02454fd0",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_005.png":  "3db8df1e683e0b31579526fa73357e0abcef5a81a2b5ed46f7fe31bc83662e07",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_006.png":  "5bef11474167659a38769d7b6f93726cfb60bb0f342aa9522a25687a18579ea4",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_007.png":  "311822cfe3bc4f2b0e6db5e99651dc270ceb899d4c1ea1f9dfdfa59cf038dcfb",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_008.png":  "fddd9ceb879400c85ff9af30aeb2f4e0f56aec9fb1104bf4f2a10d6f11eac925",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_009.png":  "488a7b5e847f2d9423eab456de57f2a44725598d7092101fc3a118dfc777c8ca",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_010.png":  "f0ace57405c1f09b5b2b03148d5adbcf114a0aacaf503f236ecf7af81120b5bc",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_011.png":  "6f2d16b25ac6e23b009ec45bf2721ad1b6f60cf5cd7eac6290aabd3b23b825fb",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_012.png":  "8e12d46f6f5e90faa2a140c48e8c185b502b5334c01cd0a009f70e5adfdbd4e0",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_013.png":  "eb07a29dcec1a9ec91995e0059da1a28055095678adcc7bd89c0f70b72ec5a50",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_014.png":  "4951b2be518557f989db0837362dfc5e30de37cedb687c5fb3d769aae884d707",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_015.png":  "0fc705e2670fb79211a71465d5d5da1e82014ebe117083c94ef6948d489769b2",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_016.png":  "f6ed08e4ebcb81e221845d6b7f03b14617d30ac26d2a06ed363ec5a706076275",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_017.png":  "131853cdb21bf66f926574920a4c7d4888c730930e2b69e8cc83fd30fb1771c4",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_018.png":  "103587bc10837c26228e3213c81bb1dace88256297bb3e96aec12dac0f74e45f",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_019.png":  "103d7d8ef9318936608027ac96b1dc3cb9d4ae83df00e26c1066a810f7c62a67",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_020.png":  "1a49ccc66cd5d12f4b9d63b1624294eee38c8c0e07819bd8d9929450ecfd9159",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_021.png":  "2adcfa945f8801730dbdb968f22cf404f573c6c0a2230c19352f76076c4b7bb2",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_022.png":  "dc1e7d8d10e4477677ca9aa57f5d80938ba3b1850bff56614f6c9ed00ec4fb5b",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_023.png":  "21f751ab100c8416eae7b3b2384ca3c95fee10e57a629f1eb13c1df8f4e38dd9",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_024.png":  "3046cfeed376fb1236d5195dd7b4c98173880c039fd44e0482561d8be7ea6a6d",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_025.png":  "e8d4e78dcfc3e6ce70edb8331065e1602c9c95fefe62769ab71bf6483339e373",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_026.png":  "a5fd9e7c62cdc0eac74fb38c209c4a0875f7f9d4c2fcc5c1317931843339170a",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_027.png":  "28c05ae1f747cb33c58a0a2e4f593f5370d5c739f8e5ffa4b8bec39d50459e65",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_028.png":  "356686859654b10952000d6230c9a08dec3447a367323dcc5941d81cd9076c90",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_029.png":  "1a3bb99dbf00ead2f7f04bb1fa2f3dd8b113a8c0c5fb66038f3b3fa14515ec89",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_030.png":  "4690566b05f94af95e631a15537a4719de4a998f95be70404d8c4b2d75c39639",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_031.png":  "6b8f2a9bfc76bb8594368a3457d5444c6482592f724f9ee862fe09ad98858f6a",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_032.png":  "82ef2f53912512c4060508edda0af90c8527ad76a6a2688df5c48842731f3709",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_033.png":  "9886028f61e3092a1c9af497b46a5dbbb6eeda14ade7e5e9fd173854e0f8ac66",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_034.png":  "8edd70a792a4947c81a16cd86c59c91864429971e500ddbc3e2f40cc66dfb50f",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_035.png":  "d8788420c2e99e6b1a65e2e497af90e96797d30730014f2edcc4c67cd0d2591e",
+                                                      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_15348c556abe\\candidate_498dab43\\page_036.png":  "84acb52f319537a198639727b42bbd76c4ba4540308130ebf53fb52d5f18b325"
+                                                  },
+                       "reviewer_role":  "adjudicator_b07",
+                       "review_task_name":  "adjudicator_b07",
+                       "source_boundary_label":  "per_item",
+                       "review_status":  "COMPLETE",
+                       "adjudication_status":  "ADJUDICATED"
+                   }
+}

@@ -1,0 +1,1282 @@
+{
+  "schema_version": 1,
+  "task_id": "B06-R1",
+  "reviewer_role": "reader_b06_r1",
+  "review_task_name": "reader_b06_r1",
+  "review_status": "COMPLETE",
+  "documents": [
+    {
+      "document_token": "doc_80efbf9bca43",
+      "target_language": "Chinese",
+      "context_reset_confirmed": true,
+      "pages": [
+        {
+          "page": 1,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 3,
+              "navigation_reading_order": 3,
+              "local_language_readability": 4,
+              "editorial_integration": 3,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "白色刊名与中文期号清楚，但下半部超大英文词与“在／和”互相叠压，封面标题阅读受阻。",
+                "中文副题“艺术的治愈力量”完整可辨，主图与刊名仍形成明确封面入口。"
+              ],
+              "defects": [
+                "cover_title_overlap",
+                "mixed_language_title"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 2,
+              "navigation_reading_order": 2,
+              "local_language_readability": 3,
+              "editorial_integration": 2,
+              "overall_readability": 2,
+              "observable_evidence": [
+                "页顶出现一行深色文件名/路径样文字，封面下半部又有英文词、中文碎片和红色描边多重碰撞。",
+                "中文副题尚可读，但主标题层级被重叠字形破坏，视线难以确定标题顺序。"
+              ],
+              "defects": [
+                "stray_visible_source_text",
+                "cover_title_overlap",
+                "text_collision"
+              ]
+            }
+          },
+          "overall_preference": "A",
+          "preference_reason": "A虽有标题叠压，但没有B页顶的路径样杂字和额外中文碰撞，封面入口更清楚。",
+          "inbound_boundary": {
+            "from_page": null,
+            "source_boundary_label": "document_start",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "文档首页没有入站跨页边界。"
+            ]
+          }
+        },
+        {
+          "page": 2,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "目录、前言和右侧机构信息分区清楚，字号与留白足以连续阅读。",
+                "作者和工作人员姓名采用中文音译，正文段落连贯，仅右栏较密。"
+              ],
+              "defects": [
+                "dense_sidebar"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "三栏结构和目录数字清楚，正文段落也没有遮挡或裁切。",
+                "目录与工作人员栏混入PALOMA LOSADA、MICHAEL GALLANT、Don Ball等英文姓名，中文阅读节奏略受打断。"
+              ],
+              "defects": [
+                "mixed_language_names"
+              ]
+            }
+          },
+          "overall_preference": "A",
+          "preference_reason": "两版版式同样清楚；A将姓名统一置于中文语境，连续阅读稍自然。",
+          "inbound_boundary": {
+            "from_page": 1,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "任务将此处标记为新文章或新章节，因此不评分跨页连续性。"
+            ]
+          }
+        },
+        {
+          "page": 3,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 2,
+              "local_language_readability": 3,
+              "editorial_integration": 2,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "照片、导语与双栏正文均可辨，正文行距舒适。",
+                "主标题处“O／选择为／H／HEALING”多层交叠，副题还出现“项目项目概览”的重复，标题入口混乱。"
+              ],
+              "defects": [
+                "headline_overlap",
+                "duplicated_word"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 2,
+              "local_language_readability": 3,
+              "editorial_integration": 2,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "照片与底部双栏正文清楚，正文没有裁切。",
+                "巨大中文“治疗的选择”压在英文HEALING字样上，标题字母被拆散，虽然副题较完整但主标题难扫读。"
+              ],
+              "defects": [
+                "headline_overlap",
+                "mixed_language_headline"
+              ]
+            }
+          },
+          "overall_preference": "tie",
+          "preference_reason": "A有副题重复，B有更明显的中英文标题碰撞；正文可读性相近。",
+          "inbound_boundary": {
+            "from_page": 2,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "任务将此处标记为新文章或新章节，因此不评分跨页连续性。"
+            ]
+          }
+        },
+        {
+          "page": 4,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "双栏正文边界明确，侧注与下方照片关系清楚，文字未被图像遮挡。",
+                "正文以中文音译处理人物和项目名称，句子完整流畅。"
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "双栏正文和下方照片的分区清楚，行距稳定。",
+                "正文可读，但保留PTSD、TBI等缩写且若干句式较直译，语言统一性略逊。"
+              ],
+              "defects": [
+                "mixed_language_abbreviations"
+              ]
+            }
+          },
+          "overall_preference": "A",
+          "preference_reason": "版式几乎一致，A的中文表述与姓名处理更统一。",
+          "inbound_boundary": {
+            "from_page": 3,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 5,
+              "B": 5
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "两版都从第3页同一篇文章自然进入后续正文，没有重复或缺失。"
+            ]
+          }
+        },
+        {
+          "page": 5,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "左栏正文、右栏正文、两幅活动照片和侧注形成清楚的阅读层级。",
+                "段落完整，中文专名和叙述基本自然，未见明显外语突入。"
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "正文与图片、图注关系清晰，页面虽信息密集但不拥挤。",
+                "Combat Arts、VetArt、So Say We All、Danleys等英文串夹在中文正文中，连续阅读略显跳脱。"
+              ],
+              "defects": [
+                "mixed_language_names"
+              ]
+            }
+          },
+          "overall_preference": "A",
+          "preference_reason": "A与B布局同样成熟，但A减少了正文中的长串英文组织名，阅读更顺。",
+          "inbound_boundary": {
+            "from_page": 4,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 5,
+              "B": 5
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "两版第5页都延续第4页的项目叙述，开头可与前页语义自然衔接。"
+            ]
+          }
+        },
+        {
+          "page": 6,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "上半页大图与下方双栏正文、左侧图注关系清楚，正文尺寸舒适。",
+                "人物与项目名称主要中文化，段落和引语衔接自然。"
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "版式结构清楚，无裁切或遮挡。",
+                "左侧图注以“SGT Benjamin Tourtelot”开头，正文又混入Tourtelot与Reuer，中文段落内代码切换频繁。"
+              ],
+              "defects": [
+                "mixed_language_names"
+              ]
+            }
+          },
+          "overall_preference": "A",
+          "preference_reason": "A在同样清楚的版式上保持中文叙述一致，B的英文姓名频繁打断阅读。",
+          "inbound_boundary": {
+            "from_page": 5,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 5,
+              "B": 5
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "第5页末的快闪咖啡馆地点句在两版第6页都由退役军士故事自然接续。"
+            ]
+          }
+        },
+        {
+          "page": 7,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 5,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "深色背景、金色标题与面具照片构成醒目的章节页，标题和作者位置明确。",
+                "左上图注可读，但出现“计划计划”的重复措辞。"
+              ],
+              "defects": [
+                "duplicated_word"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 5,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "面具主图、章节标题和作者署名层级鲜明，留白与色彩协调。",
+                "中文标题“推进恢复／灾害救援中的艺术与文化”完整，左上说明未见明显重复。"
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "两版视觉完成度都高，B避免了A左上说明中的词语重复。",
+          "inbound_boundary": {
+            "from_page": 6,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "任务将此处标记为新文章或新章节，因此不评分跨页连续性。"
+            ]
+          }
+        },
+        {
+          "page": 8,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "大首字母、两栏正文、底部照片和图注关系清楚，密度虽高仍能顺序阅读。",
+                "首段出现“专家ndi Mathis”，姓名缺失开头字母，形成显眼的中英文残片。"
+              ],
+              "defects": [
+                "broken_name_fragment"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "正文两栏与底部图片层次清楚，字体大小稳定。",
+                "人物名译为“安迪·马西斯”较完整，但正文出现“eerily 空荡荡”的英文插入。"
+              ],
+              "defects": [
+                "visible_source_language_fragment"
+              ]
+            }
+          },
+          "overall_preference": "tie",
+          "preference_reason": "A有“ndi Mathis”残片，B有“eerily”突入；两者版式与整体阅读负担相近。",
+          "inbound_boundary": {
+            "from_page": 7,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 5,
+              "B": 5
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "第7页章节封面之后，两版第8页都明确进入同一灾害救援文章正文。"
+            ]
+          }
+        },
+        {
+          "page": 9,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "左右正文区、右上课堂照片和窄图注区排列清楚，段落无重叠。",
+                "机构与人物称谓主要采用中文，长篇正文仍连贯。"
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "页面结构完整，照片与说明关系明确。",
+                "正文混入FEMA、NCR RSF、Lusher等英文或分裂缩写，语言风格不统一。"
+              ],
+              "defects": [
+                "mixed_language_terms"
+              ]
+            }
+          },
+          "overall_preference": "A",
+          "preference_reason": "A在同样清楚的页面结构中提供更统一的中文连续阅读。",
+          "inbound_boundary": {
+            "from_page": 8,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 5,
+              "B": 5
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "两版第9页都继续第8页的波多黎各恢复叙述，主题、机构与人物保持一致。"
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "上方草图、下方双栏正文和左侧图注分区明确，阅读路线稳定。",
+                "正文中的人物和机构名称基本中文化，句子完整。"
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "图文分区、栏线和段落间距清楚，没有遮挡。",
+                "Mathis、Moriviví、Cataño、Chachi González等拉丁字母名称密集嵌入中文正文。"
+              ],
+              "defects": [
+                "mixed_language_names"
+              ]
+            }
+          },
+          "overall_preference": "A",
+          "preference_reason": "A与B版式相当，A的中文化专名让长段落更连贯。",
+          "inbound_boundary": {
+            "from_page": 9,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 5,
+              "B": 5
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "两版第10页都承接第9页面具制作项目，没有可见重复或主题跳失。"
+            ]
+          }
+        },
+        {
+          "page": 11,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 3,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "两幅大图与三个窄文字区保持清楚边界，文字均可辨。",
+                "正文中文自然，但文字分散在右上、左下和图旁，阅读路线需短暂停顿确认。"
+              ],
+              "defects": [
+                "fragmented_reading_path"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 3,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "图片与图注对应清楚，所有正文均未被裁切。",
+                "文字同样分散，且图注保留Colectivo Moriviví等英文/西文名称，使窄栏更难扫读。"
+              ],
+              "defects": [
+                "fragmented_reading_path",
+                "mixed_language_names"
+              ]
+            }
+          },
+          "overall_preference": "A",
+          "preference_reason": "两版阅读路线同样分散，A的中文专名减少了窄栏中的额外识别负担。",
+          "inbound_boundary": {
+            "from_page": 10,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 5,
+              "B": 5
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "两版第11页的开头内容均可接续第10页末关于壁画人物与生成图像的叙述。"
+            ]
+          }
+        },
+        {
+          "page": 12,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "手写英文视觉、中文大标题、作者与下方图片/正文构成明确的新文章开篇。",
+                "“一个公共卫生与艺术倡议”可懂但搭配略生硬，正文其余部分清楚。"
+              ],
+              "defects": [
+                "slightly_awkward_headline"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "标题、作者、图片和正文层级清楚，页面入口自然。",
+                "“一项公共卫生与艺术倡议”用词更顺，正文开头完整连贯。"
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "B的中文标题量词更自然，两版其余视觉可读性接近。",
+          "inbound_boundary": {
+            "from_page": 11,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "任务将此处标记为新文章或新章节，因此不评分跨页连续性。"
+            ]
+          }
+        },
+        {
+          "page": 13,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "左侧长文、右侧人物照片及底部续文边界明确，文字没有压图。",
+                "人物与机构名称主要中文化，关于自杀预防的段落连贯。"
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "栏线、照片、图注和正文关系清楚，字号舒适。",
+                "底部混入“Suzi Anderson”“Jane”等英文括注，中文行文节奏略被打断。"
+              ],
+              "defects": [
+                "mixed_language_names"
+              ]
+            }
+          },
+          "overall_preference": "A",
+          "preference_reason": "A保持中文专名一致，B虽同样清楚但英文括注略扰动连续阅读。",
+          "inbound_boundary": {
+            "from_page": 12,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 5,
+              "B": 5
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "两版第13页都承接第12页对克拉克马斯县自杀预防项目的介绍，主题连续。"
+            ]
+          }
+        },
+        {
+          "page": 14,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 3,
+              "local_language_readability": 4,
+              "editorial_integration": 3,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "上方双栏正文和中央人物照片清晰，但右侧狭窄续文形成很长的短行。",
+                "中文叙述基本顺畅；页面上方未完引语与右侧狭栏的先后关系不够直观。"
+              ],
+              "defects": [
+                "narrow_text_column",
+                "ambiguous_reading_order"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 3,
+              "local_language_readability": 4,
+              "editorial_integration": 3,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "照片与正文均清楚可见，但右侧窄栏字行过短，阅读疲劳增加。",
+                "上方引语与右侧续文的路线不明确，需依语义尝试判断先后。"
+              ],
+              "defects": [
+                "narrow_text_column",
+                "ambiguous_reading_order"
+              ]
+            }
+          },
+          "overall_preference": "tie",
+          "preference_reason": "两版都受右侧超窄续文和模糊阅读路线影响，差异不足以分出优劣。",
+          "inbound_boundary": {
+            "from_page": 13,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 5,
+              "B": 5
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "A以“该小组与简的第一次接触”接续前页残句，B以“我们与艺术家和参与者……”接续前页“在项目开始时”，两版均可连接。"
+            ]
+          }
+        },
+        {
+          "page": 15,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "左侧正文、右侧展览照片和图注层级清楚，大量留白没有妨碍阅读。",
+                "中文段落和引语完整，未见明显外语残片。"
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "图文平衡清楚，正文尺寸和段落间距舒适。",
+                "中文叙述基本自然，正文没有重叠或裁切。"
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "tie",
+          "preference_reason": "两版在本页的图文结构、中文流畅度和可读性几乎相同。",
+          "inbound_boundary": {
+            "from_page": 14,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 3,
+              "B": 3
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "两版第14页上方未完引语实际在第15页开头续完，但第14页右侧另有狭长文字，视觉顺序会隐藏续接位置。"
+            ]
+          }
+        },
+        {
+          "page": 16,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 5,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 5,
+              "overall_readability": 5,
+              "observable_evidence": [
+                "上半页乐团照片、超大中文标题和下方导语形成强而清楚的开篇层级。",
+                "标题“音乐即良药”完整醒目，中文导语连贯，仅专名较多。"
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 5,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "照片与导语清楚，主标题尺寸醒目。",
+                "标题以超大“MUSIC”接中文“即良药”，视觉和语言风格被明显切开。"
+              ],
+              "defects": [
+                "mixed_language_headline"
+              ]
+            }
+          },
+          "overall_preference": "A",
+          "preference_reason": "A以完整中文主标题建立更自然的文章入口，B的超大英文词造成不必要的语言切换。",
+          "inbound_boundary": {
+            "from_page": 15,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "任务将此处标记为新文章或新章节，因此不评分跨页连续性。"
+            ]
+          }
+        },
+        {
+          "page": 17,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "双栏正文、右下照片和两处说明文字层级可辨，主体文字未被遮挡。",
+                "组织与人物名称采用中文，长段落保持一致语体。"
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 3,
+              "navigation_reading_order": 3,
+              "local_language_readability": 3,
+              "editorial_integration": 3,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "主体仍可读，但左下文字块过窄且断行密集，右侧小图注字号也偏小。",
+                "Avera Health、Sanford Health、SDSO、VandeBraak、Kayser等英文连续嵌入正文，阅读频繁停顿。"
+              ],
+              "defects": [
+                "mixed_language_names",
+                "narrow_text_column",
+                "small_caption_text"
+              ]
+            }
+          },
+          "overall_preference": "A",
+          "preference_reason": "A的中文统一性和较顺的正文节奏明显优于B的密集英文专名与窄栏断行。",
+          "inbound_boundary": {
+            "from_page": 16,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 5,
+              "B": 5
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "两版第17页都自然继续第16页“音乐即良药”项目介绍，机构和主题一致。"
+            ]
+          }
+        },
+        {
+          "page": 18,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "左侧演奏者照片与正文、右侧长栏和页尾作者说明关系明确。",
+                "人物名与项目名中文化，段落与引语连贯。"
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "图文分区清楚，字号和行距足以阅读。",
+                "Avera Prince of Peace、Fickbohm、SDSO、Kayser、VandeBraak等英文名在多段中文中反复出现。"
+              ],
+              "defects": [
+                "mixed_language_names"
+              ]
+            }
+          },
+          "overall_preference": "A",
+          "preference_reason": "A的内容在同样成熟的版式中保持中文语体一致，B的英文姓名密度明显影响流畅度。",
+          "inbound_boundary": {
+            "from_page": 17,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 5,
+              "B": 5
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "两版第18页继续同一音乐与健康项目，人物、研究与患者故事保持连贯。"
+            ]
+          }
+        },
+        {
+          "page": 19,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 3,
+              "local_language_readability": 3,
+              "editorial_integration": 3,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "舞台大图和文章区域清楚，但浅灰装饰英文与徽标占据标题区，层级略显杂乱。",
+                "中文副题写成“通过戏剧‘以戏剧弥合城乡鸿沟’来缩小城市与乡村之间的差距”，表达重复拖沓。"
+              ],
+              "defects": [
+                "redundant_headline",
+                "busy_title_area"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "舞台照片、徽标、中文标题、作者与双栏导语形成清楚的文章开篇。",
+                "标题“以戏剧弥合城乡鸿沟”简洁自然，导语连贯。"
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "B的标题简洁且层级清楚，A的“通过戏剧／以戏剧”重复使开篇明显拗口。",
+          "inbound_boundary": {
+            "from_page": 18,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "任务将此处标记为新文章或新章节，因此不评分跨页连续性。"
+            ]
+          }
+        },
+        {
+          "page": 20,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "大幅彩车照片、左侧图注与下方双栏正文关系明确，页面密度适中。",
+                "正文使用中文化人物与机构称谓，段落连续。"
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "图文布局清楚，栏线和段落间距稳定。",
+                "Ridgely等英文姓氏直接嵌入中文句子，虽可理解但语体不够统一。"
+              ],
+              "defects": [
+                "mixed_language_names"
+              ]
+            }
+          },
+          "overall_preference": "A",
+          "preference_reason": "A与B图文完成度相当，A的中文专名更利于持续阅读。",
+          "inbound_boundary": {
+            "from_page": 19,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 5,
+              "B": 5
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "第19页文章开篇之后，两版第20页均自然进入“街头莎士比亚”项目正文。"
+            ]
+          }
+        },
+        {
+          "page": 21,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "上方双栏正文、右侧图注与下方舞台照片关系清楚，阅读入口自然。",
+                "人物和机构名称主要中文化，段落整体连贯。"
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 3,
+              "observable_evidence": [
+                "版式结构完整，图片与说明对应明确。",
+                "Ridgely、Beyond Housing、Riverview Gardens、Gentlemen of Vision等英文名称密集出现，窄图注尤其拥挤。"
+              ],
+              "defects": [
+                "mixed_language_names",
+                "dense_caption"
+              ]
+            }
+          },
+          "overall_preference": "A",
+          "preference_reason": "A保持中文行文统一，B的英文专名密度和拥挤图注增加了阅读阻力。",
+          "inbound_boundary": {
+            "from_page": 20,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 5,
+              "B": 5
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "两版第21页均接续第20页末的《皆大欢喜》项目和城乡主题。"
+            ]
+          }
+        },
+        {
+          "page": 22,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "上方两栏正文、左侧图注和下方夜景照片分区明确，文字清楚。",
+                "中文叙述自然，专名采用中文化处理。"
+              ],
+              "defects": []
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "页面布局稳定，文字与照片均未裁切。",
+                "正文和图注保留Ridgely、Maplewood、Michael Kilfoy等英文名称，中文语流略不统一。"
+              ],
+              "defects": [
+                "mixed_language_names"
+              ]
+            }
+          },
+          "overall_preference": "A",
+          "preference_reason": "本页版式相当，A的中文化专名使阅读稍顺。",
+          "inbound_boundary": {
+            "from_page": 21,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 5,
+              "B": 5
+            },
+            "winner": "tie",
+            "observable_evidence": [
+              "两版第22页都承接第21页关于两所学校及社区差异的说明。"
+            ]
+          }
+        },
+        {
+          "page": 23,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 3,
+              "local_language_readability": 2,
+              "editorial_integration": 3,
+              "overall_readability": 2,
+              "observable_evidence": [
+                "双栏文字与左下照片边界清楚，但右栏中部出现字母被异常拉开的一整行。",
+                "可见“Ridgelyexplainedthatthought he性能设置使物流变得复杂”这类英中粘连乱码；页首还重新出现《皆大欢喜》及“然而”，与前页已有句子重复。"
+              ],
+              "defects": [
+                "garbled_mixed_language_line",
+                "repeated_text",
+                "continuity_break"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "双栏正文、左下照片与收束符号层次清楚，字号舒适。",
+                "右栏以“瑞吉利解释说”自然展开，全文中文句法连贯，未见A版的英中粘连行。"
+              ],
+              "defects": []
+            }
+          },
+          "overall_preference": "B",
+          "preference_reason": "B提供清楚连贯的中文收尾；A的重复开头和“Ridgely…性能设置”乱码构成严重阅读障碍。",
+          "inbound_boundary": {
+            "from_page": 22,
+            "source_boundary_label": "same_article",
+            "status": "SCORED",
+            "candidate_scores": {
+              "A": 2,
+              "B": 5
+            },
+            "winner": "B",
+            "observable_evidence": [
+              "A第23页重新出现前页已完整出现的《皆大欢喜》与“然而”措辞，形成重复；B由第22页末“引导性的”直接续为“活动和写作提示”，无缝衔接。"
+            ]
+          }
+        },
+        {
+          "page": 24,
+          "source_page_label": "reading_content",
+          "input_validity": "VALID",
+          "not_scorable_reason": null,
+          "candidate_scores": {
+            "A": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 4,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "上半页照片与图注、下半页深色音频推荐区层级鲜明，白字对比良好。",
+                "正文整体中文化，仅Snow City Arts与True Story Theater保留英文专名；社交媒体行略拥挤。"
+              ],
+              "defects": [
+                "crowded_footer"
+              ]
+            },
+            "B": {
+              "legibility_comfort": 4,
+              "navigation_reading_order": 4,
+              "local_language_readability": 3,
+              "editorial_integration": 4,
+              "overall_readability": 4,
+              "observable_evidence": [
+                "照片、标题、简介和页脚层级清楚，主要内容对比度良好。",
+                "正文混入Snow City Arts、True Story Theater等英文名，底部社交账号文字与圆形图标发生轻微碰撞。"
+              ],
+              "defects": [
+                "mixed_language_names",
+                "crowded_footer"
+              ]
+            }
+          },
+          "overall_preference": "A",
+          "preference_reason": "两版版式完整，A的正文语言更统一且底部社交行碰撞稍轻。",
+          "inbound_boundary": {
+            "from_page": 23,
+            "source_boundary_label": "new_article_or_section",
+            "status": "N_A",
+            "candidate_scores": {
+              "A": null,
+              "B": null
+            },
+            "winner": null,
+            "observable_evidence": [
+              "任务将此处标记为新文章或新章节，因此不评分跨页连续性。"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "review_backend": "codex_subagent",
+    "model": "gpt-5.6-sol",
+    "reasoning_effort": "high",
+    "prompt_path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_reader_v1.md",
+    "prompt_sha256": "c5f3dea2ef3342bfac99be6853b6b3d1bed75e67ca1c0329bf7f9ccd4b165be0",
+    "task_sha256": "243a7cf591b2887a3f8b117ae2b877ae98262a6cb9847b688fe43dfe8e692095",
+    "candidate_image_hashes": {
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_001.png": "6b06e68c3efe310a92fe225e06dc4a3e56f219e6c9e59a7119dd023d75bfa7ab",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_002.png": "8a13dcfbe61694550b9d097364d655732cb7abdc92090c42fea403e04724750e",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_003.png": "686e6bc3f1c83096aff8f507b6cfadb2906dfaa61cd28eb1f1ab164cea3d1a4c",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_004.png": "278e1821144e84c1137e47206bcfda1d252abbb8b68555e25a4eb011bf98c395",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_005.png": "d0ea0b09c3de3e3415ed63d3f8d817113089c07c689fe004b36075fd88bcc7e4",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_006.png": "c880664bf8d885f056f81f67e26bb61906962aad74cf71f8fc3d814d8b4834b3",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_007.png": "a1a5ac6179f39db7310c2b2ccda81a0f1eb9068edbefa9c3cf4aa76857e19c25",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_008.png": "dda4f6026754f34ee7b1130dd6b474e2c0069ae04b73642503b37c876dee446d",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_009.png": "ee3d18d23ca570661112de7e8d34556fc4d902028e1281a4c02c2c0d9abefc3c",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_010.png": "63e349487d28ad1677f25ba13f144d3f275bcf575857cb206d8abfe897cbb7e6",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_011.png": "00325ff0fadf88d5f6b28dc1dd11e3ccc0b49a36d97920ad15379ec29499d297",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_012.png": "83f05eaf14dfdcb67cd20f7cc730fb62d219f8db096feec35cd8d2e3a1fc6491",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_013.png": "4422cc6fca7e5a7447052a3de7a2c1ee172963e8127e752fbd965c6783dc15c3",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_014.png": "0cde80e699cb76f743d434e6e9286747cc27fd6b2e6329f9a0924734d0cb92e6",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_015.png": "16096e35f7f0554aecd12bdba7911113f67a8e00f8c4b08ec3947b65e702e796",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_016.png": "03fdd3b06b697678ddec21e62cc895b2263c4db85f7d928b245d37486c53e1df",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_017.png": "40a95b5d76afd8cec48c40cefb239f72c1db8e73d9b32417787469b82cfe4e88",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_018.png": "2686fc008763be45f222e428fee874be356d73d0bccb5c392eca9458dda3bb48",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_019.png": "10b38c6d69addc991b1eb304652c46be2e151210da4813da642526472868ea58",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_020.png": "6105a5d3a2a334d6c354e540e7f2707c74b4a31fc332dcbe82a5d10cdabcda28",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_021.png": "c30452d945ae6de3fbf69e726d6aa3cce3b1e2cc44553caf281c90c8c590125c",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_022.png": "033b2d2e8bcd80d22b14a0710d30592aec292314b432d94d00903109b706d404",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_023.png": "9b4643ef8ee49eaaa9a7b5f9eeddae960e78d98274b100ace74184c954463f59",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_4ad6a339\\page_024.png": "db78c491a47a2302ebd2f5f320b87f17877dd01f2c1fc6c23b8ece0f9f32704a",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_001.png": "10652450f518c539293da3d966c04b923e4f32b64ac3e341143d7c9362eb1570",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_002.png": "e137fc7e40864261708c56bccc2fd12a3d1fbf25c1a8761a109c7174296b208e",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_003.png": "2186474caaf241659e3c625f5130895bac32f3d80e84a32e5d58cc2a4784e4bd",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_004.png": "1da27a460b8c33f818ecbc5e7250fe42810f4072b8c75607339a86fdd691f62a",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_005.png": "f7fd99c029078e830aa9c8c063d6259a1d0ca36776e06cf61600fc842b3e9f7a",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_006.png": "52731bb82b7292ac0e74c22786e4cb48f877bdd2a6de15e97416d6de05d4946e",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_007.png": "7cfcb0143f95e339bdda7aa0e248274d15241c9d9471112f44e9b4476f504b99",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_008.png": "b777219bb124ddb1b5543508b869455560d4fcfd410d85c591a2fb510e91ed45",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_009.png": "5ce0ed1d1c4ae33a6af6e2a94b6617365bf6b5840660a770136ecb3a814d446a",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_010.png": "31363a44fc8a6b28b3751439015981b6673a401ac542a5d52307bb2e5028f013",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_011.png": "2430eef0f55f488cb4d5664c15d0149f1dbe93b665c8e274a958066c1a4b2d16",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_012.png": "04cc80857e916790c63c7cf90a320d001cb54afb972075fc613989b29a721df2",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_013.png": "1b1726bd197aecd55dbed7d7d2b1a3ca240ce18a9c54eb6ee74cc83b77105f95",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_014.png": "257529881d1ca31ac1ea9b8f3a6d0ff8f0df43bc71c97bebe84b98b34dbc3da0",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_015.png": "8df9cf0c315cb9aa79afd2c9846c84cc6f6b84594daffd456d830e506dc5787c",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_016.png": "a4fb39cb2efbbd15931652a3286fe993ea57bafa4e84be79764a328cbb26cc94",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_017.png": "47fc75b4c2708adc0871b0637f325ef34dad6792a6c75babfa9593412d781553",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_018.png": "a3d9be3f1c501bdfd3774cc5d2627dfe56498a4c8c3885a4a5e88e551f1939d4",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_019.png": "bdac0609986e74d6c5b99db631aeeeb34feebbe5d544aece855c2de15f52c86b",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_020.png": "8fef3b6538789e3ab90d58dbbfffe523e8407eefae0de29373d559210347894c",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_021.png": "ef8b235638fcb117997ec8bea53b85f54ae61909b4dd99b75f0ed2fe6a3a0159",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_022.png": "80e9e0141549ad129682a2fa15387c8b2d60d9e76a56772e2af7a7be87b881da",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_023.png": "a8742fe8ee37bda160b340fb1b9f819d529bc5e7c3448162db6d38c2d91bb234",
+      "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading_v2\\anonymous\\doc_80efbf9bca43\\candidate_e062d1cf\\page_024.png": "4c3207b9092cf57bd000073d8e71675eb4b18916ded6cb994cea02d74a8015c4"
+    },
+    "reviewer_role": "reader_b06_r1",
+    "review_task_name": "reader_b06_r1",
+    "source_boundary_label": "per_item",
+    "review_status": "COMPLETE",
+    "adjudication_status": "NOT_APPLICABLE"
+  }
+}

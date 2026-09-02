@@ -1,0 +1,276 @@
+{
+  "documents": [
+    {
+      "boundaries": [
+        {
+          "evidence": [
+            "The cover ends on page 1; page 2 switches to the publication masthead, credits, and institutional mission text."
+          ],
+          "from_page": 1,
+          "label": "new_article_or_section",
+          "to_page": 2
+        },
+        {
+          "evidence": [
+            "Page 2's masthead and agency overview give way to a separately titled '前言' article with a byline on page 3."
+          ],
+          "from_page": 2,
+          "label": "new_article_or_section",
+          "to_page": 3
+        },
+        {
+          "evidence": [
+            "The foreword concludes on page 3, while page 4 starts the '目录' section with article listings."
+          ],
+          "from_page": 3,
+          "label": "new_article_or_section",
+          "to_page": 4
+        },
+        {
+          "evidence": [
+            "Both pages carry the '目录' header, and page 5 continues the issue's article and page-number listings begun on page 4."
+          ],
+          "from_page": 4,
+          "label": "same_article",
+          "to_page": 5
+        },
+        {
+          "evidence": [
+            "The contents listings end on page 5; page 6 opens a titled nuclear-security infographic feature."
+          ],
+          "from_page": 5,
+          "label": "new_article_or_section",
+          "to_page": 6
+        },
+        {
+          "evidence": [
+            "Page 6 ends the range statement at '从实物保护到', and page 7 immediately completes it with '核安保文化' while continuing the same infographic."
+          ],
+          "from_page": 6,
+          "label": "same_article",
+          "to_page": 7
+        },
+        {
+          "evidence": [
+            "The infographic feature concludes on page 7; page 8 begins a new titled and bylined article about Senegal."
+          ],
+          "from_page": 7,
+          "label": "new_article_or_section",
+          "to_page": 8
+        },
+        {
+          "evidence": [
+            "Page 8 ends with the official's name 'Zéphirin', and page 9 immediately continues 'Ouédraogo说', then develops the same Senegal support-plan article."
+          ],
+          "from_page": 8,
+          "label": "same_article",
+          "to_page": 9
+        }
+      ],
+      "document_id": "bull-zh",
+      "pages": [
+        {
+          "evidence": [
+            "Magazine cover shows the IAEA Bulletin title, February 2020 date, nuclear-security theme, and featured article listings."
+          ],
+          "label": "reading_content",
+          "page": 1
+        },
+        {
+          "evidence": [
+            "Publication masthead, editorial/contact information, and a multi-paragraph description of the IAEA mission are visibly readable."
+          ],
+          "label": "reading_content",
+          "page": 2
+        },
+        {
+          "evidence": [
+            "Foreword page is headed '保护我们的核世界' and contains the Director General's byline, article text, quotation, and photographs."
+          ],
+          "label": "reading_content",
+          "page": 3
+        },
+        {
+          "evidence": [
+            "First contents page lists articles and page numbers alongside illustrative photographs."
+          ],
+          "label": "reading_content",
+          "page": 4
+        },
+        {
+          "evidence": [
+            "Second contents page continues article listings and includes World View and IAEA updates sections."
+          ],
+          "label": "reading_content",
+          "page": 5
+        },
+        {
+          "evidence": [
+            "Feature opener titled '核安保系统和措施何在？' combines explanatory paragraphs with a labeled infographic."
+          ],
+          "label": "reading_content",
+          "page": 6
+        },
+        {
+          "evidence": [
+            "The nuclear-security infographic and explanatory text continue, with labeled application areas such as power, research reactors, and border control."
+          ],
+          "label": "reading_content",
+          "page": 7
+        },
+        {
+          "evidence": [
+            "Article opener titled '加强塞内加尔的核安保' includes a byline, workshop photograph and caption, body text, and subheading."
+          ],
+          "label": "reading_content",
+          "page": 8
+        },
+        {
+          "evidence": [
+            "Dense continuation of the Senegal article includes several subheadings, body columns, and a pull quote."
+          ],
+          "label": "reading_content",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "boundaries": [
+        {
+          "evidence": [
+            "The magazine cover ends on page 1; page 2 starts a separately titled editorial with named author and body text."
+          ],
+          "from_page": 1,
+          "label": "new_article_or_section",
+          "to_page": 2
+        },
+        {
+          "evidence": [
+            "The editorial concludes on page 2, and page 3 starts the '目录' section with issue listings and publication details."
+          ],
+          "from_page": 2,
+          "label": "new_article_or_section",
+          "to_page": 3
+        },
+        {
+          "evidence": [
+            "The contents page ends, while page 4 opens the WRC-19 highlights feature 'WRC-19喜迎国际电联各成员国'."
+          ],
+          "from_page": 3,
+          "label": "new_article_or_section",
+          "to_page": 4
+        },
+        {
+          "evidence": [
+            "Both pages carry the 'WRC-19集锦' running header; page 5 continues the opening-ceremony feature with the Secretary-General's speech."
+          ],
+          "from_page": 4,
+          "label": "same_article",
+          "to_page": 5
+        },
+        {
+          "evidence": [
+            "Page 6 continues the same WRC-19 opening-ceremony photo-and-quotation sequence under the identical 'WRC-19集锦' header."
+          ],
+          "from_page": 5,
+          "label": "same_article",
+          "to_page": 6
+        },
+        {
+          "evidence": [
+            "The speech highlight ends on page 6; page 7 introduces a new headline and starts a multi-column report about reaching digital-communications consensus."
+          ],
+          "from_page": 6,
+          "label": "new_article_or_section",
+          "to_page": 7
+        },
+        {
+          "evidence": [
+            "Page 8 begins '马尼维奇先生继续表示' and directly continues the quoted argument and WRC-19 report begun on page 7."
+          ],
+          "from_page": 7,
+          "label": "same_article",
+          "to_page": 8
+        }
+      ],
+      "document_id": "ITU-zh",
+      "pages": [
+        {
+          "evidence": [
+            "ITU News Magazine cover displays issue 6 of 2019, the WRC-19 results theme, and a related feature teaser."
+          ],
+          "label": "reading_content",
+          "page": 1
+        },
+        {
+          "evidence": [
+            "Editorial opener titled '为更加美好的未来铺平道路' contains author identification, body paragraphs, a portrait, and a pull quote."
+          ],
+          "label": "reading_content",
+          "page": 2
+        },
+        {
+          "evidence": [
+            "Contents page lists the foreword, WRC-19 highlights and results, while also presenting cover credit and publication information."
+          ],
+          "label": "reading_content",
+          "page": 3
+        },
+        {
+          "evidence": [
+            "WRC-19 highlights opener has a large title, event photographs, and captions identifying the opening ceremony and officials."
+          ],
+          "label": "reading_content",
+          "page": 4
+        },
+        {
+          "evidence": [
+            "Full-page WRC-19 highlight presents the ITU Secretary-General's photographed speech and a substantive quotation."
+          ],
+          "label": "reading_content",
+          "page": 5
+        },
+        {
+          "evidence": [
+            "Full-page WRC-19 highlight presents the Radiocommunication Bureau Director's photographed speech, quotation, and podcast navigation."
+          ],
+          "label": "reading_content",
+          "page": 6
+        },
+        {
+          "evidence": [
+            "Article opener titled '在埃及就未来的数字通信达成共识' contains an event photograph and two columns of report text."
+          ],
+          "label": "reading_content",
+          "page": 7
+        },
+        {
+          "evidence": [
+            "The report continues with body text and the subheading '主席提出指导原则', plus related navigational feature panels."
+          ],
+          "label": "reading_content",
+          "page": 8
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "adjudication_status": "NOT_APPLICABLE",
+    "candidate_image_hashes": {},
+    "model": "gpt-5.6-sol",
+    "prompt_path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_boundary_v1.md",
+    "prompt_sha256": "c88b01053c00f1ce3cd3597c0498887859c6c8bb8b05a9c034cb8f21d40d6dab",
+    "reasoning_effort": "high",
+    "review_backend": "codex_subagent",
+    "review_status": "COMPLETE",
+    "review_task_name": "boundary_b03",
+    "reviewer_role": "boundary_b03",
+    "source_boundary_label": "source_only_annotation",
+    "task_sha256": "872d3bbe79b64b172f43f60d1dc0c00368ddf6481160f350173e682977c9b6b4"
+  },
+  "review_status": "COMPLETE",
+  "review_task_name": "boundary_b03",
+  "reviewer_role": "boundary_b03",
+  "schema_version": 1,
+  "task_id": "B03"
+}

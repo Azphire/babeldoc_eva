@@ -1,0 +1,224 @@
+{
+  "actual_group_directory": "NEA",
+  "arm_id": "baseline",
+  "baseline_root": "examples/ci/output_baseline_gpt4omini",
+  "baseline_translation_model": "gpt-4o-mini",
+  "document_count": 1,
+  "documents": [
+    {
+      "baseline_translation_model": "gpt-4o-mini",
+      "direction": "en-zh",
+      "input_discovery_method": "canonical_sample_target_suffix_exact_mono",
+      "sample_id": "NEA_Arts-whole-en",
+      "source_bytes": 5294257,
+      "source_page_sizes": [
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ]
+      ],
+      "source_pages": 24,
+      "source_pdf": "examples/ci/NEA_Arts-whole-en.pdf",
+      "source_sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9",
+      "target_bytes": 5688087,
+      "target_page_sizes": [
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ]
+      ],
+      "target_pages": 24,
+      "target_pdf": "examples/ci/output_baseline_gpt4omini/NEA/NEA_Arts-whole-en.zh.mono.pdf",
+      "target_sha256": "f1d1d2af14cea9d3666c521458412c2fcd80e7b9cf00851a6c4e5730be18371b"
+    }
+  ],
+  "group": "NEA",
+  "page_count": 24,
+  "project_manifest": "evaluation/runs/project_NEA/project/input_manifest.json",
+  "run_name": "v2",
+  "schema_version": 1
+}

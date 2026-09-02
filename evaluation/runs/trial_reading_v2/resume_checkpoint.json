@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "status": "COMPLETE",
+  "run_name": "v2",
+  "run_hash": "a04b4d89266ff4a4e50541ad",
+  "prepared_at": "2026-09-02T14:40:30.239081+00:00",
+  "completed_at": "2026-09-02T16:42:23.0265462Z",
+  "completed_stage": "reader_adjudication_finalization_and_completion_gate_validated",
+  "completed": {
+    "baseline_documents": 14,
+    "pages": 145,
+    "source_boundaries": 131,
+    "boundary_import_batches": 7,
+    "reader_tasks": 14,
+    "reader_page_assignments": 290,
+    "adjudication_tasks": 7,
+    "adjudicated_pages": 141,
+    "finalized_groups": 3,
+    "comparison_reports": 3,
+    "overview_reports": 1
+  },
+  "groups": {
+    "T5": {
+      "documents": 12,
+      "pages": 85,
+      "boundaries": 73,
+      "vtr_page_delta": 0.8470588235294119,
+      "vtr_flow_delta": 0.7681159420289854
+    },
+    "NEA": {
+      "documents": 1,
+      "pages": 24,
+      "boundaries": 23,
+      "vtr_page_delta": 0.08333333333333348,
+      "vtr_flow_delta": -0.1875
+    },
+    "nuclear": {
+      "documents": 1,
+      "pages": 36,
+      "boundaries": 35,
+      "vtr_page_delta": 1.1142857142857139,
+      "vtr_flow_delta": 0.2564102564102564
+    }
+  },
+  "validation": {
+    "preparation_only": "PREPARATION_VALID",
+    "independent_preparation_audit": "PASS",
+    "reader_results": "14_OF_14_VALID",
+    "adjudicator_results": "7_OF_7_VALID",
+    "r2_complete_reversal": true,
+    "anonymous_tokens_disjoint_from_t6_01": true,
+    "old_reader_artifacts_reused": false,
+    "completion_gate": "COMPLETE",
+    "smoke": "T5_NEA_NUCLEAR_VALID",
+    "ruff": "PASS"
+  },
+  "hashes": {
+    "frozen_inputs_sha256": "4ffa116fe619c3ce9a4b87e47ce7053b52afd6652aaa2bc053a4f5ccab06b643",
+    "candidate_mapping_sha256": "49d5903f072d90a7ed9558a599ff313957bdc5b95bb982fdff058e94acb7f8ab",
+    "anonymous_image_set_sha256": "945b3041bcf8fd2ae31f9385cfacab4df52fec9f6c587920e34b12b2359731f9",
+    "baseline_inventory_sha256": "e5c77933408ba441d16ec816f7411a12c7fc7b94807d53a89ade69cdd491f9bd",
+    "input_delta_sha256": "23aa185bb5def821423fc5e3d7306f94e0937a07c2873ca290a97fa3ea9c7c6c",
+    "boundary_import_audit_sha256": "e8bfb92d0388ee61ff8fb9f8b549be62dd6798d7279a91edc83b7ce9dd17db24",
+    "prep_audit_sha256": "3982ad1ba644527991a6884bdff5f7b1375ff14c3f5eccf24b055a8e38102488",
+    "independent_prep_audit_sha256": "0b30e93fa72deb82d87aab5325e5d9c74a3869078b428b07089f078dca30fbeb",
+    "controller_ledger_sha256": "cbd5efd141f1e450af9b1e6602943c9adf3b81d0886bde84fd494b92f99e1e73",
+    "t5_comparison_sha256": "00ded6fd3d85d84c1b5811299737aec3ef93fe65ecc8c908628caaf8ef7468c4",
+    "nea_comparison_sha256": "751e39f22a35ff5a96b9c05b6e8353d93a4bfef4ef3f016db22500162decf668",
+    "nuclear_comparison_sha256": "d9c2d0ffa9ba0bb08ef766c7e58cce62603b2bc1b05366e2a4f64007f07a3f01",
+    "overview_sha256": "26dca87de22c832649366a0ecd2536ddc382effcec98a7a7e37d5eda79e3b0af",
+    "t6_01_frozen_inputs_sha256": "96978f74147319584e30e381e72d4e056f9d6f423324ddbb98e51f875cb686e5",
+    "t6_01_resume_checkpoint_sha256": "a45f7a944f208007d5ab889264ff6574dc6a06d762f5a574d0131fb6cf839026"
+  },
+  "paths": {
+    "run_root": "evaluation/runs/trial_reading_v2",
+    "anonymous_root": "evaluation/runs/trial_reading_v2/anonymous",
+    "candidate_mapping": ".runtime/evaluation/trial_reading_v2/a04b4d89266ff4a4e50541ad/candidate_mapping.json",
+    "controller_ledger": "evaluation/runs/trial_reading_v2/controller_ledger.jsonl",
+    "prep_audit": "evaluation/runs/trial_reading_v2/prep_audit.json",
+    "independent_prep_audit": "evaluation/runs/trial_reading_v2/refresh_prep_independent_audit.json",
+    "overview": "evaluation/runs/vlm_trial_reading_gpt4omini_overview.md"
+  },
+  "reuse_policy": {
+    "candidate_mapping": "new isolated runtime mapping only",
+    "old_reader_tasks_and_results": "invalidated and not reused",
+    "source_boundary_labels": "mechanically imported after source/pixel/prompt/schema identity validation"
+  },
+  "pending": {}
+}

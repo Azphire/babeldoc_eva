@@ -1,0 +1,290 @@
+{
+  "documents": [
+    {
+      "boundaries": [
+        {
+          "evidence": [
+            "The cover ends on page 1; page 2 begins the masthead and contents section."
+          ],
+          "from_page": 1,
+          "label": "new_article_or_section",
+          "to_page": 2
+        },
+        {
+          "evidence": [
+            "Page 3 adds a separately headed and signed editor's note alongside the final contents entries."
+          ],
+          "from_page": 2,
+          "label": "new_article_or_section",
+          "to_page": 3
+        },
+        {
+          "evidence": [
+            "The editor's note ends with the editor's signature on page 3, and page 4 opens \"停滞不前\" with a new title and authors."
+          ],
+          "from_page": 3,
+          "label": "new_article_or_section",
+          "to_page": 4
+        },
+        {
+          "evidence": [
+            "Page 4 ends mid-discussion with \"但是，如果这种情况持续下去\"; page 5 continues that argument and its charts without a new title."
+          ],
+          "from_page": 4,
+          "label": "same_article",
+          "to_page": 5
+        },
+        {
+          "evidence": [
+            "Page 6 continues the same productivity article with figure 3 and prose developing the prior page's financial-crisis analysis."
+          ],
+          "from_page": 5,
+          "label": "same_article",
+          "to_page": 6
+        }
+      ],
+      "document_id": "fd-zh",
+      "pages": [
+        {
+          "evidence": [
+            "Illustrated Finance & Development cover with issue date, publication title, and the cover theme \"增长难题\"."
+          ],
+          "label": "reading_content",
+          "page": 1
+        },
+        {
+          "evidence": [
+            "Publication masthead, staff information, and a detailed illustrated contents list with article titles and page numbers."
+          ],
+          "label": "reading_content",
+          "page": 2
+        },
+        {
+          "evidence": [
+            "The left column completes the contents list while the right column presents the signed editor's note \"面对增长问题，我们应该怎么办？\"."
+          ],
+          "label": "reading_content",
+          "page": 3
+        },
+        {
+          "evidence": [
+            "Article opener titled \"停滞不前\" with authors, deck, body text, and a captioned photograph."
+          ],
+          "label": "reading_content",
+          "page": 4
+        },
+        {
+          "evidence": [
+            "Dense article body with two numbered charts, explanatory notes, and the subsection \"持久的伤疤\"."
+          ],
+          "label": "reading_content",
+          "page": 5
+        },
+        {
+          "evidence": [
+            "Continuing two-column article text with figure 3 and the subsection \"结构性力量\"."
+          ],
+          "label": "reading_content",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "boundaries": [
+        {
+          "evidence": [
+            "The signed foreword on page 1 gives way to a standalone contents spread on page 2."
+          ],
+          "from_page": 1,
+          "label": "new_article_or_section",
+          "to_page": 2
+        },
+        {
+          "evidence": [
+            "The contents end on page 2, and page 3 is a numbered thematic section divider."
+          ],
+          "from_page": 2,
+          "label": "new_article_or_section",
+          "to_page": 3
+        },
+        {
+          "evidence": [
+            "Page 3 is a section-level divider; page 4 starts a distinct authored article with its own title and abstract."
+          ],
+          "from_page": 3,
+          "label": "new_article_or_section",
+          "to_page": 4
+        },
+        {
+          "evidence": [
+            "Page 5 retains the same running header and continues the numbered analysis begun on page 4 through its references."
+          ],
+          "from_page": 4,
+          "label": "same_article",
+          "to_page": 5
+        },
+        {
+          "evidence": [
+            "Page 5 closes the prior article with references; page 6 opens \"超越连接：电信运营商的AI变现之路\" with a different author."
+          ],
+          "from_page": 5,
+          "label": "new_article_or_section",
+          "to_page": 6
+        }
+      ],
+      "document_id": "HuaweiTech-zh",
+      "pages": [
+        {
+          "evidence": [
+            "A publication colophon occupies the left side and a signed foreword titled \"AI激发运营商B2B新增长，拥抱Token经营新时代\" fills the right side."
+          ],
+          "label": "reading_content",
+          "page": 1
+        },
+        {
+          "evidence": [
+            "Three-column contents page listing thematic groups, article titles, authors, and page numbers."
+          ],
+          "label": "reading_content",
+          "page": 2
+        },
+        {
+          "evidence": [
+            "Full-spread orange section divider marked \"01\" and titled \"AI激发运营商B2B新增长，拥抱Token经营新时代\"."
+          ],
+          "label": "reading_content",
+          "page": 3
+        },
+        {
+          "evidence": [
+            "Article opener \"电信运营商AItoB发展策略演进研究\" includes a subtitle, author portrait, abstract, and opening body text."
+          ],
+          "label": "reading_content",
+          "page": 4
+        },
+        {
+          "evidence": [
+            "Pages 11-12 continue the AItoB article through numbered subsections and finish with references."
+          ],
+          "label": "reading_content",
+          "page": 5
+        },
+        {
+          "evidence": [
+            "New article opener \"超越连接：电信运营商的AI变现之路\" shows the author, introductory text, charts, and body copy."
+          ],
+          "label": "reading_content",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "boundaries": [
+        {
+          "evidence": [
+            "The V'ghn feature opener on page 1 flows directly into biographical body text and a performance image on page 2."
+          ],
+          "from_page": 1,
+          "label": "same_article",
+          "to_page": 2
+        },
+        {
+          "evidence": [
+            "Page 2 ends mid-account of V'ghn's income and brand work, and page 3 continues with that experience and its IP lessons."
+          ],
+          "from_page": 2,
+          "label": "same_article",
+          "to_page": 3
+        },
+        {
+          "evidence": [
+            "Page 4 is a closing visual page for the same V'ghn feature, repeating its quotation and showing the same performer in concert."
+          ],
+          "from_page": 3,
+          "label": "same_article",
+          "to_page": 4
+        },
+        {
+          "evidence": [
+            "The V'ghn closing photo page is followed by a new titled feature on music merchandise with a different author."
+          ],
+          "from_page": 4,
+          "label": "new_article_or_section",
+          "to_page": 5
+        },
+        {
+          "evidence": [
+            "Page 6 develops the music-merchandise topic introduced on page 5 and has no new title or author line."
+          ],
+          "from_page": 5,
+          "label": "same_article",
+          "to_page": 6
+        }
+      ],
+      "document_id": "WIPO-zh",
+      "pages": [
+        {
+          "evidence": [
+            "Feature opener naming V'ghn as a Grenadian soca star and WIPO youth ambassador, with author credit, standfirst, and portrait."
+          ],
+          "label": "reading_content",
+          "page": 1
+        },
+        {
+          "evidence": [
+            "Page 3 of the feature combines a performance photograph with two columns of biographical and intellectual-property discussion."
+          ],
+          "label": "reading_content",
+          "page": 2
+        },
+        {
+          "evidence": [
+            "Page 4 continues the V'ghn feature with quotations, body text, a pull quote, and a concert photograph."
+          ],
+          "label": "reading_content",
+          "page": 3
+        },
+        {
+          "evidence": [
+            "Full-page closing feature design pairs a large quotation about music and future support with a concert photograph of V'ghn."
+          ],
+          "label": "reading_content",
+          "page": 4
+        },
+        {
+          "evidence": [
+            "Article opener \"音乐周边产品：音乐家打造品牌的新关键\" includes the author credit, standfirst, and a Taylor Swift image."
+          ],
+          "label": "reading_content",
+          "page": 5
+        },
+        {
+          "evidence": [
+            "Page 11 continues the music-merchandise article with body text, a Taylor Swift image, and a pull quote on name and IP control."
+          ],
+          "label": "reading_content",
+          "page": 6
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "adjudication_status": "NOT_APPLICABLE",
+    "candidate_image_hashes": {},
+    "model": "gpt-5.6-sol",
+    "prompt_path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_boundary_v1.md",
+    "prompt_sha256": "c88b01053c00f1ce3cd3597c0498887859c6c8bb8b05a9c034cb8f21d40d6dab",
+    "reasoning_effort": "high",
+    "review_backend": "codex_subagent",
+    "review_status": "COMPLETE",
+    "review_task_name": "boundary_b05",
+    "reviewer_role": "boundary_b05",
+    "source_boundary_label": "source_only_annotation",
+    "task_sha256": "ad74c25f2957e3a7de889dff494a972e9dd34df11d475bd7806cbac8230793c7"
+  },
+  "review_status": "COMPLETE",
+  "review_task_name": "boundary_b05",
+  "reviewer_role": "boundary_b05",
+  "schema_version": 1,
+  "task_id": "B05"
+}

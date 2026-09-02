@@ -1,0 +1,95 @@
+{
+  "aggregate": {
+    "boundaries_na": 7,
+    "boundaries_scored": 16,
+    "boundaries_total": 23,
+    "boundary_na_reasons": {
+      "new_article_or_section": 7
+    },
+    "dimensions": {
+      "editorial_integration": {
+        "baseline_mean": 3.7083333333333335,
+        "delta": 0.0,
+        "project_mean": 3.7083333333333335
+      },
+      "legibility_comfort": {
+        "baseline_mean": 3.875,
+        "delta": 0.04166666666666652,
+        "project_mean": 3.9166666666666665
+      },
+      "local_language_readability": {
+        "baseline_mean": 3.25,
+        "delta": 0.3333333333333335,
+        "project_mean": 3.5833333333333335
+      },
+      "navigation_reading_order": {
+        "baseline_mean": 3.75,
+        "delta": -0.16666666666666652,
+        "project_mean": 3.5833333333333335
+      },
+      "overall_readability": {
+        "baseline_mean": 3.5416666666666665,
+        "delta": 0.08333333333333348,
+        "project_mean": 3.625
+      }
+    },
+    "flow_win_counts": {
+      "baseline": 2,
+      "project": 0,
+      "tie": 14
+    },
+    "page_win_counts": {
+      "baseline": 7,
+      "project": 16,
+      "tie": 1
+    },
+    "pages_not_scorable": 0,
+    "pages_scored": 24,
+    "pages_total": 24,
+    "vtr_flow": {
+      "baseline_mean": 4.729166666666667,
+      "delta": -0.1875,
+      "project_mean": 4.541666666666667
+    },
+    "vtr_page": {
+      "baseline_mean": 3.5416666666666665,
+      "delta": 0.08333333333333348,
+      "project_mean": 3.625
+    }
+  },
+  "frozen_inputs_sha256": "4ffa116fe619c3ce9a4b87e47ce7053b52afd6652aaa2bc053a4f5ccab06b643",
+  "group": "NEA",
+  "model": "gpt-5.6-sol",
+  "prompt_paths_and_hashes": {
+    "vtr_adjudicator_v1.md": {
+      "path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_adjudicator_v1.md",
+      "sha256": "13be1fd9badfe25f3b056ee7d7166e733b5f19d854e6e7500949504b88c6c8ee"
+    },
+    "vtr_boundary_v1.md": {
+      "path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_boundary_v1.md",
+      "sha256": "c88b01053c00f1ce3cd3597c0498887859c6c8bb8b05a9c034cb8f21d40d6dab"
+    },
+    "vtr_reader_v1.md": {
+      "path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_reader_v1.md",
+      "sha256": "c5f3dea2ef3342bfac99be6853b6b3d1bed75e67ca1c0329bf7f9ccd4b165be0"
+    }
+  },
+  "protocol": "two independent order-swapped reviews",
+  "reasoning_effort": "high",
+  "review_backend": "codex_subagent",
+  "run_hash": "a04b4d89266ff4a4e50541ad",
+  "schema_version": 1,
+  "stability": {
+    "adjudicated_pages": 24,
+    "adjudication_rate": 1.0,
+    "order_swap_comparable_pages": 24,
+    "order_swap_instability_rate": 0.7916666666666666,
+    "order_swap_unstable_count": 19
+  },
+  "task_hashes": {
+    "adjudication_tasks/B06.json": "918ede01881ed3d5c9863eb0caf8b8f473c4d3378e83a10e1b7a12755697a900",
+    "review_tasks/B06/R1.json": "243a7cf591b2887a3f8b117ae2b877ae98262a6cb9847b688fe43dfe8e692095",
+    "review_tasks/B06/R2.json": "33e87cb1ab05792a2dfa9e06331e4b84d808e97c4506a72c3610cb49bcbf28e0",
+    "source_boundary_tasks/B06.json": "d89a87b9f9c12ecf9ec62f697566a11b3d6727936a147efda980dbdd9d576829"
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "documents": [
+    {
+      "boundaries": [
+        {
+          "evidence": [
+            "The welcome-and-cover spread ends; page 2 opens an IBIC advertisement and the issue contents."
+          ],
+          "from_page": 1,
+          "label": "new_article_or_section",
+          "to_page": 2
+        },
+        {
+          "evidence": [
+            "Page 2 is contents and advertising, while page 3 opens the separately headed News Analysis section."
+          ],
+          "from_page": 2,
+          "label": "new_article_or_section",
+          "to_page": 3
+        },
+        {
+          "evidence": [
+            "The European Strategy news item is replaced by a distinctly headed Culture and History feature spread."
+          ],
+          "from_page": 3,
+          "label": "new_article_or_section",
+          "to_page": 4
+        }
+      ],
+      "document_id": "CERNCourier-en",
+      "pages": [
+        {
+          "evidence": [
+            "Visible spread contains a welcome editorial, issue overview, subscription information, and the CERN Courier cover."
+          ],
+          "label": "reading_content",
+          "page": 1
+        },
+        {
+          "evidence": [
+            "Visible spread contains an IBIC conference advertisement and a detailed 'In This Issue' contents page."
+          ],
+          "label": "reading_content",
+          "page": 2
+        },
+        {
+          "evidence": [
+            "Visible spread contains a Bergoz advertisement and the News Analysis article 'CERN Council updates the European Strategy.'"
+          ],
+          "label": "reading_content",
+          "page": 3
+        },
+        {
+          "evidence": [
+            "Visible two-page feature spread contains photographs, captions, and multi-column Culture and History article text."
+          ],
+          "label": "reading_content",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "boundaries": [
+        {
+          "evidence": [
+            "The magazine cover is followed by a separately branded World Economic Outlook promotional page."
+          ],
+          "from_page": 1,
+          "label": "new_article_or_section",
+          "to_page": 2
+        },
+        {
+          "evidence": [
+            "The World Economic Outlook promotion ends and the F&D issue contents begins."
+          ],
+          "from_page": 2,
+          "label": "new_article_or_section",
+          "to_page": 3
+        },
+        {
+          "evidence": [
+            "The contents page is followed by a standalone IMF Weekend Read signup promotion."
+          ],
+          "from_page": 3,
+          "label": "new_article_or_section",
+          "to_page": 4
+        },
+        {
+          "evidence": [
+            "The newsletter promotion ends and a separately headed publication masthead begins."
+          ],
+          "from_page": 4,
+          "label": "new_article_or_section",
+          "to_page": 5
+        },
+        {
+          "evidence": [
+            "The masthead ends and page 6 opens the 'Kaleidoscope: A global view, in brief' department."
+          ],
+          "from_page": 5,
+          "label": "new_article_or_section",
+          "to_page": 6
+        },
+        {
+          "evidence": [
+            "Page 7 retains the Kaleidoscope running head and continues that department with its next briefs, quotations, and chart."
+          ],
+          "from_page": 6,
+          "label": "same_article",
+          "to_page": 7
+        },
+        {
+          "evidence": [
+            "The Kaleidoscope department ends; page 8 opens the Point of View article 'Rethinking Free Trade.'"
+          ],
+          "from_page": 7,
+          "label": "new_article_or_section",
+          "to_page": 8
+        },
+        {
+          "evidence": [
+            "Page 9 switches from Kim Ruhl's trade essay to the separately headed Currency Notes article 'Franc Democracy.'"
+          ],
+          "from_page": 8,
+          "label": "new_article_or_section",
+          "to_page": 9
+        }
+      ],
+      "document_id": "FD-en-v2",
+      "pages": [
+        {
+          "evidence": [
+            "The visible F&D cover identifies the June 2026 issue, its geoeconomics theme, and featured topics."
+          ],
+          "label": "reading_content",
+          "page": 1
+        },
+        {
+          "evidence": [
+            "Full-page World Economic Outlook promotion presents the publication and readable summaries of three chapters."
+          ],
+          "label": "reading_content",
+          "page": 2
+        },
+        {
+          "evidence": [
+            "The page is a detailed contents page listing Geoeconomics and other issue articles with titles, summaries, authors, and page numbers."
+          ],
+          "label": "reading_content",
+          "page": 3
+        },
+        {
+          "evidence": [
+            "Full-page IMF Weekend Read promotion includes a readable signup message and call to action."
+          ],
+          "label": "reading_content",
+          "page": 4
+        },
+        {
+          "evidence": [
+            "The masthead page lists editors, advisers, publication details, rights information, and multilingual editions."
+          ],
+          "label": "reading_content",
+          "page": 5
+        },
+        {
+          "evidence": [
+            "The Kaleidoscope page contains a captioned meetings photograph and the complete multi-column brief 'War risks deepen downturn.'"
+          ],
+          "label": "reading_content",
+          "page": 6
+        },
+        {
+          "evidence": [
+            "The continuing Kaleidoscope department contains Overheard quotations, an IMF-Venezuela news brief, and a labeled economic chart."
+          ],
+          "label": "reading_content",
+          "page": 7
+        },
+        {
+          "evidence": [
+            "The page opens the Point of View article 'Rethinking Free Trade' with headline, author, deck, illustration, and body text."
+          ],
+          "label": "reading_content",
+          "page": 8
+        },
+        {
+          "evidence": [
+            "The Currency Notes article 'Franc Democracy' has a headline, author, banknote image and caption, and complete body text."
+          ],
+          "label": "reading_content",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "boundaries": [
+        {
+          "evidence": [
+            "The Fendi fashion advertisement is followed by a distinct Omega watch advertisement."
+          ],
+          "from_page": 1,
+          "label": "new_article_or_section",
+          "to_page": 2
+        },
+        {
+          "evidence": [
+            "The Omega advertisement ends and the Vogue issue contents page begins."
+          ],
+          "from_page": 2,
+          "label": "new_article_or_section",
+          "to_page": 3
+        }
+      ],
+      "document_id": "Vogue-en",
+      "pages": [
+        {
+          "evidence": [
+            "Full-page Fendi advertisement visibly presents the brand, model, handbags, boutique phone number, and website."
+          ],
+          "label": "reading_content",
+          "page": 1
+        },
+        {
+          "evidence": [
+            "Full-page Omega advertisement visibly presents a watch, product name, campaign copy, brand, and website."
+          ],
+          "label": "reading_content",
+          "page": 2
+        },
+        {
+          "evidence": [
+            "The Vogue Winter 2025 contents page includes a feature photograph, article listings, summaries, page numbers, and cover notes."
+          ],
+          "label": "reading_content",
+          "page": 3
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "adjudication_status": "NOT_APPLICABLE",
+    "candidate_image_hashes": {},
+    "model": "gpt-5.6-sol",
+    "prompt_path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_boundary_v1.md",
+    "prompt_sha256": "c88b01053c00f1ce3cd3597c0498887859c6c8bb8b05a9c034cb8f21d40d6dab",
+    "reasoning_effort": "high",
+    "review_backend": "codex_subagent",
+    "review_status": "COMPLETE",
+    "review_task_name": "boundary_b04",
+    "reviewer_role": "boundary_b04",
+    "source_boundary_label": "source_only_annotation",
+    "task_sha256": "3e709264653a127053e870ea400ce773b7b007417441ce9c12a16c302e5c3f2d"
+  },
+  "review_status": "COMPLETE",
+  "review_task_name": "boundary_b04",
+  "reviewer_role": "boundary_b04",
+  "schema_version": 1,
+  "task_id": "B04"
+}
