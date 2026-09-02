@@ -1,0 +1,2329 @@
+{
+  "groups": {
+    "NEA": {
+      "baseline_manifest": {
+        "path": "evaluation/runs/project_NEA/project/baseline_reference/input_manifest.json",
+        "sha256": "1f6c6337341a54b76cb049e9c836e0bab49f4d9a8768ae8bf66988012af15cc2"
+      },
+      "boundary_count": 23,
+      "direction_page_counts": {
+        "en-zh": 24
+      },
+      "document_count": 1,
+      "documents": [
+        {
+          "baseline": {
+            "bytes": 5691177,
+            "page_sizes": [
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ]
+            ],
+            "pages": 24,
+            "path": "examples/ci/output_NEA_baseline/NEA_Arts-whole-en.zh.mono.pdf",
+            "sha256": "c2f214da6829aaecb4f80dc7fb2530617e6baaeea109c22b260076ecec27b91c"
+          },
+          "direction": "en-zh",
+          "document_id": "NEA_Arts-whole-en",
+          "machine_hint_sidecars": {
+            "article_ir": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/article_ir.json",
+            "chain": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/chain_report.json",
+            "page_classify": "examples/ci/output_NEA/NEA_Arts-whole-en/work/NEA_Arts-whole-en/page_classify.report.json"
+          },
+          "pages": 24,
+          "project": {
+            "bytes": 5671730,
+            "page_sizes": [
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ]
+            ],
+            "pages": 24,
+            "path": "examples/ci/output_NEA/NEA_Arts-whole-en/NEA_Arts-whole-en.no_watermark.zh.mono.pdf",
+            "sha256": "46c0ada68f60e1f89b8cbf2322bad0b3f694f5230ae774b9670d375acd5c0d9e"
+          },
+          "source": {
+            "bytes": 5294257,
+            "page_sizes": [
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ]
+            ],
+            "pages": 24,
+            "path": "examples/ci/NEA_Arts-whole-en.pdf",
+            "sha256": "91c8dacf4096d86fbccc964cbcd624ccdd499bb49d02bd0864f5e76fe3da67f9"
+          },
+          "target_language": "Chinese"
+        }
+      ],
+      "page_count": 24,
+      "project_manifest": {
+        "path": "evaluation/runs/project_NEA/project/input_manifest.json",
+        "sha256": "1dc6bfc17cbc5e98d77fae3edf4d776a0f53a3073aa440c4070a0dc56831caf1"
+      }
+    },
+    "T5": {
+      "baseline_manifest": {
+        "path": "evaluation/runs/project_T5/baseline_reference/input_manifest.json",
+        "sha256": "b02ea6cb72eb9225740dd6aec041d1d1e015709417d2786c4f985a1838820c66"
+      },
+      "boundary_count": 73,
+      "direction_page_counts": {
+        "en-zh": 33,
+        "zh-en": 52
+      },
+      "document_count": 12,
+      "documents": [
+        {
+          "baseline": {
+            "bytes": 746233,
+            "page_sizes": [
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ]
+            ],
+            "pages": 9,
+            "path": "examples/ci/output_baseline/pdf/ABB-zh/ABB-zh.no_watermark.en.mono.pdf",
+            "sha256": "1415895ab3bc2ed46cbd2534dc027d2257d3dee97210ba315fcf37ada4433865"
+          },
+          "direction": "zh-en",
+          "document_id": "ABB-zh",
+          "machine_hint_sidecars": {
+            "article_ir": "examples/ci/output_T5/ABB-zh/work/ABB-zh/article_ir.json",
+            "chain": "examples/ci/output_T5/ABB-zh/work/ABB-zh/chain_report.json",
+            "page_classify": "examples/ci/output_T5/ABB-zh/work/ABB-zh/page_classify.report.json"
+          },
+          "pages": 9,
+          "project": {
+            "bytes": 725130,
+            "page_sizes": [
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ]
+            ],
+            "pages": 9,
+            "path": "examples/ci/output_T5/ABB-zh/ABB-zh.no_watermark.en.mono.pdf",
+            "sha256": "96d5c606ef2e7bbdbbba01ea0c265d711c25cdb3327b745e4cad312f24915717"
+          },
+          "source": {
+            "bytes": 1276160,
+            "page_sizes": [
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ]
+            ],
+            "pages": 9,
+            "path": "examples/ci/ABB-zh.pdf",
+            "sha256": "e8249e884bea2f35239f708247367105aac029e1b758d1905eda6d5f90802f97"
+          },
+          "target_language": "English"
+        },
+        {
+          "baseline": {
+            "bytes": 3654608,
+            "page_sizes": [
+              [
+                607.4600219726562,
+                783.0
+              ],
+              [
+                599.5399780273438,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ]
+            ],
+            "pages": 9,
+            "path": "examples/ci/output_baseline/pdf/AramcoWorld-en-v2/AramcoWorld-en-v2.no_watermark.zh.mono.pdf",
+            "sha256": "9d45fc58f62a1634c6684f8f341fb3fd6ef725f2f586fd024704ad0c8adf0ba2"
+          },
+          "direction": "en-zh",
+          "document_id": "AramcoWorld-en-v2",
+          "machine_hint_sidecars": {
+            "article_ir": "examples/ci/output_T5/AramcoWorld-en-v2/work/AramcoWorld-en-v2/article_ir.json",
+            "chain": "examples/ci/output_T5/AramcoWorld-en-v2/work/AramcoWorld-en-v2/chain_report.json",
+            "page_classify": "examples/ci/output_T5/AramcoWorld-en-v2/work/AramcoWorld-en-v2/page_classify.report.json"
+          },
+          "pages": 9,
+          "project": {
+            "bytes": 3663396,
+            "page_sizes": [
+              [
+                607.4600219726562,
+                783.0
+              ],
+              [
+                599.5399780273438,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ]
+            ],
+            "pages": 9,
+            "path": "examples/ci/output_T5/AramcoWorld-en-v2/AramcoWorld-en-v2.no_watermark.zh.mono.pdf",
+            "sha256": "4a1c8586e651f8c8386ed8801a4673d610c7cfef43cb2735c8f4b902756a3c96"
+          },
+          "source": {
+            "bytes": 3460017,
+            "page_sizes": [
+              [
+                607.4600219726562,
+                783.0
+              ],
+              [
+                599.5399780273438,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ],
+              [
+                607.5,
+                783.0
+              ]
+            ],
+            "pages": 9,
+            "path": "examples/ci/AramcoWorld-en-v2.pdf",
+            "sha256": "174cf0480ded6fb10bbbaa6368dc6b578bfd54835e2d2ff886073a23ae873663"
+          },
+          "target_language": "Chinese"
+        },
+        {
+          "baseline": {
+            "bytes": 2089832,
+            "page_sizes": [
+              [
+                1024.0,
+                768.0
+              ],
+              [
+                1024.0,
+                768.0
+              ],
+              [
+                1024.0,
+                768.0
+              ],
+              [
+                1024.0,
+                768.0
+              ]
+            ],
+            "pages": 4,
+            "path": "examples/ci/output_baseline/pdf/CERNCourier-en/CERNCourier-en.no_watermark.zh.mono.pdf",
+            "sha256": "c78bce91b62018f9162c40c31798e64023f6d65dc2818fe2ac77f5eeacbe6a54"
+          },
+          "direction": "en-zh",
+          "document_id": "CERNCourier-en",
+          "machine_hint_sidecars": {
+            "article_ir": "examples/ci/output_T5/CERNCourier-en/work/article_ir.json",
+            "chain": "examples/ci/output_T5/CERNCourier-en/work/chain_report.json",
+            "page_classify": "examples/ci/output_T5/CERNCourier-en/work/page_classify.report.json"
+          },
+          "pages": 4,
+          "project": {
+            "bytes": 2095610,
+            "page_sizes": [
+              [
+                1024.0,
+                768.0
+              ],
+              [
+                1024.0,
+                768.0
+              ],
+              [
+                1024.0,
+                768.0
+              ],
+              [
+                1024.0,
+                768.0
+              ]
+            ],
+            "pages": 4,
+            "path": "examples/ci/output_T5/CERNCourier-en/CERNCourier-en.no_watermark.zh.mono.pdf",
+            "sha256": "eebc093924173edcb0c5c44f9018f7ed56654ac2192b2ebf3995512c0f44a8d7"
+          },
+          "source": {
+            "bytes": 1911978,
+            "page_sizes": [
+              [
+                1024.0,
+                768.0
+              ],
+              [
+                1024.0,
+                768.0
+              ],
+              [
+                1024.0,
+                768.0
+              ],
+              [
+                1024.0,
+                768.0
+              ]
+            ],
+            "pages": 4,
+            "path": "examples/ci/CERNCourier-en.pdf",
+            "sha256": "c099e0094adf0782bd45746860c95cef6934e919f4cc7c527f48bd01a4eb0929"
+          },
+          "target_language": "Chinese"
+        },
+        {
+          "baseline": {
+            "bytes": 1394679,
+            "page_sizes": [
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ]
+            ],
+            "pages": 8,
+            "path": "examples/ci/output_baseline/pdf/Courier-en/Courier-en.no_watermark.zh.mono.pdf",
+            "sha256": "d78d442beb91d63450ffc354a50b04fecb9b24585490bc6f6708734b79faf688"
+          },
+          "direction": "en-zh",
+          "document_id": "Courier-en",
+          "machine_hint_sidecars": {
+            "article_ir": "examples/ci/output_T5/Courier-en/work/article_ir.json",
+            "chain": "examples/ci/output_T5/Courier-en/work/chain_report.json",
+            "page_classify": "examples/ci/output_T5/Courier-en/work/page_classify.report.json"
+          },
+          "pages": 8,
+          "project": {
+            "bytes": 1390106,
+            "page_sizes": [
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ]
+            ],
+            "pages": 8,
+            "path": "examples/ci/output_T5/Courier-en/Courier-en.no_watermark.zh.mono.pdf",
+            "sha256": "267d72b44f18cf086c7547e43325ccfbf7dfa3131d75f19306216b9c93052ec5"
+          },
+          "source": {
+            "bytes": 940142,
+            "page_sizes": [
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ]
+            ],
+            "pages": 8,
+            "path": "examples/ci/Courier-en.pdf",
+            "sha256": "9fcb6b5e7d5a51972d766b98518554c64ef39080371ec98b4d04570402ea275a"
+          },
+          "target_language": "Chinese"
+        },
+        {
+          "baseline": {
+            "bytes": 2140367,
+            "page_sizes": [
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ]
+            ],
+            "pages": 8,
+            "path": "examples/ci/output_baseline/pdf/Courier-zh/Courier-zh.no_watermark.en.mono.pdf",
+            "sha256": "71ca4c37ea0990a4a4dadb3d33db9e85dc5844213bbf371bccdbd7e3e2cd5aeb"
+          },
+          "direction": "zh-en",
+          "document_id": "Courier-zh",
+          "machine_hint_sidecars": {
+            "article_ir": "examples/ci/output_T5/Courier-zh/work/article_ir.json",
+            "chain": "examples/ci/output_T5/Courier-zh/work/chain_report.json",
+            "page_classify": "examples/ci/output_T5/Courier-zh/work/page_classify.report.json"
+          },
+          "pages": 8,
+          "project": {
+            "bytes": 2109424,
+            "page_sizes": [
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ]
+            ],
+            "pages": 8,
+            "path": "examples/ci/output_T5/Courier-zh/Courier-zh.no_watermark.en.mono.pdf",
+            "sha256": "1d14e6fce48b60470fd6b6bc584654b99a48d435d7c5a8340e4418bb2c8ba424"
+          },
+          "source": {
+            "bytes": 3340450,
+            "page_sizes": [
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ]
+            ],
+            "pages": 8,
+            "path": "examples/ci/Courier-zh.pdf",
+            "sha256": "2975c623b0bc604a4deb15f36229de512d295f69e171462f083b3c7d494bbaf1"
+          },
+          "target_language": "English"
+        },
+        {
+          "baseline": {
+            "bytes": 2230396,
+            "page_sizes": [
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ]
+            ],
+            "pages": 9,
+            "path": "examples/ci/output_baseline/pdf/FD-en-v2/FD-en-v2.no_watermark.zh.mono.pdf",
+            "sha256": "7b2d99895be0f37ace61a9879c06142b4d6d9e2d3ce50b16fa2411cbacc6943f"
+          },
+          "direction": "en-zh",
+          "document_id": "FD-en-v2",
+          "machine_hint_sidecars": {
+            "article_ir": "examples/ci/output_T5/FD-en-v2/work/FD-en-v2/article_ir.json",
+            "chain": "examples/ci/output_T5/FD-en-v2/work/FD-en-v2/chain_report.json",
+            "page_classify": "examples/ci/output_T5/FD-en-v2/work/FD-en-v2/page_classify.report.json"
+          },
+          "pages": 9,
+          "project": {
+            "bytes": 2230037,
+            "page_sizes": [
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ]
+            ],
+            "pages": 9,
+            "path": "examples/ci/output_T5/FD-en-v2/FD-en-v2.no_watermark.zh.mono.pdf",
+            "sha256": "9328ad04b8571e20e36c068880b369ad0dd6dbcc9cedca924ff69093f4166b12"
+          },
+          "source": {
+            "bytes": 1809060,
+            "page_sizes": [
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ],
+              [
+                576.0,
+                774.0
+              ]
+            ],
+            "pages": 9,
+            "path": "examples/ci/FD-en-v2.pdf",
+            "sha256": "15e00ca85f0ee3ad9e3ae7a71af8808b57da6bb57f63708943b2a6b9dad4d622"
+          },
+          "target_language": "Chinese"
+        },
+        {
+          "baseline": {
+            "bytes": 1799955,
+            "page_sizes": [
+              [
+                1031.81005859375,
+                728.5040283203125
+              ],
+              [
+                1031.81005859375,
+                728.5040283203125
+              ],
+              [
+                1031.81005859375,
+                728.5040283203125
+              ],
+              [
+                1031.81005859375,
+                728.5040283203125
+              ],
+              [
+                1031.81005859375,
+                728.5040283203125
+              ],
+              [
+                1031.81005859375,
+                728.5040283203125
+              ]
+            ],
+            "pages": 6,
+            "path": "examples/ci/output_baseline/pdf/HuaweiTech-zh/HuaweiTech-zh.no_watermark.en.mono.pdf",
+            "sha256": "a151a76757724b398f06e1a042fb98c989a4ee7afce6b72ca50a64085863b914"
+          },
+          "direction": "zh-en",
+          "document_id": "HuaweiTech-zh",
+          "machine_hint_sidecars": {
+            "article_ir": "examples/ci/output_T5/HuaweiTech-zh/work/HuaweiTech-zh/article_ir.json",
+            "chain": "examples/ci/output_T5/HuaweiTech-zh/work/HuaweiTech-zh/chain_report.json",
+            "page_classify": "examples/ci/output_T5/HuaweiTech-zh/work/HuaweiTech-zh/page_classify.report.json"
+          },
+          "pages": 6,
+          "project": {
+            "bytes": 1791043,
+            "page_sizes": [
+              [
+                1031.81005859375,
+                728.5040283203125
+              ],
+              [
+                1031.81005859375,
+                728.5040283203125
+              ],
+              [
+                1031.81005859375,
+                728.5040283203125
+              ],
+              [
+                1031.81005859375,
+                728.5040283203125
+              ],
+              [
+                1031.81005859375,
+                728.5040283203125
+              ],
+              [
+                1031.81005859375,
+                728.5040283203125
+              ]
+            ],
+            "pages": 6,
+            "path": "examples/ci/output_T5/HuaweiTech-zh/HuaweiTech-zh.no_watermark.en.mono.pdf",
+            "sha256": "a855ba0cf6142fbb3a3a496c06caaeb6301c66cb2096fb03ef2c52933ef2b27a"
+          },
+          "source": {
+            "bytes": 2001753,
+            "page_sizes": [
+              [
+                1031.81005859375,
+                728.5040283203125
+              ],
+              [
+                1031.81005859375,
+                728.5040283203125
+              ],
+              [
+                1031.81005859375,
+                728.5040283203125
+              ],
+              [
+                1031.81005859375,
+                728.5040283203125
+              ],
+              [
+                1031.81005859375,
+                728.5040283203125
+              ],
+              [
+                1031.81005859375,
+                728.5040283203125
+              ]
+            ],
+            "pages": 6,
+            "path": "examples/ci/HuaweiTech-zh.pdf",
+            "sha256": "2b94ce0595b233eefe12b3baa2dbcee83ae18843ace427bcd6e70cdbe6876633"
+          },
+          "target_language": "English"
+        },
+        {
+          "baseline": {
+            "bytes": 3524042,
+            "page_sizes": [
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ]
+            ],
+            "pages": 8,
+            "path": "examples/ci/output_baseline/pdf/ITU-zh/ITU-zh.no_watermark.en.mono.pdf",
+            "sha256": "b39b78a8c1b3172034404745b918da5888e23fd6c4460b8cc9a304bfcc228156"
+          },
+          "direction": "zh-en",
+          "document_id": "ITU-zh",
+          "machine_hint_sidecars": {
+            "article_ir": "examples/ci/output_T5/ITU-zh/work/ITU-zh/article_ir.json",
+            "chain": "examples/ci/output_T5/ITU-zh/work/ITU-zh/chain_report.json",
+            "page_classify": "examples/ci/output_T5/ITU-zh/work/ITU-zh/page_classify.report.json"
+          },
+          "pages": 8,
+          "project": {
+            "bytes": 3517742,
+            "page_sizes": [
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ]
+            ],
+            "pages": 8,
+            "path": "examples/ci/output_T5/ITU-zh/ITU-zh.no_watermark.en.mono.pdf",
+            "sha256": "052928bbf5b9f1b08e71373dd401da49e567c0ba9929f063b3983beb73414a94"
+          },
+          "source": {
+            "bytes": 3941724,
+            "page_sizes": [
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ],
+              [
+                609.448974609375,
+                790.8660278320312
+              ]
+            ],
+            "pages": 8,
+            "path": "examples/ci/ITU-zh.pdf",
+            "sha256": "7439fda916c675e26b57b11fdcf66b4aa8f15324bf48f8cc980afa66a75c25f3"
+          },
+          "target_language": "English"
+        },
+        {
+          "baseline": {
+            "bytes": 715144,
+            "page_sizes": [
+              [
+                576.0,
+                783.0
+              ],
+              [
+                576.0,
+                783.0
+              ],
+              [
+                576.0,
+                783.0
+              ]
+            ],
+            "pages": 3,
+            "path": "examples/ci/output_baseline/pdf/Vogue-en/Vogue-en.no_watermark.zh.mono.pdf",
+            "sha256": "b4e9ad6dcd9f2928f2cfab6280ee4afcaaab3a6c30554aa1f8f49da3ceebb086"
+          },
+          "direction": "en-zh",
+          "document_id": "Vogue-en",
+          "machine_hint_sidecars": {
+            "article_ir": "examples/ci/output_T5/Vogue-en/work/Vogue-en/article_ir.json",
+            "chain": "examples/ci/output_T5/Vogue-en/work/Vogue-en/chain_report.json",
+            "page_classify": "examples/ci/output_T5/Vogue-en/work/Vogue-en/page_classify.report.json"
+          },
+          "pages": 3,
+          "project": {
+            "bytes": 715089,
+            "page_sizes": [
+              [
+                576.0,
+                783.0
+              ],
+              [
+                576.0,
+                783.0
+              ],
+              [
+                576.0,
+                783.0
+              ]
+            ],
+            "pages": 3,
+            "path": "examples/ci/output_T5/Vogue-en/Vogue-en.no_watermark.zh.mono.pdf",
+            "sha256": "c2bbab928c806c7f218cd5035b4cdc71b454c74a28676df1ee5dcc2b2b32b7d2"
+          },
+          "source": {
+            "bytes": 515942,
+            "page_sizes": [
+              [
+                576.0,
+                783.0
+              ],
+              [
+                576.0,
+                783.0
+              ],
+              [
+                576.0,
+                783.0
+              ]
+            ],
+            "pages": 3,
+            "path": "examples/ci/Vogue-en.pdf",
+            "sha256": "d1bfee53834180de22e3c890a08a7f7fc7cc708024189a7df265248a4f9024d9"
+          },
+          "target_language": "Chinese"
+        },
+        {
+          "baseline": {
+            "bytes": 548163,
+            "page_sizes": [
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ]
+            ],
+            "pages": 6,
+            "path": "examples/ci/output_baseline/pdf/WIPO-zh/WIPO-zh.no_watermark.en.mono.pdf",
+            "sha256": "fb58d4d0a75485406e1a17105e67b7dc18f70116f6b6edfd7f5556e5eb26306f"
+          },
+          "direction": "zh-en",
+          "document_id": "WIPO-zh",
+          "machine_hint_sidecars": {
+            "article_ir": "examples/ci/output_T5/WIPO-zh/work/WIPO-zh/article_ir.json",
+            "chain": "examples/ci/output_T5/WIPO-zh/work/WIPO-zh/chain_report.json",
+            "page_classify": "examples/ci/output_T5/WIPO-zh/work/WIPO-zh/page_classify.report.json"
+          },
+          "pages": 6,
+          "project": {
+            "bytes": 524230,
+            "page_sizes": [
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ]
+            ],
+            "pages": 6,
+            "path": "examples/ci/output_T5/WIPO-zh/WIPO-zh.no_watermark.en.mono.pdf",
+            "sha256": "09ff3f2ba3ce39f333bb38915fbd146093d6c904a221a5422c370af093df4a7f"
+          },
+          "source": {
+            "bytes": 1396065,
+            "page_sizes": [
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ]
+            ],
+            "pages": 6,
+            "path": "examples/ci/WIPO-zh.pdf",
+            "sha256": "7f3d8f31f17aab47464690c7d1c4aaaa3970525ed006ffaeec579214e3562800"
+          },
+          "target_language": "English"
+        },
+        {
+          "baseline": {
+            "bytes": 9798061,
+            "page_sizes": [
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ]
+            ],
+            "pages": 9,
+            "path": "examples/ci/output_baseline/pdf/bull-zh/bull-zh.no_watermark.en.mono.pdf",
+            "sha256": "2699290cd08f1b493a66cd84a349b8d4c8ed49aa3a04e5b42c6b55ab2b830216"
+          },
+          "direction": "zh-en",
+          "document_id": "bull-zh",
+          "machine_hint_sidecars": {
+            "article_ir": "examples/ci/output_T5/bull-zh/work/article_ir.json",
+            "chain": "examples/ci/output_T5/bull-zh/work/chain_report.json",
+            "page_classify": "examples/ci/output_T5/bull-zh/work/page_classify.report.json"
+          },
+          "pages": 9,
+          "project": {
+            "bytes": 9799706,
+            "page_sizes": [
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ]
+            ],
+            "pages": 9,
+            "path": "examples/ci/output_T5/bull-zh/bull-zh.no_watermark.en.mono.pdf",
+            "sha256": "fae6556fb342ce7057d37ffd80583cebc5f4fd705a3fbd0117fa71110d8af414"
+          },
+          "source": {
+            "bytes": 10754901,
+            "page_sizes": [
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ]
+            ],
+            "pages": 9,
+            "path": "examples/ci/bull-zh.pdf",
+            "sha256": "c558d56210f59d35ef6ab52a7ae8e995ba7e7c82c2e400ecbf64033fe7970ce5"
+          },
+          "target_language": "English"
+        },
+        {
+          "baseline": {
+            "bytes": 658654,
+            "page_sizes": [
+              [
+                581.1019897460938,
+                779.5280151367188
+              ],
+              [
+                581.1019897460938,
+                779.5280151367188
+              ],
+              [
+                581.1019897460938,
+                779.5280151367188
+              ],
+              [
+                581.1019897460938,
+                779.5280151367188
+              ],
+              [
+                581.1019897460938,
+                779.5280151367188
+              ],
+              [
+                581.1019897460938,
+                779.5280151367188
+              ]
+            ],
+            "pages": 6,
+            "path": "examples/ci/output_baseline/pdf/fd-zh/fd-zh.no_watermark.en.mono.pdf",
+            "sha256": "92224eb3750ef5533a8b5a4b621abd01c40d590549cfbf5482a2c7da122e01eb"
+          },
+          "direction": "zh-en",
+          "document_id": "fd-zh",
+          "machine_hint_sidecars": {
+            "article_ir": "examples/ci/output_T5/fd-zh/work/article_ir.json",
+            "chain": "examples/ci/output_T5/fd-zh/work/chain_report.json",
+            "page_classify": "examples/ci/output_T5/fd-zh/work/page_classify.report.json"
+          },
+          "pages": 6,
+          "project": {
+            "bytes": 643201,
+            "page_sizes": [
+              [
+                581.1019897460938,
+                779.5280151367188
+              ],
+              [
+                581.1019897460938,
+                779.5280151367188
+              ],
+              [
+                581.1019897460938,
+                779.5280151367188
+              ],
+              [
+                581.1019897460938,
+                779.5280151367188
+              ],
+              [
+                581.1019897460938,
+                779.5280151367188
+              ],
+              [
+                581.1019897460938,
+                779.5280151367188
+              ]
+            ],
+            "pages": 6,
+            "path": "examples/ci/output_T5/fd-zh/fd-zh.no_watermark.en.mono.pdf",
+            "sha256": "25111f79a25a562384f1fdcb2e40d88f9e3f8bc7335b7f0f2c92f2cb3dbd7e94"
+          },
+          "source": {
+            "bytes": 1678540,
+            "page_sizes": [
+              [
+                581.1019897460938,
+                779.5280151367188
+              ],
+              [
+                581.1019897460938,
+                779.5280151367188
+              ],
+              [
+                581.1019897460938,
+                779.5280151367188
+              ],
+              [
+                581.1019897460938,
+                779.5280151367188
+              ],
+              [
+                581.1019897460938,
+                779.5280151367188
+              ],
+              [
+                581.1019897460938,
+                779.5280151367188
+              ]
+            ],
+            "pages": 6,
+            "path": "examples/ci/fd-zh.pdf",
+            "sha256": "d35732f1e72066e454be895feb5df1342d762a8a9ca84438914312c30dba473d"
+          },
+          "target_language": "English"
+        }
+      ],
+      "page_count": 85,
+      "project_manifest": {
+        "path": "evaluation/runs/project_T5/input_manifest.json",
+        "sha256": "828f5ac26501d6c3dadd6ad62c1a0451f5734229c387135594626852db4641d1"
+      }
+    },
+    "nuclear": {
+      "baseline_manifest": {
+        "path": "evaluation/runs/project_nuclear/project/baseline_reference/input_manifest.json",
+        "sha256": "d4796c520d89b1e5488c7887c16fb67c47e485c45315f0d9fd8a42767a2d3a72"
+      },
+      "boundary_count": 35,
+      "direction_page_counts": {
+        "zh-en": 36
+      },
+      "document_count": 1,
+      "documents": [
+        {
+          "baseline": {
+            "bytes": 17250259,
+            "page_sizes": [
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ]
+            ],
+            "pages": 36,
+            "path": "examples/ci/output_nuclear_baseline/nuclear-fuel-cycle-bulletin-zh.en.mono.pdf",
+            "sha256": "c8f58730da16676b56c99610e03805bd519030808c9f4194fc8ef68ce2a30814"
+          },
+          "direction": "zh-en",
+          "document_id": "nuclear-fuel-cycle-bulletin-zh",
+          "machine_hint_sidecars": {
+            "article_ir": "examples/ci/output_nuclear/work/article_ir.json",
+            "chain": "examples/ci/output_nuclear/work/chain_report.json",
+            "page_classify": "examples/ci/output_nuclear/work/page_classify.report.json"
+          },
+          "pages": 36,
+          "project": {
+            "bytes": 17204812,
+            "page_sizes": [
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ]
+            ],
+            "pages": 36,
+            "path": "examples/ci/output_nuclear/nuclear-fuel-cycle-bulletin-zh.no_watermark.en.mono.pdf",
+            "sha256": "79c408a19f01c358a5de95037698698c0336977a2c115adef6ede34f765d6c67"
+          },
+          "source": {
+            "bytes": 16884507,
+            "page_sizes": [
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ],
+              [
+                595.2760009765625,
+                841.8900146484375
+              ]
+            ],
+            "pages": 36,
+            "path": "examples/ci/nuclear-fuel-cycle-bulletin-zh.pdf",
+            "sha256": "189bff3bf92e359c74476514b47a6608f7ef1a07bc585ff8ede77a356d7c363d"
+          },
+          "target_language": "English"
+        }
+      ],
+      "page_count": 36,
+      "project_manifest": {
+        "path": "evaluation/runs/project_nuclear/project/input_manifest.json",
+        "sha256": "31e181ce3a8e5fef31b74e022ae34be0288272e91858c9dae1e185eedc630454"
+      }
+    }
+  },
+  "prompts": {
+    "vtr_adjudicator_v1.md": {
+      "path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_adjudicator_v1.md",
+      "sha256": "13be1fd9badfe25f3b056ee7d7166e733b5f19d854e6e7500949504b88c6c8ee"
+    },
+    "vtr_boundary_v1.md": {
+      "path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_boundary_v1.md",
+      "sha256": "c88b01053c00f1ce3cd3597c0498887859c6c8bb8b05a9c034cb8f21d40d6dab"
+    },
+    "vtr_reader_v1.md": {
+      "path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_reader_v1.md",
+      "sha256": "c5f3dea2ef3342bfac99be6853b6b3d1bed75e67ca1c0329bf7f9ccd4b165be0"
+    }
+  },
+  "run_hash": "9aa771b8d69a438110efad15",
+  "schema_version": 1,
+  "schemas": {
+    "vtr_adjudicator_result_v1.schema.json": {
+      "path": "D:\\Codes\\BabelDOC-main\\evaluation\\schemas\\vtr_adjudicator_result_v1.schema.json",
+      "sha256": "bbd336c2703925c6ecb6bd6c12bc5bc1ae5e9d4234e8d04abe49fd106bbbbfdc"
+    },
+    "vtr_reader_result_v1.schema.json": {
+      "path": "D:\\Codes\\BabelDOC-main\\evaluation\\schemas\\vtr_reader_result_v1.schema.json",
+      "sha256": "6410ed7a3920245e1aabcb56290cefc3629b154486391ea5ec438333a15e56c4"
+    },
+    "vtr_source_boundary_result_v1.schema.json": {
+      "path": "D:\\Codes\\BabelDOC-main\\evaluation\\schemas\\vtr_source_boundary_result_v1.schema.json",
+      "sha256": "60adaf227414bf669c9562653ae5cec4c2a8166c756e98846111210bd6e18604"
+    },
+    "vtr_task_v1.schema.json": {
+      "path": "D:\\Codes\\BabelDOC-main\\evaluation\\schemas\\vtr_task_v1.schema.json",
+      "sha256": "ee6c505f6381a5715f489ad74e9c553ae64217a3ab6fd6c8011afc8b5991747c"
+    }
+  },
+  "totals": {
+    "boundaries": 131,
+    "candidate_pdfs": 28,
+    "documents": 14,
+    "pages": 145
+  }
+}

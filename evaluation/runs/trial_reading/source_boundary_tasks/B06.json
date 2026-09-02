@@ -1,0 +1,1584 @@
+{
+  "batch_id": "B06",
+  "candidate_image_hashes": {},
+  "documents": [
+    {
+      "boundaries": [
+        {
+          "from_page": 1,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "1->2",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 2
+        },
+        {
+          "from_page": 2,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "1->2",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              },
+              {
+                "boundary": "2->3",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "Lieutenant Jordan Lo (left) with music therapist Cory Woodrow at the second Pop-Up Community Creative Arts Café.",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.5,
+                "tail_label": "plain text",
+                "tail_text": "National Endowment for the Arts"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 3
+        },
+        {
+          "from_page": 3,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "2->3",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "Lieutenant Jordan Lo (left) with music therapist Cory Woodrow at the second Pop-Up Community Creative Arts Café.",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.5,
+                "tail_label": "plain text",
+                "tail_text": "National Endowment for the Arts"
+              },
+              {
+                "boundary": "3->4",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "Like most medical appointments, his therapy slots were held during working 9-5 hours. “But what happens from five to midnight when people are left to sit with what they’re dealing with?” asked his wife Christina, who also served as a Navy c",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.6,
+                "tail_label": "plain text",
+                "tail_text": "marriage."
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 4
+        },
+        {
+          "from_page": 4,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "3->4",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "Like most medical appointments, his therapy slots were held during working 9-5 hours. “But what happens from five to midnight when people are left to sit with what they’re dealing with?” asked his wife Christina, who also served as a Navy c",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.6,
+                "tail_label": "plain text",
+                "tail_text": "marriage."
+              },
+              {
+                "boundary": "4->5",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "“In music [therapy], we always look at how can we create this safe container for somebody to express themselves,” said Barbara Reuer, executive director of Resounding Joy. “If they get connected with the arts while they’re in treatment, the",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.6,
+                "tail_label": "plain text",
+                "tail_text": "with the arts."
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 5
+        },
+        {
+          "from_page": 5,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "4->5",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "“In music [therapy], we always look at how can we create this safe container for somebody to express themselves,” said Barbara Reuer, executive director of Resounding Joy. “If they get connected with the arts while they’re in treatment, the",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.6,
+                "tail_label": "plain text",
+                "tail_text": "with the arts."
+              },
+              {
+                "boundary": "5->6",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "For retired SGT Benjamin Tourtelot, the café marked the first time he performed with his family in a public setting. Tourtelot suffered catastrophic brain injury during his service with the Marine Corps, and received treatment at Camp Pendl",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.6,
+                "tail_label": "plain text",
+                "tail_text": "stories beyond the clinic walls."
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 6
+        },
+        {
+          "from_page": 6,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "5->6",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "For retired SGT Benjamin Tourtelot, the café marked the first time he performed with his family in a public setting. Tourtelot suffered catastrophic brain injury during his service with the Marine Corps, and received treatment at Camp Pendl",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.6,
+                "tail_label": "plain text",
+                "tail_text": "stories beyond the clinic walls."
+              },
+              {
+                "boundary": "6->7",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "THE ARTS AND CULTURE IN DISASTER RELIEF",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.1,
+                "tail_label": "plain text",
+                "tail_text": "we want to do.”"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 7
+        },
+        {
+          "from_page": 7,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "6->7",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "THE ARTS AND CULTURE IN DISASTER RELIEF",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.1,
+                "tail_label": "plain text",
+                "tail_text": "we want to do.”"
+              },
+              {
+                "boundary": "7->8",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "Normally bustling public areas were eerily empty, and people seemed haggard and battle-worn. “It was heartbreaking, just heartbreaking,” she said.",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.5,
+                "tail_label": "plain text",
+                "tail_text": "THE ARTS AND CULTURE IN DISASTER RELIEF"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 8
+        },
+        {
+          "from_page": 8,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "7->8",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "Normally bustling public areas were eerily empty, and people seemed haggard and battle-worn. “It was heartbreaking, just heartbreaking,” she said.",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.5,
+                "tail_label": "plain text",
+                "tail_text": "THE ARTS AND CULTURE IN DISASTER RELIEF"
+              },
+              {
+                "boundary": "8->9",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "“[The arts] can help in communal healing, can help with economic recovery, and can help with community development recovery,” said Mathis. “A lot of people don’t realize how arts and culture can advance recovery in so many different areas.”",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.6,
+                "tail_label": "plain text",
+                "tail_text": "and needed."
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 9
+        },
+        {
+          "from_page": 9,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "8->9",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "“[The arts] can help in communal healing, can help with economic recovery, and can help with community development recovery,” said Mathis. “A lot of people don’t realize how arts and culture can advance recovery in so many different areas.”",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.6,
+                "tail_label": "plain text",
+                "tail_text": "and needed."
+              },
+              {
+                "boundary": "9->10",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "“They tied it in with the whole notion of Carnival and shedding the past and moving into the future,” Mathis explained. “There is a big mask-making tradition in the Virgin Islands and the Caribbean. They rolled all that in together and had ",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.75,
+                "tail_label": "plain text",
+                "tail_text": "a mask-making program of their own in St. John."
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 10
+        },
+        {
+          "from_page": 10,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "9->10",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "“They tied it in with the whole notion of Carnival and shedding the past and moving into the future,” Mathis explained. “There is a big mask-making tradition in the Virgin Islands and the Caribbean. They rolled all that in together and had ",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.75,
+                "tail_label": "plain text",
+                "tail_text": "a mask-making program of their own in St. John."
+              },
+              {
+                "boundary": "10->11",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "leads to generating the image is fundamental to the healing process. It is in this discussion that we m a k e s e n s e o f o u r experiences,” she said. “Healing is about not denying the situations we’re in and forgetting them, but turning",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "area filled with mangroves. A girl, representing"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 11
+        },
+        {
+          "from_page": 11,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "10->11",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "leads to generating the image is fundamental to the healing process. It is in this discussion that we m a k e s e n s e o f o u r experiences,” she said. “Healing is about not denying the situations we’re in and forgetting them, but turning",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "area filled with mangroves. A girl, representing"
+              },
+              {
+                "boundary": "11->12",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "A s k t h e Q u e sti on gr e w from a partnership between Oregon’s Clackamas County Arts Alliance and Clackamas County Behavioral Health division, with support from the National Endowment for the Arts. The initiative was created to address",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.39999999999999997,
+                "tail_label": "plain text",
+                "tail_text": "2019."
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 12
+        },
+        {
+          "from_page": 12,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "11->12",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "A s k t h e Q u e sti on gr e w from a partnership between Oregon’s Clackamas County Arts Alliance and Clackamas County Behavioral Health division, with support from the National Endowment for the Arts. The initiative was created to address",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.39999999999999997,
+                "tail_label": "plain text",
+                "tail_text": "2019."
+              },
+              {
+                "boundary": "12->13",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "populous in Oregon. One person dies every five days by suicide in Clackamas County, the Arts Alliance reports on its website, a number that is 16 percent higher than the national rate—and going up.",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.7,
+                "tail_label": "plain text",
+                "tail_text": "such tragedies before they start."
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 13
+        },
+        {
+          "from_page": 13,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "12->13",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "populous in Oregon. One person dies every five days by suicide in Clackamas County, the Arts Alliance reports on its website, a number that is 16 percent higher than the national rate—and going up.",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.7,
+                "tail_label": "plain text",
+                "tail_text": "such tragedies before they start."
+              },
+              {
+                "boundary": "13->14",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "of the program, we had a meet-and-greet with the artists and participants, and she was so physically uncomfortable even being in the space with everyone,” Anderson said, noting that Jane suffered from intense anxiety and was unable to work.",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "first encounter with Jane. “At the  beginning"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 14
+        },
+        {
+          "from_page": 14,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "13->14",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "of the program, we had a meet-and-greet with the artists and participants, and she was so physically uncomfortable even being in the space with everyone,” Anderson said, noting that Jane suffered from intense anxiety and was unable to work.",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "first encounter with Jane. “At the  beginning"
+              },
+              {
+                "boundary": "14->15",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "positive,” said Anderson. “People have told us that it’s an amazing way to capture people’s stories, that it sends the message that we are all in this together. Those portraits look just like the rest of us. These survivors, these people, a",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "an amazing job,” said Anderson. “They filmed her"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 15
+        },
+        {
+          "from_page": 15,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "14->15",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "positive,” said Anderson. “People have told us that it’s an amazing way to capture people’s stories, that it sends the message that we are all in this together. Those portraits look just like the rest of us. These survivors, these people, a",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "an amazing job,” said Anderson. “They filmed her"
+              },
+              {
+                "boundary": "15->16",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "T he National Endowment for the Arts has long supported programs that intertwine music and well-being, including the recent Sound Health initiative, collaborating with the John F. Kennedy Center for Performing Arts and the National Institut",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.44999999999999996,
+                "tail_label": "plain text",
+                "tail_text": "and CEO of Gallant Music."
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 16
+        },
+        {
+          "from_page": 16,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "15->16",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "T he National Endowment for the Arts has long supported programs that intertwine music and well-being, including the recent Sound Health initiative, collaborating with the John F. Kennedy Center for Performing Arts and the National Institut",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.44999999999999996,
+                "tail_label": "plain text",
+                "tail_text": "and CEO of Gallant Music."
+              },
+              {
+                "boundary": "16->17",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "The agency also has supported music and well-being projects through its grantmaking, projects such as Music as Medicine in Sioux Falls, South Dakota. The South Dakota Symphony Orchestra (SDSO) teamed up with Avera Health and Sanford Health ",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.45,
+                "tail_label": "plain text",
+                "tail_text": "All photos courtesy of South Dakota Symphony Orchestra"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 17
+        },
+        {
+          "from_page": 17,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "16->17",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "The agency also has supported music and well-being projects through its grantmaking, projects such as Music as Medicine in Sioux Falls, South Dakota. The South Dakota Symphony Orchestra (SDSO) teamed up with Avera Health and Sanford Health ",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.45,
+                "tail_label": "plain text",
+                "tail_text": "All photos courtesy of South Dakota Symphony Orchestra"
+              },
+              {
+                "boundary": "17->18",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "At times, Music as Medicine has helped in medical observations by revealing underlying issues in patients. There have been instances of nurses observing sensory issues that needed to be addressed because of a patient’s reaction to various s",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.5,
+                "tail_label": "plain text",
+                "tail_text": "health.”"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 18
+        },
+        {
+          "from_page": 18,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "17->18",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "At times, Music as Medicine has helped in medical observations by revealing underlying issues in patients. There have been instances of nurses observing sensory issues that needed to be addressed because of a patient’s reaction to various s",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.5,
+                "tail_label": "plain text",
+                "tail_text": "health.”"
+              },
+              {
+                "boundary": "18->19",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "One of the oft-repeated phrases from literature is E.M. Forster’s dictum: “Only connect.” In context, Forster is talking not only about human interconnection, but the connection of human beings to art. Shakespeare Festival St. Louis takes t",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.44999999999999996,
+                "tail_label": "plain text",
+                "tail_text": "Public Affairs in spring 2019."
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 19
+        },
+        {
+          "from_page": 19,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "18->19",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "One of the oft-repeated phrases from literature is E.M. Forster’s dictum: “Only connect.” In context, Forster is talking not only about human interconnection, but the connection of human beings to art. Shakespeare Festival St. Louis takes t",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.44999999999999996,
+                "tail_label": "plain text",
+                "tail_text": "Public Affairs in spring 2019."
+              },
+              {
+                "boundary": "19->20",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "The program began in response to actual physical barriers formed when St. Louis city streets were blocked off to form cul-de-sacs in certain neighborhoods. The theater decided to see if it could deploy (temporary) barriers in the opposite w",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.6,
+                "tail_label": "plain text",
+                "tail_text": "other barriers."
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 20
+        },
+        {
+          "from_page": 20,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "19->20",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "The program began in response to actual physical barriers formed when St. Louis city streets were blocked off to form cul-de-sacs in certain neighborhoods. The theater decided to see if it could deploy (temporary) barriers in the opposite w",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.6,
+                "tail_label": "plain text",
+                "tail_text": "other barriers."
+              },
+              {
+                "boundary": "20->21",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "and rural divide, which Ridgely believes is “one of, if not the most urgent issue facing the country today.” He further believes that arts organizations may have inadvertently exacerbated this tension between urban communities and rural one",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "built around As You Like It, tackles the urban"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 21
+        },
+        {
+          "from_page": 21,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "20->21",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "and rural divide, which Ridgely believes is “one of, if not the most urgent issue facing the country today.” He further believes that arts organizations may have inadvertently exacerbated this tension between urban communities and rural one",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "built around As You Like It, tackles the urban"
+              },
+              {
+                "boundary": "21->22",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "around 80 students. Normandy High School, on the other hand, serves 24 St. Louis communities, with an enrollment of nearly 500 students. While Normandy High has a dedicated drama teacher and a thriving fine arts department, Brussels High ha",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "communities, and the school’s enrollment hovers"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 22
+        },
+        {
+          "from_page": 22,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "21->22",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "around 80 students. Normandy High School, on the other hand, serves 24 St. Louis communities, with an enrollment of nearly 500 students. While Normandy High has a dedicated drama teacher and a thriving fine arts department, Brussels High ha",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "communities, and the school’s enrollment hovers"
+              },
+              {
+                "boundary": "22->23",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "activities and writing prompts that mirror the action of the play with questions such as, “Have you ever had a crush? Have you ever run away from something?”",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "They  have,  however,  been  engaging  in guided"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 23
+        },
+        {
+          "from_page": 23,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "22->23",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "activities and writing prompts that mirror the action of the play with questions such as, “Have you ever had a crush? Have you ever run away from something?”",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "They  have,  however,  been  engaging  in guided"
+              },
+              {
+                "boundary": "23->24",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "we look at National Endowment for the Arts grantee Snow City Arts in Illinois, which provides arts instruction to hospitalized children, providing them with a creative and educational outlet. We also speak to True Story Theater in Arlington",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.25,
+                "tail_label": "plain text",
+                "tail_text": "ways, shatters that illusion of separation.”"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 24
+        }
+      ],
+      "document_id": "NEA_Arts-whole-en",
+      "page_count": 24,
+      "pages": [
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_001.png",
+          "image_sha256": "c7a972aa05414a979d0bdc2adf5a4920c15efb4f0c8406976b49d7deb636e80c",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": null,
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "editorial",
+                "final_kind": "editorial"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "front_cover",
+                "final_kind": "front_cover"
+              }
+            }
+          },
+          "page": 1,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_001.text.json",
+          "text_layer_sha256": "bf4aa59e804f0e98921a18b2c0a95fbdf501cd0b1e84184a31576c9fb0dc71e6"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_002.png",
+          "image_sha256": "77bb97f9096822b547f45a6ed87c195d62ba82a387f9fc7500f0fe5a80c0fc00",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": null,
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "editorial",
+                "final_kind": "editorial"
+              }
+            }
+          },
+          "page": 2,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_002.text.json",
+          "text_layer_sha256": "a5528b5ba0fe3cd2627fbaf49fe057a2ffbd9d0b29dce77b3a53542b63dfb3a8"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_003.png",
+          "image_sha256": "0dcdcb2dc35d0b4cb580c727b1890fa27218d58248040071ee30806a586377df",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-f4f54cd117847002303dae70d5aefb3652c2909e43122616f9b270b81736b232",
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 3,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_003.text.json",
+          "text_layer_sha256": "a823edf9e8ffe50104e735f4230cf4f573f80aa9266c4a169f42b022f9e9663a"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_004.png",
+          "image_sha256": "03a0aea957e7a566a82405849b8c5349342cd7638a8e9e16f25a725dadb9b3d9",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-f4f54cd117847002303dae70d5aefb3652c2909e43122616f9b270b81736b232",
+              "zero_based": "article-f4f54cd117847002303dae70d5aefb3652c2909e43122616f9b270b81736b232"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 4,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_004.text.json",
+          "text_layer_sha256": "f13a67f6aac2bb42f31a04d97a13d66bc27615630e5e62941121598ee28d4758"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_005.png",
+          "image_sha256": "a545c0fa7abc5a3847ca776727cd3d87c16a9c23f01208e309c5df086f134388",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-f4f54cd117847002303dae70d5aefb3652c2909e43122616f9b270b81736b232",
+              "zero_based": "article-f4f54cd117847002303dae70d5aefb3652c2909e43122616f9b270b81736b232"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 5,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_005.text.json",
+          "text_layer_sha256": "c28c0ce4c2b2d6f9afa09e3d936680263933e8067032be31629840009ae36ffb"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_006.png",
+          "image_sha256": "f6ff17e225e659208f89ed545fb254dc0638a87068479e72d43670539e354718",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-f4f54cd117847002303dae70d5aefb3652c2909e43122616f9b270b81736b232",
+              "zero_based": "article-f4f54cd117847002303dae70d5aefb3652c2909e43122616f9b270b81736b232"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 6,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_006.text.json",
+          "text_layer_sha256": "0087943a02e2035ac995d8019c3fd6c92b94a15e6ce760ea00a057bc9d6f8cae"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_007.png",
+          "image_sha256": "bcc1c67e77537072e7157be7f7e484eaedee5efd6a59afbbb7a05d5a4216a450",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-d07471f6aeb9085857f87fb847c95d145541d832a2836f96cba05cd638e9ab62",
+              "zero_based": "article-f4f54cd117847002303dae70d5aefb3652c2909e43122616f9b270b81736b232"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 7,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_007.text.json",
+          "text_layer_sha256": "59f45d052eb0ef0d558b83027780627146e08599fe96db7c6710001cee5544e6"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_008.png",
+          "image_sha256": "86b9874e878ea5d3ef66a0619c607d54eb744381559c123f81336502230b80d4",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-d07471f6aeb9085857f87fb847c95d145541d832a2836f96cba05cd638e9ab62",
+              "zero_based": "article-d07471f6aeb9085857f87fb847c95d145541d832a2836f96cba05cd638e9ab62"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 8,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_008.text.json",
+          "text_layer_sha256": "6898fd4919151f095abcef32596c1db1677601f794310d7bafe97127257228fa"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_009.png",
+          "image_sha256": "43bfa878609e59622c08cea61fcb6f0619ef8eb22d4d6e7653b8b425a39290d4",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-d07471f6aeb9085857f87fb847c95d145541d832a2836f96cba05cd638e9ab62",
+              "zero_based": "article-d07471f6aeb9085857f87fb847c95d145541d832a2836f96cba05cd638e9ab62"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 9,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_009.text.json",
+          "text_layer_sha256": "9832e11174b7734c88c72119df17bb4b30697c138b001d9cd5e81f78992552d3"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_010.png",
+          "image_sha256": "7252de60d452f50e20de802221016d893bfb3eb4d82704411ffe06d5cd3fae04",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-d07471f6aeb9085857f87fb847c95d145541d832a2836f96cba05cd638e9ab62",
+              "zero_based": "article-d07471f6aeb9085857f87fb847c95d145541d832a2836f96cba05cd638e9ab62"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 10,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_010.text.json",
+          "text_layer_sha256": "6769f36a33a18743aefd47a424874c5fcb39a12ea3334a67a6332d24ee296868"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_011.png",
+          "image_sha256": "5aa6daa971794f6d6a10e1bc1b3f3b961d4dc9b26d7e51126517fca29c809f5e",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-d07471f6aeb9085857f87fb847c95d145541d832a2836f96cba05cd638e9ab62",
+              "zero_based": "article-d07471f6aeb9085857f87fb847c95d145541d832a2836f96cba05cd638e9ab62"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 11,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_011.text.json",
+          "text_layer_sha256": "9e71df9e3e9028e2998d99bdeb3f595fbe9a21008b5d0d8b59191a114e002b43"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_012.png",
+          "image_sha256": "9ea3e91b4fc0da7e2ae3eb24f3c364ca795c7fa955b395039764305c5578e953",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-4379f63d31d43e09f2358b4f35a6153305feb09dc38851c72862edb1e776096a",
+              "zero_based": "article-d07471f6aeb9085857f87fb847c95d145541d832a2836f96cba05cd638e9ab62"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 12,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_012.text.json",
+          "text_layer_sha256": "65eb426a4b1c4ae9b999e74ec846ae51cb2471ec93c81e014d25a892cfff80f4"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_013.png",
+          "image_sha256": "e1461b4aca12665a90d06cde40849e445006288c0f1c5caa99898139216908b7",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-4379f63d31d43e09f2358b4f35a6153305feb09dc38851c72862edb1e776096a",
+              "zero_based": "article-4379f63d31d43e09f2358b4f35a6153305feb09dc38851c72862edb1e776096a"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 13,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_013.text.json",
+          "text_layer_sha256": "c4f1faf4bc897edda4276af90d8ec4fee0c6ddd338bec3248269c4fea05fae58"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_014.png",
+          "image_sha256": "74f30fec6e26c6569f08d19fb721a595696d3ec44971b7427ca4f7e4f7458c51",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-4379f63d31d43e09f2358b4f35a6153305feb09dc38851c72862edb1e776096a",
+              "zero_based": "article-4379f63d31d43e09f2358b4f35a6153305feb09dc38851c72862edb1e776096a"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 14,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_014.text.json",
+          "text_layer_sha256": "14347d14e8e28d3cac9bdda78c4e6fc49b7b8b3651a288b7c6f7e7b4ff31ee1c"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_015.png",
+          "image_sha256": "efa4e86bd987192c1888079c43d5697c221ec66f2884b909151116acc1048d66",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-4379f63d31d43e09f2358b4f35a6153305feb09dc38851c72862edb1e776096a",
+              "zero_based": "article-4379f63d31d43e09f2358b4f35a6153305feb09dc38851c72862edb1e776096a"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 15,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_015.text.json",
+          "text_layer_sha256": "ea8f9decbec68fcefe3d8e001ce6ffc32b3bdd417aea1f46a69b40210888bfcc"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_016.png",
+          "image_sha256": "e9b3f921d47e272c8b452b7ce20ad6c3c912ec80d7ee19bed96974258ec19d7e",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-3c30ff53d4209c4af709d137cfcfcd05cd822963ad5c9c9866b8149099a62634",
+              "zero_based": "article-4379f63d31d43e09f2358b4f35a6153305feb09dc38851c72862edb1e776096a"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 16,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_016.text.json",
+          "text_layer_sha256": "2f6d7edaaf745d7c1e8d3162243d0802baec3f144c4a50889b4e38e8dc2cf9ca"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_017.png",
+          "image_sha256": "c443f5a13ba14d6c189d5c475e708bf750da31dc70aec42515527bab85627c7e",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-3c30ff53d4209c4af709d137cfcfcd05cd822963ad5c9c9866b8149099a62634",
+              "zero_based": "article-3c30ff53d4209c4af709d137cfcfcd05cd822963ad5c9c9866b8149099a62634"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 17,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_017.text.json",
+          "text_layer_sha256": "203b44997a372477865605b80b3ec062768074d59036836581d25353f8329fd1"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_018.png",
+          "image_sha256": "ac3516de062a23288c7c59b2fecaa8ec0f7f4c3a3904030d5bb127030ac812a5",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-3c30ff53d4209c4af709d137cfcfcd05cd822963ad5c9c9866b8149099a62634",
+              "zero_based": "article-3c30ff53d4209c4af709d137cfcfcd05cd822963ad5c9c9866b8149099a62634"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 18,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_018.text.json",
+          "text_layer_sha256": "6c6cf4fb20d6ba57cf6ef01af1c0338cf56c9f283d1c0ec7c75814aabd7079c0"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_019.png",
+          "image_sha256": "aa689592633a8697548dbe6ac18221edd5992b2919693d2cd22ed822e31a8213",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-8a0ae4bf01fca39969db152883fa242b83138bf08551a6ea82010eb0eeb385a5",
+              "zero_based": "article-3c30ff53d4209c4af709d137cfcfcd05cd822963ad5c9c9866b8149099a62634"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 19,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_019.text.json",
+          "text_layer_sha256": "7070d971d276fd51be54825017b4b6151eac1e09a09b369227a653065cda5dfb"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_020.png",
+          "image_sha256": "443e77a0d6abab7e78164b50513beb5a2126c8d2dd5b6da7b51e997e9340b0a2",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-8a0ae4bf01fca39969db152883fa242b83138bf08551a6ea82010eb0eeb385a5",
+              "zero_based": "article-8a0ae4bf01fca39969db152883fa242b83138bf08551a6ea82010eb0eeb385a5"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 20,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_020.text.json",
+          "text_layer_sha256": "642bec3884ced796e67b3bb69ea532d5fa5a67c027f9d1bc0f6d155652885846"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_021.png",
+          "image_sha256": "651c4c2a6ad536655efea42e71a458af5b347eb5ba43599a8cd55ef37adcdd12",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-8a0ae4bf01fca39969db152883fa242b83138bf08551a6ea82010eb0eeb385a5",
+              "zero_based": "article-8a0ae4bf01fca39969db152883fa242b83138bf08551a6ea82010eb0eeb385a5"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 21,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_021.text.json",
+          "text_layer_sha256": "60e57fc43c77babe7602425691df6ab2ad51e52ecbbd32365f3e7309e1a13535"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_022.png",
+          "image_sha256": "df3ce56419b341837bdac8479d4907174d7557e504b9497e7d973674019b452c",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-8a0ae4bf01fca39969db152883fa242b83138bf08551a6ea82010eb0eeb385a5",
+              "zero_based": "article-8a0ae4bf01fca39969db152883fa242b83138bf08551a6ea82010eb0eeb385a5"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 22,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_022.text.json",
+          "text_layer_sha256": "ab5ab23b66e8cabdf8f8ba45841d22fe6f7dc78fb88add98484cd79c267ceea2"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_023.png",
+          "image_sha256": "c20f807568bcdafad09a7616fc60e943df61603e92063ef10837efde7b5252a8",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-8a0ae4bf01fca39969db152883fa242b83138bf08551a6ea82010eb0eeb385a5",
+              "zero_based": "article-8a0ae4bf01fca39969db152883fa242b83138bf08551a6ea82010eb0eeb385a5"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "photo_spread",
+                "final_kind": "photo_spread"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 23,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_023.text.json",
+          "text_layer_sha256": "39db24f01fd197709191b4a667287f635c8102416e65a2a00f62e51a10eb97e1"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_024.png",
+          "image_sha256": "b4a132f632510ba4e974c44e008703f7c8204c358f8aa531f77d2552b01a2352",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": null,
+              "zero_based": "article-8a0ae4bf01fca39969db152883fa242b83138bf08551a6ea82010eb0eeb385a5"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": null,
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "photo_spread",
+                "final_kind": "photo_spread"
+              }
+            }
+          },
+          "page": 24,
+          "pixel_height": 2376,
+          "pixel_width": 1836,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_9beddaecdb5f\\source_374597d3\\page_024.text.json",
+          "text_layer_sha256": "3159057a19bea9f0467b6c0e290c57a352adbc05578d2446309eaf7649300d35"
+        }
+      ],
+      "source_pdf": "D:\\Codes\\BabelDOC-main\\examples\\ci\\NEA_Arts-whole-en.pdf"
+    }
+  ],
+  "output_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\raw\\source_boundary\\B06.json",
+  "prompt_path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_boundary_v1.md",
+  "prompt_sha256": "c88b01053c00f1ce3cd3597c0498887859c6c8bb8b05a9c034cb8f21d40d6dab",
+  "result_schema_path": "D:\\Codes\\BabelDOC-main\\evaluation\\schemas\\vtr_source_boundary_result_v1.schema.json",
+  "review_task_name": "boundary_b06",
+  "reviewer_role": "boundary_b06",
+  "schema_version": 1,
+  "task_id": "B06",
+  "task_sha256": "7fb0c98b459614f70f49e6e05fc2e58cc766e37b37a7576b21af3e07b6a1fd23",
+  "task_type": "source_boundary"
+}

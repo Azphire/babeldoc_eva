@@ -1,0 +1,13 @@
+anonymous/
+!resume_checkpoint.json
+!frozen_inputs.json
+!source_boundary_tasks/
+!source_boundary_tasks/*.json
+!review_tasks/
+!review_tasks/**/*.json
+!adjudication_tasks/
+!adjudication_tasks/*.json
+!raw/
+!raw/**/*.json
+!smoke/
+!smoke/*.json

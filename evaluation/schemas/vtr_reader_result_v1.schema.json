@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "vtr_reader_result_v1.schema.json",
+  "title": "VTR independent reader result v1",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "task_id", "reviewer_role", "review_task_name", "review_status", "documents", "provenance"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "task_id": {"type": "string", "pattern": "^B[0-9]{2}-R[12]$"},
+    "reviewer_role": {"type": "string", "pattern": "^reader_b[0-9]{2}_r[12]$"},
+    "review_task_name": {"type": "string", "pattern": "^reader_b[0-9]{2}_r[12]$"},
+    "review_status": {"const": "COMPLETE"},
+    "documents": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/document"}},
+    "provenance": {"$ref": "#/$defs/provenance"}
+  },
+  "$defs": {
+    "nullable_score": {"type": ["integer", "null"], "minimum": 1, "maximum": 5},
+    "evidence": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "candidate_score": {
+      "type": "object", "additionalProperties": false,
+      "required": ["legibility_comfort", "navigation_reading_order", "local_language_readability", "editorial_integration", "overall_readability", "observable_evidence", "defects"],
+      "properties": {
+        "legibility_comfort": {"$ref": "#/$defs/nullable_score"},
+        "navigation_reading_order": {"$ref": "#/$defs/nullable_score"},
+        "local_language_readability": {"$ref": "#/$defs/nullable_score"},
+        "editorial_integration": {"$ref": "#/$defs/nullable_score"},
+        "overall_readability": {"$ref": "#/$defs/nullable_score"},
+        "observable_evidence": {"$ref": "#/$defs/evidence"},
+        "defects": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "inbound": {
+      "type": "object", "additionalProperties": false,
+      "required": ["from_page", "source_boundary_label", "status", "candidate_scores", "winner", "observable_evidence"],
+      "properties": {
+        "from_page": {"type": ["integer", "null"], "minimum": 1},
+        "source_boundary_label": {"enum": ["document_start", "same_article", "new_article_or_section", "non_reading_or_blank", "unclear"]},
+        "status": {"enum": ["SCORED", "N_A", "NOT_SCORABLE"]},
+        "candidate_scores": {"type": "object", "additionalProperties": false, "required": ["A", "B"], "properties": {"A": {"$ref": "#/$defs/nullable_score"}, "B": {"$ref": "#/$defs/nullable_score"}}},
+        "winner": {"enum": ["A", "B", "tie", null]},
+        "observable_evidence": {"$ref": "#/$defs/evidence"}
+      }
+    },
+    "page": {
+      "type": "object", "additionalProperties": false,
+      "required": ["page", "source_page_label", "input_validity", "not_scorable_reason", "candidate_scores", "overall_preference", "preference_reason", "inbound_boundary"],
+      "properties": {
+        "page": {"type": "integer", "minimum": 1},
+        "source_page_label": {"enum": ["reading_content", "intentional_blank_or_nonreading", "unclear"]},
+        "input_validity": {"enum": ["VALID", "NOT_SCORABLE"]},
+        "not_scorable_reason": {"type": ["string", "null"]},
+        "candidate_scores": {"type": "object", "additionalProperties": false, "required": ["A", "B"], "properties": {"A": {"$ref": "#/$defs/candidate_score"}, "B": {"$ref": "#/$defs/candidate_score"}}},
+        "overall_preference": {"enum": ["A", "B", "tie", null]},
+        "preference_reason": {"type": "string", "minLength": 1},
+        "inbound_boundary": {"$ref": "#/$defs/inbound"}
+      }
+    },
+    "document": {
+      "type": "object", "additionalProperties": false,
+      "required": ["document_token", "target_language", "context_reset_confirmed", "pages"],
+      "properties": {
+        "document_token": {"type": "string", "pattern": "^doc_[0-9a-f]+$"},
+        "target_language": {"enum": ["English", "Chinese"]},
+        "context_reset_confirmed": {"const": true},
+        "pages": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/page"}}
+      }
+    },
+    "provenance": {
+      "type": "object", "additionalProperties": false,
+      "required": ["review_backend", "model", "reasoning_effort", "prompt_path", "prompt_sha256", "task_sha256", "candidate_image_hashes", "reviewer_role", "review_task_name", "source_boundary_label", "review_status", "adjudication_status"],
+      "properties": {
+        "review_backend": {"const": "codex_subagent"}, "model": {"const": "gpt-5.6-sol"}, "reasoning_effort": {"const": "high"},
+        "prompt_path": {"type": "string", "minLength": 1}, "prompt_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "task_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "candidate_image_hashes": {"type": "object", "minProperties": 2, "additionalProperties": {"type": "string", "pattern": "^[0-9a-f]{64}$"}},
+        "reviewer_role": {"type": "string", "pattern": "^reader_b[0-9]{2}_r[12]$"}, "review_task_name": {"type": "string", "pattern": "^reader_b[0-9]{2}_r[12]$"},
+        "source_boundary_label": {"const": "per_item"}, "review_status": {"const": "COMPLETE"}, "adjudication_status": {"const": "NOT_APPLICABLE"}
+      }
+    }
+  }
+}

@@ -1,0 +1,1102 @@
+{
+  "batch_id": "B05",
+  "candidate_image_hashes": {},
+  "documents": [
+    {
+      "boundaries": [
+        {
+          "from_page": 1,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "1->2",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 2
+        },
+        {
+          "from_page": 2,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "1->2",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              },
+              {
+                "boundary": "2->3",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "40 保护森林,促进增长 森林是气候稳定的关键资产,巴西 的实践表明保护森林与发展可以并行 弗朗西丝·西摩、乔纳·布施",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.35,
+                "tail_label": "plain text",
+                "tail_text": "Thomas Helbling"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 3
+        },
+        {
+          "from_page": 3,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "2->3",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "40 保护森林,促进增长 森林是气候稳定的关键资产,巴西 的实践表明保护森林与发展可以并行 弗朗西丝·西摩、乔纳·布施",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.35,
+                "tail_label": "plain text",
+                "tail_text": "Thomas Helbling"
+              },
+              {
+                "boundary": "3->4",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "古斯塔沃·阿德勒、罗曼·杜瓦尔",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.3,
+                "tail_label": "plain text",
+                "tail_text": "主编"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 4
+        },
+        {
+          "from_page": 4,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "3->4",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "古斯塔沃·阿德勒、罗曼·杜瓦尔",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.3,
+                "tail_label": "plain text",
+                "tail_text": "主编"
+              },
+              {
+                "boundary": "4->5",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "最近几年,尤其是在全球金融危机之后,全球生产力增长急剧减速。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.5,
+                "tail_label": "plain text",
+                "tail_text": "但是，如果这种情况持续下去，疲弱"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 5
+        },
+        {
+          "from_page": 5,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "4->5",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "最近几年,尤其是在全球金融危机之后,全球生产力增长急剧减速。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.5,
+                "tail_label": "plain text",
+                "tail_text": "但是，如果这种情况持续下去，疲弱"
+              },
+              {
+                "boundary": "5->6",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "在危机前有高负债或大量到期贷款的公司比资产负债情况良好 的公司的生产力下降幅度更大。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.6,
+                "tail_label": "plain text",
+                "tail_text": "而全球金融危机之后的情况与严重萧"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 6
+        }
+      ],
+      "document_id": "fd-zh",
+      "page_count": 6,
+      "pages": [
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_6624fd598c3f\\source_7cd29d88\\page_001.png",
+          "image_sha256": "a5488e4fcc3bec490c10a08e5f8e0a14a7b1d8c83d35019f1025263b2dbbf139",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": null,
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "toc",
+                "final_kind": "toc"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "front_cover",
+                "final_kind": "front_cover"
+              }
+            }
+          },
+          "page": 1,
+          "pixel_height": 2339,
+          "pixel_width": 1744,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_6624fd598c3f\\source_7cd29d88\\page_001.text.json",
+          "text_layer_sha256": "083dfd9273a8e07202fdd9b5de708f5edda6ede44209d523890e16826f28eebd"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_6624fd598c3f\\source_7cd29d88\\page_002.png",
+          "image_sha256": "39d60558aa3f701b919beb272958ec4599f965b7240cd20dbdb3be0c2e67ab7b",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": null,
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "editorial",
+                "final_kind": "editorial"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "toc",
+                "final_kind": "toc"
+              }
+            }
+          },
+          "page": 2,
+          "pixel_height": 2339,
+          "pixel_width": 1744,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_6624fd598c3f\\source_7cd29d88\\page_002.text.json",
+          "text_layer_sha256": "eabb91df54d798743dbdb734758539e08cae618e354b23b7952bf46be6cb7254"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_6624fd598c3f\\source_7cd29d88\\page_003.png",
+          "image_sha256": "b3797f60dd6f49aae8788f809c11b2fca6ba5d30671e8ea4c99e25c289c4f9cb",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-5644f6961cf69b04108e09029b29beec12a30ea18160b14a935cde95b4cfb9bb",
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "editorial",
+                "final_kind": "editorial"
+              }
+            }
+          },
+          "page": 3,
+          "pixel_height": 2339,
+          "pixel_width": 1744,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_6624fd598c3f\\source_7cd29d88\\page_003.text.json",
+          "text_layer_sha256": "fe447ba3ae3e90e09fbfb62d4de9760de52c6bbc872d8674d2652bf77dfe667f"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_6624fd598c3f\\source_7cd29d88\\page_004.png",
+          "image_sha256": "5a496997aca35265af7568308f03a06aa50e46fb500f90a25ab0e6a93dc3b737",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-208d99e2744f9e18509e3dec21dddcce7c2b10ef71bfa95d296693460e17fe6f",
+              "zero_based": "article-5644f6961cf69b04108e09029b29beec12a30ea18160b14a935cde95b4cfb9bb"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "sidebar_heavy",
+                "final_kind": "sidebar_heavy"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 4,
+          "pixel_height": 2339,
+          "pixel_width": 1744,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_6624fd598c3f\\source_7cd29d88\\page_004.text.json",
+          "text_layer_sha256": "63e38fb27255cd21e3767b1b168909fa8dd16a31d8bed2b01306859704d3651d"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_6624fd598c3f\\source_7cd29d88\\page_005.png",
+          "image_sha256": "0b80fbbd560af5ceb9fc81d61d1f2e3fb7fe908ccc14b986085d4e85c63433d8",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-208d99e2744f9e18509e3dec21dddcce7c2b10ef71bfa95d296693460e17fe6f",
+              "zero_based": "article-208d99e2744f9e18509e3dec21dddcce7c2b10ef71bfa95d296693460e17fe6f"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "sidebar_heavy",
+                "final_kind": "sidebar_heavy"
+              }
+            }
+          },
+          "page": 5,
+          "pixel_height": 2339,
+          "pixel_width": 1744,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_6624fd598c3f\\source_7cd29d88\\page_005.text.json",
+          "text_layer_sha256": "eb8adbde9b937a2e886ae32c4320ee9328d217aa2e44b3857a073128f38de98d"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_6624fd598c3f\\source_7cd29d88\\page_006.png",
+          "image_sha256": "240014f2a737b3957ca8c2d7baeefe00e0918f5517776bdd5e19b92197dc239d",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-208d99e2744f9e18509e3dec21dddcce7c2b10ef71bfa95d296693460e17fe6f",
+              "zero_based": "article-208d99e2744f9e18509e3dec21dddcce7c2b10ef71bfa95d296693460e17fe6f"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": null,
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 6,
+          "pixel_height": 2339,
+          "pixel_width": 1744,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_6624fd598c3f\\source_7cd29d88\\page_006.text.json",
+          "text_layer_sha256": "1d40d440b1dd6ab2558cbf59094c4870647c3b982193f84cb7e4cd4588f1b743"
+        }
+      ],
+      "source_pdf": "D:\\Codes\\BabelDOC-main\\examples\\ci\\fd-zh.pdf"
+    },
+    {
+      "boundaries": [
+        {
+          "from_page": 1,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "1->2",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 2
+        },
+        {
+          "from_page": 2,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "1->2",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              },
+              {
+                "boundary": "2->3",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 3
+        },
+        {
+          "from_page": 3,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "2->3",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              },
+              {
+                "boundary": "3->4",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "本文剖析电信运营商AItoB业务的发展现状,提出运 营商应发挥融合业务场景的系统性服务优势,通过重 塑服务、算力、增长与经营四大范式,实现从“管道 价值”向“生态价值”的根本性跨越。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.5,
+                "tail_label": "plain text",
+                "tail_text": "Token经营新时代"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 4
+        },
+        {
+          "from_page": 4,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "3->4",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "本文剖析电信运营商AItoB业务的发展现状,提出运 营商应发挥融合业务场景的系统性服务优势,通过重 塑服务、算力、增长与经营四大范式,实现从“管道 价值”向“生态价值”的根本性跨越。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.5,
+                "tail_label": "plain text",
+                "tail_text": "Token经营新时代"
+              },
+              {
+                "boundary": "4->5",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 5
+        },
+        {
+          "from_page": 5,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "4->5",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              },
+              {
+                "boundary": "5->6",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 6
+        }
+      ],
+      "document_id": "HuaweiTech-zh",
+      "page_count": 6,
+      "pages": [
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_f6275f061996\\source_0efe0fa1\\page_001.png",
+          "image_sha256": "c9416e352d8b2f688cca6777eac3e03bcd4046a68b9cc9defe054c90e0d7ab77",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-b2ac89ab7c24bfa408ec0b1a0dc8b1d27e769966343ef533ee70ac64a8bdecfa",
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "toc",
+                "final_kind": "toc"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 1,
+          "pixel_height": 2186,
+          "pixel_width": 3096,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_f6275f061996\\source_0efe0fa1\\page_001.text.json",
+          "text_layer_sha256": "68a91805ed580e4aae756bb86e68a8ca9c1a98057f544056b692d71a7dc61468"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_f6275f061996\\source_0efe0fa1\\page_002.png",
+          "image_sha256": "4379062cfdb2506b686d1603c7f3d71b0f39c56e4ad9448b81e8c476ec4ebadc",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": null,
+              "zero_based": "article-b2ac89ab7c24bfa408ec0b1a0dc8b1d27e769966343ef533ee70ac64a8bdecfa"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "infographic",
+                "final_kind": "infographic"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "toc",
+                "final_kind": "toc"
+              }
+            }
+          },
+          "page": 2,
+          "pixel_height": 2186,
+          "pixel_width": 3096,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_f6275f061996\\source_0efe0fa1\\page_002.text.json",
+          "text_layer_sha256": "09a1300cba93068756e39ceb62e12fc04ff5158216d84a12ccc1e90ddfd6d7d0"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_f6275f061996\\source_0efe0fa1\\page_003.png",
+          "image_sha256": "a07f8f259ff57c51a58057c0a43dde243e826be62ce33cbf1310a657fee1a842",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-b2ac89ab7c24bfa408ec0b1a0dc8b1d27e769966343ef533ee70ac64a8bdecfa",
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "infographic",
+                "final_kind": "infographic"
+              }
+            }
+          },
+          "page": 3,
+          "pixel_height": 2186,
+          "pixel_width": 3096,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_f6275f061996\\source_0efe0fa1\\page_003.text.json",
+          "text_layer_sha256": "2b4b56603764dd14edba3f6d712a3c5695af36ead3d0f11f801b741af920a2fa"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_f6275f061996\\source_0efe0fa1\\page_004.png",
+          "image_sha256": "1fa554b8a2d4c16c828f93ffa1cbf21fec16f8a66eae8240fad291f6042f2686",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-90f27505d337cdfea42d8b1165c5049c1dcb555f0f6d90eeedcabef905a1f746",
+              "zero_based": "article-b2ac89ab7c24bfa408ec0b1a0dc8b1d27e769966343ef533ee70ac64a8bdecfa"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 4,
+          "pixel_height": 2186,
+          "pixel_width": 3096,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_f6275f061996\\source_0efe0fa1\\page_004.text.json",
+          "text_layer_sha256": "32b991c709d0cdb2c807140554707bc577cb4429e092469d72963b098d466fbd"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_f6275f061996\\source_0efe0fa1\\page_005.png",
+          "image_sha256": "d00872439be2a34c202ebba27739b72879c67a6a7698dc8f5bcdaf0052febc8a",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-90f27505d337cdfea42d8b1165c5049c1dcb555f0f6d90eeedcabef905a1f746",
+              "zero_based": "article-90f27505d337cdfea42d8b1165c5049c1dcb555f0f6d90eeedcabef905a1f746"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 5,
+          "pixel_height": 2186,
+          "pixel_width": 3096,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_f6275f061996\\source_0efe0fa1\\page_005.text.json",
+          "text_layer_sha256": "47117a38cb88bd83c28972ff67989e5f9186104a82cadd9b8a2a2bfb7f559918"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_f6275f061996\\source_0efe0fa1\\page_006.png",
+          "image_sha256": "d0945c4485cd68d5423f8a42cc545ac1c7b3dab981657a4b9f82e5a3ffe5acff",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-279d01c9df53cfed40ac33c23f9d70cdd332257c970da6858b84093be0e049c5",
+              "zero_based": "article-90f27505d337cdfea42d8b1165c5049c1dcb555f0f6d90eeedcabef905a1f746"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": null,
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 6,
+          "pixel_height": 2186,
+          "pixel_width": 3096,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_f6275f061996\\source_0efe0fa1\\page_006.text.json",
+          "text_layer_sha256": "4ef8c99959a95fe90f3e956386c257e85ee1e79919f99ac922b88d60b370c7a1"
+        }
+      ],
+      "source_pdf": "D:\\Codes\\BabelDOC-main\\examples\\ci\\HuaweiTech-zh.pdf"
+    },
+    {
+      "boundaries": [
+        {
+          "from_page": 1,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "1->2",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "格林纳达有着浓厚的音乐氛围,这 里的爵士乐、雷鬼乐、舞厅乐和索 卡乐艺术家在世界舞台上竞相绽 放。Jevaughn John,也就是人们熟知的V'ghn, 是一位28岁的索卡音乐人、词曲创作者和制作 人。他在Spotify上拥有近10万名全球听众,最近 还与维珍唱片公司签约。他在此分享了自己在音 乐行业成长的重要经验。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.25,
+                "tail_label": "plain text",
+                "tail_text": "见解。"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 2
+        },
+        {
+          "from_page": 2,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "1->2",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "格林纳达有着浓厚的音乐氛围,这 里的爵士乐、雷鬼乐、舞厅乐和索 卡乐艺术家在世界舞台上竞相绽 放。Jevaughn John,也就是人们熟知的V'ghn, 是一位28岁的索卡音乐人、词曲创作者和制作 人。他在Spotify上拥有近10万名全球听众,最近 还与维珍唱片公司签约。他在此分享了自己在音 乐行业成长的重要经验。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.25,
+                "tail_label": "plain text",
+                "tail_text": "见解。"
+              },
+              {
+                "boundary": "2->3",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "在观众中推广它们的产品。通过这段 经历,他了解到知识产权的另一面。",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "而流媒体收入只占15%。他还与多个品牌合作，"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 3
+        },
+        {
+          "from_page": 3,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "2->3",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "在观众中推广它们的产品。通过这段 经历,他了解到知识产权的另一面。",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "而流媒体收入只占15%。他还与多个品牌合作，"
+              },
+              {
+                "boundary": "3->4",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "“品 牌 和 商 业 方 面 的 工 作 让 我看到了自己如何通过音乐 来支撑我的未来。”",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.2,
+                "tail_label": "plain text",
+                "tail_text": "的后代有机会过上好的生活。”"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 4
+        },
+        {
+          "from_page": 4,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "3->4",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "“品 牌 和 商 业 方 面 的 工 作 让 我看到了自己如何通过音乐 来支撑我的未来。”",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.2,
+                "tail_label": "plain text",
+                "tail_text": "的后代有机会过上好的生活。”"
+              },
+              {
+                "boundary": "4->5",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "作者:James Nurton,自由撰稿人",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.1,
+                "tail_label": "plain text",
+                "tail_text": "来支撑我的未来。”"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 5
+        },
+        {
+          "from_page": 5,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "4->5",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "作者:James Nurton,自由撰稿人",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.1,
+                "tail_label": "plain text",
+                "tail_text": "来支撑我的未来。”"
+              },
+              {
+                "boundary": "5->6",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "没有什么比现场观看自己喜爱的音乐家演出更 让人激动的了——而且似乎越来越多的人都 向往如此。泰勒•斯威夫特(Taylor Swift)最 近举办的“Eras Tour”巡回演唱会是有史以来票房收入最高 的巡回演唱会,观众总数超过1000万,票房收入超过20亿美 元。与此同时,英国摇滚乐队绿洲(Oasis)在解散15年后,最 近宣布将于2025年7月和8月举行一系列音乐会。演出日期 立即售罄。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.25,
+                "tail_label": "plain text",
+                "tail_text": "业成功之间取得平衡。"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 6
+        }
+      ],
+      "document_id": "WIPO-zh",
+      "page_count": 6,
+      "pages": [
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_23a3c2cdd27c\\source_f2f854d0\\page_001.png",
+          "image_sha256": "c726bf852abd6ac888572a5e0875241d3f957ca77ab1a3f0ea440db9c77d15a5",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-0e2a50ab38659b2e61aafa3693f0a1ba5ea0d7636958fbe7fc0d880d9db20474",
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 1,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_23a3c2cdd27c\\source_f2f854d0\\page_001.text.json",
+          "text_layer_sha256": "fa0342d37c0e891a2c59cc1903b3bed13852470fd53ce63f7d1af66de617873e"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_23a3c2cdd27c\\source_f2f854d0\\page_002.png",
+          "image_sha256": "5d38f493bbde351e7589cde9dddde82f55f82e901cd05edb3a3af49c2ef64b2e",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-0e2a50ab38659b2e61aafa3693f0a1ba5ea0d7636958fbe7fc0d880d9db20474",
+              "zero_based": "article-0e2a50ab38659b2e61aafa3693f0a1ba5ea0d7636958fbe7fc0d880d9db20474"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 2,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_23a3c2cdd27c\\source_f2f854d0\\page_002.text.json",
+          "text_layer_sha256": "0f416c99364e4ec262f2953896ed978387e25a7da8e6c1a360401ea9d1ff13f4"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_23a3c2cdd27c\\source_f2f854d0\\page_003.png",
+          "image_sha256": "33e605cb276bbb8a18155da7f3256c265a9bd733bb18d4322fefdb30ebd4f8d5",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-0e2a50ab38659b2e61aafa3693f0a1ba5ea0d7636958fbe7fc0d880d9db20474",
+              "zero_based": "article-0e2a50ab38659b2e61aafa3693f0a1ba5ea0d7636958fbe7fc0d880d9db20474"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "photo_spread",
+                "final_kind": "photo_spread"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 3,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_23a3c2cdd27c\\source_f2f854d0\\page_003.text.json",
+          "text_layer_sha256": "c1ee289f1788a16c781e9a42488ded9e58a41c8d092ab0d18d7eb44da86cffd1"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_23a3c2cdd27c\\source_f2f854d0\\page_004.png",
+          "image_sha256": "cb3366d7d311948ecd6706debdab58c5ccfa991214d61513721e2ddf310ae4c8",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-0e2a50ab38659b2e61aafa3693f0a1ba5ea0d7636958fbe7fc0d880d9db20474",
+              "zero_based": "article-0e2a50ab38659b2e61aafa3693f0a1ba5ea0d7636958fbe7fc0d880d9db20474"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "photo_spread",
+                "final_kind": "photo_spread"
+              }
+            }
+          },
+          "page": 4,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_23a3c2cdd27c\\source_f2f854d0\\page_004.text.json",
+          "text_layer_sha256": "9389747687ed67cc9c0bcc92129d6c203ab4dd7405eae9d468220be762eff327"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_23a3c2cdd27c\\source_f2f854d0\\page_005.png",
+          "image_sha256": "b1bacea953ef35abff386d0ef9ec72b777947bb46c95f4488488b14eac358b79",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-5dc3660e13cdce9e2fe1450dc9a277babbfdcb72344ee4007219b99cc2762c12",
+              "zero_based": "article-0e2a50ab38659b2e61aafa3693f0a1ba5ea0d7636958fbe7fc0d880d9db20474"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 5,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_23a3c2cdd27c\\source_f2f854d0\\page_005.text.json",
+          "text_layer_sha256": "05e18b20a7b59cfcef5bb3c602316a85258550a743ae38374f7cd5e29639a007"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_23a3c2cdd27c\\source_f2f854d0\\page_006.png",
+          "image_sha256": "d6a3042e2bc16a2734c03c9b4ae9a17382ded4389d346c3504f25c94cb5e8498",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-5dc3660e13cdce9e2fe1450dc9a277babbfdcb72344ee4007219b99cc2762c12",
+              "zero_based": "article-5dc3660e13cdce9e2fe1450dc9a277babbfdcb72344ee4007219b99cc2762c12"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": null,
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 6,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_23a3c2cdd27c\\source_f2f854d0\\page_006.text.json",
+          "text_layer_sha256": "f52c6b7096ee5c57b5adb78b40222c734ab4733509061b582ca9c369a2805158"
+        }
+      ],
+      "source_pdf": "D:\\Codes\\BabelDOC-main\\examples\\ci\\WIPO-zh.pdf"
+    }
+  ],
+  "output_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\raw\\source_boundary\\B05.json",
+  "prompt_path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_boundary_v1.md",
+  "prompt_sha256": "c88b01053c00f1ce3cd3597c0498887859c6c8bb8b05a9c034cb8f21d40d6dab",
+  "result_schema_path": "D:\\Codes\\BabelDOC-main\\evaluation\\schemas\\vtr_source_boundary_result_v1.schema.json",
+  "review_task_name": "boundary_b05",
+  "reviewer_role": "boundary_b05",
+  "schema_version": 1,
+  "task_id": "B05",
+  "task_sha256": "96f3c81575c45f3ccfcfc53ca9677d0f4dd39c2748b0de2b64582675653b99f7",
+  "task_type": "source_boundary"
+}

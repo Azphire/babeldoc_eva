@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "task_id": "B02",
+  "reviewer_role": "boundary_b02",
+  "review_task_name": "boundary_b02",
+  "review_status": "COMPLETE",
+  "documents": [
+    {
+      "document_id": "AramcoWorld-en-v2",
+      "pages": [
+        {
+          "page": 1,
+          "label": "reading_content",
+          "evidence": ["Magazine cover displays the AramcoWorld title, issue date and publication website over a full-page architectural photograph."]
+        },
+        {
+          "page": 2,
+          "label": "reading_content",
+          "evidence": ["Masthead page contains the publication mission, staff credits, subscription details, copyright notice and a captioned portrait."]
+        },
+        {
+          "page": 3,
+          "label": "reading_content",
+          "evidence": ["Contents page lists features and departments with titles, summaries, page numbers and illustrative images."]
+        },
+        {
+          "page": 4,
+          "label": "reading_content",
+          "evidence": ["Page contains a large Registan photograph, caption, article body text and the subheading 'Painstaking Restoration Is a Calling.'"]
+        },
+        {
+          "page": 5,
+          "label": "reading_content",
+          "evidence": ["Article page opens the Hijaz Railway narrative with a large 'RAILWAY?' display heading, body columns, caption and photograph."]
+        },
+        {
+          "page": 6,
+          "label": "reading_content",
+          "evidence": ["Article body continues under 'Origins of the Hijaz Railway' with historical photographs, captions and multiple text columns."]
+        },
+        {
+          "page": 7,
+          "label": "reading_content",
+          "evidence": ["Article body continues with railway history, the subheading 'Steaming Ahead From Past to Future,' a station photograph and route map."]
+        },
+        {
+          "page": 8,
+          "label": "reading_content",
+          "evidence": ["The 'Reviews' department presents three titled book reviews with cover images, bibliographic details and reviewer bylines."]
+        },
+        {
+          "page": 9,
+          "label": "reading_content",
+          "evidence": ["The 'Reviews' page contains the titled review 'Work Reveals a Layered, Complex Islamic Polity,' its full critique, book image and pull quote."]
+        }
+      ],
+      "boundaries": [
+        {
+          "from_page": 1,
+          "to_page": 2,
+          "label": "new_article_or_section",
+          "evidence": ["Page 1 is the front cover; page 2 switches to the publication masthead and administrative information."]
+        },
+        {
+          "from_page": 2,
+          "to_page": 3,
+          "label": "new_article_or_section",
+          "evidence": ["The masthead and copyright material ends on page 2, while page 3 begins the contents listing under 'Features.'"]
+        },
+        {
+          "from_page": 3,
+          "to_page": 4,
+          "label": "new_article_or_section",
+          "evidence": ["Page 3 is navigational contents; page 4 changes to prose and imagery from the Samarkand monuments feature."]
+        },
+        {
+          "from_page": 4,
+          "to_page": 5,
+          "label": "new_article_or_section",
+          "evidence": ["Page 4 discusses restoration of Samarkand monuments on publication page 30; page 5 opens the distinct Hijaz Railway feature on publication page 33."]
+        },
+        {
+          "from_page": 5,
+          "to_page": 6,
+          "label": "same_article",
+          "evidence": ["Both pages discuss the Hijaz Railway, and page 6 continues the feature with the internal section 'Origins of the Hijaz Railway.'"]
+        },
+        {
+          "from_page": 6,
+          "to_page": 7,
+          "label": "same_article",
+          "evidence": ["The final sentence on page 6 ends 'a scarcity of water along much of' and page 7 completes it with 'the route south of the Hauran.'"]
+        },
+        {
+          "from_page": 7,
+          "to_page": 8,
+          "label": "new_article_or_section",
+          "evidence": ["Page 7 is Hijaz Railway feature text on publication page 35; page 8 jumps to publication page 40 and begins the 'Reviews' department."]
+        },
+        {
+          "from_page": 8,
+          "to_page": 9,
+          "label": "new_article_or_section",
+          "evidence": ["Page 8 finishes several self-contained reviews; page 9 starts a separately titled and bylined review of Islamic Ecumene."]
+        }
+      ]
+    },
+    {
+      "document_id": "Courier-zh",
+      "pages": [
+        {
+          "page": 1,
+          "label": "reading_content",
+          "evidence": ["Spread contains a detailed Chinese contents list on the left and a complete signed editorial about indigenous knowledge on the right."]
+        },
+        {
+          "page": 2,
+          "label": "reading_content",
+          "evidence": ["Feature opener shows the first half of a large red title, author biography, introductory text, photograph and caption."]
+        },
+        {
+          "page": 3,
+          "label": "reading_content",
+          "evidence": ["Full-page documentary artwork carries the concluding title words '土著知识,' an image credit and the feature running title."]
+        },
+        {
+          "page": 4,
+          "label": "reading_content",
+          "evidence": ["Dense article text continues in columns with the subheading '生物多样性的守护者,' a pull quote and an informational sidebar."]
+        },
+        {
+          "page": 5,
+          "label": "reading_content",
+          "evidence": ["A new titled feature, '巴西：水之民族的启示,' includes byline, standfirst, body columns, photograph and caption."]
+        },
+        {
+          "page": 6,
+          "label": "reading_content",
+          "evidence": ["The '观点' page contains a 2025 quantum-science information box, the subheading '读取思想的传感器,' body text, pull quote and illustration."]
+        },
+        {
+          "page": 7,
+          "label": "reading_content",
+          "evidence": ["Feature opener '当生物剽窃滋生蔓延时' includes two author biographies, standfirst, multi-column body text and subheading."]
+        },
+        {
+          "page": 8,
+          "label": "reading_content",
+          "evidence": ["Article continuation contains an Argan-oil photograph and caption, body columns, pull quote and the subheadings '共有遗产沦为私有商品？' and '明确同意原则.'"]
+        }
+      ],
+      "boundaries": [
+        {
+          "from_page": 1,
+          "to_page": 2,
+          "label": "new_article_or_section",
+          "evidence": ["Page 1 contains contents and an editorial; page 2 begins a separately titled feature about indigenous knowledge."]
+        },
+        {
+          "from_page": 2,
+          "to_page": 3,
+          "label": "same_article",
+          "evidence": ["The display title starts '时代变迁背景下的' on page 2 and completes as '土著知识' on page 3, with the same documentary artwork continuing across both pages."]
+        },
+        {
+          "from_page": 3,
+          "to_page": 4,
+          "label": "same_article",
+          "evidence": ["Page 3 is a full-page visual within '时代变迁背景下的土著知识,' and page 4 continues that same running feature with its body text."]
+        },
+        {
+          "from_page": 4,
+          "to_page": 5,
+          "label": "new_article_or_section",
+          "evidence": ["Page 4 belongs to the indigenous-knowledge feature on publication page 4; page 5 jumps to publication page 7 and opens '巴西：水之民族的启示.'"]
+        },
+        {
+          "from_page": 5,
+          "to_page": 6,
+          "label": "new_article_or_section",
+          "evidence": ["Page 5 is the Brazil and arapaima article on publication page 7; page 6 jumps to page 36 and discusses quantum sensors in the '观点' section."]
+        },
+        {
+          "from_page": 6,
+          "to_page": 7,
+          "label": "new_article_or_section",
+          "evidence": ["Page 6 discusses quantum technology on publication page 36; page 7 is publication page 10 and opens the separately titled biopiracy feature."]
+        },
+        {
+          "from_page": 7,
+          "to_page": 8,
+          "label": "same_article",
+          "evidence": ["Page 7 ends mid-phrase with '合作研究协议中包,' and page 8 immediately completes it with '含惠益分享条款,' continuing the biopiracy article on consecutive publication pages 10–11."]
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "review_backend": "codex_subagent",
+    "model": "gpt-5.6-sol",
+    "reasoning_effort": "high",
+    "prompt_path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_boundary_v1.md",
+    "prompt_sha256": "c88b01053c00f1ce3cd3597c0498887859c6c8bb8b05a9c034cb8f21d40d6dab",
+    "task_sha256": "68e00db6861fa864f37468a25a6726d7df682fc15d3d976eb464762b4a476049",
+    "candidate_image_hashes": {},
+    "reviewer_role": "boundary_b02",
+    "review_task_name": "boundary_b02",
+    "source_boundary_label": "source_only_annotation",
+    "review_status": "COMPLETE",
+    "adjudication_status": "NOT_APPLICABLE"
+  }
+}

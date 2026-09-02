@@ -1,0 +1,68 @@
+{
+  "batch_id": "B00",
+  "candidate_image_hashes": {
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_300ee7619a3f\\candidate_14eb1202\\page_001.png": "e145ec0ef637166c8328468b888b35fb32364a9744f2b378af6cbae37d557698",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_300ee7619a3f\\candidate_e8511f16\\page_001.png": "9d60ad14bda99688da3f6e2183531007612205b6df69f551e8518f7acd26a1c2"
+  },
+  "documents": [
+    {
+      "candidate_labels": {
+        "A": "candidate_14eb1202",
+        "B": "candidate_e8511f16"
+      },
+      "candidates": {
+        "A": {
+          "candidate_token": "candidate_14eb1202",
+          "publication_pages": [
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_300ee7619a3f\\candidate_14eb1202\\page_001.png",
+              "image_sha256": "e145ec0ef637166c8328468b888b35fb32364a9744f2b378af6cbae37d557698",
+              "page": 1,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_300ee7619a3f\\candidate_14eb1202\\page_001.text.json",
+              "text_layer_sha256": "a3131cc98a2e8ebefc1a6fccb5c4ceec956a8cce09ad0251b3040bb4d071f3ff"
+            }
+          ]
+        },
+        "B": {
+          "candidate_token": "candidate_e8511f16",
+          "publication_pages": [
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_300ee7619a3f\\candidate_e8511f16\\page_001.png",
+              "image_sha256": "9d60ad14bda99688da3f6e2183531007612205b6df69f551e8518f7acd26a1c2",
+              "page": 1,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_300ee7619a3f\\candidate_e8511f16\\page_001.text.json",
+              "text_layer_sha256": "479941a5326a7ac05beba4b33d31f67589ede07404070f48ea23a55e9e9fb3c0"
+            }
+          ]
+        }
+      },
+      "document_token": "doc_300ee7619a3f",
+      "page_count": 1,
+      "reset_context_before_document": true,
+      "scoring_items": [
+        {
+          "context_window_pages": [
+            1
+          ],
+          "inbound_boundary": {
+            "from_page": null,
+            "source_boundary_label": "document_start"
+          },
+          "page": 1,
+          "source_page_label": "unclear"
+        }
+      ],
+      "target_language": "English"
+    }
+  ],
+  "output_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\smoke\\anonymous_result.json",
+  "prompt_path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_reader_v1.md",
+  "prompt_sha256": "c5f3dea2ef3342bfac99be6853b6b3d1bed75e67ca1c0329bf7f9ccd4b165be0",
+  "result_schema_path": "D:\\Codes\\BabelDOC-main\\evaluation\\schemas\\vtr_reader_result_v1.schema.json",
+  "review_task_name": "reader_b00_r1",
+  "reviewer_role": "reader_b00_r1",
+  "schema_version": 1,
+  "task_id": "SMOKE-R1",
+  "task_sha256": "afbe24cee0429f2c75f3217b10fa753a7176d46b2c6a8f60c54260b704d9f543",
+  "task_type": "reader"
+}

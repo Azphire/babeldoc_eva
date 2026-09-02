@@ -1,0 +1,1083 @@
+{
+  "batch_id": "B07",
+  "candidate_image_hashes": {
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_001.png": "842719aca2a499cb4c4ff794eabc9ef2d69849fabf6d01204691b1679a505b04",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_002.png": "c0c0a4d5513364bf073f1f80353932aa77ca29cde3d6a25dfa830ee98260c12a",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_003.png": "d8348f9a308f92456d04c96722205a0333c4564c0df28392a3de7ebecb54fe21",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_004.png": "99a35e43bdce9fa55f80e0b194517de97da53309d522d662c67ba548d0ffb59c",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_005.png": "54a25b991f66807d1853777367c5b962afa8b0cd0aafe4290d27d7546952e905",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_006.png": "604fae17ba49465f077d9ed9800b22f18792b7e92452a3dcc7822a7d67c0c68a",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_007.png": "47ca06cd884896fb65272bee8e622ee43ea29bb39a90d4707489475a6b76a26f",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_008.png": "711f334168732ca7e5bbe6560d093a0e80a0353d73336e44a00aff085673e5a2",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_009.png": "c9b953e3c4cf72de4a79020122819a4fb468c36b25bdbd541c6793e8823d0d87",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_010.png": "16e1b37ce6d3c3560750c9fb977e267cf08b67f96e435a81f333982e052c4dce",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_011.png": "c84235c0a461892f9587674058afdbe020ab5a5621e7a0aa1f6654756fa96ef4",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_012.png": "46cf5dcff102c3ebc1f3b4bac937da6c73d1e9d7b23a8886833205bdbcf05b90",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_013.png": "18f7112a2808368a027cda1a8c9ff4e9ff1ddfe5495ef6a5e3fdd1b38a2ab476",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_014.png": "4628e450598e5aae24ce34081907dc3a4d2803117bd7803f7a31029800293cad",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_015.png": "9a6a30e76bb9feec4066441e99fc594fc493a5c1983d1b7f69a1ec9bd994e4ab",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_016.png": "ec0d235365a0f4499830e8455e3b16d495549fc637a532cf67e0b74309c30d45",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_017.png": "9ac6bc253781155ab2ea0fe050065229ffdbc44caedb4718e608d7eeb3b40f16",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_018.png": "9b9c54d374687c583aa87703dc566dea203f33d424a1763338ab73681c71a9a3",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_019.png": "db2d1b6daaa39119d559036726105e6d7d6408773cf0a99dfc3a857e30e0a053",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_020.png": "0ba0c1cb709eb51ae8849a1bece3a800e4b64d032018def8a64ffd0551896822",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_021.png": "e08110e1fb146fd6099d99d65c27f82823b2a7b18c5b0e72ef7146a5aff51fea",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_022.png": "762fdff1da1ccc58da3f8e93951b0d1c2db35fa7efc681c082fb8db08095684a",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_023.png": "eeed9a5812bfc3eb3aeacde737ce343f8c4a363905d1335399d7b4a76f7a338b",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_024.png": "1fa8176412361de71241c83d268bcf4117cf0a378f0fa3fdd400ac1decc1772b",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_025.png": "75d7593a2bca2a7f8c565131593708729b1f7b402fed969d6b55bbdeb200f28b",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_026.png": "b84b079558036459e092b488d6ab99c8efdae19a744340ecd22d750c7d87a314",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_027.png": "776ca18a277c59015678d1115c9948561b05fea8bb25ac04ea86e752a78d6d28",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_028.png": "7970b95f18b3371e13802637596e03d98b81e2a06b7a5480d7ce95c0d47095b6",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_029.png": "a22e7bc9fda36fc92525b637eaf19e182e29a5bd89906a9a62cdfe8fefd8db40",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_030.png": "52e963c815cfd12e24cabd5ebb38b3e7448d09cf4670850f006e0f624fa8f0ce",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_031.png": "9c79e1515291468950f93257060c11cfdf3afd6e58259103e12c35ed4ef0d228",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_032.png": "03a37ce37ba0aa6a40ba33f46ac80c102f9eda65377a165533219524aefee3b9",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_033.png": "fbb229a35fbe8c9604519c60be3de4bff652e65c8eeb5e27522fe5a3bba6b32f",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_034.png": "2be74d52ebcb4eebc2bfead09261e746d3def29673c3f36ebbab221704a35430",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_035.png": "d8788420c2e99e6b1a65e2e497af90e96797d30730014f2edcc4c67cd0d2591e",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_036.png": "b31d07c34bbbfd82b59f0ded194f0605382f0ab99b2a1f6c7c0e13600966f5e4",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_001.png": "db50ec2b0abf493a7d817b1519c0536f8a8d9fb5f50172dc1c4cf2001c5aa835",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_002.png": "5f77bb3af2149fcb01ced26c33256adc73b559ceca0197a79f4917ac68b957a5",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_003.png": "bf97c7269790f2d20a5d89d8d5cbe775bf8c517d8b20d83590f419d399ba116b",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_004.png": "c3da9359e0ec91e6479f965a7065ec58391a4c613271b3352fdac1a6a820e8e0",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_005.png": "e1982ffebedef9712b0a530451829723456bae29e7ce4acd18ecfa4e6bf85757",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_006.png": "92bee9e256f91d3958444ff3f1522892f0565a31dfcc8441dc3c47aaadd55f86",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_007.png": "5b20477c735df8fc3a84cb2134ebf67b1eb7f372880457e65b94bd4dcd5536a7",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_008.png": "6651e7bfad7c1a2843eb88a3d1acfad4b3ace91bb6d9d0049743c4c31090b90f",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_009.png": "b0050f85bf6355290d5151b36a97cfd6ac7457181a8daade620c0ec2ee1aca9c",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_010.png": "21a63fee0488d01a55031b2e43030b1ecadc4a17101fd40ea860e6ed0bd7e547",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_011.png": "37c771b203aff3631e1d0fec8c1b971b20ff4f748e19755e19a534f59a1e152d",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_012.png": "3b6aba3ed53d85de917e306e90d53bcc4e650287dc39d511bd2826b32d59f3ef",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_013.png": "4f57a0f532c7274eb80e0d005c667617c064070f123743cf8784adc46488d836",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_014.png": "7aeef8731d03b91139907e1b29d6f650dc1834ea772908e2cda12a11d71d7136",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_015.png": "12b0bd597940bb00fc0b10d391e84fbbb02e8c0326b8fd7288cb2085a9416ee2",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_016.png": "24423846d3f149bb527e2abecc1ae9e910c26e17a83d95ce9489a926805f5bc0",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_017.png": "640d87830ac00b6bb44884a929f6b72f71e4d65d1ddc49bed16dd0b154387478",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_018.png": "6ff8eed3ffbb9ccf41b9bbd94aa00df050f2b9351ab645bb71cf33548af6b9d9",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_019.png": "604d94c742482e83f7f5cc04e6f308a6583b7802cbe9c61319b049b6d09c7922",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_020.png": "ba6ddd8e3ee3d0f5083d9d87c49c3d9a18b1059372d718f38a9177796fdeadba",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_021.png": "3a27137f923efe9e7dcdfe86d5024b3e4919960f594774dfba366a71d0627a1a",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_022.png": "0b87572816d1ad3eb013cf6d862008e0785bc1eaa49b5c485ebf477c5cd9e0ba",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_023.png": "e8b915866489708fdd155b247558f42ad8a9dc1a732eca85cb811f3407d378e6",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_024.png": "64c6c332c7951c9e613b1c739d97abb1627657c930be2cfb850224d2cd79ce3e",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_025.png": "98786b23d781ccda48cd0b307ac63349514e8cbe5ce1c124f074d7004291be9a",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_026.png": "9c384e47f028a45cd109b102a6c6c2856797cb6184aa9515ce721cb325865eaf",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_027.png": "27b5fc6c18db9191e49bfa6af9f79f3dce63de9eac598aca9c1103a1af47c7ca",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_028.png": "97b433ad6b6aa5526cba94f43375190d3630f47447486ea7586d510ea6c07f9b",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_029.png": "ffd4a309fc5b84b6e36a47b40b9060d92047a0c5ba513f09ec71d5aec4ccf340",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_030.png": "188c0fbb2b5202c3a28156dfed8f2c08d29c3cc4ff7987c840364890623a293a",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_031.png": "848ae0d388920792f9979cf179e419488ffd5fa8f0cab5f5d3e870decf984c31",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_032.png": "bf30ff52dbbcd1d08575bb85c1721b52d5d7be2bb71ae524cc5b7f41400cdfd5",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_033.png": "4c108fc0e4cffe14ddc5eee6bc190932c46f9465b89df2ab857fa8dc49cfbb72",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_034.png": "16b8a9f3ccdf9aa196b002d79eb520f90fa6419b9c1eed1b1f8b09fae49ae28d",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_035.png": "d8788420c2e99e6b1a65e2e497af90e96797d30730014f2edcc4c67cd0d2591e",
+    "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_036.png": "76243e050c692d2f7f94b47b31bbb63dbac2e675265442b240d5040628d1dca6"
+  },
+  "documents": [
+    {
+      "candidate_labels": {
+        "A": "candidate_376c94b2",
+        "B": "candidate_41e51efc"
+      },
+      "candidates": {
+        "A": {
+          "candidate_token": "candidate_376c94b2",
+          "publication_pages": [
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_001.png",
+              "image_sha256": "842719aca2a499cb4c4ff794eabc9ef2d69849fabf6d01204691b1679a505b04",
+              "page": 1,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_001.text.json",
+              "text_layer_sha256": "2daaf2155638c339b59cde20ceb380b54aa432c5c22e8bc4bb1b9b57e3eab07d"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_002.png",
+              "image_sha256": "c0c0a4d5513364bf073f1f80353932aa77ca29cde3d6a25dfa830ee98260c12a",
+              "page": 2,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_002.text.json",
+              "text_layer_sha256": "a1371b9da327353fe5d0b213551b2d452eb97e8fa237c3c0e7fa81615d92695f"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_003.png",
+              "image_sha256": "d8348f9a308f92456d04c96722205a0333c4564c0df28392a3de7ebecb54fe21",
+              "page": 3,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_003.text.json",
+              "text_layer_sha256": "ede9feadb65a86ba3e4b0eb523c7e42450a0fb268754a664cc6d0507f1c1580c"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_004.png",
+              "image_sha256": "99a35e43bdce9fa55f80e0b194517de97da53309d522d662c67ba548d0ffb59c",
+              "page": 4,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_004.text.json",
+              "text_layer_sha256": "7e44361f6be16a524da2053cb4d5f3dd203f1ee10869a830f9dea0f8a24e7743"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_005.png",
+              "image_sha256": "54a25b991f66807d1853777367c5b962afa8b0cd0aafe4290d27d7546952e905",
+              "page": 5,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_005.text.json",
+              "text_layer_sha256": "8e268a087acc75f8531980e7f0bdfc27def2815f8272bb04ddd34caac0a13d6c"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_006.png",
+              "image_sha256": "604fae17ba49465f077d9ed9800b22f18792b7e92452a3dcc7822a7d67c0c68a",
+              "page": 6,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_006.text.json",
+              "text_layer_sha256": "b42042ec0ed116c82f207dd8885f5e297547e440b46cad796c865ed1cd1bbb05"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_007.png",
+              "image_sha256": "47ca06cd884896fb65272bee8e622ee43ea29bb39a90d4707489475a6b76a26f",
+              "page": 7,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_007.text.json",
+              "text_layer_sha256": "7de0971539cc82075e370503168192db11c9804b7a09cfc17595259f384f2f03"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_008.png",
+              "image_sha256": "711f334168732ca7e5bbe6560d093a0e80a0353d73336e44a00aff085673e5a2",
+              "page": 8,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_008.text.json",
+              "text_layer_sha256": "755dbe902d19f34a4c0c03735886b732de35744e81861a0ae4da82dcf75ab537"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_009.png",
+              "image_sha256": "c9b953e3c4cf72de4a79020122819a4fb468c36b25bdbd541c6793e8823d0d87",
+              "page": 9,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_009.text.json",
+              "text_layer_sha256": "3b0dc02dbed61e641721b2dc69cc746bd0c202904e520634f5a45c093de884fe"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_010.png",
+              "image_sha256": "16e1b37ce6d3c3560750c9fb977e267cf08b67f96e435a81f333982e052c4dce",
+              "page": 10,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_010.text.json",
+              "text_layer_sha256": "ec12967d5dec7e0b61b4bfa5d539c4e1ab24b0cce41633536ea373abc857caa5"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_011.png",
+              "image_sha256": "c84235c0a461892f9587674058afdbe020ab5a5621e7a0aa1f6654756fa96ef4",
+              "page": 11,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_011.text.json",
+              "text_layer_sha256": "5ced46c018f68c4a5067d6c8d1feed171bbf5f68763b23fc9e4cfaf51a5cb317"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_012.png",
+              "image_sha256": "46cf5dcff102c3ebc1f3b4bac937da6c73d1e9d7b23a8886833205bdbcf05b90",
+              "page": 12,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_012.text.json",
+              "text_layer_sha256": "171a4df5b383aa27e74a9b8d81930ab506f1d5053ae733e1447039bb5ed3af71"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_013.png",
+              "image_sha256": "18f7112a2808368a027cda1a8c9ff4e9ff1ddfe5495ef6a5e3fdd1b38a2ab476",
+              "page": 13,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_013.text.json",
+              "text_layer_sha256": "c5a880617535c9f243c2a43c0171ca70653ceee56fce16939802c9de50a5f5fc"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_014.png",
+              "image_sha256": "4628e450598e5aae24ce34081907dc3a4d2803117bd7803f7a31029800293cad",
+              "page": 14,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_014.text.json",
+              "text_layer_sha256": "7b9c3e769e52b3c19e0f0a13a80b2b7985a8dd5f0c9610b95881c93a9c719673"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_015.png",
+              "image_sha256": "9a6a30e76bb9feec4066441e99fc594fc493a5c1983d1b7f69a1ec9bd994e4ab",
+              "page": 15,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_015.text.json",
+              "text_layer_sha256": "a619cfe21a85ee6419636b9fa99d8a7141fca124eed3703dde81085557b5d2d4"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_016.png",
+              "image_sha256": "ec0d235365a0f4499830e8455e3b16d495549fc637a532cf67e0b74309c30d45",
+              "page": 16,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_016.text.json",
+              "text_layer_sha256": "04149b4db68a630418623d84d0be8146ece083d0dc1ff45b8fe3b8d58cfb4abb"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_017.png",
+              "image_sha256": "9ac6bc253781155ab2ea0fe050065229ffdbc44caedb4718e608d7eeb3b40f16",
+              "page": 17,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_017.text.json",
+              "text_layer_sha256": "9669a46da6d8840b1d579845011d142bc86843da2dbc2e4a963b3c8ee6646fc3"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_018.png",
+              "image_sha256": "9b9c54d374687c583aa87703dc566dea203f33d424a1763338ab73681c71a9a3",
+              "page": 18,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_018.text.json",
+              "text_layer_sha256": "06846821258ca721eed0832d1e7343a8500445b13b9a244d70c34de3be54f35b"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_019.png",
+              "image_sha256": "db2d1b6daaa39119d559036726105e6d7d6408773cf0a99dfc3a857e30e0a053",
+              "page": 19,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_019.text.json",
+              "text_layer_sha256": "afb98e102d25d57c28b478a653065ab49da3b7dcc3c8433ad4d115fcb048e173"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_020.png",
+              "image_sha256": "0ba0c1cb709eb51ae8849a1bece3a800e4b64d032018def8a64ffd0551896822",
+              "page": 20,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_020.text.json",
+              "text_layer_sha256": "4a06489a66b6da044bdc58b0c5423babd72e42ddfb62a65ce4663250143f6399"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_021.png",
+              "image_sha256": "e08110e1fb146fd6099d99d65c27f82823b2a7b18c5b0e72ef7146a5aff51fea",
+              "page": 21,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_021.text.json",
+              "text_layer_sha256": "83c3cc16612c76748df9a8b4da5123fcf934a1e5242a064a62a05eb177e21d83"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_022.png",
+              "image_sha256": "762fdff1da1ccc58da3f8e93951b0d1c2db35fa7efc681c082fb8db08095684a",
+              "page": 22,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_022.text.json",
+              "text_layer_sha256": "33453b1dbb810c07bb5c12b3c33f243130f6cdf05620642a733b5d6729d73685"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_023.png",
+              "image_sha256": "eeed9a5812bfc3eb3aeacde737ce343f8c4a363905d1335399d7b4a76f7a338b",
+              "page": 23,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_023.text.json",
+              "text_layer_sha256": "0bb94e2e107289c40d5a18dd53a0a3408ff2f205dffd4315a68bd4147ede7a26"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_024.png",
+              "image_sha256": "1fa8176412361de71241c83d268bcf4117cf0a378f0fa3fdd400ac1decc1772b",
+              "page": 24,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_024.text.json",
+              "text_layer_sha256": "4c43968b2c0e5836981ea95506eb5ee3df3ee05b1b17eec5f239765b8fe6afc1"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_025.png",
+              "image_sha256": "75d7593a2bca2a7f8c565131593708729b1f7b402fed969d6b55bbdeb200f28b",
+              "page": 25,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_025.text.json",
+              "text_layer_sha256": "5f6c582387054d4b93f08e2de158dfcbcc4ff3e2217dcc2db3dc6497e74eba19"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_026.png",
+              "image_sha256": "b84b079558036459e092b488d6ab99c8efdae19a744340ecd22d750c7d87a314",
+              "page": 26,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_026.text.json",
+              "text_layer_sha256": "2372edd8c042151a85f86e1116eb529c93720d7e2eee19f57d2320aa36425d8b"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_027.png",
+              "image_sha256": "776ca18a277c59015678d1115c9948561b05fea8bb25ac04ea86e752a78d6d28",
+              "page": 27,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_027.text.json",
+              "text_layer_sha256": "3164c70297ef169171fbb98edab790177c447c95bd271d29e5eb464cae82b62e"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_028.png",
+              "image_sha256": "7970b95f18b3371e13802637596e03d98b81e2a06b7a5480d7ce95c0d47095b6",
+              "page": 28,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_028.text.json",
+              "text_layer_sha256": "c3abd6333b01585892bf943eafdecdb4898f85c539570190a64d7194c55ed6af"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_029.png",
+              "image_sha256": "a22e7bc9fda36fc92525b637eaf19e182e29a5bd89906a9a62cdfe8fefd8db40",
+              "page": 29,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_029.text.json",
+              "text_layer_sha256": "4f899884ccffa819a084a1566524051180e8a904aedbe3a167b07c3f3aa11123"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_030.png",
+              "image_sha256": "52e963c815cfd12e24cabd5ebb38b3e7448d09cf4670850f006e0f624fa8f0ce",
+              "page": 30,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_030.text.json",
+              "text_layer_sha256": "6b24366d294c495e77b5d7c728bfac8c23cc378c07297ed5f4fbf8254ebd5e44"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_031.png",
+              "image_sha256": "9c79e1515291468950f93257060c11cfdf3afd6e58259103e12c35ed4ef0d228",
+              "page": 31,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_031.text.json",
+              "text_layer_sha256": "3a6474979b26eaabbc2929c49bedd62d30bf17faa765aed4b2700f98ac773de2"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_032.png",
+              "image_sha256": "03a37ce37ba0aa6a40ba33f46ac80c102f9eda65377a165533219524aefee3b9",
+              "page": 32,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_032.text.json",
+              "text_layer_sha256": "3e0ab42e48e4eb91b35ffaa43d7f09afbc20e3d037474ff4b6be42bc8acf6e4b"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_033.png",
+              "image_sha256": "fbb229a35fbe8c9604519c60be3de4bff652e65c8eeb5e27522fe5a3bba6b32f",
+              "page": 33,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_033.text.json",
+              "text_layer_sha256": "23cbd75108961e3abfcab4d660dc3771cbbc43050e4bbd65a34ec2f3ecfb303a"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_034.png",
+              "image_sha256": "2be74d52ebcb4eebc2bfead09261e746d3def29673c3f36ebbab221704a35430",
+              "page": 34,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_034.text.json",
+              "text_layer_sha256": "c0f30cbc77eca5c696b2c4ee79130dca56dd58d7a8bb6ed7b8c50f6c1139de90"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_035.png",
+              "image_sha256": "d8788420c2e99e6b1a65e2e497af90e96797d30730014f2edcc4c67cd0d2591e",
+              "page": 35,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_035.text.json",
+              "text_layer_sha256": "366437f8cacbd51b9f0a143f2650ace3bf0afe46572cd7873ebedc44cc6e43ef"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_036.png",
+              "image_sha256": "b31d07c34bbbfd82b59f0ded194f0605382f0ab99b2a1f6c7c0e13600966f5e4",
+              "page": 36,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_376c94b2\\page_036.text.json",
+              "text_layer_sha256": "18db84c57c5b83acc8f8a0a416b8bc23db9a39c99ca8981508870bbcc1a0284b"
+            }
+          ]
+        },
+        "B": {
+          "candidate_token": "candidate_41e51efc",
+          "publication_pages": [
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_001.png",
+              "image_sha256": "db50ec2b0abf493a7d817b1519c0536f8a8d9fb5f50172dc1c4cf2001c5aa835",
+              "page": 1,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_001.text.json",
+              "text_layer_sha256": "c484df3ae0ad15fb0febc07049ea4cb0f63b84e464b06d757ea9d2890fd696a3"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_002.png",
+              "image_sha256": "5f77bb3af2149fcb01ced26c33256adc73b559ceca0197a79f4917ac68b957a5",
+              "page": 2,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_002.text.json",
+              "text_layer_sha256": "84ad353ae3613cad02c37b14426953c8cd42a049bc7a978079626d0b7887c2b9"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_003.png",
+              "image_sha256": "bf97c7269790f2d20a5d89d8d5cbe775bf8c517d8b20d83590f419d399ba116b",
+              "page": 3,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_003.text.json",
+              "text_layer_sha256": "6e67ac7da2da6f2fcae7ddac363fba896be696e2c2c36f6bfb0f043060aaa936"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_004.png",
+              "image_sha256": "c3da9359e0ec91e6479f965a7065ec58391a4c613271b3352fdac1a6a820e8e0",
+              "page": 4,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_004.text.json",
+              "text_layer_sha256": "f5e927ba3d118300de140c7a7e0386666ea9279f2595a9fbd353722440266fd1"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_005.png",
+              "image_sha256": "e1982ffebedef9712b0a530451829723456bae29e7ce4acd18ecfa4e6bf85757",
+              "page": 5,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_005.text.json",
+              "text_layer_sha256": "f5c113b7d7d4e60a6c1cf5562288f5a70864528912c8d014989d688b03a4d9ff"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_006.png",
+              "image_sha256": "92bee9e256f91d3958444ff3f1522892f0565a31dfcc8441dc3c47aaadd55f86",
+              "page": 6,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_006.text.json",
+              "text_layer_sha256": "f43706741386e20f6a37f5d22a5fc79ec8cb722748c78065e368bf63cbcaadbf"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_007.png",
+              "image_sha256": "5b20477c735df8fc3a84cb2134ebf67b1eb7f372880457e65b94bd4dcd5536a7",
+              "page": 7,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_007.text.json",
+              "text_layer_sha256": "0a46a6ec82b0032c9b8a8709c0cd4904efeae9d85bb70d38a4b238d73db750ee"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_008.png",
+              "image_sha256": "6651e7bfad7c1a2843eb88a3d1acfad4b3ace91bb6d9d0049743c4c31090b90f",
+              "page": 8,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_008.text.json",
+              "text_layer_sha256": "7bccff47e192a299a0b9a0ef7db4d8abf2a1845b22918d435ca036773911b3df"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_009.png",
+              "image_sha256": "b0050f85bf6355290d5151b36a97cfd6ac7457181a8daade620c0ec2ee1aca9c",
+              "page": 9,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_009.text.json",
+              "text_layer_sha256": "f6d723470dcd44b71d588e54ac2a32cfad21be8541dcbd6255fa5dfd2642331b"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_010.png",
+              "image_sha256": "21a63fee0488d01a55031b2e43030b1ecadc4a17101fd40ea860e6ed0bd7e547",
+              "page": 10,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_010.text.json",
+              "text_layer_sha256": "773f252434234114f73e1b4909f106828587e20e8610abc83b32a28eae744cce"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_011.png",
+              "image_sha256": "37c771b203aff3631e1d0fec8c1b971b20ff4f748e19755e19a534f59a1e152d",
+              "page": 11,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_011.text.json",
+              "text_layer_sha256": "8e78bb96e9be333d300ad7acc89c37f468ee54d60525a739d9c5ffa4a509f691"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_012.png",
+              "image_sha256": "3b6aba3ed53d85de917e306e90d53bcc4e650287dc39d511bd2826b32d59f3ef",
+              "page": 12,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_012.text.json",
+              "text_layer_sha256": "23290ac4f054a857ae7ef00c681006f384db4168823b242778993ff156e1937b"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_013.png",
+              "image_sha256": "4f57a0f532c7274eb80e0d005c667617c064070f123743cf8784adc46488d836",
+              "page": 13,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_013.text.json",
+              "text_layer_sha256": "daf4edfa1b74b048bb5430e42841e490a32dcd81ce8299347ac9551c361350e4"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_014.png",
+              "image_sha256": "7aeef8731d03b91139907e1b29d6f650dc1834ea772908e2cda12a11d71d7136",
+              "page": 14,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_014.text.json",
+              "text_layer_sha256": "be3df38ea32a51240090dd5799dcd36b56df4226f56fdc1b1b2c7a610dd7750b"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_015.png",
+              "image_sha256": "12b0bd597940bb00fc0b10d391e84fbbb02e8c0326b8fd7288cb2085a9416ee2",
+              "page": 15,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_015.text.json",
+              "text_layer_sha256": "bd7e220a54c40ef152ac2038223d2ff6fd13520c33b429af0a226af011d953b2"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_016.png",
+              "image_sha256": "24423846d3f149bb527e2abecc1ae9e910c26e17a83d95ce9489a926805f5bc0",
+              "page": 16,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_016.text.json",
+              "text_layer_sha256": "6af4a169a760b01553ff97c20fd0416ca01f128a14fae0a7b12f7fdd1a57c197"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_017.png",
+              "image_sha256": "640d87830ac00b6bb44884a929f6b72f71e4d65d1ddc49bed16dd0b154387478",
+              "page": 17,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_017.text.json",
+              "text_layer_sha256": "2ed7f63dea2bdb680465ac690b8435c097487f1adc89f9c45aadff390e1df5fa"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_018.png",
+              "image_sha256": "6ff8eed3ffbb9ccf41b9bbd94aa00df050f2b9351ab645bb71cf33548af6b9d9",
+              "page": 18,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_018.text.json",
+              "text_layer_sha256": "f181ffb0d33bca5ed2faf82c0d1be4fcdf01ea7d203d4c4c69afec341fe9eead"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_019.png",
+              "image_sha256": "604d94c742482e83f7f5cc04e6f308a6583b7802cbe9c61319b049b6d09c7922",
+              "page": 19,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_019.text.json",
+              "text_layer_sha256": "7cb014fc66c3e3b8d8b6812225b8f2e73f242c2d9647fb0a8abe270bf7b236c9"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_020.png",
+              "image_sha256": "ba6ddd8e3ee3d0f5083d9d87c49c3d9a18b1059372d718f38a9177796fdeadba",
+              "page": 20,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_020.text.json",
+              "text_layer_sha256": "c6d65d4f2a3b26694ca25ce25ec812c1e0a0319f0c471245fc73c91afd1b27bd"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_021.png",
+              "image_sha256": "3a27137f923efe9e7dcdfe86d5024b3e4919960f594774dfba366a71d0627a1a",
+              "page": 21,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_021.text.json",
+              "text_layer_sha256": "61986f37ca5892301310505cdf5bf7fda450b0122ea5d55171c38873a846de88"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_022.png",
+              "image_sha256": "0b87572816d1ad3eb013cf6d862008e0785bc1eaa49b5c485ebf477c5cd9e0ba",
+              "page": 22,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_022.text.json",
+              "text_layer_sha256": "68d58699c56d71b570f1958394d75ac87d7b768663e4623d85cace8264245930"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_023.png",
+              "image_sha256": "e8b915866489708fdd155b247558f42ad8a9dc1a732eca85cb811f3407d378e6",
+              "page": 23,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_023.text.json",
+              "text_layer_sha256": "f27fe111645746c7daa9f6bb093b61e3ccb4e90adae5b95dba4aff85895f5b19"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_024.png",
+              "image_sha256": "64c6c332c7951c9e613b1c739d97abb1627657c930be2cfb850224d2cd79ce3e",
+              "page": 24,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_024.text.json",
+              "text_layer_sha256": "1d8ef82c992741824d8495eb7ef9c3cdf84fdd7698d3c393b368f413bc959816"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_025.png",
+              "image_sha256": "98786b23d781ccda48cd0b307ac63349514e8cbe5ce1c124f074d7004291be9a",
+              "page": 25,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_025.text.json",
+              "text_layer_sha256": "f487956422329f0402b2c2b8fb6d86a78843a0714a2710a6f3136b598999c6a2"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_026.png",
+              "image_sha256": "9c384e47f028a45cd109b102a6c6c2856797cb6184aa9515ce721cb325865eaf",
+              "page": 26,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_026.text.json",
+              "text_layer_sha256": "9bd62b13a2bca8ba8843d3f5e644ee27410d85400e4c7071921a1bccf2c2cd3e"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_027.png",
+              "image_sha256": "27b5fc6c18db9191e49bfa6af9f79f3dce63de9eac598aca9c1103a1af47c7ca",
+              "page": 27,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_027.text.json",
+              "text_layer_sha256": "2fb5e7e64043e937ef5497ec4372d767f747176c4310ca6f77fe4092ba71d75c"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_028.png",
+              "image_sha256": "97b433ad6b6aa5526cba94f43375190d3630f47447486ea7586d510ea6c07f9b",
+              "page": 28,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_028.text.json",
+              "text_layer_sha256": "87c97d58df3a75e7b39da89e75433093b492da35a4d4abf78767b51b8fe363d5"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_029.png",
+              "image_sha256": "ffd4a309fc5b84b6e36a47b40b9060d92047a0c5ba513f09ec71d5aec4ccf340",
+              "page": 29,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_029.text.json",
+              "text_layer_sha256": "344f67ca53ce6e95e66c19ad9bb79a10371045c713efbca3c899dabf66e28737"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_030.png",
+              "image_sha256": "188c0fbb2b5202c3a28156dfed8f2c08d29c3cc4ff7987c840364890623a293a",
+              "page": 30,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_030.text.json",
+              "text_layer_sha256": "83d9840f30b842e2e5625b0e2af2719ef2b88cf09032f005feaddaf717c926e6"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_031.png",
+              "image_sha256": "848ae0d388920792f9979cf179e419488ffd5fa8f0cab5f5d3e870decf984c31",
+              "page": 31,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_031.text.json",
+              "text_layer_sha256": "2bc8efe8a76f3aac1f1be78e180fdefe295b87e4e03e24e37d682ca89549e834"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_032.png",
+              "image_sha256": "bf30ff52dbbcd1d08575bb85c1721b52d5d7be2bb71ae524cc5b7f41400cdfd5",
+              "page": 32,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_032.text.json",
+              "text_layer_sha256": "365bd10b16df1458fb01c58ff4de483cf89bce9827e37754e0777eed621c5bcb"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_033.png",
+              "image_sha256": "4c108fc0e4cffe14ddc5eee6bc190932c46f9465b89df2ab857fa8dc49cfbb72",
+              "page": 33,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_033.text.json",
+              "text_layer_sha256": "b7fdba1b10ef8062e871f65d61d87897dd900b728e5abb35fc4ffde9c296ef37"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_034.png",
+              "image_sha256": "16b8a9f3ccdf9aa196b002d79eb520f90fa6419b9c1eed1b1f8b09fae49ae28d",
+              "page": 34,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_034.text.json",
+              "text_layer_sha256": "3d98c1b469d79ed7cac2bc12870b827daccf4884a12b76c6134b06692847fbef"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_035.png",
+              "image_sha256": "d8788420c2e99e6b1a65e2e497af90e96797d30730014f2edcc4c67cd0d2591e",
+              "page": 35,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_035.text.json",
+              "text_layer_sha256": "366437f8cacbd51b9f0a143f2650ace3bf0afe46572cd7873ebedc44cc6e43ef"
+            },
+            {
+              "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_036.png",
+              "image_sha256": "76243e050c692d2f7f94b47b31bbb63dbac2e675265442b240d5040628d1dca6",
+              "page": 36,
+              "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_a8f976015554\\candidate_41e51efc\\page_036.text.json",
+              "text_layer_sha256": "f2653e0c36ad517936c3cc568ea027298e192cb5f2a8ff834be90246d6753c17"
+            }
+          ]
+        }
+      },
+      "document_token": "doc_a8f976015554",
+      "page_count": 36,
+      "reset_context_before_document": true,
+      "scoring_items": [
+        {
+          "context_window_pages": [
+            1,
+            2
+          ],
+          "inbound_boundary": {
+            "from_page": null,
+            "source_boundary_label": "document_start"
+          },
+          "page": 1,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            1,
+            2,
+            3
+          ],
+          "inbound_boundary": {
+            "from_page": 1,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 2,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            2,
+            3,
+            4
+          ],
+          "inbound_boundary": {
+            "from_page": 2,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 3,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            3,
+            4,
+            5
+          ],
+          "inbound_boundary": {
+            "from_page": 3,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 4,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            4,
+            5,
+            6
+          ],
+          "inbound_boundary": {
+            "from_page": 4,
+            "source_boundary_label": "same_article"
+          },
+          "page": 5,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            5,
+            6,
+            7
+          ],
+          "inbound_boundary": {
+            "from_page": 5,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 6,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            6,
+            7,
+            8
+          ],
+          "inbound_boundary": {
+            "from_page": 6,
+            "source_boundary_label": "same_article"
+          },
+          "page": 7,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            7,
+            8,
+            9
+          ],
+          "inbound_boundary": {
+            "from_page": 7,
+            "source_boundary_label": "same_article"
+          },
+          "page": 8,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            8,
+            9,
+            10
+          ],
+          "inbound_boundary": {
+            "from_page": 8,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 9,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            9,
+            10,
+            11
+          ],
+          "inbound_boundary": {
+            "from_page": 9,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 10,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            10,
+            11,
+            12
+          ],
+          "inbound_boundary": {
+            "from_page": 10,
+            "source_boundary_label": "same_article"
+          },
+          "page": 11,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            11,
+            12,
+            13
+          ],
+          "inbound_boundary": {
+            "from_page": 11,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 12,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            12,
+            13,
+            14
+          ],
+          "inbound_boundary": {
+            "from_page": 12,
+            "source_boundary_label": "same_article"
+          },
+          "page": 13,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            13,
+            14,
+            15
+          ],
+          "inbound_boundary": {
+            "from_page": 13,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 14,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            14,
+            15,
+            16
+          ],
+          "inbound_boundary": {
+            "from_page": 14,
+            "source_boundary_label": "same_article"
+          },
+          "page": 15,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            15,
+            16,
+            17
+          ],
+          "inbound_boundary": {
+            "from_page": 15,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 16,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            16,
+            17,
+            18
+          ],
+          "inbound_boundary": {
+            "from_page": 16,
+            "source_boundary_label": "same_article"
+          },
+          "page": 17,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            17,
+            18,
+            19
+          ],
+          "inbound_boundary": {
+            "from_page": 17,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 18,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            18,
+            19,
+            20
+          ],
+          "inbound_boundary": {
+            "from_page": 18,
+            "source_boundary_label": "same_article"
+          },
+          "page": 19,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            19,
+            20,
+            21
+          ],
+          "inbound_boundary": {
+            "from_page": 19,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 20,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            20,
+            21,
+            22
+          ],
+          "inbound_boundary": {
+            "from_page": 20,
+            "source_boundary_label": "same_article"
+          },
+          "page": 21,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            21,
+            22,
+            23
+          ],
+          "inbound_boundary": {
+            "from_page": 21,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 22,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            22,
+            23,
+            24
+          ],
+          "inbound_boundary": {
+            "from_page": 22,
+            "source_boundary_label": "same_article"
+          },
+          "page": 23,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            23,
+            24,
+            25
+          ],
+          "inbound_boundary": {
+            "from_page": 23,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 24,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            24,
+            25,
+            26
+          ],
+          "inbound_boundary": {
+            "from_page": 24,
+            "source_boundary_label": "same_article"
+          },
+          "page": 25,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            25,
+            26,
+            27
+          ],
+          "inbound_boundary": {
+            "from_page": 25,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 26,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            26,
+            27,
+            28
+          ],
+          "inbound_boundary": {
+            "from_page": 26,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 27,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            27,
+            28,
+            29
+          ],
+          "inbound_boundary": {
+            "from_page": 27,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 28,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            28,
+            29,
+            30
+          ],
+          "inbound_boundary": {
+            "from_page": 28,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 29,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            29,
+            30,
+            31
+          ],
+          "inbound_boundary": {
+            "from_page": 29,
+            "source_boundary_label": "same_article"
+          },
+          "page": 30,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            30,
+            31,
+            32
+          ],
+          "inbound_boundary": {
+            "from_page": 30,
+            "source_boundary_label": "same_article"
+          },
+          "page": 31,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            31,
+            32,
+            33
+          ],
+          "inbound_boundary": {
+            "from_page": 31,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 32,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            32,
+            33,
+            34
+          ],
+          "inbound_boundary": {
+            "from_page": 32,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 33,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            33,
+            34,
+            35
+          ],
+          "inbound_boundary": {
+            "from_page": 33,
+            "source_boundary_label": "new_article_or_section"
+          },
+          "page": 34,
+          "source_page_label": "reading_content"
+        },
+        {
+          "context_window_pages": [
+            34,
+            35,
+            36
+          ],
+          "inbound_boundary": {
+            "from_page": 34,
+            "source_boundary_label": "non_reading_or_blank"
+          },
+          "page": 35,
+          "source_page_label": "intentional_blank_or_nonreading"
+        },
+        {
+          "context_window_pages": [
+            35,
+            36
+          ],
+          "inbound_boundary": {
+            "from_page": 35,
+            "source_boundary_label": "non_reading_or_blank"
+          },
+          "page": 36,
+          "source_page_label": "reading_content"
+        }
+      ],
+      "target_language": "English"
+    }
+  ],
+  "output_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\raw\\reviewer_r1\\B07.json",
+  "prompt_path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_reader_v1.md",
+  "prompt_sha256": "c5f3dea2ef3342bfac99be6853b6b3d1bed75e67ca1c0329bf7f9ccd4b165be0",
+  "result_schema_path": "D:\\Codes\\BabelDOC-main\\evaluation\\schemas\\vtr_reader_result_v1.schema.json",
+  "review_task_name": "reader_b07_r1",
+  "reviewer_role": "reader_b07_r1",
+  "schema_version": 1,
+  "task_id": "B07-R1",
+  "task_sha256": "24a1e71de54223dff0a2f1f92036e9c36ae129adadf5f11edddeedf35a73f150",
+  "task_type": "reader"
+}

@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "task_id": "B06",
+  "reviewer_role": "boundary_b06",
+  "review_task_name": "boundary_b06",
+  "review_status": "COMPLETE",
+  "documents": [
+    {
+      "document_id": "NEA_Arts-whole-en",
+      "pages": [
+        {
+          "page": 1,
+          "label": "reading_content",
+          "evidence": ["Magazine cover with issue number, publication title, cover image, and the theme 'The Healing Power of the Arts'."]
+        },
+        {
+          "page": 2,
+          "label": "reading_content",
+          "evidence": ["Contents listings, issue introduction, council and staff names, and cover note are all visible publication matter."]
+        },
+        {
+          "page": 3,
+          "label": "reading_content",
+          "evidence": ["Article opener titled 'Options for Healing' includes a byline, lead photograph and caption, and opening body text."]
+        },
+        {
+          "page": 4,
+          "label": "reading_content",
+          "evidence": ["Two-column article body continues the discussion of Creative Forces, with a captioned drum-circle photograph."]
+        },
+        {
+          "page": 5,
+          "label": "reading_content",
+          "evidence": ["Dense continuing article text is paired with two captioned photographs of community arts activities."]
+        },
+        {
+          "page": 6,
+          "label": "reading_content",
+          "evidence": ["Article text about Benjamin Tourtelot and the Danleys concludes beside a large performance photograph and caption."]
+        },
+        {
+          "page": 7,
+          "label": "reading_content",
+          "evidence": ["Full-page opener for 'Advancing Recovery' shows the article title, subtitle, byline, mask photograph, and explanatory caption."]
+        },
+        {
+          "page": 8,
+          "label": "reading_content",
+          "evidence": ["Article body begins with Andi Mathis's post-hurricane observations and includes two relevant photographs and captions."]
+        },
+        {
+          "page": 9,
+          "label": "reading_content",
+          "evidence": ["Continuing disaster-recovery narrative discusses Puerto Rico and the Virgin Islands, with a workshop photograph and caption."]
+        },
+        {
+          "page": 10,
+          "label": "reading_content",
+          "evidence": ["Continuing article text describes mask-making and the Cataño mural project below a captioned mural sketch."]
+        },
+        {
+          "page": 11,
+          "label": "reading_content",
+          "evidence": ["The mural discussion continues and concludes with a quotation and author note, alongside process images and a caption."]
+        },
+        {
+          "page": 12,
+          "label": "reading_content",
+          "evidence": ["Article opener titled 'Ask the Question' includes subtitle, byline, lead text, survivor photograph, and caption."]
+        },
+        {
+          "page": 13,
+          "label": "reading_content",
+          "evidence": ["Article body continues the suicide-prevention initiative narrative with a participant portrait, quotation, and caption."]
+        },
+        {
+          "page": 14,
+          "label": "reading_content",
+          "evidence": ["Continuing article text recounts Jane's transformation around a large exhibition portrait and caption."]
+        },
+        {
+          "page": 15,
+          "label": "reading_content",
+          "evidence": ["The article concludes with program impact, a final quotation and author biography, plus a captioned exhibition photograph."]
+        },
+        {
+          "page": 16,
+          "label": "reading_content",
+          "evidence": ["Article opener titled 'Music as Medicine' contains subtitle, byline, lead photograph, caption, and opening paragraph."]
+        },
+        {
+          "page": 17,
+          "label": "reading_content",
+          "evidence": ["Continuing article body describes healthcare performances and patient effects, with a captioned quartet photograph."]
+        },
+        {
+          "page": 18,
+          "label": "reading_content",
+          "evidence": ["The Music as Medicine narrative continues to its conclusion and author note beside a captioned musician portrait."]
+        },
+        {
+          "page": 19,
+          "label": "reading_content",
+          "evidence": ["Article opener titled 'Only Connect' includes subtitle, byline, performance photograph and caption, and introductory text."]
+        },
+        {
+          "page": 20,
+          "label": "reading_content",
+          "evidence": ["Article body explains Shakespeare in the Streets and its community process beneath a captioned tour-van photograph."]
+        },
+        {
+          "page": 21,
+          "label": "reading_content",
+          "evidence": ["Continuing urban-rural theater narrative includes project details and a captioned performance photograph."]
+        },
+        {
+          "page": 22,
+          "label": "reading_content",
+          "evidence": ["Article text continues mid-discussion about Normandy and Brussels schools above a captioned audience photograph."]
+        },
+        {
+          "page": 23,
+          "label": "reading_content",
+          "evidence": ["The Only Connect article continues from a split sentence and ends with its concluding quotation beside a production photograph."]
+        },
+        {
+          "page": 24,
+          "label": "reading_content",
+          "evidence": ["Back-matter feature promotes online audio stories with an explanatory paragraph, captioned photograph, address, social links, and website."]
+        }
+      ],
+      "boundaries": [
+        {
+          "from_page": 1,
+          "to_page": 2,
+          "label": "new_article_or_section",
+          "evidence": ["Page 1 is the cover; page 2 starts the contents, issue introduction, and masthead section."]
+        },
+        {
+          "from_page": 2,
+          "to_page": 3,
+          "label": "new_article_or_section",
+          "evidence": ["Page 3 introduces 'Options for Healing' with a prominent title, byline, lead image, and opening paragraph after the front matter."]
+        },
+        {
+          "from_page": 3,
+          "to_page": 4,
+          "label": "same_article",
+          "evidence": ["Page 4 resumes the Options for Healing narrative about the Danleys and Creative Forces begun on page 3."]
+        },
+        {
+          "from_page": 4,
+          "to_page": 5,
+          "label": "same_article",
+          "evidence": ["Page 5 continues the same Creative Forces and Community Connections discussion without a new title or byline."]
+        },
+        {
+          "from_page": 5,
+          "to_page": 6,
+          "label": "same_article",
+          "evidence": ["Page 5 ends mid-account of the inaugural café, and page 6 continues that event and concludes the same article."]
+        },
+        {
+          "from_page": 6,
+          "to_page": 7,
+          "label": "new_article_or_section",
+          "evidence": ["Page 6 concludes Options for Healing; page 7 is a full-page titled opener for 'Advancing Recovery'."]
+        },
+        {
+          "from_page": 7,
+          "to_page": 8,
+          "label": "same_article",
+          "evidence": ["Page 8 begins the body of the Advancing Recovery article introduced by the title and byline on page 7."]
+        },
+        {
+          "from_page": 8,
+          "to_page": 9,
+          "label": "same_article",
+          "evidence": ["Both pages continue the same disaster-recovery report about NEA, FEMA, Puerto Rico, and the Virgin Islands."]
+        },
+        {
+          "from_page": 9,
+          "to_page": 10,
+          "label": "same_article",
+          "evidence": ["Page 9 ends with the St. John mask-making program, and page 10 immediately elaborates on those workshops."]
+        },
+        {
+          "from_page": 10,
+          "to_page": 11,
+          "label": "same_article",
+          "evidence": ["The Cataño mural description breaks mid-sentence after 'A girl, representing' and resumes on page 11 with 'the city's youth'."]
+        },
+        {
+          "from_page": 11,
+          "to_page": 12,
+          "label": "new_article_or_section",
+          "evidence": ["Page 11 concludes Advancing Recovery with an author note; page 12 opens 'Ask the Question' with a new title and byline."]
+        },
+        {
+          "from_page": 12,
+          "to_page": 13,
+          "label": "same_article",
+          "evidence": ["Page 12 ends mid-sentence describing Clackamas County as the third most populous, and page 13 resumes with 'populous in Oregon'."]
+        },
+        {
+          "from_page": 13,
+          "to_page": 14,
+          "label": "same_article",
+          "evidence": ["Page 13 ends during Anderson's account of Jane's first encounter, which page 14 resumes with 'of the program'."]
+        },
+        {
+          "from_page": 14,
+          "to_page": 15,
+          "label": "same_article",
+          "evidence": ["Page 14 ends mid-quotation after 'resoundingly'; page 15 resumes with 'positive' and concludes Ask the Question."]
+        },
+        {
+          "from_page": 15,
+          "to_page": 16,
+          "label": "new_article_or_section",
+          "evidence": ["Page 15 ends Ask the Question with an author biography; page 16 opens 'Music as Medicine' with a new title and byline."]
+        },
+        {
+          "from_page": 16,
+          "to_page": 17,
+          "label": "same_article",
+          "evidence": ["Page 17 continues the Music as Medicine subject and expands on the South Dakota Symphony Orchestra program introduced on page 16."]
+        },
+        {
+          "from_page": 17,
+          "to_page": 18,
+          "label": "same_article",
+          "evidence": ["Page 17 ends during discussion of Dr. VandeBraak, and page 18 continues the same article through its conclusion."]
+        },
+        {
+          "from_page": 18,
+          "to_page": 19,
+          "label": "new_article_or_section",
+          "evidence": ["Page 18 closes Music as Medicine with an author note; page 19 opens 'Only Connect' with a new title and byline."]
+        },
+        {
+          "from_page": 19,
+          "to_page": 20,
+          "label": "same_article",
+          "evidence": ["Page 20 continues the Shakespeare in the Streets program introduced in the opening paragraphs on page 19."]
+        },
+        {
+          "from_page": 20,
+          "to_page": 21,
+          "label": "same_article",
+          "evidence": ["Page 20 ends mid-phrase at 'the urban', and page 21 resumes 'and rural divide' within the same Only Connect article."]
+        },
+        {
+          "from_page": 21,
+          "to_page": 22,
+          "label": "same_article",
+          "evidence": ["Page 21 ends mid-description of Brussels school enrollment, and page 22 resumes with 'around 80 students'."]
+        },
+        {
+          "from_page": 22,
+          "to_page": 23,
+          "label": "same_article",
+          "evidence": ["Page 22 ends after 'engaging in guided', and page 23 resumes with 'activities and writing prompts' in the same project account."]
+        },
+        {
+          "from_page": 23,
+          "to_page": 24,
+          "label": "new_article_or_section",
+          "evidence": ["Page 23 concludes Only Connect; page 24 starts a separate back-matter promotion for special online audio features."]
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "review_backend": "codex_subagent",
+    "model": "gpt-5.6-sol",
+    "reasoning_effort": "high",
+    "prompt_path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_boundary_v1.md",
+    "prompt_sha256": "c88b01053c00f1ce3cd3597c0498887859c6c8bb8b05a9c034cb8f21d40d6dab",
+    "task_sha256": "7fb0c98b459614f70f49e6e05fc2e58cc766e37b37a7576b21af3e07b6a1fd23",
+    "candidate_image_hashes": {},
+    "reviewer_role": "boundary_b06",
+    "review_task_name": "boundary_b06",
+    "source_boundary_label": "source_only_annotation",
+    "review_status": "COMPLETE",
+    "adjudication_status": "NOT_APPLICABLE"
+  }
+}

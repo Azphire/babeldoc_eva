@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "task_id": "B01",
+  "reviewer_role": "boundary_b01",
+  "review_task_name": "boundary_b01",
+  "review_status": "COMPLETE",
+  "documents": [
+    {
+      "document_id": "ABB-zh",
+      "pages": [
+        {
+          "page": 1,
+          "label": "reading_content",
+          "evidence": ["Issue cover shows the ABB Review title, innovation theme, issue date, feature images, and section page references."]
+        },
+        {
+          "page": 2,
+          "label": "reading_content",
+          "evidence": ["Visual contents/feature-selection page presents three illustrated story entries with titles and page numbers."]
+        },
+        {
+          "page": 3,
+          "label": "reading_content",
+          "evidence": ["Full contents page lists editorial, innovation, optimization, protection, glossary, and publication-information entries."]
+        },
+        {
+          "page": 4,
+          "label": "reading_content",
+          "evidence": ["Red innovation section opener contains a substantial introductory statement and a next-issue notice."]
+        },
+        {
+          "page": 5,
+          "label": "reading_content",
+          "evidence": ["Editorial page has the heading, salutation, complete letter, portrait, signature, and chief executive attribution."]
+        },
+        {
+          "page": 6,
+          "label": "reading_content",
+          "evidence": ["Innovation opener displays a large section title and two numbered feature photographs."]
+        },
+        {
+          "page": 7,
+          "label": "reading_content",
+          "evidence": ["Continuation of the innovation opener supplies an explanatory blurb and numbered list of featured innovations."]
+        },
+        {
+          "page": 8,
+          "label": "reading_content",
+          "evidence": ["ABB Dynafin feature contains a product image, title, multi-column explanatory text, pull quote, and cross-reference."]
+        },
+        {
+          "page": 9,
+          "label": "reading_content",
+          "evidence": ["New feature has a distinct operator-prediction headline, explanatory body, reference, and process infographic."]
+        }
+      ],
+      "boundaries": [
+        {
+          "from_page": 1,
+          "to_page": 2,
+          "label": "new_article_or_section",
+          "evidence": ["Page 1 is the issue cover; page 2 begins a separate illustrated feature-selection/contents page."]
+        },
+        {
+          "from_page": 2,
+          "to_page": 3,
+          "label": "new_article_or_section",
+          "evidence": ["Page 2 is a visual feature sampler, while page 3 begins the detailed issue contents listing."]
+        },
+        {
+          "from_page": 3,
+          "to_page": 4,
+          "label": "new_article_or_section",
+          "evidence": ["The contents page ends on page 3 and page 4 opens the Innovation section with a full-page red design and introduction."]
+        },
+        {
+          "from_page": 4,
+          "to_page": 5,
+          "label": "new_article_or_section",
+          "evidence": ["Page 4 is an Innovation section introduction; page 5 starts a separately headed editor's letter with salutation and signature."]
+        },
+        {
+          "from_page": 5,
+          "to_page": 6,
+          "label": "new_article_or_section",
+          "evidence": ["The signed editorial concludes on page 5; page 6 begins a new Innovation opener dominated by a section title and feature imagery."]
+        },
+        {
+          "from_page": 6,
+          "to_page": 7,
+          "label": "same_article",
+          "evidence": ["Pages 6 and 7 form one Innovation opening spread: page 6 introduces the section visually and page 7 continues with its blurb and numbered feature list."]
+        },
+        {
+          "from_page": 7,
+          "to_page": 8,
+          "label": "new_article_or_section",
+          "evidence": ["Page 7 ends the section overview list; page 8 opens the first named item, ABB Dynafin, with its own title and article text."]
+        },
+        {
+          "from_page": 8,
+          "to_page": 9,
+          "label": "new_article_or_section",
+          "evidence": ["The Dynafin item ends with a terminal marker and cross-reference on page 8; page 9 starts a differently titled operator-prediction feature."]
+        }
+      ]
+    },
+    {
+      "document_id": "Courier-en",
+      "pages": [
+        {
+          "page": 1,
+          "label": "reading_content",
+          "evidence": ["Front-matter spread combines a detailed contents list with a complete signed editorial."]
+        },
+        {
+          "page": 2,
+          "label": "reading_content",
+          "evidence": ["Wide Angle feature opener presents the first half of a large headline, author identification, standfirst, artwork, and caption."]
+        },
+        {
+          "page": 3,
+          "label": "reading_content",
+          "evidence": ["Second half of the feature headline sits above a full-page artwork with credit and running article title."]
+        },
+        {
+          "page": 4,
+          "label": "reading_content",
+          "evidence": ["Wide Angle article body contains multi-column prose, subheading, pull quote, and a LINKS programme sidebar."]
+        },
+        {
+          "page": 5,
+          "label": "reading_content",
+          "evidence": ["Brazil feature opener includes title, author, standfirst, article text, documentary photograph, and caption."]
+        },
+        {
+          "page": 6,
+          "label": "reading_content",
+          "evidence": ["Ideas article page contains a quantum-year sidebar, continuing explanatory prose, subheading, pull quote, and illustration."]
+        },
+        {
+          "page": 7,
+          "label": "reading_content",
+          "evidence": ["Biopiracy article opener presents title, author biographies, standfirst, multi-column body, subheading, and pull quote."]
+        },
+        {
+          "page": 8,
+          "label": "reading_content",
+          "evidence": ["Biopiracy continuation includes a captioned photograph, continuing text, subheadings, and a visibly terminating article marker."]
+        }
+      ],
+      "boundaries": [
+        {
+          "from_page": 1,
+          "to_page": 2,
+          "label": "new_article_or_section",
+          "evidence": ["Page 1 is contents/editorial front matter; page 2 begins the Wide Angle feature with a large headline and named author."]
+        },
+        {
+          "from_page": 2,
+          "to_page": 3,
+          "label": "same_article",
+          "evidence": ["The headline runs directly across the pages: 'How Indigenous knowledge drives' on page 2 continues as 'scientific discovery' on page 3, with shared artwork."]
+        },
+        {
+          "from_page": 3,
+          "to_page": 4,
+          "label": "same_article",
+          "evidence": ["Page 3 is the visual second page of the feature opener and carries the running title 'A changing climate for Indigenous knowledge'; page 4 continues that Wide Angle article in prose."]
+        },
+        {
+          "from_page": 4,
+          "to_page": 5,
+          "label": "new_article_or_section",
+          "evidence": ["Page 4 continues the Indigenous-knowledge overview; page 5 starts the separately titled and authored Brazil water-people article."]
+        },
+        {
+          "from_page": 5,
+          "to_page": 6,
+          "label": "new_article_or_section",
+          "evidence": ["Page 5 is the Brazil article opener on publication page 9; page 6 jumps to an Ideas quantum article on publication page 38 with a different design and topic."]
+        },
+        {
+          "from_page": 6,
+          "to_page": 7,
+          "label": "new_article_or_section",
+          "evidence": ["Page 6 covers quantum technology in the Ideas section; page 7 opens the Wide Angle biopiracy article with a new title and authors."]
+        },
+        {
+          "from_page": 7,
+          "to_page": 8,
+          "label": "same_article",
+          "evidence": ["Page 7 ends mid-sentence with 'a composite material from'; page 8 resumes 'the grass has been patented' and retains the biopiracy running title."]
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "review_backend": "codex_subagent",
+    "model": "gpt-5.6-sol",
+    "reasoning_effort": "high",
+    "prompt_path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_boundary_v1.md",
+    "prompt_sha256": "c88b01053c00f1ce3cd3597c0498887859c6c8bb8b05a9c034cb8f21d40d6dab",
+    "task_sha256": "872b0d3f7d7ea502a0bccc40ed476802975186c19e88c3a7735bc1beebf36b96",
+    "candidate_image_hashes": {},
+    "reviewer_role": "boundary_b01",
+    "review_task_name": "boundary_b01",
+    "source_boundary_label": "source_only_annotation",
+    "review_status": "COMPLETE",
+    "adjudication_status": "NOT_APPLICABLE"
+  }
+}

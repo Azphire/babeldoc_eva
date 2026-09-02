@@ -1,0 +1,75 @@
+{
+  "status": "PAUSED",
+  "paused_at": "2026-09-02T10:31:55.7068982+01:00",
+  "encoding": "UTF-8",
+  "run_hash": "9aa771b8d69a438110efad15",
+  "completed_stage": "source_boundaries_validated_and_review_tasks_prepared",
+  "completed": {
+    "implementation_and_preparation": true,
+    "source_boundary_batches": [
+      "B01",
+      "B02",
+      "B03",
+      "B04",
+      "B05",
+      "B06",
+      "B07"
+    ],
+    "source_pages": 145,
+    "source_boundaries": 131,
+    "review_tasks_prepared": 14
+  },
+  "pending": {
+    "reader_tasks": [
+      "B01-R1",
+      "B01-R2",
+      "B02-R1",
+      "B02-R2",
+      "B03-R1",
+      "B03-R2",
+      "B04-R1",
+      "B04-R2",
+      "B05-R1",
+      "B05-R2",
+      "B06-R1",
+      "B06-R2",
+      "B07-R1",
+      "B07-R2"
+    ],
+    "reader_result_files": 14,
+    "adjudication": "not_prepared",
+    "finalization": "not_started"
+  },
+  "interrupted_without_final_output": [
+    "B01-R1",
+    "B01-R2",
+    "B02-R1"
+  ],
+  "resume_policy": "Restart every pending reader task from its original isolated task JSON; do not reuse interrupted scratch work.",
+  "retained_local_evidence": {
+    "anonymous_root": "evaluation/runs/trial_reading/anonymous",
+    "anonymous_git_ignored": true,
+    "anonymous_png_count": 435,
+    "text_json_count": 435,
+    "candidate_mapping": ".runtime/evaluation/trial_reading/9aa771b8d69a438110efad15/candidate_mapping.json"
+  },
+  "hashes": {
+    "frozen_inputs_sha256": "96978f74147319584e30e381e72d4e056f9d6f423324ddbb98e51f875cb686e5",
+    "candidate_mapping_sha256": "082f688b830248d35deecb4f666d2f47c9e96dffa0a5dfd3a2bd593ca38ccabb",
+    "anonymous_image_set_sha256": "e14fc1368699c9499d709baa9b478a3ec7bf1c1718ad04cc14ec3d10104b95b7"
+  },
+  "validation": {
+    "T5": {
+      "page_labels": 85,
+      "boundary_labels": 73
+    },
+    "NEA": {
+      "page_labels": 24,
+      "boundary_labels": 23
+    },
+    "nuclear": {
+      "page_labels": 36,
+      "boundary_labels": 35
+    }
+  }
+}

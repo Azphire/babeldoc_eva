@@ -1,0 +1,1075 @@
+{
+  "batch_id": "B03",
+  "candidate_image_hashes": {},
+  "documents": [
+    {
+      "boundaries": [
+        {
+          "from_page": 1,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "1->2",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "《国际原子能机构通报》所载的原子能机构资料 摘录可在别处自由使用,但使用时必须注明出处。非 原子能机构工作人员的作品,必须征得作者或创作单 位许可方能翻印,用于评论目的的除外。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.45,
+                "tail_label": "plain text",
+                "tail_text": "事件和贩卖数据库：打击非法贩卖放射性物质25年，第24页"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 2
+        },
+        {
+          "from_page": 2,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "1->2",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "《国际原子能机构通报》所载的原子能机构资料 摘录可在别处自由使用,但使用时必须注明出处。非 原子能机构工作人员的作品,必须征得作者或创作单 位许可方能翻印,用于评论目的的除外。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.45,
+                "tail_label": "plain text",
+                "tail_text": "事件和贩卖数据库：打击非法贩卖放射性物质25年，第24页"
+              },
+              {
+                "boundary": "2->3",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "文/国际原子能机构总干事拉斐尔·马里亚诺·格罗西",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.1,
+                "tail_label": "plain text",
+                "tail_text": "心提供支持和资金。"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 3
+        },
+        {
+          "from_page": 3,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "2->3",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "文/国际原子能机构总干事拉斐尔·马里亚诺·格罗西",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.1,
+                "tail_label": "plain text",
+                "tail_text": "心提供支持和资金。"
+              },
+              {
+                "boundary": "3->4",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 4
+        },
+        {
+          "from_page": 4,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "3->4",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              },
+              {
+                "boundary": "4->5",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 5
+        },
+        {
+          "from_page": 5,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "4->5",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              },
+              {
+                "boundary": "5->6",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 6
+        },
+        {
+          "from_page": 6,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "5->6",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              },
+              {
+                "boundary": "6->7",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "核安保文化。这些系统和措施是一个国家的国家核安保制度的重要组成 部分,在确保和平利用核科学技术的可持续性方面发挥着重要作用。",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "意使用的威胁。它们涵盖的范围从立法和法规到威胁和风险评估，从实物保护到"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 7
+        },
+        {
+          "from_page": 7,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "6->7",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "核安保文化。这些系统和措施是一个国家的国家核安保制度的重要组成 部分,在确保和平利用核科学技术的可持续性方面发挥着重要作用。",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "意使用的威胁。它们涵盖的范围从立法和法规到威胁和风险评估，从实物保护到"
+              },
+              {
+                "boundary": "7->8",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "专家们在2019年 11月于塞 内加尔达喀尔举行的讲习 班上讨论“核安保综合支 助计划”的实施情况。 ( 图 / 国 际 原 子 能 机 构 B . Battistella)",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.44999999999999996,
+                "tail_label": "plain text",
+                "tail_text": "强核安保工作的中心的作用。"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 8
+        },
+        {
+          "from_page": 8,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "7->8",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "专家们在2019年 11月于塞 内加尔达喀尔举行的讲习 班上讨论“核安保综合支 助计划”的实施情况。 ( 图 / 国 际 原 子 能 机 构 B . Battistella)",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.44999999999999996,
+                "tail_label": "plain text",
+                "tail_text": "强核安保工作的中心的作用。"
+              },
+              {
+                "boundary": "8->9",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "Ouédraogo说。迄今为止,已有114 个 国家起草、定稿或批准了“核安保综 合支助计划”。其中,84个国家已正式 核准“核安保综合支助计划”并已将 其付诸实施。",
+                "linked": true,
+                "pair": "body->body",
+                "reason": null,
+                "score": 1.0,
+                "tail_label": "plain text",
+                "tail_text": "国际原子能机构核安保官员Zéphirin"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 9
+        }
+      ],
+      "document_id": "bull-zh",
+      "page_count": 9,
+      "pages": [
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_ba801ea78c92\\source_61529de0\\page_001.png",
+          "image_sha256": "3314620e200c7d387b8d56892778278cae23e4234c861888ce016e5ea5df12dc",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": null,
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "masthead",
+                "final_kind": "masthead"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "front_cover",
+                "final_kind": "front_cover"
+              }
+            }
+          },
+          "page": 1,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_ba801ea78c92\\source_61529de0\\page_001.text.json",
+          "text_layer_sha256": "553dbe649a7221459153a4e7a233aa6a6e7ee9adc83ce5fa3b88e604d244e1f4"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_ba801ea78c92\\source_61529de0\\page_002.png",
+          "image_sha256": "50c65b136e680609a3354331852f58f4fc7446d4e31cafd6bdd7e224c0f8cf8e",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": null,
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "masthead",
+                "final_kind": "masthead"
+              }
+            }
+          },
+          "page": 2,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_ba801ea78c92\\source_61529de0\\page_002.text.json",
+          "text_layer_sha256": "8d49dd61a817add90676f2f22802e7fe249ffba846fd5458f1d336e84d38701d"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_ba801ea78c92\\source_61529de0\\page_003.png",
+          "image_sha256": "9641ebbef190060c94c89a5e1f550a9b43c103f0994363f5a046ac00fd223e7a",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-c9f3e8643010b538e5236bd9e1634dea9fb6b249431c7ab77f4c811aaf8fdeb9",
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "toc",
+                "final_kind": "toc"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 3,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_ba801ea78c92\\source_61529de0\\page_003.text.json",
+          "text_layer_sha256": "03ae889721c138419463b55f90703c62e446823e7581d2b9d34ebdf39839d005"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_ba801ea78c92\\source_61529de0\\page_004.png",
+          "image_sha256": "9ca7e57737de0b71a81bd04d68a6112c00085cfd6fbc28cb1cf601cc672b7ad3",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": null,
+              "zero_based": "article-c9f3e8643010b538e5236bd9e1634dea9fb6b249431c7ab77f4c811aaf8fdeb9"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "toc",
+                "final_kind": "toc"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "toc",
+                "final_kind": "toc"
+              }
+            }
+          },
+          "page": 4,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_ba801ea78c92\\source_61529de0\\page_004.text.json",
+          "text_layer_sha256": "b04b4f7a506e73b042b6c7a72570b8307535aeb66d30952981f2d4ef423ef542"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_ba801ea78c92\\source_61529de0\\page_005.png",
+          "image_sha256": "3b5d10376dbe74e78e57bf46ba7e079e4d891dfcab175b69d13ef53473ee9e72",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": null,
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "toc",
+                "final_kind": "toc"
+              }
+            }
+          },
+          "page": 5,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_ba801ea78c92\\source_61529de0\\page_005.text.json",
+          "text_layer_sha256": "21dad6fffa3f96d9de54310ce766657aa39dc88d160c755dfc46e7a1ca085a5a"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_ba801ea78c92\\source_61529de0\\page_006.png",
+          "image_sha256": "af858f7022b0431f074530a5e256129dd0f27c2bcaa24e99b236c0448d0a6c1d",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-79eb294a669e148a91836a9559b78435941fa2c0cf1bbfa5caea115630366983",
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "infographic",
+                "final_kind": "infographic"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 6,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_ba801ea78c92\\source_61529de0\\page_006.text.json",
+          "text_layer_sha256": "70d6d1fdd106620b50f6aa83a77bb8c2bb252bbc2daaa14292fa3ec6ce13590c"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_ba801ea78c92\\source_61529de0\\page_007.png",
+          "image_sha256": "13a8cffd1c3ce599971234cad4356d0fb4c86fa586e6eeb41612d6d0da5ce7b4",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-79eb294a669e148a91836a9559b78435941fa2c0cf1bbfa5caea115630366983",
+              "zero_based": "article-79eb294a669e148a91836a9559b78435941fa2c0cf1bbfa5caea115630366983"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "infographic",
+                "final_kind": "infographic"
+              }
+            }
+          },
+          "page": 7,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_ba801ea78c92\\source_61529de0\\page_007.text.json",
+          "text_layer_sha256": "7650843e4d2f935172b19285aded423ec8f40ac7035dbdb0d2a725aa33379327"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_ba801ea78c92\\source_61529de0\\page_008.png",
+          "image_sha256": "1f707991dbb8875dfd368bff827cafed6c4d944d215ad768eb5b49ef2918768c",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-72a7865a6f5d3d1b4f58dfd332870abc50ee3152f7cd0370db8f9e0e02015366",
+              "zero_based": "article-79eb294a669e148a91836a9559b78435941fa2c0cf1bbfa5caea115630366983"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 8,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_ba801ea78c92\\source_61529de0\\page_008.text.json",
+          "text_layer_sha256": "bf11b3edd3aa4c8697839e3cdefbbd01fa0df533ce97be260dc8d232916f8d73"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_ba801ea78c92\\source_61529de0\\page_009.png",
+          "image_sha256": "6f2c2793a1d1f2d86bda4009852eee253c37ad379e49fb474e57acbee291cbb6",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-72a7865a6f5d3d1b4f58dfd332870abc50ee3152f7cd0370db8f9e0e02015366",
+              "zero_based": "article-72a7865a6f5d3d1b4f58dfd332870abc50ee3152f7cd0370db8f9e0e02015366"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": null,
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 9,
+          "pixel_height": 2526,
+          "pixel_width": 1786,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_ba801ea78c92\\source_61529de0\\page_009.text.json",
+          "text_layer_sha256": "9848e430bdf8189ff6533b44a40836e6363c6533fef0c3ec71e97909334feb53"
+        }
+      ],
+      "source_pdf": "D:\\Codes\\BabelDOC-main\\examples\\ci\\bull-zh.pdf"
+    },
+    {
+      "boundaries": [
+        {
+          "from_page": 1,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "1->2",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 2
+        },
+        {
+          "from_page": 2,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "1->2",
+                "eligible": false,
+                "head_label": null,
+                "head_text": "",
+                "linked": false,
+                "pair": null,
+                "reason": "no_endpoint",
+                "score": null,
+                "tail_label": null,
+                "tail_text": ""
+              },
+              {
+                "boundary": "2->3",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "邮 政 地 址 : International Telecommunication Union Place des Nations CH–1211 Geneva 20(Switzerland)",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.1,
+                "tail_label": "plain text",
+                "tail_text": "未来几十年的生活产生积极的影响。"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 3
+        },
+        {
+          "from_page": 3,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "2->3",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "邮 政 地 址 : International Telecommunication Union Place des Nations CH–1211 Geneva 20(Switzerland)",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.1,
+                "tail_label": "plain text",
+                "tail_text": "未来几十年的生活产生积极的影响。"
+              },
+              {
+                "boundary": "3->4",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "埃及总统阿卜杜勒·法塔赫·塞西(左); 国际电联秘书长赵厚麟(右);埃及 通信和信息技术部部长Amr Talaat(中)",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.05,
+                "tail_label": "plain text",
+                "tail_text": "的公司或产品。"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 4
+        },
+        {
+          "from_page": 4,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "3->4",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "埃及总统阿卜杜勒·法塔赫·塞西(左); 国际电联秘书长赵厚麟(右);埃及 通信和信息技术部部长Amr Talaat(中)",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.05,
+                "tail_label": "plain text",
+                "tail_text": "的公司或产品。"
+              },
+              {
+                "boundary": "4->5",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "世界无线电通信 大会将讨论一些前沿技术 创新,这些创新将在未 来的数字经济以及各种业 务、系统和技术的未来 发展中发挥关键作用。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.35,
+                "tail_label": "plain text",
+                "tail_text": "WRC-19开幕式发来了视频致辞。"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 5
+        },
+        {
+          "from_page": 5,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "4->5",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "世界无线电通信 大会将讨论一些前沿技术 创新,这些创新将在未 来的数字经济以及各种业 务、系统和技术的未来 发展中发挥关键作用。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.35,
+                "tail_label": "plain text",
+                "tail_text": "WRC-19开幕式发来了视频致辞。"
+              },
+              {
+                "boundary": "5->6",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "“ 随着我们进入一个 数字化和环境转型的时代, 我们必须确保在WRC-19上 做出的决定不仅允许在不干",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.75,
+                "tail_label": "plain text",
+                "tail_text": "发展中发挥关键作用。"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 6
+        },
+        {
+          "from_page": 6,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "5->6",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "“ 随着我们进入一个 数字化和环境转型的时代, 我们必须确保在WRC-19上 做出的决定不仅允许在不干",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.75,
+                "tail_label": "plain text",
+                "tail_text": "发展中发挥关键作用。"
+              },
+              {
+                "boundary": "6->7",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "四 年的筹备研究终于在埃及沙姆沙 伊赫进入高潮,四个星期以来, 对《无线电规则》这一规范管理 无线电频谱和卫星轨道使用的国际条约的审 议和修订一直与紧张的谈判相伴相随。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.05,
+                "tail_label": "plain text",
+                "tail_text": "Listen to podcast speech."
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 7
+        },
+        {
+          "from_page": 7,
+          "machine_hint": {
+            "chain_page_boundary_candidates": [
+              {
+                "boundary": "6->7",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "四 年的筹备研究终于在埃及沙姆沙 伊赫进入高潮,四个星期以来, 对《无线电规则》这一规范管理 无线电频谱和卫星轨道使用的国际条约的审 议和修订一直与紧张的谈判相伴相随。",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.05,
+                "tail_label": "plain text",
+                "tail_text": "Listen to podcast speech."
+              },
+              {
+                "boundary": "7->8",
+                "eligible": true,
+                "head_label": "plain text",
+                "head_text": "马尼维奇先生继续表示,“随着我们进入到 数字化和环境转型的时代,我们必须确保在 WRC-19上做出的决定不仅有利于新技术和 新业务在不干扰现有技术和业务的情况下予 以部署,还需让技术进步所带来的益处惠及 世界各国的公民,给我们的社会、全球经济 和环境带来具有巨大潜力的福祉。”",
+                "linked": false,
+                "pair": "body->body",
+                "reason": null,
+                "score": 0.6,
+                "tail_label": "plain text",
+                "tail_text": "是说。"
+              }
+            ],
+            "machine_hint": true
+          },
+          "to_page": 8
+        }
+      ],
+      "document_id": "ITU-zh",
+      "page_count": 8,
+      "pages": [
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_7c1b8c832e81\\source_4c03d74b\\page_001.png",
+          "image_sha256": "6a1e0025b65ae2e2436320267ef30f5c68d9687bfa07e8e0872466b3885a969c",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": null,
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "front_cover",
+                "final_kind": "front_cover"
+              }
+            }
+          },
+          "page": 1,
+          "pixel_height": 2373,
+          "pixel_width": 1829,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_7c1b8c832e81\\source_4c03d74b\\page_001.text.json",
+          "text_layer_sha256": "ba572c5165621bea8fb9f37c637c92b2e5d2340ad5111c6079bda9e7292e2327"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_7c1b8c832e81\\source_4c03d74b\\page_002.png",
+          "image_sha256": "30469c0b11fe0e6a784018ac7cdeb63973a5668fe0195750f1a57ecc2cbe417d",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-3fe840479db2ac9c9713f295ad2ae6c8569fbbbfccf027b0b16c681b65b0848a",
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "toc",
+                "final_kind": "toc"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "article_opener",
+                "final_kind": "article_opener"
+              }
+            }
+          },
+          "page": 2,
+          "pixel_height": 2373,
+          "pixel_width": 1829,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_7c1b8c832e81\\source_4c03d74b\\page_002.text.json",
+          "text_layer_sha256": "926276fa8c4e37bcf55d5cd2ca3d0f694ba140c8f495fdf667d5140d6c47db29"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_7c1b8c832e81\\source_4c03d74b\\page_003.png",
+          "image_sha256": "c3c69fbf1bb44987e97f233a2f076b37620ad7afe6f9626b4720fa8d27ea85b3",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": null,
+              "zero_based": "article-3fe840479db2ac9c9713f295ad2ae6c8569fbbbfccf027b0b16c681b65b0848a"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "photo_spread",
+                "final_kind": "photo_spread"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "toc",
+                "final_kind": "toc"
+              }
+            }
+          },
+          "page": 3,
+          "pixel_height": 2373,
+          "pixel_width": 1829,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_7c1b8c832e81\\source_4c03d74b\\page_003.text.json",
+          "text_layer_sha256": "271f49d7db64e18a7a87d418ea6addfa0f682455f8a1c66cdfcd78f3c6393bed"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_7c1b8c832e81\\source_4c03d74b\\page_004.png",
+          "image_sha256": "c20a8d3a37bf5793091a830f62093e5547b971ab4b193e3fe2dc458ce401ed84",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-20d0a20ed29c881da3895c462dbd06c1e9020ee145486438b2c533ddb3ac3886",
+              "zero_based": null
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": true,
+                "effective_kind": "photo_spread",
+                "final_kind": "photo_spread"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "photo_spread",
+                "final_kind": "photo_spread"
+              }
+            }
+          },
+          "page": 4,
+          "pixel_height": 2373,
+          "pixel_width": 1829,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_7c1b8c832e81\\source_4c03d74b\\page_004.text.json",
+          "text_layer_sha256": "62ac8920771e605743928327340492369254efd32b0b41bd2a43d9a935f42df3"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_7c1b8c832e81\\source_4c03d74b\\page_005.png",
+          "image_sha256": "f641ee64b6b54f2ccc75d7b1198fc109992a79909a89128a44be6d6616082389",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-20d0a20ed29c881da3895c462dbd06c1e9020ee145486438b2c533ddb3ac3886",
+              "zero_based": "article-20d0a20ed29c881da3895c462dbd06c1e9020ee145486438b2c533ddb3ac3886"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "interview",
+                "final_kind": "interview"
+              },
+              "zero_based": {
+                "ambiguous": true,
+                "effective_kind": "photo_spread",
+                "final_kind": "photo_spread"
+              }
+            }
+          },
+          "page": 5,
+          "pixel_height": 2373,
+          "pixel_width": 1829,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_7c1b8c832e81\\source_4c03d74b\\page_005.text.json",
+          "text_layer_sha256": "8b5d62fccd14e421306910906cc38ab58cfef9921353647023c3981eb493914b"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_7c1b8c832e81\\source_4c03d74b\\page_006.png",
+          "image_sha256": "2f845b32cd3a24fc49cf67b74358dcdf8bd7c16c474aed4d983071cc6440a409",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-20d0a20ed29c881da3895c462dbd06c1e9020ee145486438b2c533ddb3ac3886",
+              "zero_based": "article-20d0a20ed29c881da3895c462dbd06c1e9020ee145486438b2c533ddb3ac3886"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "interview",
+                "final_kind": "interview"
+              }
+            }
+          },
+          "page": 6,
+          "pixel_height": 2373,
+          "pixel_width": 1829,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_7c1b8c832e81\\source_4c03d74b\\page_006.text.json",
+          "text_layer_sha256": "a26dde7950646c64b45d2f5232361151c4d2763ee2f939733d696f414196af66"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_7c1b8c832e81\\source_4c03d74b\\page_007.png",
+          "image_sha256": "5c4cf0a64b7e797c65cf807ae9d23f0cfc7290d4122d4a42a8caff99bf0ae23e",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-106fdc00e1f8f81f5d949f019f5fdda1eb9f579290d0c76b89ca872ca2f5344e",
+              "zero_based": "article-20d0a20ed29c881da3895c462dbd06c1e9020ee145486438b2c533ddb3ac3886"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": {
+                "ambiguous": false,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              },
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 7,
+          "pixel_height": 2373,
+          "pixel_width": 1829,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_7c1b8c832e81\\source_4c03d74b\\page_007.text.json",
+          "text_layer_sha256": "f2b9480abcc6c05fb65e19a87fffeeb97ef7d1d23d41195d31ec622c28399ec1"
+        },
+        {
+          "approximate_dpi": 216,
+          "image_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_7c1b8c832e81\\source_4c03d74b\\page_008.png",
+          "image_sha256": "3b44d42b6f472216e51dee2b1b9016310441359d887f0acc7efd122e134cadda",
+          "machine_hint": {
+            "article_ir_issue_count": 0,
+            "article_membership_candidates": {
+              "one_based": "article-106fdc00e1f8f81f5d949f019f5fdda1eb9f579290d0c76b89ca872ca2f5344e",
+              "zero_based": "article-106fdc00e1f8f81f5d949f019f5fdda1eb9f579290d0c76b89ca872ca2f5344e"
+            },
+            "machine_hint": true,
+            "page_kind_candidates": {
+              "one_based": null,
+              "zero_based": {
+                "ambiguous": false,
+                "effective_kind": "article_body",
+                "final_kind": "article_body"
+              }
+            }
+          },
+          "page": 8,
+          "pixel_height": 2373,
+          "pixel_width": 1829,
+          "render_matrix": [
+            3,
+            3
+          ],
+          "text_layer_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\anonymous\\doc_7c1b8c832e81\\source_4c03d74b\\page_008.text.json",
+          "text_layer_sha256": "1cc53e05549178bae975d957504cfac28e206bc36ca7d33fecd276df1b33be81"
+        }
+      ],
+      "source_pdf": "D:\\Codes\\BabelDOC-main\\examples\\ci\\ITU-zh.pdf"
+    }
+  ],
+  "output_path": "D:\\Codes\\BabelDOC-main\\evaluation\\runs\\trial_reading\\raw\\source_boundary\\B03.json",
+  "prompt_path": "D:\\Codes\\BabelDOC-main\\evaluation\\prompts\\vtr_boundary_v1.md",
+  "prompt_sha256": "c88b01053c00f1ce3cd3597c0498887859c6c8bb8b05a9c034cb8f21d40d6dab",
+  "result_schema_path": "D:\\Codes\\BabelDOC-main\\evaluation\\schemas\\vtr_source_boundary_result_v1.schema.json",
+  "review_task_name": "boundary_b03",
+  "reviewer_role": "boundary_b03",
+  "schema_version": 1,
+  "task_id": "B03",
+  "task_sha256": "9c839a066d2241622e2fd13f79f9af8bdc42165da7d7e1412893cded10f1ce3c",
+  "task_type": "source_boundary"
+}

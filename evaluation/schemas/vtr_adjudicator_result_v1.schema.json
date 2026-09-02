@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "vtr_adjudicator_result_v1.schema.json",
+  "title": "VTR adjudicator result v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "task_id", "reviewer_role", "review_task_name", "review_status", "documents", "provenance"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "task_id": {"type": "string", "pattern": "^B[0-9]{2}-A$"},
+    "reviewer_role": {"type": "string", "pattern": "^adjudicator_b[0-9]{2}$"},
+    "review_task_name": {"type": "string", "pattern": "^adjudicator_b[0-9]{2}$"},
+    "review_status": {"const": "COMPLETE"},
+    "documents": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "vtr_reader_result_v1.schema.json#/$defs/document"}
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["review_backend", "model", "reasoning_effort", "prompt_path", "prompt_sha256", "task_sha256", "candidate_image_hashes", "reviewer_role", "review_task_name", "source_boundary_label", "review_status", "adjudication_status"],
+      "properties": {
+        "review_backend": {"const": "codex_subagent"},
+        "model": {"const": "gpt-5.6-sol"},
+        "reasoning_effort": {"const": "high"},
+        "prompt_path": {"type": "string", "minLength": 1},
+        "prompt_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "task_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "candidate_image_hashes": {"type": "object", "minProperties": 2, "additionalProperties": {"type": "string", "pattern": "^[0-9a-f]{64}$"}},
+        "reviewer_role": {"type": "string", "pattern": "^adjudicator_b[0-9]{2}$"},
+        "review_task_name": {"type": "string", "pattern": "^adjudicator_b[0-9]{2}$"},
+        "source_boundary_label": {"const": "per_item"},
+        "review_status": {"const": "COMPLETE"},
+        "adjudication_status": {"const": "ADJUDICATED"}
+      }
+    }
+  }
+}
